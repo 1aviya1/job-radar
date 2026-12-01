@@ -5,9 +5,30 @@ function stripHtml(h) {
     .replace(/<style[\s\S]*?<\/style>|<script[\s\S]*?<\/script>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
 }
 const slugify = s => s.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
+// hosts that rate-limit parallel requests from one address: one request at a time, with a gap, and one retry after a 429
+const SLOW_HOSTS = [[/myworkdayjobs\.com$/, 800], [/workable\.com$/, 1200]];
+const slowQ = new Map();
+async function slowTurn(url) {
+  let host = ''; try { host = new URL(url).hostname; } catch { return null; }
+  const rule = SLOW_HOSTS.find(([re]) => re.test(host));
+  if (!rule) return null;
+  const key = String(rule[0]), prev = slowQ.get(key) || Promise.resolve();
+  let release; const mine = new Promise(r => { release = r; });
+  slowQ.set(key, prev.then(() => mine));
+  await prev;
+  return () => setTimeout(release, rule[1]);
+}
 class Budget {
   constructor(n) { this.left = n; this.timeouts = 0; }
   async fetch(url, init = {}) {
+    const done = await slowTurn(url);
+    try {
+      let r = await this.fetch1(url, init);
+      if (r.status === 429 && done && this.left > 0) { await new Promise(z => setTimeout(z, 8000)); r = await this.fetch1(url, init); }
+      return r;
+    } finally { if (done) done(); }
+  }
+  async fetch1(url, init = {}) {
     if (this.left <= 0) throw new Error('BUDGET');
     this.left--;
     const headers = { 'User-Agent': UA, 'Accept': 'application/json, text/html;q=0.9, */*;q=0.8', ...(init.headers || {}) };
@@ -499,6 +520,6 @@ async function discover(co, B, log, ctx) {
     }
   } catch (e) { if (e.message === 'BUDGET') throw e; log.push(`careers page → ${e.message}`); }
   const base = slugify(co.n.split(/[\/(]/)[0]);
-  for (const src of [{ t: 'gh', a: base }, { t: 'lv', a: base }, { t: 'ab', a: base }, { t: 'wk', a: base }, { t: 'bz', a: base }, { t: 'rc', a: base }]) { if (B.left < 2) break; const r = await attempt(src); if (r) return r; }
+  for (const src of [{ t: 'gh', a: base }, { t: 'lv', a: base }, { t: 'ab', a: base }, { t: 'bz', a: base }, { t: 'rc', a: base }]) { if (B.left < 2) break; const r = await attempt(src); if (r) return r; }
   return null;
 }
