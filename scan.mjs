@@ -296,7 +296,8 @@ async function browserPass() {
           const text = await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 3000)).catch(() => '');
           const title = await page.title().catch(() => '');
           cs.pgdiag = { url: page.url(), text: text.slice(0, 1500), links: await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => ((a.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 50) + ' → ' + a.href.replace(/^https?:\/\//, '').slice(0, 70))).filter(x => x.length > 6).slice(0, 60)).catch(() => []) };
-          if (NO_OPENINGS_RX.test(text)) { await scanOne(co, []); cs.note = 'no open positions right now'; pgOk++; }
+          if (/page not found|this page has moved|doesn.t exist|404/i.test(title + ' ' + text.slice(0, 200))) { Object.assign(cs, { ok: false, src: null, tried: 0, total: 0, il: 0, err: 'careers page moved (404) — searching again from the homepage' }); }
+          else if (NO_OPENINGS_RX.test(text)) { await scanOne(co, []); cs.note = 'no open positions right now'; pgOk++; }
           else {
             const why = BLOCKED_RX.test(title + ' ' + text.slice(0, 400)) || text.length < 80 ? 'the careers page blocks automated access or did not load' : 'no job list on the careers page that the scanner can read (search portal or a different page)';
             Object.assign(cs, { ok: false, total: 0, il: 0, err: why });
