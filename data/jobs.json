@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T09:51:56.013Z",
- "count": 135,
+ "at": "2026-12-01T10:09:18.558Z",
+ "count": 137,
  "jobs": [
   {
    "id": "10.67F",
@@ -9,7 +9,7 @@
    "l": "Israel | Netanya | Israel",
    "w": "center",
    "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operations-project-manager/10.67F",
-   "p": "2026-12-01T09:51:07Z",
+   "p": "2026-12-01T09:54:18Z",
    "f": 1796118716013,
    "k": [
     "Cross-functional",
@@ -50,8 +50,8 @@
    "c": "DealHub",
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
-   "u": "https://dealhub.io/careers/7a.47c/pmo/",
-   "p": "2026-12-01T07:08:07Z",
+   "u": "https://dealhub.io/careers/7A.47C/pmo/",
+   "p": "2026-12-01T10:04:55Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -560,6 +560,39 @@
    "p": "2026-11-30T02:15:51.000Z",
    "f": 1796004951000,
    "src": "getro"
+  },
+  {
+   "id": "744000164172179",
+   "t": "Board Design / Hardware Project Manager",
+   "c": "CyberInt",
+   "l": "Tel Aviv-Yafo, Tel Aviv District, Israel | Tel Aviv-Yafo | Israel",
+   "w": "center",
+   "u": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000164172179",
+   "p": "2026-11-29T07:30:34.439Z",
+   "f": 1795937434439,
+   "k": [
+    "Planning",
+    "Risk management",
+    "Stakeholders",
+    "Release management",
+    "Project management",
+    "PMP / PMO",
+    "Vendor management",
+    "Customer facing",
+    "Requirements",
+    "Jira",
+    "Monday / Asana",
+    "C / C++ / Go",
+    "Cloud (AWS/GCP/Azure)",
+    "QA / testing",
+    "Embedded / hardware",
+    "Cybersecurity",
+    "Networking",
+    "Engineering degree",
+    "Global environment"
+   ],
+   "y": 2,
+   "src": "sr"
   },
   {
    "id": "C8.E6A",
@@ -1444,17 +1477,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/client-program-manager-at-sharegain-4487151222",
-   "t": "Client program manager",
-   "c": "Sharegain",
-   "l": "נתניה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/client-program-manager-at-sharegain-4487151222",
-   "p": "2026-11-09",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/senior-program-manager-at-dream-4425875216",
    "t": "Senior Program Manager",
    "c": "Dream Security",
@@ -2135,6 +2157,41 @@
    "src": "ab"
   },
   {
+   "id": "744000161313039",
+   "t": "Marketing Operations Manager",
+   "c": "CyberInt",
+   "l": "Tel Aviv-Yafo, Tel Aviv District, Israel | Tel Aviv-Yafo | Israel",
+   "w": "center",
+   "u": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000161313039",
+   "p": "2026-11-12T14:25:09.064Z",
+   "f": 1794493509064,
+   "k": [
+    "Stakeholders",
+    "KPIs / metrics",
+    "Customer facing",
+    "Dashboards / reporting",
+    "Excel",
+    "Salesforce / CRM",
+    "AI / GenAI",
+    "Automation",
+    "Data analysis",
+    "Statistics",
+    "QA / testing",
+    "SaaS",
+    "Cybersecurity",
+    "Networking",
+    "Marketing",
+    "Sales",
+    "Customer success",
+    "Operations",
+    "Engineering degree",
+    "Global environment",
+    "English"
+   ],
+   "y": 3,
+   "src": "sr"
+  },
+  {
    "id": "8382497",
    "t": "Program Manager, Engineering Operations",
    "c": "Similarweb",
@@ -2184,6 +2241,42 @@
    "p": "2026-11-10T16:09:02.000Z",
    "f": 1794326942000,
    "src": "ef"
+  },
+  {
+   "id": "8687103",
+   "t": "Client program manager",
+   "c": "Sharegain",
+   "l": "Netanya | Netanya | Israel",
+   "w": "center",
+   "u": "https://careers.sharegain.com/jobs/8687103-client-program-manager",
+   "p": "Mon, 09 Nov 2026 08:45:07 +0000",
+   "f": 1794213907000,
+   "k": [
+    "Roadmap",
+    "Dependencies",
+    "Risk management",
+    "Stakeholders",
+    "Resource management",
+    "Process improvement",
+    "Project management",
+    "Customer facing",
+    "Implementation",
+    "Requirements",
+    "Dashboards / reporting",
+    "Power BI / Tableau",
+    "Excel",
+    "Automation",
+    "QA / testing",
+    "Finance",
+    "Operations",
+    "HR / recruiting",
+    "Legal / compliance",
+    "Payments / fintech",
+    "English",
+    "Hebrew"
+   ],
+   "y": 10,
+   "src": "tt"
   },
   {
    "id": "75.274",
