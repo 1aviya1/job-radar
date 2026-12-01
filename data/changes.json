@@ -3614,6 +3614,27 @@
    "at": "2026-12-01T10:25:46.048Z",
    "added": [],
    "removed": []
+  },
+  {
+   "run": "20261201103820",
+   "at": "2026-12-01T10:38:20.636Z",
+   "added": [
+    {
+     "id": "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+     "t": "Project Operations Manager",
+     "c": "BIRD Aerosystems",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+     "p": "2026-11-17",
+     "f": 1794925503000,
+     "src": "techmap",
+     "was": "A5.478"
+    }
+   ],
+   "removed": [
+    "A5.478"
+   ]
   }
  ]
 }

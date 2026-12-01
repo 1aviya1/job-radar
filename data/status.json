@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T10:25:46.048Z",
- "ok": 609,
+ "at": "2026-12-01T10:38:20.636Z",
+ "ok": 608,
  "total": 763,
- "seconds": 668,
+ "seconds": 570,
  "companies": [
   {
    "n": "Wix",
@@ -240,7 +240,7 @@
    "n": "SentinelOne",
    "src": "gh:sentinellabs",
    "ok": true,
-   "total": 250,
+   "total": 251,
    "il": 18,
    "err": ""
   },
@@ -344,7 +344,7 @@
    "n": "Global-e",
    "src": "cm:global-e/62.002",
    "ok": true,
-   "total": 40,
+   "total": 41,
    "il": 15,
    "err": ""
   },
@@ -646,11 +646,11 @@
   },
   {
    "n": "Oligo Security",
-   "src": "pg:https://www.oligo.security/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Sygnia",
@@ -1144,7 +1144,7 @@
    "n": "Perion",
    "src": "gh:perionnetworkltd",
    "ok": true,
-   "total": 3,
+   "total": 2,
    "il": 0,
    "err": ""
   },
@@ -1206,11 +1206,11 @@
   },
   {
    "n": "Wochit",
-   "src": "pg:https://www.wochit.com/careers/",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Personetics",
@@ -1574,11 +1574,11 @@
   },
   {
    "n": "Factify",
-   "src": "pg:https://www.factify.com/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "Source not found: careers link https://www.factify.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.factify.com/careers, 29635b) hosts: calendly.com ; gh:factify → HTTP 404 ; lv:factify → HTTP 404 ; ab:factify → HTTP 404 ; bz:factify → HTTP 404 ; rc:factify → HTTP 404"
   },
   {
    "n": "Cyberbit",
@@ -1586,7 +1586,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:Cyberbit/C3.00E → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 200, https://www.cyberbit.com/, 212b) hosts:  ; gh:cyberbit → HTTP 404 ; lv:cyberbit → HTTP 404 ; ab:cyberbit → HTTP 404 ; bz:cyberbit → HTTP 404 ; rc:cyberbit → HTTP 404 ; browser: no ATS and no job list (https://www.cyberbit.com/careers/) hosts: mysitearea.com"
+   "err": "Source not found: careers link https://www.cyberbit.com/company/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.cyberbit.com/, 213915b) hosts: gmpg.org b2bjsstore.s3.us-west-2.amazonaws.com readiness.cyber-range.com cyberbit-com.trustcenter.scytale.ai ; gh:cyberbit → HTTP 404 ; lv:cyberbit → HTTP 404 ; ab:cyberbit → HTTP 404 ; bz:cyberbit → HTTP 404 ; rc:cyberbit → HTTP 404"
   },
   {
    "n": "Silentium",
@@ -1862,11 +1862,11 @@
   },
   {
    "n": "Septier Communication",
-   "src": "pg:https://www.septier.com/careers/",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Browzwear",
@@ -2054,11 +2054,11 @@
   },
   {
    "n": "Access Fintech",
-   "src": "pg:https://www.accessfintech.com/careers/",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "vHive",
@@ -2110,19 +2110,19 @@
   },
   {
    "n": "SICK",
-   "src": "pg:https://www.sick.com/us/en/company/careers-at-sick/w/careers-listings",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "ImageSat International",
-   "src": "pg:https://imagesatintl.com/careers/",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "SciPlay",
@@ -2174,11 +2174,11 @@
   },
   {
    "n": "Avgol",
-   "src": "pg:https://www.avgol.com/about-us/careers/",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Clariter",
@@ -2258,7 +2258,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:docontrol/07.003 → Comeet: no token — account deactivated or moved to another ATS ; cma:07.003/7032A12E063F1B381831151C0C1C0C31153818 → HTTP 400 ; gh:docontrol → HTTP 404 ; lv:docontrol → HTTP 404 ; ab:docontrol → HTTP 404 ; bz:docontrol → HTTP 404 ; rc:docontrol → HTTP 404 ;  ; cma:07.003/7032A12E063F1B381831151C0C1C0C31153818 → HTTP 400 ; cm:docontrol/07.003 → Comeet: no token — account deactivated or moved to another A"
+   "err": "Source not found: cma:07.003/7032A12E063F1B381831151C0C1C0C31153818 → HTTP 400 ; gh:docontrol → HTTP 404 ; lv:docontrol → HTTP 404 ; ab:docontrol → HTTP 404 ; bz:docontrol → HTTP 404 ; rc:docontrol → HTTP 404"
   },
   {
    "n": "SodaStream",
@@ -2312,8 +2312,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 9,
+   "il": 9,
    "err": ""
   },
   {
@@ -2430,11 +2430,11 @@
   },
   {
    "n": "EndoSpan",
-   "src": "pg:https://www.endospan.com/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "KMS Lighthouse",
@@ -2794,7 +2794,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:gauzy/C5.003 → Comeet: no token — account deactivated or moved to another ATS ; cma:C5.003/5C31CCF33DB1CCF33DBB860170CB860 → HTTP 400 ; gh:gauzy → HTTP 404 ; lv:gauzy → HTTP 404 ; ab:gauzy → HTTP 404 ; bz:gauzy → HTTP 404 ; rc:gauzy → HTTP 404 ;  ; cma:C5.003/5C31CCF33DB1CCF33DBB860170CB860 → HTTP 400"
+   "err": "Source not found: cma:C5.003/5C31CCF33DB1CCF33DBB860170CB860 → HTTP 400 ; gh:gauzy → HTTP 404 ; lv:gauzy → HTTP 404 ; ab:gauzy → HTTP 404 ; bz:gauzy → HTTP 404 ; rc:gauzy → HTTP 404"
   },
   {
    "n": "Panaya",
@@ -2806,11 +2806,11 @@
   },
   {
    "n": "Identiq",
-   "src": "pg:https://www.identiq.com/careers/",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Mavenir",
@@ -3102,19 +3102,19 @@
   },
   {
    "n": "Body Vision Medical",
-   "src": "pg:https://www.bodyvisionmedical.com/jobs",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Addionics",
-   "src": "pg:https://addionics.com/career",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Syqe Medical",
@@ -3222,11 +3222,11 @@
   },
   {
    "n": "Sight Diagnostics",
-   "src": "pg:https://www.sightdx.com/en-us/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "aiOla",
@@ -3334,11 +3334,11 @@
   },
   {
    "n": "Speedata",
-   "src": "pg:https://www.speedata.io/careers-23",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Aerospike",
@@ -3383,10 +3383,10 @@
   {
    "n": "DRS RADA Technologies",
    "src": "pg:https://www.drsrada.com/careers",
-   "ok": true,
-   "total": 46,
-   "il": 20,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Padagis",
@@ -3406,11 +3406,11 @@
   },
   {
    "n": "Eltek",
-   "src": "pg:https://www.nisteceltek.com/about-us/eltek-careers/Ifata@nisteceltek.com",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Diagnostic Robotics",
@@ -3446,11 +3446,11 @@
   },
   {
    "n": "Phytech",
-   "src": "pg:https://www.phytech.com/careersold",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Team Cymru",
@@ -3904,8 +3904,8 @@
    "n": "BIRD Aerosystems",
    "src": "cm:birdaero/97.006",
    "ok": true,
-   "total": 16,
-   "il": 16,
+   "total": 15,
+   "il": 15,
    "err": ""
   },
   {
@@ -4030,11 +4030,11 @@
   },
   {
    "n": "Espro Acoustiguide",
-   "src": "pg:https://acoustiguide.com/careers/",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "CommScope",
@@ -4224,7 +4224,7 @@
    "n": "Coinbase Israel",
    "src": "gh:Coinbase",
    "ok": true,
-   "total": 253,
+   "total": 252,
    "il": 1,
    "err": ""
   },
@@ -4296,8 +4296,8 @@
    "n": "CEVA",
    "src": "cm:ceva/76.005",
    "ok": true,
-   "total": 29,
-   "il": 16,
+   "total": 28,
+   "il": 15,
    "err": ""
   },
   {
@@ -4358,11 +4358,11 @@
   },
   {
    "n": "REE Automotive",
-   "src": "pg:https://ree.auto/about/career",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "IBM",
@@ -4422,19 +4422,19 @@
   },
   {
    "n": "CYREBRO",
-   "src": "pg:https://www.cyrebro.io/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Fairmatic",
-   "src": "pg:https://leeoinsurance.com/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "F5 Networks",
@@ -4650,13 +4650,13 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 194,
+   "total": 193,
    "il": 12,
    "err": ""
   },
@@ -5054,11 +5054,11 @@
   },
   {
    "n": "Thrive DX",
-   "src": "pg:https://thrivedx.com/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Sensi.ai",
@@ -5135,10 +5135,10 @@
   {
    "n": "VC: IBEX Investors",
    "src": "getro:jobs.ibexinvestors.com",
-   "ok": true,
+   "ok": false,
    "total": 47,
    "il": 6,
-   "err": ""
+   "err": "timeout"
   },
   {
    "n": "VC: Insight Partners",
@@ -5542,11 +5542,11 @@
   },
   {
    "n": "Way Security",
-   "src": "pg:https://www.way.security/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Zipher",
@@ -5810,15 +5810,15 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Watchful",
-   "src": "pg:https://www.watchful.io/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Lightricks",
@@ -6062,19 +6062,19 @@
   },
   {
    "n": "Cyvers",
-   "src": "pg:https://cyvers.ai/careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Wonder Robotics",
    "src": "pg:https://www.wonderbotics.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120626.988",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Zengo",
