@@ -28,19 +28,23 @@ const now = Date.now(), DAY = 864e5;
 const state = rd('state.json', { companies: {}, tm: {} });
 fs.mkdirSync(DATA, { recursive: true });
 
+// bump when discovery code changes, so failed companies are searched again right away
+const DETECT_VER = 3;
 // ---------- companies ----------
 async function scanOne(co) {
   const cs = state.companies[co.n] || { jobs: {} };
   const B = new L.Budget(80);
   // find the source again when: none yet (retry weekly), the hint changed, or it failed 3 runs in a row
-  const nd = !cs.src ? (!cs.tried || now - cs.tried > 7 * DAY || (cs.h || '') !== co.h) : ((cs.h || '') !== co.h || (cs.fails || 0) >= 3);
+  const verOk = cs.v === DETECT_VER;
+  const nd = !cs.src ? (!verOk || !cs.tried || now - cs.tried > 7 * DAY || (cs.h || '') !== co.h) : ((cs.h || '') !== co.h || (cs.fails || 0) >= 3);
+  if (!cs.src && !nd) return; // no source yet and not due for another search — keep last error
   let jobs;
   try {
     if (nd) {
       const log = [];
       const r = await L.discover(co, B, log, ctx);
-      if (!r) { Object.assign(cs, { ok: false, src: null, tried: now, h: co.h, err: 'Source not found: ' + (co.h && log.length > 3 ? [log[0], ...log.slice(-2)] : log.slice(-3)).join(' ; ') }); state.companies[co.n] = cs; return; }
-      cs.src = r.src; jobs = r.jobs; delete cs.tried;
+      if (!r) { Object.assign(cs, { ok: false, src: null, tried: now, h: co.h, v: DETECT_VER, err: 'Source not found: ' + (co.h && log.length > 3 ? [log[0], ...log.slice(-2)] : log.slice(-3)).join(' ; ') }); state.companies[co.n] = cs; return; }
+      cs.src = r.src; jobs = r.jobs; delete cs.tried; cs.v = DETECT_VER;
     } else jobs = await L.tryList(cs.src, B, ctx);
   } catch (e) { Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); state.companies[co.n] = cs; return; }
   const S = L.SOURCES[cs.src.t];
