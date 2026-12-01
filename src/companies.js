@@ -201,8 +201,8 @@ Nerivio|https://theranica.com/careers/|
 Origene Seeds|https://www.origeneseeds.com/careers|
 Nucleai|https://nucleai.ai/careers/|
 PlainID|https://www.plainid.com/|cm:plainid/C4.00C
-Factify|https://www.factify.com/careers|cm:A9.00F
-Cyberbit|https://www.cyberbit.com/|cm:Cyberbit/C3.00E
+Factify|https://www.factify.com/careers|
+Cyberbit|https://www.cyberbit.com/|
 Silentium|https://www.silentium.com/careers/|
 Jifiti|https://www.jifiti.com/jobs/|cm:jifiti/47.005
 Starburst Aerospace|https://www.starburst.io/careers/|
@@ -286,7 +286,7 @@ Cynet|https://www.cynet.com/careers/|cm:cynet/33.00D
 Bionaut Labs|https://bionautlabs.com/careers|
 PayEm|https://www.payem.co/careers|
 888|https://www.evokeplc.com/careers/|
-DoControl|https://www.docontrol.io/careers|cm:docontrol/07.003
+DoControl|https://www.docontrol.io/careers|
 SodaStream|https://sodastream.com/|cm:sodastream/40.008
 Sompo|https://www.sompo-intl.com/careers/|
 Yoom|https://yoom.com/careers/|
@@ -353,7 +353,7 @@ MKS Instruments|https://www.mks.com/careers|
 Compugen|https://www3.compugen.com/en-ca/careers|
 Shield|https://www.shieldfc.com/about-us/careers/|
 Adcore|https://www.adcore.com/careers/|
-Gauzy|https://www.gauzy.com/|cm:gauzy/C5.003
+Gauzy|https://www.gauzy.com/|
 Panaya|https://www.panaya.com/|cm:panaya/61.00C
 Identiq|https://www.identiq.com/careers/|
 Mavenir|https://www.mavenir.com/about/careers/|
