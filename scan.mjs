@@ -30,16 +30,19 @@ const LIST_ALL = L.COMPANIES;
 fs.mkdirSync(DATA, { recursive: true });
 
 // bump when discovery code changes, so failed companies are searched again right away
-const DETECT_VER = 7;
+const DETECT_VER = 8;
 // Sources that block plain requests from GitHub's servers (Workday sits behind Cloudflare; HiBob wants a browser session)
 // or that are plain careers pages are read in the browser pass instead of the main pass.
 const PAGE_HOME = {
   wd: a => { const [host, , site] = a.split('/'); return `https://${host}/${site}`; },
   hb: a => `https://${a}.careers.hibob.com/`,
+  ef: a => `https://${a.split('/')[0]}/careers`,
 };
+const PAGE_ONLY = new Set(['wd', 'hb']); // always read in the browser; other PAGE_HOME sources only when plain requests are refused
+function pageModeSrc(t, cs) { return PAGE_ONLY.has(t) || (PAGE_HOME[t] && cs.pm); }
 function pageMode(co, cs) {
-  if (cs.src && (cs.h || '') === co.h) return cs.src.t === 'pg' || !!PAGE_HOME[cs.src.t];
-  if (!cs.src && co.h && PAGE_HOME[co.h.split(':')[0]]) return true;
+  if (cs.src && (cs.h || '') === co.h) return cs.src.t === 'pg' || !!pageModeSrc(cs.src.t, cs);
+  if (!cs.src && co.h && PAGE_ONLY.has(co.h.split(':')[0])) return true;
   return false;
 }
 // a Budget whose requests run inside an open page (same cookies and browser fingerprint as a visitor)
@@ -56,14 +59,22 @@ class PageBudget {
     if (r.s >= 400) throw new Error(`HTTP ${r.s}`);
     return JSON.parse(r.t);
   }
-  async fetch() { throw new Error('page mode: json only'); }
+  async fetch(url, init = {}) {
+    if (this.left-- <= 0) throw new Error('BUDGET');
+    const r = await this.page.evaluate(async ([u, i]) => {
+      try { const r = await fetch(u, { method: i.m || 'GET', headers: i.h || {}, body: i.b, credentials: 'include' }); return { s: r.status, t: await r.text() }; }
+      catch (e) { return { s: 0, t: String(e) }; }
+    }, [url, { m: init.method, h: init.headers, b: init.body }]);
+    if (!r.s) throw new Error('page fetch: ' + r.t.slice(0, 80));
+    return { ok: r.s < 400, status: r.s, url, text: async () => r.t, json: async () => JSON.parse(r.t) };
+  }
 }
 
 // a Workday/HiBob source that answered 429/401/403 to a plain request is real — keep it; the browser pass reads it
 function rescue(cs, text) {
-  const m = String(text || '').match(/\b(wd|hb):(\S+) → HTTP (?:429|401|403)/);
+  const m = String(text || '').match(/\b(wd|hb|ef):(\S+) → HTTP (?:429|401|403)/);
   if (!m) return false;
-  cs.src = { t: m[1], a: m[2] }; delete cs.tried; cs.fails = 0;
+  cs.src = { t: m[1], a: m[2] }; delete cs.tried; cs.fails = 0; if (m[1] === 'ef') cs.pm = 1;
   return true;
 }
 for (const [n, cs] of Object.entries(state.companies)) if (!cs.src && rescue(cs, cs.err)) { cs.h = (LIST_ALL.find(c => c.n === n) || {}).h || ''; }
@@ -90,7 +101,7 @@ async function scanOne(co, pre, B0) {
       }
       cs.src = r.src; jobs = r.jobs; delete cs.tried; cs.v = DETECT_VER;
     } else jobs = await L.tryList(cs.src, B, ctx);
-  } catch (e) { Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); state.companies[co.n] = cs; return; }
+  } catch (e) { Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); if (cs.src && PAGE_HOME[cs.src.t] && /HTTP 40[13]|HTTP 429/.test(cs.err)) { cs.pm = 1; cs.fails = 0; } state.companies[co.n] = cs; return; }
   const S = L.SOURCES[cs.src.t] || {};
   const firstScan = !cs.ok && !Object.keys(cs.jobs || {}).length;
   const old = cs.jobs || {}, out = {};
@@ -259,6 +270,8 @@ async function browserPass() {
       if (switched) await scanOne(co);
       else {
         const jobs = await pageJobs(page);
+        if (!jobs.length) cs.pgdiag = { url: page.url(), links: await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => ((a.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 50) + ' → ' + a.href.replace(/^https?:\/\//, '').slice(0, 70))).filter(x => x.length > 6).slice(0, 60)).catch(() => []), text: await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 1500)).catch(() => '') };
+        else delete cs.pgdiag;
         if (!jobs.length && /404|not found/i.test(await page.title().catch(() => ''))) throw new Error('careers page gone');
         await scanOne(co, jobs); pgOk++;
       }
@@ -266,23 +279,50 @@ async function browserPass() {
     await bctx.close().catch(() => { });
   });
   // 1) discovery for companies without a source
-  const CAP = 22 * 60e3;
+  const CAP = 35 * 60e3;
   await pool(due, 5, async co => {
     if (Date.now() - tStart > CAP) return;
     const cs = state.companies[co.n];
     cs.bt = now; cs.bv = DETECT_VER; tried++;
     const { bctx, page, reqs } = await open();
-    let cands = [], diag = '', jobs = [], pageUrl = '';
+    let cands = [], diag = '', jobs = [], pageUrl = '', careers = '';
     try {
       cands = L.detectSources(await readPage(page, co.u, reqs));
-      const isCareers = u => /(careers?|jobs|join|positions|open-roles|work-with-us|vacancies|hiring)/i.test(u);
+      const isCareers = u => /(careers?|jobs|join|positions|open-roles|work-with-us|vacancies|hiring|team)/i.test(u) && !/^chrome-error/.test(u);
+      const look = async () => { if (!isCareers(page.url())) return; careers = page.url(); const jj = await pageJobs(page); if (jj.length) { jobs = jj; pageUrl = page.url(); } };
       if (!cands.length) {
-        if (isCareers(page.url())) { jobs = await pageJobs(page); pageUrl = page.url(); }
-        const link = await page.evaluate(() => {
-          const ok = h => /(careers?|jobs|join-us|joinus|positions|open-roles|work-with-us|open-positions|vacancies)(\/|$|\?|#|\.html)/i.test(h) && !/linkedin|facebook|twitter|instagram|glassdoor/i.test(h) && h.split('#')[0] !== location.href.split('#')[0];
-          return ([...document.querySelectorAll('a[href]')].map(a => a.href).find(ok)) || '';
-        }).catch(() => '');
-        if (link && !jobs.length) { cands = L.detectSources(await readPage(page, link, reqs)); if (!cands.length) { jobs = await pageJobs(page); pageUrl = page.url(); } }
+        await look();
+        // a careers link, by its address or by its text ("Careers", "Join us", "משרות", …)
+        const links = await page.evaluate(() => {
+          const re = /(careers?|jobs|join-us|joinus|positions|open-roles|work-with-us|open-positions|vacancies)(\/|$|\?|#|\.html)/i;
+          const tx = /^(careers?|jobs|join us|join our team|we'?re hiring|open positions|open roles|work with us|careers at|קריירה|משרות|דרושים|הצטרפו)/i;
+          const bad = h => /linkedin|facebook|twitter|instagram|glassdoor|mailto:|tel:/i.test(h) || h.split('#')[0] === location.href.split('#')[0];
+          const as = [...document.querySelectorAll('a[href]')];
+          const byHref = as.map(a => a.href).filter(h => re.test(h) && !bad(h));
+          const byText = as.filter(a => tx.test((a.innerText || '').trim())).map(a => a.href).filter(h => !bad(h));
+          return [...new Set([...byHref, ...byText])].slice(0, 2);
+        }).catch(() => []);
+        for (const link of links) {
+          if (cands.length || jobs.length) break;
+          cands = L.detectSources(await readPage(page, link, reqs));
+          if (!cands.length) await look();
+        }
+        // common careers paths on the company's own domain
+        if (!cands.length && !jobs.length && !careers) {
+          let origin = ''; try { origin = new URL(co.u).origin; } catch { }
+          for (const path of ['/careers', '/jobs', '/company/careers', '/about/careers', '/careers/']) {
+            if (!origin || cands.length || careers) break;
+            const r = await page.goto(origin + path, { waitUntil: 'domcontentloaded', timeout: 20000 }).catch(() => null);
+            if (!r || r.status() >= 400 || !isCareers(page.url())) continue;
+            cands = L.detectSources(await readPage(page, origin + path, reqs));
+            if (!cands.length) await look();
+          }
+        }
+      }
+      if (!cands.length && !jobs.length && careers) {
+        // a careers page with no openings we can read — keep a sample of its links to improve the reader
+        const sample = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => ((a.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 50) + ' → ' + a.href.replace(/^https?:\/\//, '').slice(0, 70))).filter(x => x.length > 6).slice(0, 60)).catch(() => []);
+        cs.pgdiag = { url: careers, links: sample, text: (await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 1500)).catch(() => '')) };
       }
       if (!cands.length && !jobs.length) {
         const mine = own(page.url() || co.u);
@@ -292,13 +332,13 @@ async function browserPass() {
     } catch (e) { diag = 'browser: ' + String(e.message || e).slice(0, 120); }
     await bctx.close().catch(() => { });
     for (const c of cands.slice(0, 3)) {
-      if (PAGE_HOME[c.t]) { cs.src = c; cs.h = co.h; cs.v = DETECT_VER; delete cs.tried; found++; break; }
+      if (PAGE_ONLY.has(c.t)) { cs.src = c; cs.h = co.h; cs.v = DETECT_VER; delete cs.tried; found++; break; }
       try { await L.tryList(c, new L.Budget(40), ctx); cs.src = c; cs.v = DETECT_VER; delete cs.tried; found++; break; }
       catch (e) { diag += ` ; ${c.t}:${c.a} → ${String(e.message || e).slice(0, 60)}`; }
     }
-    if (cs.src && !PAGE_HOME[cs.src.t]) { try { await scanOne(co); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    if (cs.src && !PAGE_ONLY.has(cs.src.t)) { try { await scanOne(co); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
     else if (cs.src) cs.err = 'found ' + cs.src.t + ' — read in the browser from the next run';
-    else if (jobs.length) { cs.src = { t: 'pg', a: pageUrl }; cs.v = DETECT_VER; delete cs.tried; found++; try { await scanOne(co, jobs); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    else if (jobs.length || careers) { cs.src = { t: 'pg', a: pageUrl || careers }; cs.v = DETECT_VER; delete cs.tried; found++; try { await scanOne(co, jobs); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
     else cs.err = (cs.err + ' ; ' + (diag || (cands.length ? 'browser: candidates failed' : 'browser: nothing'))).slice(0, 1200);
   });
   await browser.close();

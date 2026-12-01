@@ -451,7 +451,7 @@ const DETECT = [
   ['rp', /ats\.rippling\.com\/(?:api\/v\d\/board\/)?([a-z0-9_-]+)/i],
   ['rp', /api\.rippling\.com\/platform\/api\/ats\/v1\/board\/([a-z0-9_-]+)/i],
   ['rc', /([a-z0-9-]+)\.recruitee\.com/i],
-  ['tt', /([a-z0-9-]+)\.teamtailor\.com/i],
+  ['tt', /\/\/(?!www\.|app\.|tt\.|assets|images|scripts|api\.|career\.)([a-z0-9-]+)\.teamtailor\.com/i],
   ['ps', /([a-z0-9-]+)\.jobs\.personio\.(?:de|com)/i],
 ];
 function detectSources(text) {
@@ -468,6 +468,8 @@ function detectSources(text) {
   const uid = text.match(/(?:comeet_uid|company[-_]?uid)["'\s]*[:=]\s*["']([0-9A-F]{2}\.[0-9A-F]{3,})["']/i);
   const tok = text.match(/comeet_token["'\s]*[:=]\s*["']([0-9A-F]{16,})["']/i) || text.match(/token["'\s]*[:=]\s*["']([0-9A-F]{16,})["']/i);
   if (uid && tok) found.unshift({ t: 'cma', a: `${uid[1]}/${tok[1]}` });
+  // Teamtailor career site on the company's own domain (assets come from teamtailor-cdn)
+  if (/teamtailor-cdn\.com/i.test(text) && !found.some(f => f.t === 'tt')) { const h = (text.match(/^https?:\/\/([^\/\s]+)/) || [])[1]; if (h) found.push({ t: 'tt', a: h }); }
   const api = text.match(/careers-api\/2\.0\/company\/([0-9A-F]{2}\.[0-9A-F]{3,})\/positions[^"'\s]*?[?&]token=([0-9A-F]{16,})/i);
   if (api) found.unshift({ t: 'cma', a: `${api[1]}/${api[2]}` });
   return found;
