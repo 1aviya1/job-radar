@@ -1,18 +1,13 @@
 // one-off diagnostics run by .github/workflows/probe.yml
-const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36';
+import { chromium } from 'playwright';
 const host = 'paloaltonetworks.wd5.myworkdayjobs.com', tenant = 'paloaltonetworks', site = 'panwexternalcareers';
-const api = `https://${host}/wday/cxs/${tenant}/${site}/jobs`;
-const body = JSON.stringify({ appliedFacets: {}, limit: 20, offset: 0, searchText: 'program manager Israel' });
-const variants = {
-  bare: { 'Content-Type': 'application/json' },
-  ua: { 'Content-Type': 'application/json', 'User-Agent': UA, Accept: 'application/json' },
-  full: { 'Content-Type': 'application/json', 'User-Agent': UA, Accept: 'application/json', 'Accept-Language': 'en-US', Origin: `https://${host}`, Referer: `https://${host}/${site}` },
-};
-for (const [k, h] of Object.entries(variants)) {
-  const r = await fetch(api, { method: 'POST', headers: h, body });
-  const t = await r.text();
-  console.log(k, r.status, r.headers.get('retry-after'), r.headers.get('server'), t.slice(0, 150).replace(/\s+/g, ' '));
-  await new Promise(z => setTimeout(z, 3000));
-}
-const g = await fetch(`https://${host}/${site}`, { headers: { 'User-Agent': UA } });
-console.log('page', g.status, (await g.text()).length);
+const b = await chromium.launch();
+const c = await b.newContext({ locale: 'en-US', userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' });
+const p = await c.newPage();
+const r = await p.goto(`https://${host}/${site}`, { waitUntil: 'domcontentloaded', timeout: 30000 }).catch(e => null);
+console.log('page', r && r.status());
+await p.waitForTimeout(8000);
+console.log('title', await p.title());
+const out = await p.evaluate(async (u) => { const r = await fetch(u, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify({ appliedFacets: {}, limit: 20, offset: 0, searchText: 'program manager Israel' }) }); const t = await r.text(); return r.status + ' ' + t.slice(0, 200); }, `https://${host}/wday/cxs/${tenant}/${site}/jobs`).catch(e => 'err ' + e.message);
+console.log('api', out);
+await b.close();
