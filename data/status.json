@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T08:46:18.957Z",
- "ok": 535,
+ "at": "2026-12-01T09:03:09.811Z",
+ "ok": 536,
  "total": 770,
- "seconds": 945,
+ "seconds": 300,
  "companies": [
   {
    "n": "Wix",
@@ -240,7 +240,7 @@
    "n": "SentinelOne",
    "src": "gh:sentinellabs",
    "ok": true,
-   "total": 251,
+   "total": 250,
    "il": 18,
    "err": ""
   },
@@ -264,7 +264,7 @@
    "n": "NICE",
    "src": "gh:nice",
    "ok": true,
-   "total": 140,
+   "total": 141,
    "il": 11,
    "err": ""
   },
@@ -585,7 +585,7 @@
    "src": "pg:https://komodor.com/careers/",
    "ok": true,
    "total": 16,
-   "il": 10,
+   "il": 6,
    "err": ""
   },
   {
@@ -896,7 +896,7 @@
    "n": "Okta",
    "src": "gh:okta",
    "ok": true,
-   "total": 358,
+   "total": 359,
    "il": 2,
    "err": ""
   },
@@ -1096,8 +1096,8 @@
    "n": "Riverside",
    "src": "cm:riverside-fm/66.009",
    "ok": true,
-   "total": 18,
-   "il": 9,
+   "total": 17,
+   "il": 8,
    "err": ""
   },
   {
@@ -1631,10 +1631,10 @@
   {
    "n": "NTT",
    "src": "wd:nttglobaldatacenters.wd501.myworkdayjobs.com/nttglobaldatacenters/External",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "HTTP 429"
+   "err": ""
   },
   {
    "n": "Webiks",
@@ -2104,8 +2104,8 @@
    "n": "Infineon",
    "src": "pg:https://www.infineon.com/careers",
    "ok": true,
-   "total": 98,
-   "il": 98,
+   "total": 21,
+   "il": 21,
    "err": ""
   },
   {
@@ -2505,7 +2505,7 @@
    "src": "pg:https://www.rad.com/career/",
    "ok": true,
    "total": 10,
-   "il": 9,
+   "il": 4,
    "err": ""
   },
   {
@@ -2529,7 +2529,7 @@
    "src": "pg:https://jobs.sap.com/en/",
    "ok": true,
    "total": 8,
-   "il": 5,
+   "il": 0,
    "err": ""
   },
   {
@@ -2553,7 +2553,7 @@
    "src": "pg:https://jobs.vishay.com/",
    "ok": true,
    "total": 4,
-   "il": 4,
+   "il": 0,
    "err": ""
   },
   {
@@ -2584,8 +2584,8 @@
    "n": "UVeye",
    "src": "cma:92.00F/29FA7C17971797FBA179753E53E0A7C",
    "ok": true,
-   "total": 18,
-   "il": 6,
+   "total": 17,
+   "il": 5,
    "err": ""
   },
   {
@@ -2609,7 +2609,7 @@
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
    "total": 6,
-   "il": 5,
+   "il": 0,
    "err": ""
   },
   {
@@ -2745,7 +2745,7 @@
    "src": "pg:https://hexagon.com/company/careers/job-listings#jl_country=United%20States&nearme=1",
    "ok": true,
    "total": 15,
-   "il": 2,
+   "il": 0,
    "err": ""
   },
   {
@@ -2801,7 +2801,7 @@
    "src": "pg:https://www.adcore.com/careers/",
    "ok": true,
    "total": 2,
-   "il": 1,
+   "il": 0,
    "err": ""
   },
   {
@@ -3033,7 +3033,7 @@
    "src": "pg:https://www.bigpanda.io/company/panda-way/jobs/",
    "ok": true,
    "total": 22,
-   "il": 2,
+   "il": 0,
    "err": ""
   },
   {
@@ -3225,7 +3225,7 @@
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
    "total": 192,
-   "il": 93,
+   "il": 6,
    "err": ""
   },
   {
@@ -3329,7 +3329,7 @@
    "src": "pg:https://mmdsmart.com/open-positions/",
    "ok": true,
    "total": 15,
-   "il": 13,
+   "il": 0,
    "err": ""
   },
   {
@@ -3745,7 +3745,7 @@
    "src": "pg:https://sequans.com/careers/",
    "ok": true,
    "total": 11,
-   "il": 2,
+   "il": 1,
    "err": ""
   },
   {
@@ -3766,18 +3766,18 @@
   },
   {
    "n": "Digital Turbine",
-   "src": "wd:digitalturbine.wd501.myworkdayjobs.com/digitalturbine/Digital_Turbine_External_Careers",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "HTTP 429"
+   "err": "Source not found: lv:digitalturbine → HTTP 404 ; wd:digitalturbine.wd501.myworkdayjobs.com/digitalturbine/Digital_Turbine_External_Careers → HTTP 429 ; gh:digitalturbine → HTTP 404 ; ab:digitalturbine → HTTP 404 ; wk:digitalturbine → HTTP 404 ; bz:digitalturbine → HTTP 404 ; rc:digitalturbine → HTTP 404 ;  ; wd:digitalturbine.wd501.myworkdayjobs.com/digitalturbine/Digital_Turbine_External_Careers → HTTP 429"
   },
   {
    "n": "Rimed",
    "src": "pg:https://rimed.com/careers/",
    "ok": true,
    "total": 4,
-   "il": 3,
+   "il": 0,
    "err": ""
   },
   {
@@ -3857,7 +3857,7 @@
    "src": "pg:https://www.deepinstinct.com/careers",
    "ok": true,
    "total": 5,
-   "il": 3,
+   "il": 1,
    "err": ""
   },
   {
@@ -4081,7 +4081,7 @@
    "src": "pg:https://jobs.commscope.com/go/Engineering-jobs/9128500/",
    "ok": true,
    "total": 22,
-   "il": 10,
+   "il": 0,
    "err": ""
   },
   {
@@ -4257,7 +4257,7 @@
    "src": "pg:https://www.anecdotes.ai/careers",
    "ok": true,
    "total": 5,
-   "il": 1,
+   "il": 0,
    "err": ""
   },
   {
@@ -4353,7 +4353,7 @@
    "src": "pg:https://careersatagoda.com/",
    "ok": true,
    "total": 25,
-   "il": 25,
+   "il": 3,
    "err": ""
   },
   {
@@ -4704,7 +4704,7 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 194,
+   "total": 195,
    "il": 12,
    "err": ""
   },
@@ -4729,7 +4729,7 @@
    "src": "pg:https://www.barracuda.com/company/careers",
    "ok": true,
    "total": 41,
-   "il": 20,
+   "il": 0,
    "err": ""
   },
   {
@@ -4753,7 +4753,7 @@
    "src": "pg:https://www.core6.com/careers/",
    "ok": true,
    "total": 4,
-   "il": 3,
+   "il": 1,
    "err": ""
   },
   {
@@ -4769,7 +4769,7 @@
    "src": "pg:https://siteaware.com/careers/",
    "ok": true,
    "total": 5,
-   "il": 4,
+   "il": 2,
    "err": ""
   },
   {
@@ -4865,7 +4865,7 @@
    "src": "pg:https://careers.cisco.com/global/en/home",
    "ok": true,
    "total": 7,
-   "il": 7,
+   "il": 2,
    "err": ""
   },
   {
@@ -4937,7 +4937,7 @@
    "src": "pg:https://www.dsg.ai/careers",
    "ok": true,
    "total": 2,
-   "il": 1,
+   "il": 0,
    "err": ""
   },
   {
@@ -4969,7 +4969,7 @@
    "src": "pg:https://brightdata.com/careers?department=all&pos_l=all_loc",
    "ok": true,
    "total": 16,
-   "il": 12,
+   "il": 8,
    "err": ""
   },
   {
@@ -5183,10 +5183,10 @@
   {
    "n": "VC: IBEX Investors",
    "src": "getro:jobs.ibexinvestors.com",
-   "ok": false,
+   "ok": true,
    "total": 47,
    "il": 6,
-   "err": "timeout"
+   "err": ""
   },
   {
    "n": "VC: Insight Partners",
@@ -5223,10 +5223,10 @@
   {
    "n": "VC: Designer Fund",
    "src": "getro:jobs.designerfund.com",
-   "ok": true,
+   "ok": false,
    "total": 62,
    "il": 1,
-   "err": ""
+   "err": "The operation was aborted due to timeout"
   },
   {
    "n": "Quantum Source",
@@ -5401,7 +5401,7 @@
    "src": "pg:https://medisafe.com/company/careers",
    "ok": true,
    "total": 20,
-   "il": 14,
+   "il": 12,
    "err": ""
   },
   {
