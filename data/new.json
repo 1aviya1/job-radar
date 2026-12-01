@@ -1,7 +1,49 @@
 {
- "at": "2026-12-01T13:01:19.668Z",
- "count": 18,
+ "at": "2026-12-01T13:31:16.857Z",
+ "count": 20,
  "jobs": [
+  {
+   "id": "563431015246211",
+   "t": "Cybersecurity Program Manager",
+   "c": "Amdocs",
+   "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
+   "w": "center",
+   "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+   "p": "2026-11-23T12:34:08.000Z",
+   "f": 1796131876857,
+   "src": "ef"
+  },
+  {
+   "id": "3F.578",
+   "t": "Team8 Stealth Cyber Startup-Operations & Employee Experience Manager",
+   "c": "VC: Team8 (portfolio + stealth)",
+   "l": "Tel Aviv, Israel | Tel Aviv-Yafo | Israel",
+   "w": "center",
+   "u": "https://team8.vc/career/company/team8-stealth-cyber-startup-operations-employee-experience-manager/",
+   "p": "2026-12-01T13:22:13Z",
+   "f": 1796131333000,
+   "k": [
+    "Planning",
+    "Budget",
+    "Executive communication",
+    "Vendor management",
+    "Customer facing",
+    "Implementation",
+    "AI / GenAI",
+    "Automation",
+    "Cybersecurity",
+    "Marketing",
+    "Finance",
+    "Operations",
+    "Procurement / supply chain",
+    "Legal / compliance",
+    "Startup",
+    "English",
+    "Hebrew"
+   ],
+   "y": 3,
+   "src": "cm"
+  },
   {
    "id": "10.67F",
    "t": "Operations Project Manager",
@@ -143,8 +185,8 @@
    "c": "Sidelines",
    "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/83.e6e/seo-project-manager/all/",
-   "p": "2026-12-01T06:21:12Z",
+   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/83.E6E/seo-project-manager/all/",
+   "p": "2026-12-01T13:17:41Z",
    "f": 1796106072000,
    "k": [
     "Marketing",
@@ -221,8 +263,8 @@
    "c": "Upwind",
    "l": "Tel Aviv | Ramat Gan | Israel",
    "w": "center",
-   "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all",
-   "p": "2026-11-30T22:56:09Z",
+   "u": "https://www.upwind.io/?comeet_all=all&comeet_cat=tel-aviv&comeet_pos=CA.379&pagename=careers",
+   "p": "2026-12-01T13:09:58Z",
    "f": 1796079369000,
    "k": [
     "Risk management",

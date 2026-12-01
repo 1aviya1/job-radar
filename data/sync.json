@@ -1,9 +1,9 @@
 {
- "at": "2026-12-01T13:01:19.668Z",
- "count": 135,
+ "at": "2026-12-01T13:31:16.857Z",
+ "count": 137,
  "status": {
-  "ok": 597,
-  "total": 763
+  "ok": 603,
+  "total": 768
  },
  "runs": [
   {
@@ -2782,6 +2782,70 @@
     "69109763"
    ],
    "best": []
+  },
+  {
+   "run": "20261201133116",
+   "add": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site)",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+    },
+    {
+     "id": "3F.578",
+     "t": "Team8 Stealth Cyber Startup-Operations & Employee Experience Manager",
+     "c": "VC: Team8 (portfolio + stealth)",
+     "l": "Tel Aviv, Israel",
+     "w": "center",
+     "u": "https://team8.vc/career/company/team8-stealth-cyber-startup-operations-employee-experience-manager/",
+     "f": 1796131333000,
+     "k": [
+      "Planning",
+      "Budget",
+      "Executive communication",
+      "Vendor management",
+      "Customer facing",
+      "Implementation",
+      "AI / GenAI",
+      "Automation"
+     ],
+     "y": 3
+    },
+    {
+     "id": "100736850",
+     "t": "SENIOR PROGRAMMATIC BUSINESS DEVELOPMENT MANAGER",
+     "c": "Anzu.io",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.anzu.io/senior-programmatic-business-development-manager",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/senior-programmatic-business-development-manager-at-anzu-io-4494672389"
+    },
+    {
+     "id": "99370133",
+     "t": "JUNIOR AD OPERATIONS MANAGER",
+     "c": "Anzu.io",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.anzu.io/junior-ad-operations-manager",
+     "f": 1794227810000
+    }
+   ],
+   "gone": [
+    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+    "tm:linkedin.com/jobs/view/senior-programmatic-business-development-manager-at-anzu-io-4494672389"
+   ],
+   "best": [
+    {
+     "id": "3F.578",
+     "q": 63
+    }
+   ]
   }
  ]
 }
