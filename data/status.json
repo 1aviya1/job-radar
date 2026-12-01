@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T09:16:52.961Z",
- "ok": 542,
+ "at": "2026-12-01T09:41:51.462Z",
+ "ok": 553,
  "total": 770,
- "seconds": 1157,
+ "seconds": 331,
  "companies": [
   {
    "n": "Wix",
@@ -766,11 +766,11 @@
   },
   {
    "n": "Dynamic Yield (Mastercard)",
-   "src": "",
-   "ok": false,
+   "src": "wd:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers → HTTP 429 ; gh:dynamicyield → HTTP 404 ; lv:dynamicyield → HTTP 404 ; ab:dynamicyield → HTTP 404 ; bz:dynamicyield → HTTP 404 ; rc:dynamicyield → HTTP 404 ;  ; wd:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Optibus",
@@ -928,17 +928,17 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 390,
+   "total": 389,
    "il": 2,
    "err": ""
   },
   {
    "n": "CrowdStrike",
-   "src": "",
-   "ok": false,
-   "total": 0,
+   "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
+   "ok": true,
+   "total": 1,
    "il": 0,
-   "err": "Source not found: wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers → HTTP 429 ; gh:crowdstrike → HTTP 404 ; lv:crowdstrike → HTTP 404 ; ab:crowdstrike → HTTP 404 ; bz:crowdstrike → HTTP 404 ; rc:crowdstrike → HTTP 404 ;  ; wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Palo Alto Networks",
@@ -974,11 +974,11 @@
   },
   {
    "n": "Salesforce",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:salesforce.wd12.myworkdayjobs.com/salesforce/External_Career_Site → HTTP 429 ; careers link https://www.salesforce.com/company/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.salesforce.com/company/careers/?bc=OTH, 300792b) hosts: a.sfdcstatic.com wp.sfdcdigital.com salesforcebenefits.com salesforce-builderlab.splashthat.com equality.com eeoc.gov ; gh:salesforce → HTTP 404 ; lv:salesforce → HTTP 404 ; ab:salesforce → HTTP 404 ; bz:salesforce → HTTP 404 ; rc:salesforce → HTTP 404 ; browser: no ATS and no job list (https://www.salesforce.com/company/careers/) hosts: "
+   "src": "wd:salesforce.wd12.myworkdayjobs.com/salesforce/External_Career_Site",
+   "ok": true,
+   "total": 6,
+   "il": 3,
+   "err": ""
   },
   {
    "n": "PayPal",
@@ -1022,11 +1022,11 @@
   },
   {
    "n": "Marvell",
-   "src": "",
-   "ok": false,
+   "src": "wd:marvell.wd1.myworkdayjobs.com/marvell/MarvellCareers",
+   "ok": true,
    "total": 2,
    "il": 0,
-   "err": "Source not found: wd:marvell.wd1.myworkdayjobs.com/marvell/MarvellCareers → HTTP 429 ; gh:marvell → HTTP 404 ; lv:marvell → HTTP 404 ; ab:marvell → HTTP 404 ; bz:marvell → HTTP 404 ; rc:marvell → HTTP 404 ;  ; wd:marvell.wd1.myworkdayjobs.com/marvell/MarvellCareers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Broadcom",
@@ -1038,35 +1038,35 @@
   },
   {
    "n": "Applied Materials",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:amat.wd1.myworkdayjobs.com/amat/External → HTTP 429 ; careers page: no ATS found (HTTP 403, https://www.appliedmaterials.com/careers, 385b) hosts:  ; gh:appliedmaterials → HTTP 404 ; lv:appliedmaterials → HTTP 404 ; ab:appliedmaterials → HTTP 404 ; bz:appliedmaterials → HTTP 404 ; rc:appliedmaterials → HTTP 404 ; browser: no ATS and no job list (https://www.appliedmaterials.com/careers) hosts: "
+   "src": "wd:amat.wd1.myworkdayjobs.com/amat/External",
+   "ok": true,
+   "total": 39,
+   "il": 36,
+   "err": ""
   },
   {
    "n": "Motorola Solutions",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:motorolasolutions.wd5.myworkdayjobs.com/motorolasolutions/Careers → HTTP 429 ; gh:motorolasolutions → HTTP 404 ; lv:motorolasolutions → HTTP 404 ; ab:motorolasolutions → HTTP 404 ; bz:motorolasolutions → HTTP 404 ; rc:motorolasolutions → HTTP 404 ;  ; wd:motorolasolutions.wd5.myworkdayjobs.com/motorolasolutions/Careers → HTTP 429"
+   "src": "wd:motorolasolutions.wd5.myworkdayjobs.com/motorolasolutions/Careers",
+   "ok": true,
+   "total": 11,
+   "il": 10,
+   "err": ""
   },
   {
    "n": "Citi Israel",
-   "src": "",
-   "ok": false,
-   "total": 0,
+   "src": "wd:citi.wd5.myworkdayjobs.com/citi/2",
+   "ok": true,
+   "total": 1,
    "il": 0,
-   "err": "Source not found: wd:citi.wd5.myworkdayjobs.com/citi/2 → HTTP 429 ; gh:citiisrael → HTTP 404 ; lv:citiisrael → HTTP 404 ; ab:citiisrael → HTTP 404 ; bz:citiisrael → HTTP 404 ; rc:citiisrael → HTTP 404 ;  ; wd:citi.wd5.myworkdayjobs.com/citi/2 → HTTP 429"
+   "err": ""
   },
   {
    "n": "Microsoft",
    "src": "ef:apply.careers.microsoft.com/microsoft.com",
-   "ok": false,
+   "ok": true,
    "total": 3,
    "il": 3,
-   "err": "HTTP 403"
+   "err": ""
   },
   {
    "n": "Amazon / AWS",
@@ -1631,10 +1631,10 @@
   {
    "n": "NTT",
    "src": "wd:nttglobaldatacenters.wd501.myworkdayjobs.com/nttglobaldatacenters/External",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "HTTP 429"
+   "err": ""
   },
   {
    "n": "Webiks",
@@ -1960,7 +1960,7 @@
    "n": "DoiT",
    "src": "ab:doit",
    "ok": true,
-   "total": 1023,
+   "total": 1022,
    "il": 0,
    "err": ""
   },
@@ -2328,8 +2328,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 7,
+   "il": 7,
    "err": ""
   },
   {
@@ -2744,7 +2744,7 @@
    "n": "Hexagon",
    "src": "pg:https://hexagon.com/company/careers/job-listings#jl_country=United%20States&nearme=1",
    "ok": true,
-   "total": 15,
+   "total": 0,
    "il": 0,
    "err": ""
   },
@@ -3416,8 +3416,8 @@
    "n": "DRS RADA Technologies",
    "src": "pg:https://www.drsrada.com/careers",
    "ok": true,
-   "total": 46,
-   "il": 20,
+   "total": 0,
+   "il": 0,
    "err": ""
   },
   {
@@ -3736,8 +3736,8 @@
    "n": "AquaMaof",
    "src": "pg:https://www.aquamaof.com/careers/",
    "ok": true,
-   "total": 1,
-   "il": 1,
+   "total": 0,
+   "il": 0,
    "err": ""
   },
   {
@@ -4487,10 +4487,10 @@
   {
    "n": "F5 Networks",
    "src": "wd:ffive.wd5.myworkdayjobs.com/ffive/f5jobs",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "HTTP 429"
+   "err": ""
   },
   {
    "n": "Agora",
@@ -5175,10 +5175,10 @@
   {
    "n": "VC: TLV Partners",
    "src": "getro:jobs.tlv.partners",
-   "ok": false,
+   "ok": true,
    "total": 38,
    "il": 10,
-   "err": "terminated"
+   "err": ""
   },
   {
    "n": "VC: IBEX Investors",
