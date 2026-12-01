@@ -56,7 +56,7 @@ async function scanOne(co, pre) {
   for (const j of jobs) {
     if (!j.title || !j.id) continue;
     const prev = old[j.id];
-    if (prev && !L.locationMatch(j.loc)) j.loc = prev.l;
+    if (prev && !L.locationMatch(j.loc) && cs.src.t !== 'pg') j.loc = prev.l;
     const wanted = L.titleWants(j.title, PROF);
     let desc = j.desc;
     if (wanted && !prev && S.needsDetailForLoc && !L.locationMatch(j.loc) && S.detail) { try { desc = await S.detail(cs.src.a, j, B); } catch { } }
@@ -162,10 +162,10 @@ async function pageJobs(page) {
   const base = page.url();
   // a card without a location is assumed to be in Israel only when no card on the page names a place abroad
   // (global companies list jobs from many countries on one page)
-  const anyForeign = raw.some(x => FOREIGN_RX.test(x.ctx) && !L.locationMatch(x.ctx));
+  const anyForeign = raw.length > 40 || raw.some(x => FOREIGN_RX.test(x.t + ' ' + x.ctx) && !L.locationMatch(x.ctx));
   return raw.filter(x => !/[™®]/.test(x.t)).map(x => {
     const w = L.locationMatch(x.ctx);
-    const loc = w ? x.ctx : (anyForeign || FOREIGN_RX.test(x.ctx)) ? 'abroad' : 'Israel';
+    const loc = w && !FOREIGN_RX.test(x.t) ? x.ctx : (w || anyForeign || FOREIGN_RX.test(x.t + ' ' + x.ctx)) ? 'abroad' : 'Israel';
     const url = x.href || base;
     const slug = x.t.toLowerCase().replace(/[^a-z0-9א-ת]+/g, '-');
     return { id: ((x.href || base).replace(/^https?:\/\/(www\.)?/, '').split(/[?#]/)[0].slice(0, 110) + '#' + slug).slice(0, 160), title: x.t, url, loc, desc: x.ctx };
