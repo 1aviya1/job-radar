@@ -29,6 +29,7 @@ h1{margin:0;font-size:clamp(30px,6vw,46px);line-height:1.05;font-weight:800;text
 .tabs i{font-style:normal;opacity:.7;margin-inline-start:6px}
 .tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px max(5vw,16px);max-width:880px;margin:0 auto}
 .tools input[type=search]{flex:1 1 220px;font:16px Heebo,sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:44px}
+.tools select{font:15px Heebo,sans-serif;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:40px}
 .tools label{font-size:14px;color:var(--mute);display:flex;gap:6px;align-items:center;min-height:44px}
 main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 .note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;color:var(--mute);font-size:15px}
@@ -37,7 +38,7 @@ main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 .co{color:var(--blue);font-weight:500}
 .meta{color:var(--mute);font-size:14px}
 .fit{grid-row:1/3;grid-column:2;align-self:start;width:60px;height:60px;border-radius:14px;display:grid;place-items:center;font:800 22px Heebo,sans-serif;background:var(--lime);color:var(--lime-ink)}
-.fit.mid{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}.fit.low{background:var(--line);color:var(--mute)}.fit.none{font-size:13px;font-weight:500}
+.fit.mid{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}.fit.low{background:var(--line);color:var(--mute)}.fit.none{font-size:13px;font-weight:500}.fit small{font-size:13px;font-weight:500;opacity:.7}
 .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{font-size:13px;border-radius:8px;padding:3px 8px;background:var(--lime);color:var(--lime-ink)}
 .chip.new{background:#1a7f37;color:#fff}.chip.miss{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}
@@ -91,6 +92,7 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vert
 <div class="tools">
   <input type="search" id="q" placeholder="חיפוש לפי תפקיד, חברה או עיר" aria-label="חיפוש">
   <label><input type="checkbox" id="center"> רק מרכז ושרון</label>
+  <label>מיון <select id="sort"><option value="fit">לפי התאמה</option><option value="date">לפי תאריך</option></select></label>
 </div>
 <main id="main"><div class="note" id="status">מתחבר לנתונים…</div><div id="list"></div></main>
 
@@ -117,6 +119,7 @@ const bad=s=>/נדח|נסגר|reject|closed/i.test(s||'');
 
 // --- rendering ---
 let WAS={};
+const srt=L=>$('sort').value==='fit'?L.map(j=>[j,(fitOf(j)||{}).score||0]).sort((a,b)=>b[1]-a[1]||b[0].f-a[0].f).map(x=>x[0]):L;
 const isNew=j=>Date.now()-j.f<36*3600e3;
 function view(){
   const q=normT($('q').value), cOnly=$('center').checked;
@@ -127,9 +130,36 @@ function view(){
   const open=j=>!H[j.id]&&!A[j.id]&&!(appFor(j)||{}).same;
   const topIds=new Map(((DIGEST&&DIGEST.items)||[]).map(x=>[x.id,x]));
   return {top:base.filter(j=>topIds.has(j.id)&&!H[j.id]&&!A[j.id]).sort((a,b)=>(topIds.get(b.id).fit||0)-(topIds.get(a.id).fit||0)),
-    new:base.filter(j=>isNew(j)&&open(j)),all:base.filter(open),applied:base.filter(j=>A[j.id]||(appFor(j)||{}).same),hidden:base.filter(j=>H[j.id])};
+    new:srt(base.filter(j=>isNew(j)&&open(j))),all:srt(base.filter(open)),applied:base.filter(j=>A[j.id]||(appFor(j)||{}).same),hidden:base.filter(j=>H[j.id])};
 }
-function fitOf(j){const d=DIGEST&&DIGEST.items&&DIGEST.items.find(x=>x.id===j.id);if(d)return {score:d.fit,why:d.why,gap:d.gap,by:'סיכום הבוקר'};const a=AI[j.id];if(a)return {score:a.score,why:a.why,gap:(a.cons||[]).join(' · '),by:'ניתוח'};return null}
+// quick estimate for every job (title, seniority, years and skills against the CV); a full analysis replaces it
+const CV_SKILLS=new Set(['Agile / Scrum','Scaled agile','SDLC','Cross-functional','Multiple teams','Roadmap','Dependencies','Planning','Risk management','Stakeholders','KPIs / metrics','Resource management','Executive communication','Process improvement','Delivery management','Program management','Project management','PMP / PMO','Jira','Confluence','Dashboards / reporting','AI / GenAI','Automation','Budget','Salesforce / CRM','SAP / ERP','Excel','Customer facing','Coaching / mentoring','Implementation','Requirements','Payments / fintech','Defense','Healthcare / medical','Engineering degree','Industrial engineering','Global environment','English','Hebrew','SaaS','Release management','Vendor management']);
+const HARD_SKILLS=new Set(['Embedded / hardware','Semiconductors','C / C++ / Go','Python','Machine learning','JavaScript / TypeScript','Statistics','Mobile']);
+function quickFit(j){
+  const t=(j.t||'').toLowerCase();let sc,role;
+  const off=/construction|seo\b|marketing|communications|antenna|airborne|weapons|medical device|npi|quality|chip|board design|hardware|salesforce|erp|service project|content|sales|revenue|\bhr\b|people|field|office|admin|support|procurement|gtm|partner/;
+  if(/technical program manager|\btpm\b|technical programs?\b/.test(t)){sc=off.test(t)?74:90;role='תפקיד TPM'}
+  else if(/program(s)? manager|program management/.test(t)){sc=off.test(t)?62:82;role='ניהול תוכניות'}
+  else if(/technical (delivery |r&d )?project manager|r&d (program|project) manager|technical delivery|tech delivery/.test(t)){sc=off.test(t)?60:80;role='ניהול פרויקטים טכני'}
+  else if(/delivery manager|release manager|release management|\bpmo\b/.test(t)){sc=72;role='Delivery / Release / PMO'}
+  else if(/project manag/.test(t)){sc=off.test(t)?45:66;role='ניהול פרויקטים'}
+  else if(/operations|strategy/.test(t)){sc=off.test(t)?35:55;role='תפעול'}
+  else {sc=38;role=''}
+  const gaps=[];
+  if(/\b(director|head of|vp|vice president|chief)\b/.test(t)){sc-=15;gaps.push('תפקיד בכיר מהניסיון')}
+  else if(/principal|staff/.test(t)){sc-=5;gaps.push('דרג principal')}
+  if(/\b(associate|junior|coordinator|intern|student|assistant)\b/.test(t)){sc-=15;gaps.push('דרג נמוך מהניסיון')}
+  if(/temporary|temp\b|maternity|contract|fixed-term|זמני/.test(t))gaps.push('משרה זמנית');
+  if(j.y>9){sc-=10;gaps.push(j.y+'+ שנים')}else if(j.y>=8)sc-=3;
+  const k=j.k||[],hit=k.filter(x=>CV_SKILLS.has(x)),hard=k.filter(x=>HARD_SKILLS.has(x));
+  sc+=Math.min(8,hit.length*1.5)-Math.min(6,hard.length*2);
+  if(hard.length)gaps.push('דרישות טכניות: '+hard.slice(0,2).join(', '));
+  if(j.w&&j.w!=='center'){sc-=5;gaps.push('מחוץ למרכז')}
+  sc=Math.max(10,Math.min(95,Math.round(sc)));
+  const why=[role,hit.length?'מיומנויות: '+hit.slice(0,3).join(', '):''].filter(Boolean).join(' · ');
+  return {score:sc,why,gap:gaps.join(' · '),by:'הערכה מהירה לפי כותרת ומיומנויות — לניתוח מלא לחצי 🤖',quick:true};
+}
+function fitOf(j){const d=DIGEST&&DIGEST.items&&DIGEST.items.find(x=>x.id===j.id);if(d)return {score:d.fit,why:d.why,gap:d.gap,by:'סיכום הבוקר'};const a=AI[j.id];if(a)return {score:a.score,why:a.why,gap:(a.cons||[]).join(' · '),by:'ניתוח'};return quickFit(j)}
 function row(j){
   const f=fitOf(j),u=safeUrl(j.u),ap=appFor(j);
   const cls=!f?'none':f.score>=70?'':f.score>=50?'mid':'low';
@@ -139,14 +169,14 @@ function row(j){
   const chips=(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
   const A=MARKS.applied||{},H=MARKS.hidden||{};
   return '<article class="job" data-id="'+esc(j.id)+'">'+
-    '<h3>'+esc(j.t)+'</h3><div class="fit '+cls+'" title="'+(f?esc(f.by):'אין עדיין ציון')+'">'+(f?esc(f.score):'—')+'</div>'+
+    '<h3>'+esc(j.t)+'</h3><div class="fit '+cls+'" title="'+(f?esc(f.by):'אין עדיין ציון')+'">'+(f?(f.quick?'<small>≈</small>':'')+esc(f.score):'—')+'</div>'+
     '<div class="meta"><span class="co">'+esc(j.c)+'</span> · '+esc(j.l||'ישראל')+(j.p?' · '+esc(String(j.p).slice(0,10)):'')+'</div>'+
     (chips?'<div class="chips">'+chips+'</div>':'')+
     (f&&(f.why||f.gap)?'<div class="why">'+(f.why?'✅ '+esc(f.why):'')+(f.gap?'<br>⚠️ '+esc(f.gap):'')+'</div>':'')+banner+
     '<div class="acts">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">פתיחה ↗</a>':'')+
       '<button data-a="applied">'+(A[j.id]?'בטל "הגשתי"':'הגשתי')+'</button>'+
       '<button data-a="hidden">'+(H[j.id]?'החזר':'הסתרה')+'</button>'+
-      (sample&&CV&&!f?'<button data-a="ai">🤖 ניתוח</button>':'')+'</div></article>';
+      (sample&&CV&&(!f||f.quick)?'<button data-a="ai">🤖 ניתוח</button>':'')+'</div></article>';
 }
 function render(){
   const V=view();
@@ -184,6 +214,8 @@ function sheetView(){
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;shown=40;try{history.replaceState(null,'','#'+tab)}catch(x){location.hash=tab}render()});
 addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(TABS.some(x=>x[0]===t)&&t!==tab){tab=t;render()}});
 $('q').addEventListener('input',()=>{shown=40;render()});
+try{const v=localStorage.getItem('jr_sort');if(v)$('sort').value=v}catch(e){}
+$('sort').addEventListener('change',()=>{try{localStorage.setItem('jr_sort',$('sort').value)}catch(e){}shown=40;render()});
 $('center').addEventListener('change',()=>{try{localStorage.setItem('jr_center',$('center').checked?'1':'0')}catch(e){}render()});
 $('list').addEventListener('click',async e=>{
   if(e.target.id==='more'){shown+=40;render();return}
