@@ -3285,6 +3285,35 @@
     "infineon.com/careers#get-started-with-optiga-tpm",
     "infineon.com/careers#optiga-tpm-optiga-trust-certificates"
    ]
+  },
+  {
+   "run": "20261201090915",
+   "at": "2026-12-01T09:09:15.244Z",
+   "added": [
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
+     "t": "Engineering Project Manager",
+     "c": "DRS RADA Technologies",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
+     "p": "2026-11-25",
+     "f": 1795509978957,
+     "src": "techmap",
+     "was": "drsrada.com/careers#engineering-project-manager"
+    }
+   ],
+   "removed": [
+    "careers.snap.com/jobs#technical-program-manager",
+    "careers.snap.com/job#principal-technical-program-manager",
+    "careers.snap.com/job#security-technical-program-manager-threat-informed-defense",
+    "careers.snap.com/job#security-technical-program-manager-risk-compliance-level-5",
+    "careers.snap.com/job#technical-program-manager-level-4",
+    "careers.snap.com/job#technical-program-manager-level-5",
+    "drsrada.com/careers#engineering-project-manager",
+    "drsrada.com/careers#planning-project-manager",
+    "careersatagoda.com/job/8255564-project-management-associate-rocket-travel-by-agoda-10-months-contract-bangkok-#project-management-associate-rocket-travel-by-ago"
+   ]
   }
  ]
 }
