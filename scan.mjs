@@ -411,6 +411,41 @@ const goneByKey = new Map(prevJobs.filter(j => !curIds.has(j.id)).map(j => [jkey
 const added = jobs.filter(j => !prevIds.has(j.id)).map(j => { const o = goneByKey.get(jkey(j)); return o ? { ...j, was: o.id, f: o.f || j.f } : j; });
 changes.runs.push({ run: runId, at: new Date(now).toISOString(), added, removed: [...prevIds].filter(id => !curIds.has(id)) });
 changes.runs = changes.runs.slice(-30);
+// data/sync.json — what the morning summary copies into the site, ready to paste: slim jobs per run, closed ids,
+// and the best new jobs to score (by the same quick estimate the site shows)
+// --- quick estimate, copied from site/index.html (keep the two in sync)
+const CV_SKILLS=new Set(['Agile / Scrum','Scaled agile','SDLC','Cross-functional','Multiple teams','Roadmap','Dependencies','Planning','Risk management','Stakeholders','KPIs / metrics','Resource management','Executive communication','Process improvement','Delivery management','Program management','Project management','PMP / PMO','Jira','Confluence','Dashboards / reporting','AI / GenAI','Automation','Budget','Salesforce / CRM','SAP / ERP','Excel','Customer facing','Coaching / mentoring','Implementation','Requirements','Payments / fintech','Defense','Healthcare / medical','Engineering degree','Industrial engineering','Global environment','English','Hebrew','SaaS','Release management','Vendor management']);
+const HARD_SKILLS=new Set(['Embedded / hardware','Semiconductors','C / C++ / Go','Python','Machine learning','JavaScript / TypeScript','Statistics','Mobile']);
+function quickFit(j){
+  const t=(j.t||'').toLowerCase();let sc,role;
+  const off=/construction|seo\b|marketing|communications|antenna|airborne|weapons|medical device|npi|quality|chip|board design|hardware|salesforce|erp|service project|content|sales|revenue|\bhr\b|people|field|office|admin|support|procurement|gtm|partner/;
+  if(/technical program manager|\btpm\b|technical programs?\b/.test(t)){sc=off.test(t)?74:90;role='תפקיד TPM'}
+  else if(/program(s)? manager|program management/.test(t)){sc=off.test(t)?62:82;role='ניהול תוכניות'}
+  else if(/technical (delivery |r&d )?project manager|r&d (program|project) manager|technical delivery|tech delivery/.test(t)){sc=off.test(t)?60:80;role='ניהול פרויקטים טכני'}
+  else if(/delivery manager|release manager|release management|\bpmo\b/.test(t)){sc=72;role='Delivery / Release / PMO'}
+  else if(/project manag/.test(t)){sc=off.test(t)?45:66;role='ניהול פרויקטים'}
+  else if(/operations|strategy/.test(t)){sc=off.test(t)?35:55;role='תפעול'}
+  else {sc=38;role=''}
+  const gaps=[];
+  if(/\b(director|head of|vp|vice president|chief)\b/.test(t)){sc-=15;gaps.push('תפקיד בכיר מהניסיון')}
+  else if(/principal|staff/.test(t)){sc-=5;gaps.push('דרג principal')}
+  if(/\b(associate|junior|coordinator|intern|student|assistant)\b/.test(t)){sc-=15;gaps.push('דרג נמוך מהניסיון')}
+  if(/temporary|temp\b|maternity|contract|fixed-term|זמני/.test(t))gaps.push('משרה זמנית');
+  if(j.y>9){sc-=10;gaps.push(j.y+'+ שנים')}else if(j.y>=8)sc-=3;
+  const k=j.k||[],hit=k.filter(x=>CV_SKILLS.has(x)),hard=k.filter(x=>HARD_SKILLS.has(x));
+  sc+=Math.min(8,hit.length*1.5)-Math.min(6,hard.length*2);
+  if(hard.length)gaps.push('דרישות טכניות: '+hard.slice(0,2).join(', '));
+  if(j.w&&j.w!=='center'){sc-=5;gaps.push('מחוץ למרכז')}
+  sc=Math.max(10,Math.min(95,Math.round(sc)));
+  const why=[role,hit.length?'מיומנויות: '+hit.slice(0,3).join(', '):''].filter(Boolean).join(' · ');
+  return {score:sc,why,gap:gaps.join(' · '),by:'הערכה מהירה לפי כותרת ומיומנויות — לניתוח מלא לחצי 🤖',quick:true};
+}
+const slim = j => { const o = { id: j.id, t: j.t, c: j.c, l: String(j.l || '').split(' | ')[0].slice(0, 80), w: j.w, u: j.u, f: j.f }; if (j.k && j.k.length) o.k = j.k.slice(0, 8); if (j.y) o.y = j.y; if (j.was) o.was = j.was; return o; };
+wr('sync.json', {
+  at: new Date(now).toISOString(), count: jobs.length, status: { ok: status.filter(s => s.ok).length, total: status.length },
+  runs: changes.runs.map(r => ({ run: r.run, add: r.added.map(slim), gone: r.removed,
+    best: r.added.filter(j => !j.was && j.w === 'center').map(j => ({ id: j.id, q: quickFit(j).score })).filter(x => x.q >= 60).sort((a, b) => b.q - a.q).slice(0, 8) })),
+});
 wr('changes.json', changes);
 wr('state.json', state);
 wr('jobs.json', { at: new Date(now).toISOString(), count: jobs.length, jobs });
