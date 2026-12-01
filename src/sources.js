@@ -522,6 +522,13 @@ async function discover(co, B, log, ctx) {
     }
   } catch (e) { if (e.message === 'BUDGET') throw e; log.push(`careers page → ${e.message}`); }
   const base = slugify(co.n.split(/[\/(]/)[0]);
-  for (const src of [{ t: 'gh', a: base }, { t: 'lv', a: base }, { t: 'ab', a: base }, { t: 'bz', a: base }, { t: 'rc', a: base }]) { if (B.left < 2) break; const r = await attempt(src); if (r) return r; }
+  // last resort: guess the company's board by its name. Breezy answers an empty list for any name, so it is not guessed;
+  // a guessed board counts only if it actually lists jobs (an empty board under a guessed name is usually someone else's or nobody's).
+  for (const src of [{ t: 'gh', a: base }, { t: 'lv', a: base }, { t: 'ab', a: base }, { t: 'rc', a: base }]) {
+    if (B.left < 2) break;
+    const r = await attempt(src);
+    if (r && r.jobs.length) return r;
+    if (r) log.push(`${src.t}:${src.a} → empty board (guessed name, not used)`);
+  }
   return null;
 }
