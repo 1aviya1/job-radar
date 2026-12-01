@@ -3456,6 +3456,44 @@
     }
    ],
    "removed": []
+  },
+  {
+   "run": "20261201095156",
+   "at": "2026-12-01T09:51:56.013Z",
+   "added": [
+    {
+     "id": "10.67F",
+     "t": "Operations Project Manager",
+     "c": "Orbit",
+     "l": "Israel | Netanya | Israel",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operations-project-manager/10.67F",
+     "p": "2026-12-01T09:51:07Z",
+     "f": 1796118716013,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Project management",
+      "PMP / PMO",
+      "Customer facing",
+      "Requirements",
+      "SAP / ERP",
+      "AI / GenAI",
+      "QA / testing",
+      "Sales",
+      "Operations",
+      "Defense",
+      "Engineering degree",
+      "Industrial engineering",
+      "Global environment",
+      "English"
+     ],
+     "y": 3,
+     "src": "cma"
+    }
+   ],
+   "removed": []
   }
  ]
 }

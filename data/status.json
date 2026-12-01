@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T09:41:51.462Z",
- "ok": 553,
+ "at": "2026-12-01T09:51:56.013Z",
+ "ok": 579,
  "total": 770,
- "seconds": 331,
+ "seconds": 393,
  "companies": [
   {
    "n": "Wix",
@@ -678,11 +678,11 @@
   },
   {
    "n": "Tabnine",
-   "src": "",
-   "ok": false,
+   "src": "wd:tricentis.wd1.myworkdayjobs.com/tricentis/Tricentis_Careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page → fetch failed ; gh:tabnine → HTTP 404 ; lv:tabnine → HTTP 404 ; ab:tabnine → HTTP 404 ; bz:tabnine → HTTP 404 ; rc:tabnine → HTTP 404 ;  ; wd:tricentis.wd1.myworkdayjobs.com/tricentis/Tricentis_Careers → HTTP 429"
+   "err": ""
   },
   {
    "n": "AI21 Labs",
@@ -872,8 +872,8 @@
    "n": "Glassbox",
    "src": "gh:glassboxltd",
    "ok": true,
-   "total": 6,
-   "il": 2,
+   "total": 7,
+   "il": 3,
    "err": ""
   },
   {
@@ -942,11 +942,11 @@
   },
   {
    "n": "Palo Alto Networks",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:paloaltonetworks.wd5.myworkdayjobs.com/paloaltonetworks/panwexternalcareers → HTTP 429 ; gh:paloaltonetworks → HTTP 404 ; lv:paloaltonetworks → HTTP 404 ; ab:paloaltonetworks → HTTP 404 ; bz:paloaltonetworks → HTTP 404 ; rc:paloaltonetworks → HTTP 404 ;  ; wd:paloaltonetworks.wd5.myworkdayjobs.com/paloaltonetworks/panwexternalcareers → HTTP 429"
+   "src": "wd:paloaltonetworks.wd5.myworkdayjobs.com/paloaltonetworks/panwexternalcareers",
+   "ok": true,
+   "total": 2,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Akamai",
@@ -1063,10 +1063,10 @@
   {
    "n": "Microsoft",
    "src": "ef:apply.careers.microsoft.com/microsoft.com",
-   "ok": true,
+   "ok": false,
    "total": 3,
    "il": 3,
-   "err": ""
+   "err": "HTTP 403"
   },
   {
    "n": "Amazon / AWS",
@@ -1342,11 +1342,11 @@
   },
   {
    "n": "Fundbox",
-   "src": "",
-   "ok": false,
-   "total": 0,
+   "src": "hb:fundbox",
+   "ok": true,
+   "total": 5,
    "il": 0,
-   "err": "Source not found: hb:fundbox → HTTP 401 ; gh:fundbox → HTTP 404 ; lv:fundbox → HTTP 404 ; ab:fundbox → HTTP 404 ; bz:fundbox → HTTP 404 ; rc:fundbox → HTTP 404 ;  ; hb:fundbox → HTTP 401"
+   "err": ""
   },
   {
    "n": "Mobileye Petah Tikva",
@@ -1654,11 +1654,11 @@
   },
   {
    "n": "Abbott",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:abbott.wd5.myworkdayjobs.com/abbott/abbottcareers → HTTP 429 ; gh:abbott → HTTP 404 ; lv:abbott → HTTP 404 ; ab:abbott → HTTP 404 ; bz:abbott → HTTP 404 ; rc:abbott → HTTP 404 ;  ; wd:abbott.wd5.myworkdayjobs.com/abbott/abbottcareers → HTTP 429"
+   "src": "wd:abbott.wd5.myworkdayjobs.com/abbott/abbottcareers",
+   "ok": true,
+   "total": 7,
+   "il": 6,
+   "err": ""
   },
   {
    "n": "MASSIVit 3D Printing Technologies",
@@ -2086,19 +2086,19 @@
   },
   {
    "n": "Merck",
-   "src": "",
-   "ok": false,
+   "src": "wd:msd.wd5.myworkdayjobs.com/msd/SearchJobs",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:msd.wd5.myworkdayjobs.com/msd/SearchJobs → HTTP 429 ; gh:merck → HTTP 404 ; lv:merck → HTTP 404 ; ab:merck → HTTP 404 ; bz:merck → HTTP 404 ; rc:merck → HTTP 404 ;  ; wd:msd.wd5.myworkdayjobs.com/msd/SearchJobs → HTTP 429"
+   "err": ""
   },
   {
    "n": "Finastra",
-   "src": "",
-   "ok": false,
+   "src": "wd:finastra.wd3.myworkdayjobs.com/finastra/FINC",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:finastra.wd3.myworkdayjobs.com/finastra/FINC → HTTP 429 ; gh:finastra → HTTP 404 ; lv:finastra → HTTP 404 ; ab:finastra → HTTP 404 ; bz:finastra → HTTP 404 ; rc:finastra → HTTP 404 ; browser: no ATS and no job list (https://www.finastra.com/careers/life-at-finastra) hosts: "
+   "err": ""
   },
   {
    "n": "Infineon",
@@ -2142,11 +2142,11 @@
   },
   {
    "n": "SciPlay",
-   "src": "",
-   "ok": false,
+   "src": "wd:lnw.wd5.myworkdayjobs.com/lnw/SciPlayExternalCareersSite",
+   "ok": true,
    "total": 7,
    "il": 5,
-   "err": "Source not found: wd:lnw.wd5.myworkdayjobs.com/lnw/SciPlayExternalCareersSite → HTTP 429 ; gh:sciplay → HTTP 404 ; lv:sciplay → HTTP 404 ; ab:sciplay → HTTP 404 ; bz:sciplay → HTTP 404 ; rc:sciplay → HTTP 404 ;  ; wd:lnw.wd5.myworkdayjobs.com/lnw/SciPlayExternalCareersSite → HTTP 429"
+   "err": ""
   },
   {
    "n": "Teva Pharmaceuticals",
@@ -2286,11 +2286,11 @@
   },
   {
    "n": "Sompo",
-   "src": "",
-   "ok": false,
+   "src": "wd:endurance.wd103.myworkdayjobs.com/endurance/SompoInternational",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.sompo-intl.com/careers/, 5741b) hosts:  ; gh:sompo → HTTP 404 ; lv:sompo → HTTP 404 ; ab:sompo → HTTP 404 ; bz:sompo → HTTP 404 ; rc:sompo → HTTP 404 ;  ; wd:endurance.wd103.myworkdayjobs.com/endurance/SompoInternational → HTTP 429"
+   "err": ""
   },
   {
    "n": "Yoom",
@@ -2488,7 +2488,7 @@
    "n": "Cyolo",
    "src": "cma:F5.005/5F523BE017D417D40011DF359D5F5",
    "ok": true,
-   "total": 4,
+   "total": 5,
    "il": 1,
    "err": ""
   },
@@ -2560,8 +2560,8 @@
    "n": "Orbit",
    "src": "cma:2B.008/B284E184E184E1837C82178B2837C821782178",
    "ok": true,
-   "total": 12,
-   "il": 12,
+   "total": 13,
+   "il": 13,
    "err": ""
   },
   {
@@ -2608,7 +2608,7 @@
    "n": "General Motors",
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
-   "total": 6,
+   "total": 3,
    "il": 0,
    "err": ""
   },
@@ -2670,11 +2670,11 @@
   },
   {
    "n": "Novartis",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:novartis.wd3.myworkdayjobs.com/novartis/Novartis_Careers → HTTP 429 ; gh:novartis → HTTP 404 ; lv:novartis → HTTP 404 ; ab:novartis → HTTP 404 ; bz:novartis → HTTP 404 ; rc:novartis → HTTP 404 ;  ; wd:novartis.wd3.myworkdayjobs.com/novartis/Novartis_Careers → HTTP 429"
+   "src": "wd:novartis.wd3.myworkdayjobs.com/novartis/Novartis_Careers",
+   "ok": true,
+   "total": 6,
+   "il": 5,
+   "err": ""
   },
   {
    "n": "Vi Labs",
@@ -2694,11 +2694,11 @@
   },
   {
    "n": "NeoGames",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: cm:neogames/16.00C → Comeet: no token — account deactivated or moved to another ATS ; wd:aristocrat.wd3.myworkdayjobs.com/aristocrat/AristocratExternalCareersSite → HTTP 429 ; gh:neogames → HTTP 404 ; lv:neogames → HTTP 404 ; ab:neogames → HTTP 404 ; bz:neogames → HTTP 404 ; rc:neogames → HTTP 404 ;  ; wd:aristocrat.wd3.myworkdayjobs.com/aristocrat/AristocratExternalCareersSite → HTTP 429"
+   "src": "wd:aristocrat.wd3.myworkdayjobs.com/aristocrat/AristocratExternalCareersSite",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
   },
   {
    "n": "Elastic Technologies Israel",
@@ -2744,7 +2744,7 @@
    "n": "Hexagon",
    "src": "pg:https://hexagon.com/company/careers/job-listings#jl_country=United%20States&nearme=1",
    "ok": true,
-   "total": 0,
+   "total": 15,
    "il": 0,
    "err": ""
   },
@@ -2758,11 +2758,11 @@
   },
   {
    "n": "Proofpoint",
-   "src": "",
-   "ok": false,
-   "total": 0,
+   "src": "wd:proofpoint.wd5.myworkdayjobs.com/proofpoint/proofpointcareers",
+   "ok": true,
+   "total": 1,
    "il": 0,
-   "err": "Source not found: wd:proofpoint.wd5.myworkdayjobs.com/proofpoint/proofpointcareers → HTTP 429 ; gh:proofpoint → HTTP 404 ; lv:proofpoint → HTTP 404 ; ab:proofpoint → HTTP 404 ; bz:proofpoint → HTTP 404 ; rc:proofpoint → HTTP 404 ;  ; wd:proofpoint.wd5.myworkdayjobs.com/proofpoint/proofpointcareers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Qwak",
@@ -2774,11 +2774,11 @@
   },
   {
    "n": "MKS Instruments",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:mksinst.wd1.myworkdayjobs.com/mksinst/MKSCareersEMEA → HTTP 429 ; gh:mksinstruments → HTTP 404 ; lv:mksinstruments → HTTP 404 ; ab:mksinstruments → HTTP 404 ; bz:mksinstruments → HTTP 404 ; rc:mksinstruments → HTTP 404 ;  ; wd:mksinst.wd1.myworkdayjobs.com/mksinst/MKSCareersEMEA → HTTP 429"
+   "src": "wd:mksinst.wd1.myworkdayjobs.com/mksinst/MKSCareersEMEA",
+   "ok": true,
+   "total": 5,
+   "il": 5,
+   "err": ""
   },
   {
    "n": "Compugen",
@@ -2830,26 +2830,26 @@
   },
   {
    "n": "Mavenir",
-   "src": "",
-   "ok": false,
+   "src": "wd:mavenir.wd1.myworkdayjobs.com/mavenir/Mavenir_Careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:mavenir.wd1.myworkdayjobs.com/mavenir/Mavenir_Careers → HTTP 429 ; gh:mavenir → HTTP 404 ; lv:mavenir → HTTP 404 ; ab:mavenir → HTTP 404 ; bz:mavenir → HTTP 404 ; rc:mavenir → HTTP 404 ;  ; wd:mavenir.wd1.myworkdayjobs.com/mavenir/Mavenir_Careers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Tricentis Israel",
-   "src": "",
-   "ok": false,
+   "src": "wd:tricentis.wd1.myworkdayjobs.com/tricentis/Tricentis_Careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page → fetch failed ; gh:tricentisisrael → HTTP 404 ; lv:tricentisisrael → HTTP 404 ; ab:tricentisisrael → HTTP 404 ; bz:tricentisisrael → HTTP 404 ; rc:tricentisisrael → HTTP 404 ;  ; wd:tricentis.wd1.myworkdayjobs.com/tricentis/Tricentis_Careers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Semperis",
    "src": "ab:semperis",
    "ok": true,
-   "total": 32,
-   "il": 6,
+   "total": 31,
+   "il": 5,
    "err": ""
   },
   {
@@ -2862,11 +2862,11 @@
   },
   {
    "n": "Medtronic",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.medtronic.com/us-en/our-company/careers.html, 1105b) hosts:  ; gh:medtronic → HTTP 404 ; lv:medtronic → HTTP 404 ; ab:medtronic → HTTP 404 ; bz:medtronic → HTTP 404 ; rc:medtronic → HTTP 404 ;  ; wd:medtronic.wd1.myworkdayjobs.com/medtronic/MedtronicCareers → HTTP 429"
+   "src": "wd:medtronic.wd1.myworkdayjobs.com/medtronic/MedtronicCareers",
+   "ok": true,
+   "total": 8,
+   "il": 8,
+   "err": ""
   },
   {
    "n": "Konnecto",
@@ -3310,11 +3310,11 @@
   },
   {
    "n": "Ribbon Communications",
-   "src": "",
+   "src": "wd:vhr-genband.wd1.myworkdayjobs.com/vhr-genband/ribboncareers",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:vhr-genband.wd1.myworkdayjobs.com/vhr-genband/ribboncareers → HTTP 429 ; gh:ribboncommunications → HTTP 404 ; lv:ribboncommunications → HTTP 404 ; ab:ribboncommunications → HTTP 404 ; bz:ribboncommunications → HTTP 404 ; rc:ribboncommunications → HTTP 404 ;  ; wd:vhr-genband.wd1.myworkdayjobs.com/vhr-genband/ribboncareers → HTTP 429"
+   "err": "HTTP 422"
   },
   {
    "n": "Pyramid Analytics",
@@ -3416,8 +3416,8 @@
    "n": "DRS RADA Technologies",
    "src": "pg:https://www.drsrada.com/careers",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 46,
+   "il": 20,
    "err": ""
   },
   {
@@ -3470,11 +3470,11 @@
   },
   {
    "n": "Sealights Technologies",
-   "src": "",
-   "ok": false,
+   "src": "wd:tricentis.wd1.myworkdayjobs.com/tricentis/Tricentis_Careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:sealights/C5.008 → Comeet: no token — account deactivated or moved to another ATS ; careers page → fetch failed ; gh:sealightstechnologies → HTTP 404 ; lv:sealightstechnologies → HTTP 404 ; ab:sealightstechnologies → HTTP 404 ; bz:sealightstechnologies → HTTP 404 ; rc:sealightstechnologies → HTTP 404 ;  ; wd:tricentis.wd1.myworkdayjobs.com/tricentis/Tricentis_Careers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Phytech",
@@ -3550,11 +3550,11 @@
   },
   {
    "n": "Verily Israel",
-   "src": "",
-   "ok": false,
+   "src": "wd:verily.wd1.myworkdayjobs.com/verily/Verily_Careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:verily.wd1.myworkdayjobs.com/verily/Verily_Careers → HTTP 429 ; gh:verilyisrael → HTTP 404 ; lv:verilyisrael → HTTP 404 ; ab:verilyisrael → HTTP 404 ; bz:verilyisrael → HTTP 404 ; rc:verilyisrael → HTTP 404 ;  ; wd:verily.wd1.myworkdayjobs.com/verily/Verily_Careers → HTTP 429"
+   "err": ""
   },
   {
    "n": "SeeTrue",
@@ -3574,11 +3574,11 @@
   },
   {
    "n": "Trellix",
-   "src": "",
-   "ok": false,
+   "src": "wd:trellix.wd1.myworkdayjobs.com/trellix/EnterpriseCareers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:trellix.wd1.myworkdayjobs.com/trellix/EnterpriseCareers → HTTP 429 ; gh:trellix → HTTP 404 ; lv:trellix → HTTP 404 ; ab:trellix → HTTP 404 ; bz:trellix → HTTP 404 ; rc:trellix → HTTP 404 ;  ; wd:trellix.wd1.myworkdayjobs.com/trellix/EnterpriseCareers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Guardz",
@@ -3712,8 +3712,8 @@
    "n": "Waterfall Security Solutions",
    "src": "cma:C7.009/7C92EB61F241F244611F923E483E482EB63E48",
    "ok": true,
-   "total": 5,
-   "il": 4,
+   "total": 6,
+   "il": 5,
    "err": ""
   },
   {
@@ -3726,18 +3726,18 @@
   },
   {
    "n": "Jabil",
-   "src": "",
-   "ok": false,
+   "src": "wd:jabil.wd5.myworkdayjobs.com/jabil/Jabil_Careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:jabil.wd5.myworkdayjobs.com/jabil/Jabil_Careers → HTTP 429 ; gh:jabil → HTTP 404 ; lv:jabil → HTTP 404 ; ab:jabil → HTTP 404 ; bz:jabil → HTTP 404 ; rc:jabil → HTTP 404 ;  ; wd:jabil.wd5.myworkdayjobs.com/jabil/Jabil_Careers → HTTP 429"
+   "err": ""
   },
   {
    "n": "AquaMaof",
    "src": "pg:https://www.aquamaof.com/careers/",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -3966,11 +3966,11 @@
   },
   {
    "n": "Oosto",
-   "src": "",
+   "src": "hb:oosto",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: hb:oosto → HTTP 401 ; gh:oosto → HTTP 404 ; lv:oosto → HTTP 404 ; ab:oosto → HTTP 404 ; bz:oosto → HTTP 404 ; rc:oosto → HTTP 404 ;  ; hb:oosto → HTTP 401"
+   "err": "HTTP 404"
   },
   {
    "n": "AutoFleet",
@@ -4184,7 +4184,7 @@
    "n": "Vulcan Cyber",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 50,
+   "total": 49,
    "il": 6,
    "err": ""
   },
@@ -4310,19 +4310,19 @@
   },
   {
    "n": "Nordson",
-   "src": "",
-   "ok": false,
+   "src": "wd:nordsonhcm.wd501.myworkdayjobs.com/nordsonhcm/nordsoncareers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.nordson.com/en/about-us/careers, 6023b) hosts:  ; gh:nordson → HTTP 404 ; lv:nordson → HTTP 404 ; ab:nordson → HTTP 404 ; bz:nordson → HTTP 404 ; rc:nordson → HTTP 404 ;  ; wd:nordsonhcm.wd501.myworkdayjobs.com/nordsonhcm/nordsoncareers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Genesys",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers link https://www.genesys.com/en-sg/company/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.genesys.com/company/careers, 1500000b) hosts: cdn.intellimize.co kit.fontawesome.com ; gh:genesys → HTTP 404 ; lv:genesys → HTTP 404 ; ab:genesys → HTTP 404 ; bz:genesys → HTTP 404 ; rc:genesys → HTTP 404 ;  ; wd:genesys.wd1.myworkdayjobs.com/genesys/Genesys → HTTP 429"
+   "src": "wd:genesys.wd1.myworkdayjobs.com/genesys/Genesys",
+   "ok": true,
+   "total": 2,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "CyberInt",
@@ -4582,11 +4582,11 @@
   },
   {
    "n": "Cimatron",
-   "src": "",
-   "ok": false,
+   "src": "wd:sandvik.wd3.myworkdayjobs.com/sandvik/cimatron-jobs",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:sandvik.wd3.myworkdayjobs.com/sandvik/cimatron-jobs → HTTP 429 ; gh:cimatron → HTTP 404 ; lv:cimatron → HTTP 404 ; ab:cimatron → HTTP 404 ; bz:cimatron → HTTP 404 ; rc:cimatron → HTTP 404 ;  ; wd:sandvik.wd3.myworkdayjobs.com/sandvik/cimatron-jobs → HTTP 429"
+   "err": ""
   },
   {
    "n": "VITEC",
@@ -4624,7 +4624,7 @@
    "n": "Tenable",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 50,
+   "total": 49,
    "il": 6,
    "err": ""
   },
@@ -4790,11 +4790,11 @@
   },
   {
    "n": "ZOLL Medical",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: wd:zoll.wd5.myworkdayjobs.com/zoll/ZOLLMedicalCorp → HTTP 429 ; gh:zollmedical → HTTP 404 ; lv:zollmedical → HTTP 404 ; ab:zollmedical → HTTP 404 ; bz:zollmedical → HTTP 404 ; rc:zollmedical → HTTP 404 ;  ; wd:zoll.wd5.myworkdayjobs.com/zoll/ZOLLMedicalCorp → HTTP 429"
+   "src": "wd:zoll.wd5.myworkdayjobs.com/zoll/ZOLLMedicalCorp",
+   "ok": true,
+   "total": 14,
+   "il": 3,
+   "err": ""
   },
   {
    "n": "NoTraffic",
@@ -4918,11 +4918,11 @@
   },
   {
    "n": "Red Hat",
-   "src": "",
-   "ok": false,
+   "src": "wd:redhat.wd5.myworkdayjobs.com/redhat/jobs",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:redhat.wd5.myworkdayjobs.com/redhat/jobs → HTTP 429 ; gh:redhat → HTTP 404 ; lv:redhat → HTTP 404 ; ab:redhat → HTTP 404 ; bz:redhat → HTTP 404 ; rc:redhat → HTTP 404 ;  ; wd:redhat.wd5.myworkdayjobs.com/redhat/jobs → HTTP 429"
+   "err": ""
   },
   {
    "n": "Trigo",
@@ -5118,11 +5118,11 @@
   },
   {
    "n": "NCR Corporation",
-   "src": "",
-   "ok": false,
+   "src": "wd:ncratleos.wd1.myworkdayjobs.com/ncratleos/ext_apacatleos",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: wd:ncratleos.wd1.myworkdayjobs.com/ncratleos/ext_apacatleos → HTTP 429 ; gh:ncrcorporation → HTTP 404 ; lv:ncrcorporation → HTTP 404 ; ab:ncrcorporation → HTTP 404 ; bz:ncrcorporation → HTTP 404 ; rc:ncrcorporation → HTTP 404 ;  ; wd:ncratleos.wd1.myworkdayjobs.com/ncratleos/ext_apacatleos → HTTP 429"
+   "err": ""
   },
   {
    "n": "Driivz",
@@ -5688,7 +5688,7 @@
    "n": "Eureka Security",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 50,
+   "total": 49,
    "il": 6,
    "err": ""
   },
@@ -5734,11 +5734,11 @@
   },
   {
    "n": "Adaptive Shield",
-   "src": "",
-   "ok": false,
+   "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
+   "ok": true,
    "total": 1,
    "il": 0,
-   "err": "Source not found: wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers → HTTP 429 ; gh:adaptiveshield → HTTP 404 ; lv:adaptiveshield → HTTP 404 ; ab:adaptiveshield → HTTP 404 ; bz:adaptiveshield → HTTP 404 ; rc:adaptiveshield → HTTP 404 ;  ; wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers → HTTP 429"
+   "err": ""
   },
   {
    "n": "Augury",
@@ -5974,11 +5974,11 @@
   },
   {
    "n": "Entro Security",
-   "src": "",
-   "ok": false,
-   "total": 0,
+   "src": "wd:sailpoint.wd1.myworkdayjobs.com/sailpoint/SailPoint",
+   "ok": true,
+   "total": 1,
    "il": 0,
-   "err": "Source not found: wd:sailpoint.wd1.myworkdayjobs.com/sailpoint/SailPoint → HTTP 429 ; gh:entrosecurity → HTTP 404 ; lv:entrosecurity → HTTP 404 ; ab:entrosecurity → HTTP 404 ; bz:entrosecurity → HTTP 404 ; rc:entrosecurity → HTTP 404 ;  ; wd:sailpoint.wd1.myworkdayjobs.com/sailpoint/SailPoint → HTTP 429"
+   "err": ""
   },
   {
    "n": "Frontitude",
