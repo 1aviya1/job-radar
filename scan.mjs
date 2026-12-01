@@ -304,15 +304,17 @@ async function browserPass() {
     const cs = state.companies[co.n];
     const { bctx, page, reqs } = await open();
     try {
-      let cands = L.detectSources(await readPage(page, cs.src.a, reqs));
+      // a page set by a "pg:" hint (e.g. a VC board that links to many companies' systems) is read as it is, never switched
+      const pinned = (co.h || '').startsWith('pg:');
+      let cands = L.detectSources(await readPage(page, cs.src.a, reqs)); if (pinned) cands = [];
       let jobs = cands.length ? [] : await pageJobs(page);
       // no list here: follow an "open positions / see all jobs" button one step
       if (!cands.length && !jobs.length) {
         for (const link of await moreLinks(page)) {
-          cands = L.detectSources(await readPage(page, link, reqs));
+          cands = L.detectSources(await readPage(page, link, reqs)); if (pinned) cands = [];
           if (cands.length) break;
           jobs = await pageJobs(page);
-          if (jobs.length) { cs.src = { t: 'pg', a: page.url() }; break; }
+          if (jobs.length) { if (!pinned) cs.src = { t: 'pg', a: page.url() }; break; }
         }
       }
       let switched = false; // the page leads to a hiring system — use it from now on
