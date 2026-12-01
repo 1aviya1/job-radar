@@ -29,7 +29,7 @@ const state = rd('state.json', { companies: {}, tm: {} });
 fs.mkdirSync(DATA, { recursive: true });
 
 // bump when discovery code changes, so failed companies are searched again right away
-const DETECT_VER = 6;
+const DETECT_VER = 7;
 // ---------- companies ----------
 async function scanOne(co, pre) {
   const cs = state.companies[co.n] || { jobs: {} };
@@ -121,7 +121,7 @@ const LIST = process.env.LIMIT ? L.COMPANIES.slice(0, +process.env.LIMIT) : L.CO
 let done = 0;
 await pool(LIST, 10, async co => {
   let tm;
-  try { await Promise.race([scanOne(co), new Promise((_, rej) => { tm = setTimeout(() => rej(new Error('company timed out (150s)')), 150000); })]); }
+  try { await Promise.race([scanOne(co), new Promise((_, rej) => { tm = setTimeout(() => rej(new Error('company timed out (300s)')), 300000); })]); }
   catch (e) { const cs = state.companies[co.n] || { jobs: {} }; Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); state.companies[co.n] = cs; }
   finally { clearTimeout(tm); }
   if (++done % 50 === 0) console.log(`companies ${done}/${LIST.length}`);
