@@ -95,7 +95,9 @@ for (const [n, cs] of Object.entries(state.companies)) if (!cs.src && rescue(cs,
     const key = cs.src.t + ':' + cs.src.a;
     if (co.h && key === co.h) continue; // the source is the curated hint itself
     const guessed = ['wk', 'bz', 'gh', 'lv', 'ab', 'rc'].includes(cs.src.t) && cs.src.a.toLowerCase() === slug(co.n.split(/[\/(]/)[0]);
-    if (!guessed) continue;
+    // a hiring-system hint that was replaced by a plain careers page that lists nothing (e.g. a Getro board read as a page) — try the hint again
+    const pgOverHint = cs.src.t === 'pg' && co.h && !co.h.startsWith('pg:');
+    if (!guessed && !pgOverHint) continue;
     if (co.h) { const [t, ...r] = co.h.split(':'); cs.src = { t, a: r.join(':') }; cs.h = co.h; cs.fails = 0; cs.v = DETECT_VER; }
     else { cs.src = null; cs.tried = 0; cs.v = 0; }
     Object.assign(cs, { ok: false, err: 'guessed source with no jobs — searching again', total: 0, il: 0 }); delete cs.bt;
