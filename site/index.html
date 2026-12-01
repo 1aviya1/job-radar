@@ -97,11 +97,14 @@ function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return
 const bad=s=>/נדח|נסגר|reject|closed/i.test(s||'');
 
 // --- rendering ---
+let WAS={};
 const isNew=j=>Date.now()-j.f<36*3600e3;
 function view(){
   const q=normT($('q').value), cOnly=$('center').checked;
   const base=JOBS.filter(j=>(!cOnly||j.w==='center')&&(!q||normT(j.t+' '+j.c+' '+j.l).includes(q)));
-  const H=MARKS.hidden||{},A=MARKS.applied||{};
+  // a job found again through another source keeps the marks of its old id (j.was)
+  const H0=MARKS.hidden||{},A0=MARKS.applied||{};
+  const H=new Proxy({},{get:(_,id)=>H0[id]||(WAS[id]&&H0[WAS[id]])}),A=new Proxy({},{get:(_,id)=>A0[id]||(WAS[id]&&A0[WAS[id]])});
   const open=j=>!H[j.id]&&!A[j.id]&&!(appFor(j)||{}).same;
   const topIds=new Map(((DIGEST&&DIGEST.items)||[]).map(x=>[x.id,x]));
   return {top:base.filter(j=>topIds.has(j.id)&&!H[j.id]&&!A[j.id]).sort((a,b)=>(topIds.get(b.id).fit||0)-(topIds.get(a.id).fit||0)),
@@ -181,7 +184,7 @@ let mcpState='loading';
   // jobs arrive as one document per scan run (days/<run>: the jobs that run added) minus feed/gone (jobs that closed)
   let DAYS=[],GONE={},gotDays=false;
   const assemble=()=>{const m=new Map();for(const d of DAYS)for(const j of (d.jobs||[]))m.set(j.id,{...j,_r:d.run});
-    JOBS=[...m.values()].filter(j=>!(GONE[j.id]&&String(GONE[j.id])>=String(j._r))).sort((a,b)=>b.f-a.f);
+    WAS={};for(const j of m.values())if(j.was)WAS[j.id]=j.was;JOBS=[...m.values()].filter(j=>!(GONE[j.id]&&String(GONE[j.id])>=String(j._r))).sort((a,b)=>b.f-a.f);
     if(gotDays){clearTimeout(timer);status(JOBS.length||META?'':'עוד אין משרות בדף. הן ייטענו אחרי הסריקה הראשונה והסיכום של הבוקר.')}render()};
   db.collection('days').onSnapshot(q=>{DAYS=q.docs.map(d=>d.data());if(!q.metadata.fromCache)gotDays=true;assemble()},e=>{clearTimeout(timer);status('לא ניתן לטעון את המשרות ('+(e&&e.code||'')+').')});
   db.doc('feed/gone').onSnapshot(s=>{GONE=s.exists?(s.data().ids||{}):{};assemble()},()=>{});

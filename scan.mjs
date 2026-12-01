@@ -147,7 +147,11 @@ const prevJobs = (rd('jobs.json', { jobs: [] }).jobs || []);
 const prevIds = new Set(prevJobs.map(j => j.id)), curIds = new Set(jobs.map(j => j.id));
 const runId = new Date(now).toISOString().slice(0, 19).replace(/[-:T]/g, '');
 const changes = rd('changes.json', { runs: [] });
-changes.runs.push({ run: runId, at: new Date(now).toISOString(), added: jobs.filter(j => !prevIds.has(j.id)), removed: [...prevIds].filter(id => !curIds.has(id)) });
+// the same job found again through another source (e.g. techmap → the company's own board) is a move, not a new job
+const jkey = j => (j.c + '|' + j.t).toLowerCase().replace(/[^a-z0-9א-ת|]/g, '');
+const goneByKey = new Map(prevJobs.filter(j => !curIds.has(j.id)).map(j => [jkey(j), j]));
+const added = jobs.filter(j => !prevIds.has(j.id)).map(j => { const o = goneByKey.get(jkey(j)); return o ? { ...j, was: o.id, f: o.f || j.f } : j; });
+changes.runs.push({ run: runId, at: new Date(now).toISOString(), added, removed: [...prevIds].filter(id => !curIds.has(id)) });
 changes.runs = changes.runs.slice(-30);
 wr('changes.json', changes);
 wr('state.json', state);
