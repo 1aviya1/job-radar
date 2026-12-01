@@ -239,7 +239,6 @@ Mixtiles|https://www.mixtiles.com/|gh:mixtiles
 GK8|https://www.gk8.io/careers/|cm:gk8/E8.000
 Septier Communication|https://www.septier.com/careers/|
 Browzwear|https://browzwear.com/careers|cm:browzwear/03.000
-89bio|https://www.89bio.com/careers/|
 Schneider Electric|https://www.se.com/us/en/about-us/careers/overview.jsp|
 Rail Vision|https://railvision.io/careers/|
 Loox|https://loox.app/careers|
@@ -252,7 +251,6 @@ Toga Networks|https://toganetworks.com/careers/|
 DoiT|https://careers.doit.com/|
 Airwayz Drones|https://airwayz.co/|cm:airwayz/79.009
 EViation Aircraft|https://www.eviation.com/careers/|
-BiomX|https://www.biomx.com/careers/|
 Engageli|https://www.engageli.com/careers|
 Manpowergroup Israel Holdings|https://www.manpowergroup.com/en/careers|
 Fabric|https://getfabric.com/careers/|cm:fabric/52.009
@@ -366,7 +364,6 @@ Medtronic|https://www.medtronic.com/us-en/our-company/careers.html|
 Konnecto|https://www.konnecto.com/careers|cm:konnecto/36.00C
 Dataloop|https://dataloop.ai/careers/|
 Forescout Technologies|https://www.forescout.com/company/careers/|
-Amobee|https://www.amobee.com/|gh:nexxen
 Okoora|https://okoora.com/|cm:okoora/85.00C
 Wenrix|https://www.wenrix.com/home/careers|
 Viz.ai|https://www.viz.ai/careers|gh:vizai
@@ -417,7 +414,6 @@ FundGuard|https://www.fundguard.com/careers|
 Eaton|https://www.eaton.com/us/en-us/company/careers.html|
 Aitech|https://aitechsystems.com/careers/|cm:aitechsystems/88.004
 Rise|https://risecodes.com/|cm:risecodes/A9.000
-Astrix Security|https://astrix.security/careers/|
 Ribbon Communications|https://ribboncommunications.com/company/careers|
 Pyramid Analytics|https://www.pyramidanalytics.com/company/careers/|
 MMDSmart|http://www.mmdsmart.com/jobs#who-we-are|
@@ -482,7 +478,6 @@ Qwilt|https://www.qwilt.com/careers/|
 WSC Sports Technologies|https://wsc-sports.com/|cm:wsc-sports/93.007
 Cybellum|https://cybellum.com/careers/|
 Guesty|https://www.guesty.com/careers/|cm:guesty/10.000
-Dig Security|https://www.dig.security/|cm:dig/E7.00B
 D-Fend Solutions|https://www.d-fendsolutions.com/|lv:d-fendsolutions
 Bringoz Technologies|https://www.bringoz.com/careers/|
 Lendbuzz|https://www.lendbuzz.com/careers|
@@ -538,7 +533,6 @@ NOVELSAT|https://novelsat.com/careers/|
 Bayer|https://www.bayer.com/en/career|
 Anecdotes|https://www.anecdotes.ai/careers|
 Coinbase Israel|https://www.coinbase.com/|gh:Coinbase
-Nuance Communications|https://www.nuance.com/about-us/careers.html|
 Hi Auto|https://hi.auto/careers/|
 CWT|https://careers.mycwt.com/|
 AGS|https://careers.playags.com/|
@@ -695,7 +689,6 @@ CopilotKit|https://www.copilotkit.ai/|
 DeVOcean Security|https://www.devocean.security/careers|
 Healthee|https://healthee.com/|
 Kooply|https://kooply.com/|
-LayerX Security|https://layerxsecurity.com/|
 Mitiga|https://www.mitiga.io/|
 Qedma|https://www.qedma.com/|
 Refine Intelligence|https://www.refineintelligence.com/|
