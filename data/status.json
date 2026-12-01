@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T09:03:09.811Z",
- "ok": 536,
+ "at": "2026-12-01T09:09:15.244Z",
+ "ok": 534,
  "total": 770,
- "seconds": 300,
+ "seconds": 375,
  "companies": [
   {
    "n": "Wix",
@@ -80,8 +80,8 @@
    "n": "JFrog",
    "src": "gh:jfrog",
    "ok": true,
-   "total": 84,
-   "il": 23,
+   "total": 85,
+   "il": 24,
    "err": ""
   },
   {
@@ -320,7 +320,7 @@
    "n": "Via",
    "src": "gh:via",
    "ok": true,
-   "total": 181,
+   "total": 180,
    "il": 14,
    "err": ""
   },
@@ -585,7 +585,7 @@
    "src": "pg:https://komodor.com/careers/",
    "ok": true,
    "total": 16,
-   "il": 6,
+   "il": 3,
    "err": ""
   },
   {
@@ -1063,10 +1063,10 @@
   {
    "n": "Microsoft",
    "src": "ef:apply.careers.microsoft.com/microsoft.com",
-   "ok": true,
+   "ok": false,
    "total": 3,
    "il": 3,
-   "err": ""
+   "err": "HTTP 403"
   },
   {
    "n": "Amazon / AWS",
@@ -1631,10 +1631,10 @@
   {
    "n": "NTT",
    "src": "wd:nttglobaldatacenters.wd501.myworkdayjobs.com/nttglobaldatacenters/External",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Webiks",
@@ -2105,7 +2105,7 @@
    "src": "pg:https://www.infineon.com/careers",
    "ok": true,
    "total": 21,
-   "il": 21,
+   "il": 0,
    "err": ""
   },
   {
@@ -2328,8 +2328,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 7,
-   "il": 7,
+   "total": 9,
+   "il": 9,
    "err": ""
   },
   {
@@ -3225,7 +3225,7 @@
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
    "total": 192,
-   "il": 6,
+   "il": 0,
    "err": ""
   },
   {
@@ -3417,7 +3417,7 @@
    "src": "pg:https://www.drsrada.com/careers",
    "ok": true,
    "total": 46,
-   "il": 46,
+   "il": 20,
    "err": ""
   },
   {
@@ -3561,7 +3561,7 @@
    "src": "pg:https://seetrue.ai/careers/",
    "ok": true,
    "total": 10,
-   "il": 10,
+   "il": 6,
    "err": ""
   },
   {
@@ -3857,7 +3857,7 @@
    "src": "pg:https://www.deepinstinct.com/careers",
    "ok": true,
    "total": 5,
-   "il": 1,
+   "il": 0,
    "err": ""
   },
   {
@@ -3889,7 +3889,7 @@
    "src": "pg:https://drata.com/about/careers",
    "ok": true,
    "total": 9,
-   "il": 9,
+   "il": 8,
    "err": ""
   },
   {
@@ -4353,7 +4353,7 @@
    "src": "pg:https://careersatagoda.com/",
    "ok": true,
    "total": 25,
-   "il": 3,
+   "il": 2,
    "err": ""
   },
   {
@@ -4704,7 +4704,7 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 195,
+   "total": 194,
    "il": 12,
    "err": ""
   },
@@ -4753,7 +4753,7 @@
    "src": "pg:https://www.core6.com/careers/",
    "ok": true,
    "total": 4,
-   "il": 1,
+   "il": 0,
    "err": ""
   },
   {
@@ -4969,7 +4969,7 @@
    "src": "pg:https://brightdata.com/careers?department=all&pos_l=all_loc",
    "ok": true,
    "total": 16,
-   "il": 8,
+   "il": 6,
    "err": ""
   },
   {
@@ -5175,10 +5175,10 @@
   {
    "n": "VC: TLV Partners",
    "src": "getro:jobs.tlv.partners",
-   "ok": true,
+   "ok": false,
    "total": 38,
    "il": 10,
-   "err": ""
+   "err": "timeout"
   },
   {
    "n": "VC: IBEX Investors",
@@ -5200,7 +5200,7 @@
    "n": "VC: Square Peg",
    "src": "getro:squarepeg.getro.com",
    "ok": true,
-   "total": 48,
+   "total": 42,
    "il": 2,
    "err": ""
   },
@@ -5223,10 +5223,10 @@
   {
    "n": "VC: Designer Fund",
    "src": "getro:jobs.designerfund.com",
-   "ok": false,
+   "ok": true,
    "total": 62,
    "il": 1,
-   "err": "The operation was aborted due to timeout"
+   "err": ""
   },
   {
    "n": "Quantum Source",
@@ -5609,7 +5609,7 @@
    "src": "pg:https://zipher.ai/careers/",
    "ok": true,
    "total": 14,
-   "il": 14,
+   "il": 13,
    "err": ""
   },
   {

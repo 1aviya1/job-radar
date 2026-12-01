@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T09:03:09.811Z",
- "count": 139,
+ "at": "2026-12-01T09:09:15.244Z",
+ "count": 131,
  "jobs": [
   {
    "id": "7A.47C",
@@ -333,8 +333,8 @@
    "c": "Kaltura",
    "l": "Israel | Bnei Brak | Israel",
    "w": "center",
-   "u": "https://corp.kaltura.com/careers/gtm-operations-manager/EE.474/?_gl=1*1u8sa65*_up*MQ..*_gs*MQ..&gclid=CjwKCAiA5Y_YBhBbEiwAK5Dl7Zd_BtVX07-ecygJHKb-pYKFbyNuBZVSGQFkQWMA331DICtiM2SUHhoCxakQAvD_BwE&gbraid=0AAAAAD6n3pqrqEfzk4eWXGc3P6k4O6H1b",
-   "p": "2026-12-01T08:58:50Z",
+   "u": "https://corp.kaltura.com/careers/gtm-operations-manager/EE.474/",
+   "p": "2026-12-01T09:06:25Z",
    "f": 1796053647000,
    "k": [
     "Customer facing",
@@ -837,117 +837,6 @@
    "src": "pg"
   },
   {
-   "id": "careers.snap.com/jobs#technical-program-manager",
-   "t": "Technical Program Manager",
-   "c": "Snap",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careers.snap.com/jobs",
-   "p": "",
-   "f": 1795509978957,
-   "src": "pg"
-  },
-  {
-   "id": "careers.snap.com/job#principal-technical-program-manager",
-   "t": "Principal Technical Program Manager",
-   "c": "Snap",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careers.snap.com/job?id=H226PTPM",
-   "p": "",
-   "f": 1795509978957,
-   "k": [],
-   "y": 0,
-   "src": "pg"
-  },
-  {
-   "id": "careers.snap.com/job#security-technical-program-manager-threat-informed-defense",
-   "t": "Security Technical Program Manager , Threat Informed Defense",
-   "c": "Snap",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careers.snap.com/job?id=R0047266",
-   "p": "",
-   "f": 1795509978957,
-   "k": [
-    "Cybersecurity",
-    "Defense"
-   ],
-   "y": 0,
-   "src": "pg"
-  },
-  {
-   "id": "careers.snap.com/job#security-technical-program-manager-risk-compliance-level-5",
-   "t": "Security Technical Program Manager, Risk & Compliance, Level 5",
-   "c": "Snap",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careers.snap.com/job?id=R0047050",
-   "p": "",
-   "f": 1795509978957,
-   "k": [
-    "Risk management",
-    "Cybersecurity",
-    "Legal / compliance"
-   ],
-   "y": 0,
-   "src": "pg"
-  },
-  {
-   "id": "careers.snap.com/job#technical-program-manager-level-4",
-   "t": "Technical Program Manager - Level 4",
-   "c": "Snap",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careers.snap.com/job?id=R0047534",
-   "p": "",
-   "f": 1795509978957,
-   "k": [],
-   "y": 0,
-   "src": "pg"
-  },
-  {
-   "id": "careers.snap.com/job#technical-program-manager-level-5",
-   "t": "Technical Program Manager - Level 5",
-   "c": "Snap",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careers.snap.com/job?id=R0045839",
-   "p": "",
-   "f": 1795509978957,
-   "k": [],
-   "y": 0,
-   "src": "pg"
-  },
-  {
-   "id": "drsrada.com/careers#engineering-project-manager",
-   "t": "Engineering Project Manager",
-   "c": "DRS RADA Technologies",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://www.drsrada.com/careers",
-   "p": "",
-   "f": 1795509978957,
-   "k": [],
-   "y": 0,
-   "src": "pg"
-  },
-  {
-   "id": "drsrada.com/careers#planning-project-manager",
-   "t": "Planning Project Manager",
-   "c": "DRS RADA Technologies",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://www.drsrada.com/careers",
-   "p": "",
-   "f": 1795509978957,
-   "k": [
-    "Planning"
-   ],
-   "y": 0,
-   "src": "pg"
-  },
-  {
    "id": "hiskysat.com/about/careers/technical-project-manager#technical-project-manager",
    "t": "Technical Project Manager",
    "c": "hiSky SCS",
@@ -1017,21 +906,6 @@
    "f": 1795509978957,
    "k": [
     "Operations"
-   ],
-   "y": 0,
-   "src": "pg"
-  },
-  {
-   "id": "careersatagoda.com/job/8255564-project-management-associate-rocket-travel-by-agoda-10-months-contract-bangkok-#project-management-associate-rocket-travel-by-ago",
-   "t": "Project Management Associate – Rocket Travel By Agoda (10 months contract, Bangkok, Based)",
-   "c": "Agoda.com",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careersatagoda.com/job/8255564-project-management-associate-rocket-travel-by-agoda-10-months-contract-bangkok-based/",
-   "p": "",
-   "f": 1795509978957,
-   "k": [
-    "Project management"
    ],
    "y": 0,
    "src": "pg"
@@ -1485,6 +1359,17 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/senior-technical-project-manager-at-msd-4479200559",
    "p": "2026-11-26",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
+   "t": "Engineering Project Manager",
+   "c": "DRS RADA Technologies",
+   "l": "נתניה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
+   "p": "2026-11-25",
    "f": 1795507081242,
    "src": "techmap"
   },
