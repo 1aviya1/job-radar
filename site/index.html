@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Radar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm work tool, a daily radar board — clear, fast to scan on a phone
+   IDEA: a departures board for jobs: each job is a row with a big fit number, status chips like platform signals
+   PICTURE: the live list itself under a deep-green header band carrying today's counts
+   COLOUR and TYPE: deep green #00463c band, white rows, lime-white chips #e6f5c8, coral #ff6f59 for rejected/closed; Heebo 800/500
+   LAYOUT: header band (title + counts) → tabs → filters → job rows; one column, max 880px */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f4,#0e1513);--card:light-dark(#fff,#16201d);--ink:light-dark(#10201c,#e8efec);--mute:light-dark(#5b6b66,#9fb0aa);--line:light-dark(#dde5e2,#26332f);--green:#00463c;--lime:light-dark(#e6f5c8,#20381b);--lime-ink:light-dark(#1d4a12,#cdeab0);--coral:#ff6f59;--coral-bg:light-dark(#ffe5e0,#3a1d18);--blue:light-dark(#0b57d0,#8ab4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Heebo,system-ui,sans-serif;overflow-x:clip}
+.band{background:var(--green);color:#fff;padding:clamp(22px,4vw,44px) max(5vw,16px) 20px}
+.wrap{max-width:880px;margin:0 auto}
+h1{margin:0;font-size:clamp(30px,6vw,46px);line-height:1.05;font-weight:800;text-wrap:balance}
+.sub{opacity:.85;margin:6px 0 16px}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stat{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;min-width:96px}
+.stat b{display:block;font-size:28px;line-height:1;font-weight:800}.stat span{font-size:13px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:14px max(5vw,16px) 0;max-width:880px;margin:0 auto}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font:500 15px Heebo,sans-serif;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.tabs i{font-style:normal;opacity:.7;margin-inline-start:6px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px max(5vw,16px);max-width:880px;margin:0 auto}
+.tools input[type=search]{flex:1 1 220px;font:16px Heebo,sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:44px}
+.tools label{font-size:14px;color:var(--mute);display:flex;gap:6px;align-items:center;min-height:44px}
+main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;color:var(--mute);font-size:15px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px}
+.job h3{margin:0;font-size:18px;line-height:1.3;font-weight:700;direction:ltr;text-align:right}
+.co{color:var(--blue);font-weight:500}
+.meta{color:var(--mute);font-size:14px}
+.fit{grid-row:1/3;grid-column:2;align-self:start;width:60px;height:60px;border-radius:14px;display:grid;place-items:center;font:800 22px Heebo,sans-serif;background:var(--lime);color:var(--lime-ink)}
+.fit.mid{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}.fit.low{background:var(--line);color:var(--mute)}.fit.none{font-size:13px;font-weight:500}
+.chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:13px;border-radius:8px;padding:3px 8px;background:var(--lime);color:var(--lime-ink)}
+.chip.new{background:#1a7f37;color:#fff}.chip.miss{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}
+.why{grid-column:1/-1;font-size:14px;margin-top:6px;line-height:1.45}
+.app{grid-column:1/-1;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:500;background:var(--coral-bg);color:light-dark(#8a2a1b,#ffb4a6);border-inline-start:4px solid var(--coral)}
+.app.ok{background:var(--lime);color:var(--lime-ink);border-color:#1a7f37}
+.acts{grid-column:1/-1;display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.acts a,.acts button{flex:1 1 90px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Heebo,sans-serif;display:grid;place-items:center;text-decoration:none;cursor:pointer}
+.acts a{background:var(--green);border-color:var(--green);color:#fff}
+.acts button:focus-visible,.acts a:focus-visible,.tabs button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}th{color:var(--mute);font-weight:500}
+.empty{text-align:center;color:var(--mute);padding:40px 10px}
+.more{display:block;width:100%;min-height:44px;margin:14px 0;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Heebo,sans-serif;cursor:pointer}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.fit{width:52px;height:52px;font-size:19px}}
+@media(prefers-reduced-motion:no-preference){.job{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Job Radar</h1>
+  <div class="sub" id="sub">טוען משרות…</div>
+  <div class="stats">
+    <div class="stat"><b id="sTop">–</b><span>מומלצות היום</span></div>
+    <div class="stat"><b id="sNew">–</b><span>חדשות (36 שעות)</span></div>
+    <div class="stat"><b id="sAll">–</b><span>כל המשרות</span></div>
+    <div class="stat"><b id="sSrc">–</b><span>אתרי חברות תקינים</span></div>
+  </div>
+</div></header>
+<nav class="tabs" id="tabs" aria-label="תצוגות"></nav>
+<div class="tools">
+  <input type="search" id="q" placeholder="חיפוש לפי תפקיד, חברה או עיר" aria-label="חיפוש">
+  <label><input type="checkbox" id="center"> רק מרכז ושרון</label>
+</div>
+<main id="main"><div class="note" id="status">מתחבר לנתונים…</div><div id="list"></div></main>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
+const SHEET='1ieXqWM-zjZW82U8wvBHhTLkimho2UzW_5mm51ErJRAg', RANGE="'מעקב הגשות'!A1:H400";
+const TABS=[['top','מומלצות היום'],['new','חדשות'],['all','כל המשרות'],['applied','הגשתי'],['hidden','מוסתרות'],['sheet','מעקב הגשות']];
+let tab=(location.hash||'').slice(1); if(!TABS.some(t=>t[0]===tab)) tab='top';
+let JOBS=[],META=null,DIGEST=null,MARKS={hidden:{},applied:{}},AI={},CV='',ROWS=[],shown=40,db=null,sample=null;
+try{$('center').checked=localStorage.getItem('jr_center')==='1'}catch(e){}
+
+// --- already applied? (company + acquisition groups, then role) ---
+const GROUPS=[['workday','hiredscore','paradox'],['outbrain','teads'],['ironsource','unity'],['kenshoo','skai'],['tripactions','navan']];
+const normC=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,'').replace(/\b(ltd|inc|technologies|technology|software|systems|israel|group|labs|security|networks|the)\b/g,'').replace(/[^a-z0-9א-ת]/g,'');
+const grp=s=>GROUPS.findIndex(g=>g.some(m=>s.startsWith(m)));
+function sameCo(a,b){const x=normC(a),y=normC(b);if(!x||!y)return false;if(x===y||(Math.min(x.length,y.length)>=4&&(x.startsWith(y)||y.startsWith(x))))return true;const g=grp(x);return g>=0&&g===grp(y)}
+const normT=s=>String(s||'').toLowerCase().replace(/[^a-z0-9א-ת]+/g,' ').trim();
+function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;const t=normT(j.t);
+  const same=rs.find(r=>{const x=normT(r.t);return x&&(x===t||x.includes(t)||t.includes(x))});return {same,count:rs.length,any:rs[0]}}
+const bad=s=>/נדח|נסגר|reject|closed/i.test(s||'');
+
+// --- rendering ---
+const isNew=j=>Date.now()-j.f<36*3600e3;
+function view(){
+  const q=normT($('q').value), cOnly=$('center').checked;
+  const base=JOBS.filter(j=>(!cOnly||j.w==='center')&&(!q||normT(j.t+' '+j.c+' '+j.l).includes(q)));
+  const H=MARKS.hidden||{},A=MARKS.applied||{};
+  const open=j=>!H[j.id]&&!A[j.id]&&!(appFor(j)||{}).same;
+  const topIds=new Map(((DIGEST&&DIGEST.items)||[]).map(x=>[x.id,x]));
+  return {top:base.filter(j=>topIds.has(j.id)&&!H[j.id]&&!A[j.id]).sort((a,b)=>(topIds.get(b.id).fit||0)-(topIds.get(a.id).fit||0)),
+    new:base.filter(j=>isNew(j)&&open(j)),all:base.filter(open),applied:base.filter(j=>A[j.id]||(appFor(j)||{}).same),hidden:base.filter(j=>H[j.id])};
+}
+function fitOf(j){const d=DIGEST&&DIGEST.items&&DIGEST.items.find(x=>x.id===j.id);if(d)return {score:d.fit,why:d.why,gap:d.gap,by:'סיכום הבוקר'};const a=AI[j.id];if(a)return {score:a.score,why:a.why,gap:(a.cons||[]).join(' · '),by:'ניתוח'};return null}
+function row(j){
+  const f=fitOf(j),u=safeUrl(j.u),ap=appFor(j);
+  const cls=!f?'none':f.score>=70?'':f.score>=50?'mid':'low';
+  let banner='';
+  if(ap&&ap.same)banner='<div class="app'+(bad(ap.same.s)?'':' ok')+'">'+(bad(ap.same.s)?'⛔ ':'📨 ')+'כבר הגשת למשרה הזו — '+esc(ap.same.s||'')+(ap.same.d?' · '+esc(ap.same.d):'')+'</div>';
+  else if(ap)banner='<div class="app ok">ℹ️ הגשת בעבר ל-'+esc(ap.any.c)+': '+esc(ap.any.t)+' — '+esc(ap.any.s||'')+'</div>';
+  const chips=(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
+  const A=MARKS.applied||{},H=MARKS.hidden||{};
+  return '<article class="job" data-id="'+esc(j.id)+'">'+
+    '<h3>'+esc(j.t)+'</h3><div class="fit '+cls+'" title="'+(f?esc(f.by):'אין עדיין ציון')+'">'+(f?esc(f.score):'—')+'</div>'+
+    '<div class="meta"><span class="co">'+esc(j.c)+'</span> · '+esc(j.l||'ישראל')+(j.p?' · '+esc(String(j.p).slice(0,10)):'')+'</div>'+
+    (chips?'<div class="chips">'+chips+'</div>':'')+
+    (f&&(f.why||f.gap)?'<div class="why">'+(f.why?'✅ '+esc(f.why):'')+(f.gap?'<br>⚠️ '+esc(f.gap):'')+'</div>':'')+banner+
+    '<div class="acts">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">פתיחה ↗</a>':'')+
+      '<button data-a="applied">'+(A[j.id]?'בטל "הגשתי"':'הגשתי')+'</button>'+
+      '<button data-a="hidden">'+(H[j.id]?'החזר':'הסתרה')+'</button>'+
+      (sample&&CV&&!f?'<button data-a="ai">🤖 ניתוח</button>':'')+'</div></article>';
+}
+function render(){
+  const V=view();
+  $('tabs').innerHTML=TABS.map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
+  $('sTop').textContent=V.top.length;$('sNew').textContent=V.new.length;$('sAll').textContent=V.all.length;
+  $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
+  if(tab==='sheet'){
+    $('list').innerHTML=ROWS.length?'<table class="stack"><thead><tr><th>חברה</th><th>תפקיד</th><th>הוגש</th><th>סטטוס</th></tr></thead><tbody>'+
+      ROWS.slice().reverse().map(r=>'<tr><td>'+esc(r.c)+'</td><td>'+esc(r.t)+'</td><td>'+esc(r.d)+'</td><td>'+esc(r.s)+'</td></tr>').join('')+'</tbody></table>'
+      :'<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
+    return;
+  }
+  const L=V[tab]||[];
+  $('list').innerHTML=L.length?L.slice(0,shown).map(row).join('')+(L.length>shown?'<button class="more" id="more">עוד '+(L.length-shown)+' משרות</button>':'')
+    :'<div class="empty">'+({top:'אין עדיין המלצות להיום — הן מתעדכנות בסיכום של הבוקר.',new:'אין משרות חדשות מהסריקה האחרונה.',applied:'עוד לא סימנת משרות שהגשת אליהן.',hidden:'אין משרות מוסתרות.'}[tab]||'אין משרות שמתאימות לחיפוש.')+'</div>';
+}
+
+// --- events ---
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;shown=40;try{history.replaceState(null,'','#'+tab)}catch(x){location.hash=tab}render()});
+addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(TABS.some(x=>x[0]===t)&&t!==tab){tab=t;render()}});
+$('q').addEventListener('input',()=>{shown=40;render()});
+$('center').addEventListener('change',()=>{try{localStorage.setItem('jr_center',$('center').checked?'1':'0')}catch(e){}render()});
+$('list').addEventListener('click',async e=>{
+  if(e.target.id==='more'){shown+=40;render();return}
+  const b=e.target.closest('button[data-a]');if(!b)return;const id=b.closest('.job').dataset.id,a=b.dataset.a;
+  if(a==='ai')return analyze(id,b);
+  const m={hidden:{...(MARKS.hidden||{})},applied:{...(MARKS.applied||{})}};
+  if(m[a][id])delete m[a][id];else m[a][id]=Date.now();
+  MARKS=m;render();
+  if(!db){status('אין חיבור לשמירה — הסימון יישאר רק עד רענון הדף.');return}
+  try{await saveMarks()}catch(err){status('הסימון לא נשמר ('+esc(err&&err.code||'שגיאה')+'). נסי שוב בעוד רגע.')}
+});
+let saving=Promise.resolve();
+function saveMarks(){saving=saving.then(()=>db.doc('me/marks').set(MARKS));return saving}
+function status(t){$('status').textContent=t;$('status').hidden=!t}
+
+// --- AI fit (asks Claude from the page) ---
+async function analyze(id,btn){
+  const j=JOBS.find(x=>x.id===id);if(!j||!sample)return;btn.disabled=true;btn.textContent='מנתח…';
+  try{
+    const r=await sample.json('You assess a candidate against a job in the Israeli tech industry, like an experienced recruiter. Only the job title, company, location and a few detected skills are known (no full description) — say so if it limits the judgement. Return JSON only: {"score":0-100,"why":"one short Hebrew sentence on what matches","cons":["up to 2 short Hebrew gaps"]}.\n\nJOB: '+j.t+' at '+j.c+' ('+(j.l||'Israel')+'). Detected skills: '+((j.k||[]).join(', ')||'none')+(j.y?'. Years required: '+j.y:'')+'\n\nCANDIDATE CV:\n'+CV.slice(0,9000),{modelTier:'quick'});
+    const s=Math.max(0,Math.min(100,Math.round(+r.score||0)));
+    AI={...AI,[id]:{score:s,why:String(r.why||'').slice(0,200),cons:(Array.isArray(r.cons)?r.cons:[]).map(x=>String(x).slice(0,80)).slice(0,2)}};
+    render(); if(db) db.doc('me/ai').set({scores:AI}).catch(()=>{});
+  }catch(e){btn.disabled=false;btn.textContent='🤖 ניתוח';status(e&&e.code==='rate_limited'?'יותר מדי ניתוחים ברצף — נסי שוב בעוד דקה.':'הניתוח לא הצליח כרגע.')}
+}
+
+// --- data ---
+let mcpState='loading';
+(async()=>{
+  const timer=setTimeout(()=>{if(!JOBS.length)status('הנתונים עדיין לא זמינים — אם זה נמשך, ייתכן שהסריקה הראשונה עוד לא נטענה לדף.')},10000);
+  db=await claude.use('db');
+  if(!db){clearTimeout(timer);status('צריך להיות מחוברת ל-claude.ai כדי לראות את המשרות.');return}
+  // jobs arrive as one document per scan run (days/<run>: the jobs that run added) minus feed/gone (jobs that closed)
+  let DAYS=[],GONE={},gotDays=false;
+  const assemble=()=>{const m=new Map();for(const d of DAYS)for(const j of (d.jobs||[]))m.set(j.id,{...j,_r:d.run});
+    JOBS=[...m.values()].filter(j=>!(GONE[j.id]&&String(GONE[j.id])>=String(j._r))).sort((a,b)=>b.f-a.f);
+    if(gotDays){clearTimeout(timer);status(JOBS.length||META?'':'עוד אין משרות בדף. הן ייטענו אחרי הסריקה הראשונה והסיכום של הבוקר.')}render()};
+  db.collection('days').onSnapshot(q=>{DAYS=q.docs.map(d=>d.data());if(!q.metadata.fromCache)gotDays=true;assemble()},e=>{clearTimeout(timer);status('לא ניתן לטעון את המשרות ('+(e&&e.code||'')+').')});
+  db.doc('feed/gone').onSnapshot(s=>{GONE=s.exists?(s.data().ids||{}):{};assemble()},()=>{});
+  db.doc('feed/meta').onSnapshot(s=>{if(!s.exists)return;META=s.data();
+    $('sub').textContent='עודכן: '+new Date(META.at).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'})+(META.note?' · '+META.note:'');render()},()=>{});
+  db.doc('feed/digest').onSnapshot(s=>{DIGEST=s.exists?s.data():null;render()},()=>{});
+  db.doc('me/marks').onSnapshot(s=>{if(s.exists&&!s.metadata.hasPendingWrites){const d=s.data();MARKS={hidden:d.hidden||{},applied:d.applied||{}};render()}},()=>{});
+  db.doc('me/ai').onSnapshot(s=>{if(s.exists){AI=s.data().scores||{};render()}},()=>{});
+  db.doc('me/cv').get().then(s=>{CV=s.exists?String(s.data().text||''):'';render()}).catch(()=>{});
+  sample=await claude.use('sample');render();
+})();
+(async()=>{
+  const mcp=await claude.use('mcp');
+  if(!mcp){mcpState='off';render();return}
+  mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
+    if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];const h=(v[0]||[]).map(String);
+      const ix=(re,d)=>{const i=h.findIndex(x=>re.test(x));return i>=0?i:d};const C={c:ix(/חברה/,0),t:ix(/תפקיד/,1),d:ix(/תאריך הגשה/,2),s:ix(/סטטוס/,3)};
+      ROWS=v.slice(1).filter(r=>r[C.c]).map(r=>({c:String(r[C.c]||''),t:String(r[C.t]||''),d:String(r[C.d]||''),s:String(r[C.s]||'')}));mcpState='ok';render()}
+    else if(ev.type==='error'){mcpState='off';render()}
+  },{refetchInterval:600000});
+})();
+render();
+}
+</script>
+</body>
+</html>
