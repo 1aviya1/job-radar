@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T12:29:29.976Z",
+ "at": "2026-12-01T13:01:19.668Z",
  "ok": 597,
  "total": 763,
- "seconds": 672,
+ "seconds": 687,
  "companies": [
   {
    "n": "Wix",
@@ -26,7 +26,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://careers.checkpoint.com/) — checked in the browser from the next run"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "CyberArk",
@@ -264,16 +264,16 @@
    "n": "NICE",
    "src": "gh:nice",
    "ok": true,
-   "total": 141,
-   "il": 11,
+   "total": 142,
+   "il": 12,
    "err": ""
   },
   {
    "n": "Amdocs",
    "src": "ef:jobs.amdocs.com/amdocs.com",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 10,
+   "il": 10,
    "err": ""
   },
   {
@@ -458,7 +458,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://www.novami.com/careers/) — checked in the browser from the next run"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Kornit Digital",
@@ -490,7 +490,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://hailo.ai/company-overview/careers/) — checked in the browser from the next run"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "NextSilicon",
@@ -815,10 +815,10 @@
   {
    "n": "Cognata",
    "src": "pg:https://www.cognata.com/hiring/",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://www.cognata.com/hiring/) — checked in the browser from the next run"
+   "err": ""
   },
   {
    "n": "Vayyar",
@@ -896,7 +896,7 @@
    "n": "Okta",
    "src": "gh:okta",
    "ok": true,
-   "total": 359,
+   "total": 360,
    "il": 2,
    "err": ""
   },
@@ -936,16 +936,16 @@
    "n": "CrowdStrike",
    "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
    "ok": true,
-   "total": 1,
-   "il": 0,
+   "total": 11,
+   "il": 11,
    "err": ""
   },
   {
    "n": "Palo Alto Networks",
    "src": "wd:paloaltonetworks.wd5.myworkdayjobs.com/paloaltonetworks/panwexternalcareers",
    "ok": true,
-   "total": 2,
-   "il": 1,
+   "total": 107,
+   "il": 104,
    "err": ""
   },
   {
@@ -960,24 +960,24 @@
    "n": "NVIDIA",
    "src": "wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
    "ok": true,
-   "total": 60,
-   "il": 45,
+   "total": 299,
+   "il": 151,
    "err": ""
   },
   {
    "n": "Intel",
    "src": "wd:intel.wd1.myworkdayjobs.com/intel/External",
    "ok": true,
-   "total": 28,
-   "il": 20,
+   "total": 33,
+   "il": 31,
    "err": ""
   },
   {
    "n": "Salesforce",
    "src": "wd:salesforce.wd12.myworkdayjobs.com/salesforce/External_Career_Site",
    "ok": true,
-   "total": 6,
-   "il": 3,
+   "total": 17,
+   "il": 14,
    "err": ""
   },
   {
@@ -1016,16 +1016,16 @@
    "n": "Autodesk",
    "src": "wd:autodesk.wd1.myworkdayjobs.com/autodesk/Ext",
    "ok": true,
-   "total": 1,
-   "il": 1,
+   "total": 3,
+   "il": 3,
    "err": ""
   },
   {
    "n": "Marvell",
    "src": "wd:marvell.wd1.myworkdayjobs.com/marvell/MarvellCareers",
    "ok": true,
-   "total": 2,
-   "il": 0,
+   "total": 13,
+   "il": 11,
    "err": ""
   },
   {
@@ -1040,40 +1040,40 @@
    "n": "Applied Materials",
    "src": "wd:amat.wd1.myworkdayjobs.com/amat/External",
    "ok": true,
-   "total": 39,
-   "il": 36,
+   "total": 87,
+   "il": 84,
    "err": ""
   },
   {
    "n": "Motorola Solutions",
    "src": "wd:motorolasolutions.wd5.myworkdayjobs.com/motorolasolutions/Careers",
    "ok": true,
-   "total": 11,
-   "il": 10,
+   "total": 17,
+   "il": 16,
    "err": ""
   },
   {
    "n": "Citi Israel",
    "src": "wd:citi.wd5.myworkdayjobs.com/citi/2",
    "ok": true,
-   "total": 1,
-   "il": 0,
+   "total": 2,
+   "il": 1,
    "err": ""
   },
   {
    "n": "Microsoft",
    "src": "ef:apply.careers.microsoft.com/microsoft.com",
    "ok": true,
-   "total": 3,
-   "il": 3,
+   "total": 10,
+   "il": 10,
    "err": ""
   },
   {
    "n": "Amazon / AWS",
    "src": "amz:-",
    "ok": true,
-   "total": 12,
-   "il": 12,
+   "total": 100,
+   "il": 100,
    "err": ""
   },
   {
@@ -1656,8 +1656,8 @@
    "n": "Abbott",
    "src": "wd:abbott.wd5.myworkdayjobs.com/abbott/abbottcareers",
    "ok": true,
-   "total": 7,
-   "il": 6,
+   "total": 9,
+   "il": 8,
    "err": ""
   },
   {
@@ -1935,10 +1935,10 @@
   {
    "n": "Tonkean",
    "src": "lv:tonkean",
-   "ok": true,
+   "ok": false,
    "total": 1,
    "il": 1,
-   "err": ""
+   "err": "timeout"
   },
   {
    "n": "Toga Networks",
@@ -2072,8 +2072,8 @@
    "n": "Merck",
    "src": "wd:msd.wd5.myworkdayjobs.com/msd/SearchJobs",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 3,
+   "il": 3,
    "err": ""
   },
   {
@@ -2128,8 +2128,8 @@
    "n": "SciPlay",
    "src": "wd:lnw.wd5.myworkdayjobs.com/lnw/SciPlayExternalCareersSite",
    "ok": true,
-   "total": 7,
-   "il": 5,
+   "total": 11,
+   "il": 8,
    "err": ""
   },
   {
@@ -2312,8 +2312,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 9,
-   "il": 9,
+   "total": 7,
+   "il": 7,
    "err": ""
   },
   {
@@ -2376,8 +2376,8 @@
    "n": "VAST Data",
    "src": "cm:vastdata/43.001",
    "ok": true,
-   "total": 264,
-   "il": 43,
+   "total": 263,
+   "il": 42,
    "err": ""
   },
   {
@@ -2512,8 +2512,8 @@
    "n": "SAP",
    "src": "pg:https://jobs.sap.com/en/",
    "ok": true,
-   "total": 8,
-   "il": 1,
+   "total": 7,
+   "il": 0,
    "err": ""
   },
   {
@@ -2536,7 +2536,7 @@
    "n": "Vishay",
    "src": "pg:https://jobs.vishay.com/",
    "ok": true,
-   "total": 2,
+   "total": 4,
    "il": 0,
    "err": ""
   },
@@ -2657,7 +2657,7 @@
    "src": "wd:novartis.wd3.myworkdayjobs.com/novartis/Novartis_Careers",
    "ok": true,
    "total": 6,
-   "il": 5,
+   "il": 6,
    "err": ""
   },
   {
@@ -2760,8 +2760,8 @@
    "n": "MKS Instruments",
    "src": "wd:mksinst.wd1.myworkdayjobs.com/mksinst/MKSCareersEMEA",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 23,
+   "il": 22,
    "err": ""
   },
   {
@@ -2770,7 +2770,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://www.compugen.com/fr-ca/careers) — checked in the browser from the next run"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Shield",
@@ -2848,8 +2848,8 @@
    "n": "Medtronic",
    "src": "wd:medtronic.wd1.myworkdayjobs.com/medtronic/MedtronicCareers",
    "ok": true,
-   "total": 8,
-   "il": 8,
+   "total": 22,
+   "il": 22,
    "err": ""
   },
   {
@@ -3040,8 +3040,8 @@
    "n": "365Scores",
    "src": "cm:365scores/B3.006",
    "ok": true,
-   "total": 10,
-   "il": 9,
+   "total": 11,
+   "il": 10,
    "err": ""
   },
   {
@@ -3383,10 +3383,10 @@
   {
    "n": "DRS RADA Technologies",
    "src": "pg:https://www.drsrada.com/careers",
-   "ok": true,
-   "total": 47,
-   "il": 20,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Padagis",
@@ -3656,7 +3656,7 @@
    "n": "SolarWinds",
    "src": "gh:solarwinds",
    "ok": true,
-   "total": 82,
+   "total": 81,
    "il": 0,
    "err": ""
   },
@@ -3688,7 +3688,7 @@
    "n": "Bottomline Technologies",
    "src": "gh:bottomlinetechnologies",
    "ok": true,
-   "total": 45,
+   "total": 46,
    "il": 0,
    "err": ""
   },
@@ -3696,8 +3696,8 @@
    "n": "Jabil",
    "src": "wd:jabil.wd5.myworkdayjobs.com/jabil/Jabil_Careers",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -3736,8 +3736,8 @@
    "n": "Digital Turbine",
    "src": "wd:digitalturbine.wd501.myworkdayjobs.com/digitalturbine/Digital_Turbine_External_Careers",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 8,
+   "il": 8,
    "err": ""
   },
   {
@@ -3873,7 +3873,7 @@
    "src": "wd:accenture.wd103.myworkdayjobs.com/accenture/AccentureCareers",
    "ok": true,
    "total": 3,
-   "il": 0,
+   "il": 2,
    "err": ""
   },
   {
@@ -3978,7 +3978,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://zoomd.com/es/careers/) — checked in the browser from the next run"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Hexa",
@@ -4224,7 +4224,7 @@
    "n": "Coinbase Israel",
    "src": "gh:Coinbase",
    "ok": true,
-   "total": 252,
+   "total": 251,
    "il": 1,
    "err": ""
   },
@@ -4280,8 +4280,8 @@
    "n": "CyberInt",
    "src": "sr:CheckPointSoftwareTechnologies2",
    "ok": true,
-   "total": 43,
-   "il": 43,
+   "total": 44,
+   "il": 44,
    "err": ""
   },
   {
@@ -4370,7 +4370,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://www.ibm.com/careers/areas) — checked in the browser from the next run"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Holisto",
@@ -4440,8 +4440,8 @@
    "n": "F5 Networks",
    "src": "wd:ffive.wd5.myworkdayjobs.com/ffive/f5jobs",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 2,
+   "il": 2,
    "err": ""
   },
   {
@@ -4482,7 +4482,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "FTS",
@@ -4650,7 +4650,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Wolt",
@@ -4744,8 +4744,8 @@
    "n": "ZOLL Medical",
    "src": "wd:zoll.wd5.myworkdayjobs.com/zoll/ZOLLMedicalCorp",
    "ok": true,
-   "total": 14,
-   "il": 3,
+   "total": 19,
+   "il": 6,
    "err": ""
   },
   {
@@ -4824,7 +4824,7 @@
    "n": "ControlUp",
    "src": "lv:controlup",
    "ok": true,
-   "total": 12,
+   "total": 13,
    "il": 2,
    "err": ""
   },
@@ -4872,8 +4872,8 @@
    "n": "Red Hat",
    "src": "wd:redhat.wd5.myworkdayjobs.com/redhat/jobs",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 2,
+   "il": 2,
    "err": ""
   },
   {
@@ -5104,15 +5104,15 @@
    "n": "VC: Viola",
    "src": "getro:careers.viola-group.com#6263",
    "ok": true,
-   "total": 38,
-   "il": 12,
+   "total": 20,
+   "il": 16,
    "err": ""
   },
   {
    "n": "VC: Grove Ventures",
    "src": "getro:careers.grovevc.com#9398",
    "ok": true,
-   "total": 28,
+   "total": 20,
    "il": 11,
    "err": ""
   },
@@ -5128,55 +5128,55 @@
    "n": "VC: TLV Partners",
    "src": "getro:jobs.tlv.partners",
    "ok": true,
-   "total": 40,
-   "il": 9,
+   "total": 20,
+   "il": 20,
    "err": ""
   },
   {
    "n": "VC: IBEX Investors",
    "src": "getro:jobs.ibexinvestors.com",
    "ok": true,
-   "total": 47,
-   "il": 6,
+   "total": 19,
+   "il": 4,
    "err": ""
   },
   {
    "n": "VC: Insight Partners",
    "src": "getro:jobs.insightpartners.com",
    "ok": true,
-   "total": 99,
-   "il": 2,
+   "total": 20,
+   "il": 17,
    "err": ""
   },
   {
    "n": "VC: Square Peg",
    "src": "getro:squarepeg.getro.com",
    "ok": true,
-   "total": 48,
-   "il": 2,
+   "total": 20,
+   "il": 7,
    "err": ""
   },
   {
    "n": "VC: Lux Capital",
    "src": "getro:jobs.luxcapital.com",
    "ok": true,
-   "total": 96,
-   "il": 0,
+   "total": 20,
+   "il": 15,
    "err": ""
   },
   {
    "n": "VC: Flashpoint",
    "src": "getro:jobs.flashpointvc.com",
    "ok": true,
-   "total": 53,
-   "il": 1,
+   "total": 17,
+   "il": 14,
    "err": ""
   },
   {
    "n": "VC: Designer Fund",
    "src": "getro:jobs.designerfund.com",
    "ok": true,
-   "total": 62,
+   "total": 2,
    "il": 1,
    "err": ""
   },
@@ -5680,8 +5680,8 @@
    "n": "Adaptive Shield",
    "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
    "ok": true,
-   "total": 1,
-   "il": 0,
+   "total": 11,
+   "il": 11,
    "err": ""
   },
   {
@@ -5806,11 +5806,11 @@
   },
   {
    "n": "Upright",
-   "src": "pg:https://www.uprightpose.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120598.912",
+   "src": "",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "careers page moved (404) — searching again from the homepage"
   },
   {
    "n": "Watchful",
@@ -6000,8 +6000,8 @@
    "n": "VC: Vertex Ventures Israel",
    "src": "getro:jobs.vertexventures.co.il#238",
    "ok": true,
-   "total": 28,
-   "il": 16,
+   "total": 20,
+   "il": 17,
    "err": ""
   },
   {
@@ -6071,10 +6071,10 @@
   {
    "n": "Wonder Robotics",
    "src": "pg:https://www.wonderbotics.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120626.988",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Zengo",

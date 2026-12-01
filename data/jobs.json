@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T12:29:29.976Z",
- "count": 140,
+ "at": "2026-12-01T13:01:19.668Z",
+ "count": 135,
  "jobs": [
   {
    "id": "10.67F",
@@ -551,17 +551,6 @@
    "src": "lv"
   },
   {
-   "id": "100975676",
-   "t": "Board Design / Hardware Project Manager",
-   "c": "Veriti",
-   "l": "Tel Aviv-Yafo, Israel",
-   "w": "center",
-   "u": "https://careers.checkpoint.com/jobs/4172179/board-design-hardware-project-manager",
-   "p": "2026-11-30T02:15:51.000Z",
-   "f": 1796004951000,
-   "src": "getro"
-  },
-  {
    "id": "744000164172179",
    "t": "Board Design / Hardware Project Manager",
    "c": "CyberInt",
@@ -730,7 +719,7 @@
    "l": "Israel, Yokneam | Israel, Raanana | Israel, Tel Aviv | Israel",
    "w": "center",
    "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Program-Manager--Networking-Clusters_JR2030406",
-   "p": "2026-11-25",
+   "p": "",
    "f": 1795564800000,
    "k": [
     "Planning",
@@ -908,45 +897,43 @@
    "src": "cm"
   },
   {
-   "id": "/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1",
-   "t": "Manager, Project Management - Chip Design",
-   "c": "NVIDIA",
-   "l": "Israel, Tel Aviv",
+   "id": "/job/RehovotISR/XMLNAME-1708252-Computing-Project-manager_R2628899",
+   "t": "1708252 Computing Project manager",
+   "c": "Applied Materials",
+   "l": "Rehovot,ISR",
    "w": "center",
-   "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1",
+   "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/XMLNAME-1708252-Computing-Project-manager_R2628899",
    "p": "",
-   "f": 1795523369976,
+   "f": 1795513311462,
    "k": [
-    "Roadmap",
-    "Project management",
-    "Automation",
-    "Data analysis",
-    "Architecture",
-    "Embedded / hardware",
-    "Semiconductors"
-   ],
-   "y": 0,
-   "src": "wd"
-  },
-  {
-   "id": "/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459",
-   "t": "Principal Engineer, Project Management - Chip Design",
-   "c": "NVIDIA",
-   "l": "Israel, Tel Aviv",
-   "w": "center",
-   "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459",
-   "p": "",
-   "f": 1795523369976,
-   "k": [
-    "Roadmap",
-    "Project management",
-    "People management",
-    "Automation",
+    "Agile / Scrum",
+    "Cross-functional",
+    "Dependencies",
+    "Risk management",
+    "Stakeholders",
+    "Budget",
+    "Resource management",
+    "Executive communication",
+    "Process improvement",
+    "Customer facing",
+    "Requirements",
+    "AI / GenAI",
+    "Machine learning",
     "Data analysis",
     "Architecture",
     "Embedded / hardware",
     "Semiconductors",
-    "Automotive"
+    "Cybersecurity",
+    "Networking",
+    "Operations",
+    "Procurement / supply chain",
+    "Defense",
+    "Engineering degree",
+    "Industrial engineering",
+    "Computer science",
+    "Global environment",
+    "English",
+    "Hebrew"
    ],
    "y": 0,
    "src": "wd"
@@ -986,48 +973,6 @@
     "Engineering degree",
     "Computer science",
     "MBA",
-    "Global environment",
-    "English",
-    "Hebrew"
-   ],
-   "y": 0,
-   "src": "wd"
-  },
-  {
-   "id": "/job/RehovotISR/XMLNAME-1708252-Computing-Project-manager_R2628899",
-   "t": "1708252 Computing Project manager",
-   "c": "Applied Materials",
-   "l": "Rehovot,ISR",
-   "w": "center",
-   "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/XMLNAME-1708252-Computing-Project-manager_R2628899",
-   "p": "",
-   "f": 1795513311462,
-   "k": [
-    "Agile / Scrum",
-    "Cross-functional",
-    "Dependencies",
-    "Risk management",
-    "Stakeholders",
-    "Budget",
-    "Resource management",
-    "Executive communication",
-    "Process improvement",
-    "Customer facing",
-    "Requirements",
-    "AI / GenAI",
-    "Machine learning",
-    "Data analysis",
-    "Architecture",
-    "Embedded / hardware",
-    "Semiconductors",
-    "Cybersecurity",
-    "Networking",
-    "Operations",
-    "Procurement / supply chain",
-    "Defense",
-    "Engineering degree",
-    "Industrial engineering",
-    "Computer science",
     "Global environment",
     "English",
     "Hebrew"
@@ -1274,6 +1219,28 @@
    "src": "techmap"
   },
   {
+   "id": "tm:linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
+   "t": "Principal Engineer, Project Management - Chip Design",
+   "c": "Nvidia",
+   "l": "תל אביב-יפו",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
+   "p": "2026-11-26",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
+   "t": "Manager, Project Management - Chip Design",
+   "c": "Nvidia",
+   "l": "תל אביב-יפו",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
+   "p": "2026-11-19",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
    "id": "tm:linkedin.com/jobs/view/delivery-manager-at-gth-software-4494277431",
    "t": "Delivery Manager",
    "c": "Gth Software",
@@ -1390,6 +1357,17 @@
    "l": "פתח תקווה",
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/principal-product-strategy-operations-manager-at-payoneer-4493683612",
+   "p": "2026-11-23",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+   "t": "Cybersecurity Program Manager",
+   "c": "Amdocs",
+   "l": "רעננה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
    "p": "2026-11-23",
    "f": 1795507081242,
    "src": "techmap"
@@ -1852,7 +1830,7 @@
    "l": "Israel, Tel Aviv | Israel, Yokneam | Israel",
    "w": "center",
    "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Customer-Program-Manager---OEMs_JR2021072",
-   "p": "2026-11-24",
+   "p": "",
    "f": 1795478400000,
    "k": [
     "Cross-functional",
@@ -1912,17 +1890,6 @@
    "src": "gh"
   },
   {
-   "id": "563431015246211",
-   "t": "Cybersecurity Program Manager",
-   "c": "Amdocs",
-   "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
-   "w": "center",
-   "u": "https://jobs.amdocs.com/careers/job/563431015246211",
-   "p": "2026-11-23T12:34:08.000Z",
-   "f": 1795437248000,
-   "src": "ef"
-  },
-  {
    "id": "55.766",
    "t": "Service Project Manager",
    "c": "SolarEdge",
@@ -1962,7 +1929,7 @@
    "l": "Israel, Yokneam | Israel, Raanana | Israel, Tel Aviv | Israel",
    "w": "center",
    "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
-   "p": "2026-11-23",
+   "p": "",
    "f": 1795392000000,
    "k": [
     "Cross-functional",
@@ -2077,7 +2044,7 @@
    "l": "Israel, Yokneam | Israel, Raanana | Israel, Tel Aviv | Israel",
    "w": "center",
    "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
-   "p": "2026-11-18",
+   "p": "",
    "f": 1794960000000,
    "k": [
     "Agile / Scrum",
@@ -2644,17 +2611,6 @@
    "src": "gh"
   },
   {
-   "id": "97536727",
-   "t": "Director, Release Management & Technical Programs",
-   "c": "Weka.IO",
-   "l": "Tel Aviv-Yafo, Israel",
-   "w": "center",
-   "u": "https://boards.greenhouse.io/wekatest/jobs/5240644007",
-   "p": "2026-10-20T12:41:55.000Z",
-   "f": 1792500115000,
-   "src": "getro"
-  },
-  {
    "id": "a0f7bc46-fd68-481a-a646-46c2a943e031",
    "t": "Technical Project Manager - EPGSW",
    "c": "Mobileye Petah Tikva",
@@ -2683,17 +2639,6 @@
    ],
    "y": 10,
    "src": "lveu"
-  },
-  {
-   "id": "96087156",
-   "t": "Senior Project Manager",
-   "c": "PhaseV",
-   "l": "Israel | Asia",
-   "w": "il",
-   "u": "https://boards.greenhouse.io/phasev/jobs/4005715009",
-   "p": "2026-10-07T11:35:30.000Z",
-   "f": 1791372930000,
-   "src": "getro"
   },
   {
    "id": "7e5223a3-ffe2-4d05-8ae7-07b26e48c049",
@@ -2872,43 +2817,6 @@
    "src": "lveu"
   },
   {
-   "id": "10530892",
-   "t": "Security Program Manager, DC Security",
-   "c": "Amazon / AWS",
-   "l": "Tel Aviv-Yafo, Tel Aviv, ISR | IL, Tel Aviv | Tel Aviv | Israel",
-   "w": "center",
-   "u": "https://www.amazon.jobs/en/jobs/10530892/security-program-manager-dc-security",
-   "p": "September  7, 2026",
-   "f": 1788739200000,
-   "k": [
-    "Cross-functional",
-    "Planning",
-    "KPIs / metrics",
-    "Budget",
-    "Resource management",
-    "Program management",
-    "Project management",
-    "Customer facing",
-    "Implementation",
-    "Coaching / mentoring",
-    "Excel",
-    "Cloud (AWS/GCP/Azure)",
-    "Architecture",
-    "Embedded / hardware",
-    "Cybersecurity",
-    "Networking",
-    "Operations",
-    "Procurement / supply chain",
-    "HR / recruiting",
-    "Legal / compliance",
-    "Global environment",
-    "Startup",
-    "English"
-   ],
-   "y": 0,
-   "src": "amz"
-  },
-  {
    "id": "8156115",
    "t": "Technical Salesforce Project Manager",
    "c": "Payoneer",
@@ -2999,7 +2907,7 @@
    "l": "Israel, Yokneam | Israel, Tel Aviv | Israel",
    "w": "center",
    "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Principal-Engineer--Project-Management---Chip-Power_JR2023204",
-   "p": "2026-08-18",
+   "p": "",
    "f": 1787011200000,
    "k": [
     "Project management",
@@ -3072,17 +2980,6 @@
    ],
    "y": 8,
    "src": "lveu"
-  },
-  {
-   "id": "69109763",
-   "t": "Sales Operations Manager",
-   "c": "Cylus",
-   "l": "Tel Aviv-Yafo, Israel",
-   "w": "center",
-   "u": "https://boards.greenhouse.io/cyluscybersecurity/jobs/8446327002",
-   "p": "2026-03-04T12:18:23.000Z",
-   "f": 1772626703000,
-   "src": "getro"
   }
  ]
 }
