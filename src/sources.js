@@ -404,7 +404,16 @@ async function discover(co, B, log, ctx) {
       }
     }
     for (const c of cands.slice(0, 2)) { const r = await attempt(c); if (r) return r; }
-    if (!cands.length) log.push(`careers page: no ATS found (HTTP ${res.status})`);
+    if (!cands.length) {
+      // diagnostics: which outside hosts does the page point to (an unknown ATS shows up here)
+      let hosts = [];
+      try {
+        const own = new URL(res.url || co.u).hostname.replace(/^www\./, '');
+        const all = Array.from(html.matchAll(/(?:src|href|action)=["'](https?:\/\/[^"'\/]+)/gi), m => m[1].replace(/^https?:\/\/(www\.)?/, ''));
+        hosts = [...new Set(all)].filter(h => !h.endsWith(own) && !/google|gstatic|facebook|linkedin|twitter|x\.com|instagram|youtube|cloudflare|jsdelivr|unpkg|fonts|wp\.com|gravatar|hotjar|hubspot|cookie|onetrust|w\.org|schema\.org|apple\.com|vimeo|tiktok/i.test(h)).slice(0, 10);
+      } catch (e) { }
+      log.push(`careers page: no ATS found (HTTP ${res.status}, ${String(res.url || co.u).slice(0, 90)}, ${html.length}b) hosts: ${hosts.join(' ')}`);
+    }
   } catch (e) { if (e.message === 'BUDGET') throw e; log.push(`careers page → ${e.message}`); }
   const base = slugify(co.n.split(/[\/(]/)[0]);
   for (const src of [{ t: 'gh', a: base }, { t: 'lv', a: base }, { t: 'ab', a: base }]) { if (B.left < 2) break; const r = await attempt(src); if (r) return r; }
