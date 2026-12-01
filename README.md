@@ -1,0 +1,19 @@
+# Job Radar (GitHub edition)
+
+Every night GitHub Actions scans the careers sites of ~770 Israeli tech companies (Greenhouse, Lever, Ashby,
+Comeet, Workday, SmartRecruiters, Eightfold, Jobvite, JazzHR, HiBob, Getro VC boards…) plus the techmap feed,
+and keeps the Center/Sharon jobs whose title matches `config.json`.
+
+- `scan.mjs` — the scanner (`node scan.mjs`; `LIMIT=20 node scan.mjs` scans only the first 20 companies).
+- `src/` — company list and source readers (shared with the older Cloudflare version).
+- `config.json` — target titles, search words, region (`center`, `center+` = Center + rest of Israel, `all`).
+- `.github/workflows/scan.yml` — runs daily at 00:17 UTC; Actions → "Daily job scan" → Run workflow for a manual run.
+- `data/` — written by each run: `jobs.json` (all current jobs), `new.json` (first seen in the last 36 h),
+  `changes.json` (added/removed per run, last 30 runs), `status.json` (per-company source and errors), `state.json` (memory).
+- `site/index.html` — the Claude artifact page ("Job Radar") that shows the jobs.
+
+Each morning a Claude scheduled task reads `data/changes.json`, copies the changes into the artifact's
+database, checks the new jobs against the CV and the applications sheet, and sends a short summary.
+
+To add a company: add a line `Name|https://careers-page|hint` at the END of `COMPANIES_TXT` in
+`src/companies.js` (the hint is optional, e.g. `gh:slug`, `lv:slug`, `cm:slug/UID`, `wd:host/tenant/site`).
