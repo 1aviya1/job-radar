@@ -242,6 +242,79 @@ const SOURCES = {
       return [...out.values()];
     },
   },
+  wk: { // Workable: wk:<account> — apply.workable.com/<account>
+    name: 'Workable',
+    async list(acc, B) {
+      const j = await B.json(`https://apply.workable.com/api/v1/widget/accounts/${acc}?details=false`);
+      if (!j || !Array.isArray(j.jobs)) throw new Error('Workable: no job list');
+      return j.jobs.map(x => ({ id: x.shortcode, title: x.title, url: x.url || x.application_url || `https://apply.workable.com/${acc}/j/${x.shortcode}/`, date: x.published_on || x.created_at,
+        loc: [x.city, x.state, x.country, ...(x.locations || []).map(l => [l.city, l.country].filter(Boolean).join(', '))].filter(Boolean).join(' | ') }));
+    },
+    async detail(acc, job, B) { const j = await B.json(`https://apply.workable.com/api/v2/accounts/${acc}/jobs/${job.id}`); return stripHtml([j.description, j.requirements, j.benefits].join('\n')); },
+  },
+  bh: { // BambooHR: bh:<sub> — <sub>.bamboohr.com/careers
+    name: 'BambooHR',
+    async list(sub, B) {
+      const j = await B.json(`https://${sub}.bamboohr.com/careers/list`);
+      if (!j || !Array.isArray(j.result)) throw new Error('BambooHR: no job list');
+      return j.result.map(x => ({ id: String(x.id), title: x.jobOpeningName, url: `https://${sub}.bamboohr.com/careers/${x.id}`,
+        loc: [x.location?.city, x.location?.state, x.atsLocation?.city, x.atsLocation?.country, x.isRemote ? 'Remote' : ''].filter(Boolean).join(' | ') }));
+    },
+    async detail(sub, job, B) { const j = await B.json(`https://${sub}.bamboohr.com/careers/${job.id}/detail`); return stripHtml(j?.result?.jobOpening?.description || ''); },
+  },
+  rp: { // Rippling ATS: rp:<board> — ats.rippling.com/<board>/jobs
+    name: 'Rippling',
+    async list(board, B) {
+      let items;
+      try { const j = await B.json(`https://api.rippling.com/platform/api/ats/v1/board/${board}/jobs`); items = Array.isArray(j) ? j : j.items || j.results; }
+      catch (e) { if (e.message === 'BUDGET') throw e; }
+      if (!items) { const j = await B.json(`https://ats.rippling.com/api/v2/board/${board}/jobs?page=0&pageSize=200`); items = j.items || j.results || j; }
+      if (!Array.isArray(items)) throw new Error('Rippling: no job list');
+      return items.map(x => ({ id: String(x.uuid || x.id), title: x.name || x.title, url: x.url || `https://ats.rippling.com/${board}/jobs/${x.uuid || x.id}`,
+        loc: [x.workLocation?.label, ...(x.workLocations || x.locations || []).map(l => typeof l === 'string' ? l : l.label || l.name)].filter(Boolean).join(' | ') }));
+    },
+  },
+  rc: { // Recruitee: rc:<sub> — <sub>.recruitee.com
+    name: 'Recruitee',
+    async list(sub, B) {
+      const j = await B.json(`https://${sub}.recruitee.com/api/offers/`);
+      if (!j || !Array.isArray(j.offers)) throw new Error('Recruitee: no job list');
+      return j.offers.map(x => ({ id: String(x.id), title: x.title, url: x.careers_url, date: x.published_at, desc: stripHtml((x.description || '') + ' ' + (x.requirements || '')),
+        loc: [x.location, x.city, x.country, ...(x.locations || []).map(l => [l.city, l.country].filter(Boolean).join(', '))].filter(Boolean).join(' | ') }));
+    },
+  },
+  tt: { // Teamtailor: tt:<host> — e.g. careers.company.com or company.teamtailor.com (reads the RSS feed)
+    name: 'Teamtailor',
+    async list(host, B) {
+      const h = host.includes('.') ? host : `${host}.teamtailor.com`;
+      const r = await B.fetch(`https://${h}/jobs.rss`, { headers: { Accept: 'application/rss+xml, text/xml' } });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const x = (await r.text()).slice(0, 800000);
+      if (!/<rss|<channel/i.test(x)) throw new Error('Teamtailor: no feed');
+      return [...x.matchAll(/<item>([\s\S]*?)<\/item>/gi)].map(m => {
+        const it = m[1], g = n => stripHtml(((it.match(new RegExp(`<${n}[^>]*>([\\s\\S]*?)</${n}>`, 'i')) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, ''));
+        const link = g('link');
+        return { id: (link.match(/jobs\/(\d+)/) || [])[1] || link, title: g('title'), url: link, date: g('pubDate'), desc: g('description').slice(0, 15000),
+          loc: [...it.matchAll(/<tt:(?:city|name|country)>([\s\S]*?)<\/tt:/gi)].map(z => stripHtml(z[1].replace(/<!\[CDATA\[|\]\]>/g, ''))).join(' | ') };
+      });
+    },
+  },
+  ps: { // Personio: ps:<sub> — <sub>.jobs.personio.de / .com
+    name: 'Personio',
+    async list(sub, B) {
+      let r = await B.fetch(`https://${sub}.jobs.personio.de/xml`, { headers: { Accept: 'text/xml' } });
+      if (!r.ok) r = await B.fetch(`https://${sub}.jobs.personio.com/xml`, { headers: { Accept: 'text/xml' } });
+      if (!r.ok) throw new Error(`HTTP ${r.status}`);
+      const x = (await r.text()).slice(0, 1500000);
+      if (!/<workzag-jobs|<position>/i.test(x)) throw new Error('Personio: no job list');
+      return [...x.matchAll(/<position>([\s\S]*?)<\/position>/gi)].map(m => {
+        const g = n => stripHtml(((m[1].match(new RegExp(`<${n}>([\\s\\S]*?)</${n}>`, 'i')) || [])[1] || '').replace(/<!\[CDATA\[|\]\]>/g, ''));
+        const id = g('id');
+        return { id, title: g('name'), url: `https://${sub}.jobs.personio.de/job/${id}`, date: g('createdAt'), loc: [g('office'), ...[...m[1].matchAll(/<office>([\s\S]*?)<\/office>/gi)].map(z => stripHtml(z[1]))].join(' | '),
+          desc: stripHtml(m[1].match(/<jobDescriptions>([\s\S]*?)<\/jobDescriptions>/i)?.[1]?.replace(/<!\[CDATA\[|\]\]>/g, '') || '').slice(0, 15000) };
+      });
+    },
+  },
   hb: { // HiBob Hiring career site: hb:<sub> — <sub>.careers.hibob.com
     name: 'HiBob Hiring',
     async list(sub, B) {
@@ -351,6 +424,14 @@ const DETECT = [
   ['jz', /([a-z0-9-]+)\.applytojob\.com/i],
   ['jv', /jobs\.jobvite\.com\/(?!careers)([a-z0-9-]+)\/(?:jobs?|search)/i],
   ['cm', /comeet\.(?:com|co)\/jobs\/([A-Za-z0-9_.-]+\/[0-9A-F]{2}\.[0-9A-F]{3,})/i],
+  ['wk', /apply\.workable\.com\/(?:api\/v\d\/(?:widget\/)?accounts\/)?(?!api\/|j\/)([a-z0-9-]+)/i],
+  ['wk', /\/\/(?!www\.|apply\.|jobs\.)([a-z0-9-]+)\.workable\.com/i],
+  ['bh', /([a-z0-9-]+)\.bamboohr\.com/i],
+  ['rp', /ats\.rippling\.com\/(?:api\/v\d\/board\/)?([a-z0-9_-]+)/i],
+  ['rp', /api\.rippling\.com\/platform\/api\/ats\/v1\/board\/([a-z0-9_-]+)/i],
+  ['rc', /([a-z0-9-]+)\.recruitee\.com/i],
+  ['tt', /([a-z0-9-]+)\.teamtailor\.com/i],
+  ['ps', /([a-z0-9-]+)\.jobs\.personio\.(?:de|com)/i],
 ];
 function detectSources(text) {
   const found = [];
@@ -366,6 +447,8 @@ function detectSources(text) {
   const uid = text.match(/(?:comeet_uid|company[-_]?uid)["'\s]*[:=]\s*["']([0-9A-F]{2}\.[0-9A-F]{3,})["']/i);
   const tok = text.match(/comeet_token["'\s]*[:=]\s*["']([0-9A-F]{16,})["']/i) || text.match(/token["'\s]*[:=]\s*["']([0-9A-F]{16,})["']/i);
   if (uid && tok) found.unshift({ t: 'cma', a: `${uid[1]}/${tok[1]}` });
+  const api = text.match(/careers-api\/2\.0\/company\/([0-9A-F]{2}\.[0-9A-F]{3,})\/positions[^"'\s]*?[?&]token=([0-9A-F]{16,})/i);
+  if (api) found.unshift({ t: 'cma', a: `${api[1]}/${api[2]}` });
   return found;
 }
 async function tryList(src, B, ctx) {
@@ -388,7 +471,7 @@ async function discover(co, B, log, ctx) {
   }
   try {
     const res = await B.fetch(co.u);
-    const html = (await res.text()).slice(0, 250000);
+    const html = (await res.text()).slice(0, (globalThis.process && process.env.GITHUB_ACTIONS) ? 1500000 : 250000);
     let cands = detectSources(res.url + '\n' + html);
     if (!cands.length && B.left > 8) { // homepage? follow its careers/jobs link once
       const base = new URL(res.url || co.u);
@@ -397,13 +480,13 @@ async function discover(co, B, log, ctx) {
         try {
           const u2 = new URL(link, base).href;
           const r2 = await B.fetch(u2, { headers: { Accept: 'text/html' } });
-          const h2 = (await r2.text()).slice(0, 250000);
+          const h2 = (await r2.text()).slice(0, (globalThis.process && process.env.GITHUB_ACTIONS) ? 1500000 : 250000);
           cands = detectSources(r2.url + '\n' + h2);
           if (!cands.length) log.push(`careers link ${u2}: no ATS found`);
         } catch (e) { if (e.message === 'BUDGET') throw e; }
       }
     }
-    for (const c of cands.slice(0, 2)) { const r = await attempt(c); if (r) return r; }
+    for (const c of cands.slice(0, 3)) { const r = await attempt(c); if (r) return r; }
     if (!cands.length) {
       // diagnostics: which outside hosts does the page point to (an unknown ATS shows up here)
       let hosts = [];
@@ -416,6 +499,6 @@ async function discover(co, B, log, ctx) {
     }
   } catch (e) { if (e.message === 'BUDGET') throw e; log.push(`careers page → ${e.message}`); }
   const base = slugify(co.n.split(/[\/(]/)[0]);
-  for (const src of [{ t: 'gh', a: base }, { t: 'lv', a: base }, { t: 'ab', a: base }]) { if (B.left < 2) break; const r = await attempt(src); if (r) return r; }
+  for (const src of [{ t: 'gh', a: base }, { t: 'lv', a: base }, { t: 'ab', a: base }, { t: 'wk', a: base }, { t: 'bz', a: base }, { t: 'rc', a: base }]) { if (B.left < 2) break; const r = await attempt(src); if (r) return r; }
   return null;
 }

@@ -11,12 +11,14 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Install browser (for careers pages that load jobs with JavaScript)
+        run: npm install --no-save --no-audit --no-fund playwright && npx playwright install --with-deps chromium
       - run: node scan.mjs
       - name: Save results
         run: |
