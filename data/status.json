@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T13:01:19.668Z",
- "ok": 597,
- "total": 763,
- "seconds": 687,
+ "at": "2026-12-01T13:31:16.857Z",
+ "ok": 603,
+ "total": 768,
+ "seconds": 682,
  "companies": [
   {
    "n": "Wix",
@@ -264,7 +264,7 @@
    "n": "NICE",
    "src": "gh:nice",
    "ok": true,
-   "total": 142,
+   "total": 143,
    "il": 12,
    "err": ""
   },
@@ -368,7 +368,7 @@
    "n": "Optimove",
    "src": "gh:optimove",
    "ok": true,
-   "total": 6,
+   "total": 5,
    "il": 1,
    "err": ""
   },
@@ -432,8 +432,8 @@
    "n": "Cellebrite",
    "src": "cm:Cellebrite/C3.00F",
    "ok": true,
-   "total": 28,
-   "il": 11,
+   "total": 29,
+   "il": 12,
    "err": ""
   },
   {
@@ -896,7 +896,7 @@
    "n": "Okta",
    "src": "gh:okta",
    "ok": true,
-   "total": 360,
+   "total": 361,
    "il": 2,
    "err": ""
   },
@@ -961,7 +961,7 @@
    "src": "wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
    "ok": true,
    "total": 299,
-   "il": 151,
+   "il": 162,
    "err": ""
   },
   {
@@ -1352,8 +1352,8 @@
    "n": "Mobileye Petah Tikva",
    "src": "lveu:mobileye",
    "ok": true,
-   "total": 176,
-   "il": 146,
+   "total": 175,
+   "il": 145,
    "err": ""
   },
   {
@@ -1662,11 +1662,11 @@
   },
   {
    "n": "MASSIVit 3D Printing Technologies",
-   "src": "pg:https://www.massivit3d.com/career/",
+   "src": "cm:massivit/39.007",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "Comeet: no token — account deactivated or moved to another ATS"
   },
   {
    "n": "Bio-Rad Laboratories",
@@ -1935,18 +1935,18 @@
   {
    "n": "Tonkean",
    "src": "lv:tonkean",
-   "ok": false,
+   "ok": true,
    "total": 1,
    "il": 1,
-   "err": "timeout"
+   "err": ""
   },
   {
    "n": "Toga Networks",
    "src": "pg:http://toga-jobs.hunterhrms.com/",
-   "ok": true,
-   "total": 17,
-   "il": 17,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "DoiT",
@@ -2312,8 +2312,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 7,
-   "il": 7,
+   "total": 9,
+   "il": 9,
    "err": ""
   },
   {
@@ -2592,7 +2592,7 @@
    "n": "General Motors",
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
-   "total": 6,
+   "total": 3,
    "il": 0,
    "err": ""
   },
@@ -2984,7 +2984,7 @@
    "n": "TSG",
    "src": "gh:tsg",
    "ok": true,
-   "total": 101,
+   "total": 100,
    "il": 4,
    "err": ""
   },
@@ -3200,7 +3200,7 @@
    "n": "Snap",
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
-   "total": 192,
+   "total": 193,
    "il": 0,
    "err": ""
   },
@@ -3383,10 +3383,10 @@
   {
    "n": "DRS RADA Technologies",
    "src": "pg:https://www.drsrada.com/careers",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "ok": true,
+   "total": 47,
+   "il": 20,
+   "err": ""
   },
   {
    "n": "Padagis",
@@ -4190,11 +4190,11 @@
   },
   {
    "n": "Lynx.MD",
-   "src": "pg:http://careers.lynx.md/",
+   "src": "bz:lynx-md",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "HTTP 404"
   },
   {
    "n": "NOVELSAT",
@@ -4482,7 +4482,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "FTS",
@@ -4560,7 +4560,7 @@
    "n": "Sentrycs",
    "src": "cma:88.002/882330C3B8E11043B8E1986330C19864C922A8A",
    "ok": true,
-   "total": 19,
+   "total": 18,
    "il": 13,
    "err": ""
   },
@@ -4656,7 +4656,7 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 194,
+   "total": 193,
    "il": 13,
    "err": ""
   },
@@ -5049,7 +5049,7 @@
    "src": "wk:378737",
    "ok": true,
    "total": 68,
-   "il": 11,
+   "il": 15,
    "err": ""
   },
   {
@@ -5104,25 +5104,25 @@
    "n": "VC: Viola",
    "src": "getro:careers.viola-group.com#6263",
    "ok": true,
-   "total": 20,
-   "il": 16,
+   "total": 54,
+   "il": 39,
    "err": ""
   },
   {
    "n": "VC: Grove Ventures",
    "src": "getro:careers.grovevc.com#9398",
    "ok": true,
-   "total": 20,
-   "il": 11,
+   "total": 37,
+   "il": 18,
    "err": ""
   },
   {
    "n": "VC: Elron Ventures",
-   "src": "pg:https://careers.elronventures.com/not-found",
+   "src": "getro:careers.elronventures.com",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "HTTP 404"
   },
   {
    "n": "VC: TLV Partners",
@@ -5136,7 +5136,7 @@
    "n": "VC: IBEX Investors",
    "src": "getro:jobs.ibexinvestors.com",
    "ok": true,
-   "total": 19,
+   "total": 18,
    "il": 4,
    "err": ""
   },
@@ -5178,6 +5178,46 @@
    "ok": true,
    "total": 2,
    "il": 1,
+   "err": ""
+  },
+  {
+   "n": "VC: Group 11",
+   "src": "getro:jobs.group11.vc",
+   "ok": true,
+   "total": 8,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "VC: b2venture",
+   "src": "getro:jobs.b2venture.vc",
+   "ok": true,
+   "total": 20,
+   "il": 20,
+   "err": ""
+  },
+  {
+   "n": "VC: Alumni Ventures",
+   "src": "getro:jobs.av.vc",
+   "ok": true,
+   "total": 20,
+   "il": 15,
+   "err": ""
+  },
+  {
+   "n": "VC: JVP",
+   "src": "lv:controlup",
+   "ok": true,
+   "total": 13,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "VC: Team8 (portfolio + stealth)",
+   "src": "cm:team8/61.003",
+   "ok": true,
+   "total": 49,
+   "il": 39,
    "err": ""
   },
   {
@@ -5656,7 +5696,7 @@
    "n": "Apono",
    "src": "ab:1password",
    "ok": true,
-   "total": 83,
+   "total": 84,
    "il": 6,
    "err": ""
   },
@@ -5810,7 +5850,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page moved (404) — searching again from the homepage"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.uprightpose.com/, 160040b) hosts: gmpg.org res.cloudinary.com static.klaviyo.com ; gh:upright → HTTP 404 ; lv:upright → HTTP 404 ; ab:upright → HTTP 404 ; rc:upright → HTTP 404"
   },
   {
    "n": "Watchful",
@@ -6000,8 +6040,8 @@
    "n": "VC: Vertex Ventures Israel",
    "src": "getro:jobs.vertexventures.co.il#238",
    "ok": true,
-   "total": 20,
-   "il": 17,
+   "total": 42,
+   "il": 31,
    "err": ""
   },
   {
