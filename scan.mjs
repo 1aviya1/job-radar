@@ -26,6 +26,7 @@ const PROF = { titles: CFG.titles, region: CFG.region || 'center+' };
 const ctx = { profs: [PROF], queries: CFG.queries || CFG.titles.slice(0, 5).map(t => t.toLowerCase()), cy: { nb: {}, errors: 0 } };
 const now = Date.now(), DAY = 864e5;
 const state = rd('state.json', { companies: {}, tm: {} });
+const LIST_ALL = L.COMPANIES;
 fs.mkdirSync(DATA, { recursive: true });
 
 // bump when discovery code changes, so failed companies are searched again right away
@@ -58,6 +59,15 @@ class PageBudget {
   async fetch() { throw new Error('page mode: json only'); }
 }
 
+// a Workday/HiBob source that answered 429/401/403 to a plain request is real — keep it; the browser pass reads it
+function rescue(cs, text) {
+  const m = String(text || '').match(/\b(wd|hb):(\S+) → HTTP (?:429|401|403)/);
+  if (!m) return false;
+  cs.src = { t: m[1], a: m[2] }; delete cs.tried; cs.fails = 0;
+  return true;
+}
+for (const [n, cs] of Object.entries(state.companies)) if (!cs.src && rescue(cs, cs.err)) { cs.h = (LIST_ALL.find(c => c.n === n) || {}).h || ''; }
+
 // ---------- companies ----------
 async function scanOne(co, pre, B0) {
   const cs = state.companies[co.n] || { jobs: {} };
@@ -73,7 +83,11 @@ async function scanOne(co, pre, B0) {
     else if (nd) {
       const log = [];
       const r = await L.discover(co, B, log, ctx);
-      if (!r) { Object.assign(cs, { ok: false, src: null, tried: now, h: co.h, v: DETECT_VER, err: 'Source not found: ' + log.join(' ; ').slice(0, 900) }); state.companies[co.n] = cs; return; }
+      if (!r) {
+        Object.assign(cs, { ok: false, src: null, tried: now, h: co.h, v: DETECT_VER, err: 'Source not found: ' + log.join(' ; ').slice(0, 900) });
+        if (rescue(cs, cs.err)) cs.err = `found ${cs.src.t} — read in the browser`;
+        state.companies[co.n] = cs; return;
+      }
       cs.src = r.src; jobs = r.jobs; delete cs.tried; cs.v = DETECT_VER;
     } else jobs = await L.tryList(cs.src, B, ctx);
   } catch (e) { Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); state.companies[co.n] = cs; return; }
