@@ -29,7 +29,7 @@ const state = rd('state.json', { companies: {}, tm: {} });
 fs.mkdirSync(DATA, { recursive: true });
 
 // bump when discovery code changes, so failed companies are searched again right away
-const DETECT_VER = 3;
+const DETECT_VER = 4;
 // ---------- companies ----------
 async function scanOne(co) {
   const cs = state.companies[co.n] || { jobs: {} };
@@ -43,7 +43,7 @@ async function scanOne(co) {
     if (nd) {
       const log = [];
       const r = await L.discover(co, B, log, ctx);
-      if (!r) { Object.assign(cs, { ok: false, src: null, tried: now, h: co.h, v: DETECT_VER, err: 'Source not found: ' + (co.h && log.length > 3 ? [log[0], ...log.slice(-2)] : log.slice(-3)).join(' ; ') }); state.companies[co.n] = cs; return; }
+      if (!r) { Object.assign(cs, { ok: false, src: null, tried: now, h: co.h, v: DETECT_VER, err: 'Source not found: ' + log.join(' ; ').slice(0, 900) }); state.companies[co.n] = cs; return; }
       cs.src = r.src; jobs = r.jobs; delete cs.tried; cs.v = DETECT_VER;
     } else jobs = await L.tryList(cs.src, B, ctx);
   } catch (e) { Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); state.companies[co.n] = cs; return; }
