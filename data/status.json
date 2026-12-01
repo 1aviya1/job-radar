@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T10:09:18.558Z",
- "ok": 704,
+ "at": "2026-12-01T10:25:46.048Z",
+ "ok": 609,
  "total": 763,
- "seconds": 882,
+ "seconds": 668,
  "companies": [
   {
    "n": "Wix",
@@ -135,10 +135,10 @@
   {
    "n": "Papaya Global",
    "src": "pg:https://www.papayaglobal.com/careers/",
-   "ok": true,
-   "total": 40,
-   "il": 4,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Wiz",
@@ -391,10 +391,10 @@
   {
    "n": "Radware",
    "src": "pg:https://www.radware.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "AudioCodes",
@@ -463,10 +463,10 @@
   {
    "n": "Kornit Digital",
    "src": "pg:https://www.kornit.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Stratasys",
@@ -647,10 +647,10 @@
   {
    "n": "Oligo Security",
    "src": "pg:https://www.oligo.security/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Sygnia",
@@ -719,10 +719,10 @@
   {
    "n": "StarkWare",
    "src": "pg:https://starkware.co/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "eToro",
@@ -886,9 +886,9 @@
   },
   {
    "n": "Cybereason",
-   "src": "pg:https://www.levelblue.com/company/careers",
+   "src": "pg:https://jobs.dayforcehcm.com/twh/CANDIDATEPORTAL",
    "ok": true,
-   "total": 0,
+   "total": 23,
    "il": 0,
    "err": ""
   },
@@ -1207,10 +1207,10 @@
   {
    "n": "Wochit",
    "src": "pg:https://www.wochit.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Personetics",
@@ -1239,10 +1239,10 @@
   {
    "n": "Spot by NetApp",
    "src": "pg:https://www.netapp.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Intuit Israel",
@@ -1359,18 +1359,18 @@
   {
    "n": "Elbit Systems",
    "src": "pg:https://elbitsystemscareer.com/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "IAI - Israel Aerospace Industries",
    "src": "pg:https://jobs.iai.co.il/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Matrix",
@@ -1423,10 +1423,10 @@
   {
    "n": "OpenWeb",
    "src": "pg:https://www.openweb.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Altshare",
@@ -1439,10 +1439,10 @@
   {
    "n": "Cheetah",
    "src": "pg:https://gocheetah.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "RedHill Biopharma",
@@ -1479,10 +1479,10 @@
   {
    "n": "Microchip",
    "src": "pg:https://www.microchip.com/en-us/about/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Argus Cyber Security",
@@ -1503,10 +1503,10 @@
   {
    "n": "Tata Consultancy Services",
    "src": "pg:https://www.tcs.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "EX.CO",
@@ -1575,10 +1575,10 @@
   {
    "n": "Factify",
    "src": "pg:https://www.factify.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Cyberbit",
@@ -1591,10 +1591,10 @@
   {
    "n": "Silentium",
    "src": "pg:https://www.silentium.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Jifiti",
@@ -1623,10 +1623,10 @@
   {
    "n": "Edusoft",
    "src": "pg:https://edusoftlearning.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "NTT",
@@ -1663,18 +1663,18 @@
   {
    "n": "MASSIVit 3D Printing Technologies",
    "src": "pg:https://www.massivit3d.com/career/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Bio-Rad Laboratories",
    "src": "pg:https://www.bio-rad.com/en-in/corporate/careers?ID=1004",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Placer.ai",
@@ -1767,10 +1767,10 @@
   {
    "n": "Whaleapp",
    "src": "pg:https://www.whaleapp.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Paradox",
@@ -1807,10 +1807,10 @@
   {
    "n": "Yahoo!",
    "src": "pg:https://www.yahooinc.com/careers/contact-us.html",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Contrast Security Israel",
@@ -1863,10 +1863,10 @@
   {
    "n": "Septier Communication",
    "src": "pg:https://www.septier.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Browzwear",
@@ -1879,10 +1879,10 @@
   {
    "n": "Schneider Electric",
    "src": "pg:https://careers.se.com/united-states",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Rail Vision",
@@ -1895,10 +1895,10 @@
   {
    "n": "Loox",
    "src": "pg:https://loox.app/careers?53496f12_page=2",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "ScaleOps",
@@ -1983,10 +1983,10 @@
   {
    "n": "Manpowergroup Israel Holdings",
    "src": "pg:https://www.manpowergroup.com/en/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Fabric",
@@ -2023,10 +2023,10 @@
   {
    "n": "BigaBid",
    "src": "pg:http://www.bigabid.com/careers/?ki-cf-botcl=1",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "EyeClick",
@@ -2055,10 +2055,10 @@
   {
    "n": "Access Fintech",
    "src": "pg:https://www.accessfintech.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "vHive",
@@ -2111,18 +2111,18 @@
   {
    "n": "SICK",
    "src": "pg:https://www.sick.com/us/en/company/careers-at-sick/w/careers-listings",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "ImageSat International",
    "src": "pg:https://imagesatintl.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "SciPlay",
@@ -2134,9 +2134,9 @@
   },
   {
    "n": "Teva Pharmaceuticals",
-   "src": "pg:https://www.tevapharm.com/your-career/what-we-do/",
+   "src": "pg:https://www.careers.teva/careers?utm_source=tevapharm&_gl=1*ag8w8y*_gcl_au*MTI1ODEzODI5Mi4xNzgyMTkzMjM0*_ga*MTYxNjk5MTYyNC4xNzcxODI1MzQy*_ga_3YGWQ3856B*czE3ODc4NTExMTgkbzkkZzEkdDE3ODc4NTEzNTIkajYwJGwwJGgw",
    "ok": true,
-   "total": 0,
+   "total": 14,
    "il": 0,
    "err": ""
   },
@@ -2151,10 +2151,10 @@
   {
    "n": "Pomvom",
    "src": "pg:https://www.pomvom.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "XTEND",
@@ -2175,18 +2175,18 @@
   {
    "n": "Avgol",
    "src": "pg:https://www.avgol.com/about-us/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Clariter",
    "src": "pg:https://clariter.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Oracle",
@@ -2239,10 +2239,10 @@
   {
    "n": "PayEm",
    "src": "pg:https://www.payem.co/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "888",
@@ -2303,26 +2303,26 @@
   {
    "n": "PeriGen",
    "src": "pg:https://perigen.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 7,
-   "il": 7,
+   "total": 5,
+   "il": 5,
    "err": ""
   },
   {
    "n": "Aspect Imaging",
    "src": "pg:https://aspectimaging.com/about-us/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Windward",
@@ -2431,10 +2431,10 @@
   {
    "n": "EndoSpan",
    "src": "pg:https://www.endospan.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "KMS Lighthouse",
@@ -2455,10 +2455,10 @@
   {
    "n": "Ford Motor",
    "src": "pg:https://corporate.ford.com/careers.html",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "ITI",
@@ -2472,7 +2472,7 @@
    "n": "Cyolo",
    "src": "cma:F5.005/5F523BE017D417D40011DF359D5F5",
    "ok": true,
-   "total": 5,
+   "total": 4,
    "il": 1,
    "err": ""
   },
@@ -2519,10 +2519,10 @@
   {
    "n": "TytoCare",
    "src": "pg:https://www.tytocare.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "BeeHero",
@@ -2584,15 +2584,15 @@
    "n": "Kendago",
    "src": "cma:49.00E/94E412201BEA2538053BE2E8653BE4122",
    "ok": true,
-   "total": 10,
-   "il": 7,
+   "total": 9,
+   "il": 6,
    "err": ""
   },
   {
    "n": "General Motors",
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
-   "total": 3,
+   "total": 6,
    "il": 0,
    "err": ""
   },
@@ -2688,7 +2688,7 @@
    "n": "Elastic Technologies Israel",
    "src": "gh:elastic",
    "ok": true,
-   "total": 365,
+   "total": 366,
    "il": 2,
    "err": ""
   },
@@ -2703,10 +2703,10 @@
   {
    "n": "UBQ Materials",
    "src": "rc:ubqmaterials",
-   "ok": false,
+   "ok": true,
    "total": 1,
    "il": 0,
-   "err": "HTTP 500"
+   "err": ""
   },
   {
    "n": "Datadog",
@@ -2728,7 +2728,7 @@
    "n": "Hexagon",
    "src": "pg:https://hexagon.com/company/careers/job-listings#jl_country=United%20States&nearme=1",
    "ok": true,
-   "total": 0,
+   "total": 15,
    "il": 0,
    "err": ""
   },
@@ -2807,10 +2807,10 @@
   {
    "n": "Identiq",
    "src": "pg:https://www.identiq.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Mavenir",
@@ -2871,10 +2871,10 @@
   {
    "n": "Forescout Technologies",
    "src": "pg:https://www.forescout.com/company/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Okoora",
@@ -2950,10 +2950,10 @@
   },
   {
    "n": "CrazyLabs",
-   "src": "pg:https://www.crazylabs.com/careers/israel/",
+   "src": "cma:32.00E/23E8F811F0B360FB20142E8F8142E",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 6,
+   "il": 1,
    "err": ""
   },
   {
@@ -3031,10 +3031,10 @@
   {
    "n": "Iguazio",
    "src": "pg:https://www.iguazio.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "365Scores",
@@ -3103,18 +3103,18 @@
   {
    "n": "Body Vision Medical",
    "src": "pg:https://www.bodyvisionmedical.com/jobs",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Addionics",
    "src": "pg:https://addionics.com/career",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Syqe Medical",
@@ -3223,18 +3223,18 @@
   {
    "n": "Sight Diagnostics",
    "src": "pg:https://www.sightdx.com/en-us/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "aiOla",
    "src": "pg:https://aiola.ai/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Play Perfect",
@@ -3247,18 +3247,18 @@
   {
    "n": "FundGuard",
    "src": "pg:https://www.fundguard.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Eaton",
    "src": "pg:https://www.eaton.com/us/en-us/company/careers.html",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Aitech",
@@ -3335,10 +3335,10 @@
   {
    "n": "Speedata",
    "src": "pg:https://www.speedata.io/careers-23",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Aerospike",
@@ -3351,18 +3351,18 @@
   {
    "n": "Remilk",
    "src": "pg:https://www.remilk.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Aniview",
    "src": "pg:https://aniview.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Enercon",
@@ -3384,41 +3384,41 @@
    "n": "DRS RADA Technologies",
    "src": "pg:https://www.drsrada.com/careers",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 46,
+   "il": 20,
    "err": ""
   },
   {
    "n": "Padagis",
-   "src": "pg:https://www.padagis.com/careers/",
+   "src": "pg:https://recruiting.ultipro.com/PER1023PEPHA/JobBoard/82c77fda-c725-4662-91ed-1bf88f3c185c/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f4=HrO_eX-l61y6U8G29URLLQ",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 3,
+   "il": 1,
    "err": ""
   },
   {
    "n": "EverC",
    "src": "pg:https://www.everc.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Eltek",
    "src": "pg:https://www.nisteceltek.com/about-us/eltek-careers/Ifata@nisteceltek.com",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Diagnostic Robotics",
    "src": "pg:https://diagnosticrobotics.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "hiSky SCS",
@@ -3447,10 +3447,10 @@
   {
    "n": "Phytech",
    "src": "pg:https://www.phytech.com/careersold",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Team Cymru",
@@ -3495,10 +3495,10 @@
   {
    "n": "Made 4 Net",
    "src": "pg:https://made4net.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "BrandShield",
@@ -3647,10 +3647,10 @@
   {
    "n": "Miraclon",
    "src": "pg:https://www.miraclon.com/about/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "SolarWinds",
@@ -3704,8 +3704,8 @@
    "n": "AquaMaof",
    "src": "pg:https://www.aquamaof.com/careers/",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -3727,10 +3727,10 @@
   {
    "n": "Rockwell Automation",
    "src": "pg:https://www.rockwellautomation.com/en-us/company/careers.html",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Digital Turbine",
@@ -3904,8 +3904,8 @@
    "n": "BIRD Aerosystems",
    "src": "cm:birdaero/97.006",
    "ok": true,
-   "total": 17,
-   "il": 17,
+   "total": 16,
+   "il": 16,
    "err": ""
   },
   {
@@ -3951,10 +3951,10 @@
   {
    "n": "ART Medical",
    "src": "pg:https://artmedical.com/usa/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Tribu",
@@ -4031,10 +4031,10 @@
   {
    "n": "Espro Acoustiguide",
    "src": "pg:https://acoustiguide.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "CommScope",
@@ -4095,10 +4095,10 @@
   {
    "n": "Inuitive",
    "src": "pg:https://inuitive-tech.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Zynga",
@@ -4191,26 +4191,26 @@
   {
    "n": "Lynx.MD",
    "src": "pg:http://careers.lynx.md/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "NOVELSAT",
    "src": "pg:https://novelsat.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Bayer",
    "src": "pg:https://www.bayer.com/en/career",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Anecdotes",
@@ -4231,10 +4231,10 @@
   {
    "n": "Hi Auto",
    "src": "pg:https://hi.auto/company/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "CWT",
@@ -4255,10 +4255,10 @@
   {
    "n": "SatixFy",
    "src": "pg:https://mda.space/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Nordson",
@@ -4319,25 +4319,25 @@
   {
    "n": "Raicol Crystals",
    "src": "pg:https://raicol.com/jobs/crystal_grow",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Nokia",
    "src": "pg:https://www.nokia.com/about-us/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "TechSee Augmented Vision",
-   "src": "pg:https://techsee.com/company/careers/",
+   "src": "tt:techsee",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 3,
+   "il": 2,
    "err": ""
   },
   {
@@ -4359,10 +4359,10 @@
   {
    "n": "REE Automotive",
    "src": "pg:https://ree.auto/about/career",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "IBM",
@@ -4407,10 +4407,10 @@
   {
    "n": "GoTo",
    "src": "pg:https://gotoglobal.com/en/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Thales",
@@ -4423,18 +4423,18 @@
   {
    "n": "CYREBRO",
    "src": "pg:https://www.cyrebro.io/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Fairmatic",
    "src": "pg:https://leeoinsurance.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "F5 Networks",
@@ -4463,10 +4463,10 @@
   {
    "n": "Orchestra Group",
    "src": "pg:https://orchestragroup.com/about/#careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Descope Technologies",
@@ -4479,10 +4479,10 @@
   {
    "n": "MediCane",
    "src": "pg:https://medicane.net/.well-known/sgcaptcha/?r=%2Fcareers%2F&y=ipr:3.41.210.80:1796120474.280",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "FTS",
@@ -4503,10 +4503,10 @@
   {
    "n": "StoreDot",
    "src": "pg:https://store-dot.com/careers.html",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Unit Finance",
@@ -4519,10 +4519,10 @@
   {
    "n": "Cymbio",
    "src": "pg:https://paypal.eightfold.ai/careers?query=cymbio&start=0&location=Ashburn%2C+Virginia%2C+US&sort_by=relevance&filter_distance=80&filter_include_remote=1&filter_include_relocation=0",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Locusview",
@@ -4543,10 +4543,10 @@
   {
    "n": "VITEC",
    "src": "pg:https://www.vitec.com/about/careers/work-at-vitec/open-positions",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "BMC Software",
@@ -4623,10 +4623,10 @@
   {
    "n": "Magic Leap",
    "src": "pg:https://resources.magicleap.cloud/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Senstar Technologies",
@@ -4647,10 +4647,10 @@
   {
    "n": "HolistiCyber",
    "src": "pg:https://holisticyber.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Wolt",
@@ -4767,10 +4767,10 @@
   {
    "n": "Aurora Labs",
    "src": "pg:https://www.auroralabs.com/career",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Pinecone",
@@ -4799,10 +4799,10 @@
   {
    "n": "Redwood International Sports",
    "src": "pg:https://redwoodinternationalsports.com/en/Home/OpenJobs",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Arpeely",
@@ -4839,10 +4839,10 @@
   {
    "n": "AstraZeneca",
    "src": "pg:https://fusionpharma.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Shinez",
@@ -4983,10 +4983,10 @@
   {
    "n": "Spinomenal",
    "src": "pg:https://spinomenal.com/careers/?ki-cf-botcl=1",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Nominal",
@@ -4999,10 +4999,10 @@
   {
    "n": "Zone7",
    "src": "pg:https://zone7.ai/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "YouAppi",
@@ -5023,26 +5023,26 @@
   {
    "n": "CONTROP Precision Technologies",
    "src": "pg:https://www.controp.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Hyro",
-   "src": "pg:https://www.hyro.ai/careers/E8.378/",
+   "src": "cma:B9.00A/9BA44161374137430A209BA04DD09BA",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 8,
+   "il": 1,
    "err": ""
   },
   {
    "n": "Juganu",
    "src": "pg:https://www.juganu.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Nuvei",
@@ -5055,10 +5055,10 @@
   {
    "n": "Thrive DX",
    "src": "pg:https://thrivedx.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Sensi.ai",
@@ -5119,10 +5119,10 @@
   {
    "n": "VC: Elron Ventures",
    "src": "pg:https://careers.elronventures.com/not-found",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "VC: TLV Partners",
@@ -5247,10 +5247,10 @@
   {
    "n": "Swimm",
    "src": "pg:https://swimm.io/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Laguna Health",
@@ -5335,10 +5335,10 @@
   {
    "n": "Lumigo",
    "src": "pg:https://lumigo.io/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Applicaster",
@@ -5495,26 +5495,26 @@
   {
    "n": "Refine Intelligence",
    "src": "pg:https://www.refineintelligence.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Rewire",
    "src": "rc:rewire",
-   "ok": false,
+   "ok": true,
    "total": 12,
    "il": 0,
-   "err": "HTTP 500"
+   "err": ""
   },
   {
    "n": "Shift Security",
    "src": "pg:https://www.shift.security/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Sola Security",
@@ -5543,10 +5543,10 @@
   {
    "n": "Way Security",
    "src": "pg:https://www.way.security/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Zipher",
@@ -5615,10 +5615,10 @@
   {
    "n": "Valence Security",
    "src": "pg:https://www.valencesecurity.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Autonomous Security",
@@ -5750,10 +5750,10 @@
   },
   {
    "n": "EverAfter",
-   "src": "pg:https://www.everafter.ai/careers",
+   "src": "pg:https://usebase.ai/careers",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 4,
+   "il": 4,
    "err": ""
   },
   {
@@ -5807,18 +5807,18 @@
   {
    "n": "Upright",
    "src": "pg:https://www.uprightpose.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120598.912",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Watchful",
    "src": "pg:https://www.watchful.io/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Lightricks",
@@ -5959,10 +5959,10 @@
   {
    "n": "RGo Robotics",
    "src": "pg:https://www.rgorobotics.ai/about/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "SecondNature",
@@ -6063,18 +6063,18 @@
   {
    "n": "Cyvers",
    "src": "pg:https://cyvers.ai/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Wonder Robotics",
    "src": "pg:https://www.wonderbotics.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120626.988",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Zengo",
