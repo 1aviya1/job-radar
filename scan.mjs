@@ -23,10 +23,14 @@ const L = await import(pathToFileURL(LIB).href);
 
 const CFG = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
 const PROF = { titles: CFG.titles, region: CFG.region || 'center+' };
-const ctx = { profs: [PROF], queries: CFG.queries || CFG.titles.slice(0, 5).map(t => t.toLowerCase()), cy: { nb: {}, errors: 0 } };
+// broad: read every Israeli job (any title) — the site filters by each user's own titles. PROF (config.json) only marks
+// the owner's jobs (m:1), which feed jobs.json / sync.json and the morning summary.
+const ctx = { profs: [PROF], queries: CFG.queries || CFG.titles.slice(0, 5).map(t => t.toLowerCase()), broad: CFG.broad !== false, cy: { nb: {}, errors: 0 } };
 const now = Date.now(), DAY = 864e5;
 const state = rd('state.json', { companies: {}, tm: {} });
 const LIST_ALL = L.COMPANIES;
+// the first broad run: jobs that were already open but not kept before are not "new"
+const broadFirst = ctx.broad && !state.broad;
 fs.mkdirSync(DATA, { recursive: true });
 
 // bump when discovery code changes, so failed companies are searched again right away
@@ -126,24 +130,24 @@ async function scanOne(co, pre, B0) {
   const S = L.SOURCES[cs.src.t] || {};
   const firstScan = !cs.ok && !Object.keys(cs.jobs || {}).length;
   const old = cs.jobs || {}, out = {};
-  let details = 8, il = 0;
+  let details = 8, locDetails = 12, il = 0;
   for (const j of jobs) {
     if (!j.title || !j.id) continue;
     const prev = old[j.id];
     if (prev && !L.locationMatch(j.loc) && cs.src.t !== 'pg') j.loc = prev.l;
     const wanted = L.titleWants(j.title, PROF);
     let desc = j.desc;
-    if (wanted && !prev && S.needsDetailForLoc && !L.locationMatch(j.loc) && S.detail) { try { desc = await S.detail(cs.src.a, j, B); } catch { } }
+    if (!prev && S.needsDetailForLoc && !L.locationMatch(j.loc) && S.detail && (wanted || (ctx.broad && locDetails-- > 0 && B.left > 10))) { try { desc = await S.detail(cs.src.a, j, B); } catch { } }
     const w = L.locationMatch(j.loc);
     if (!w) continue;
     il++;
-    if (!wanted) continue; // only jobs that match the target titles are kept
+    if (!wanted && !ctx.broad) continue; // narrow mode: only jobs that match the target titles are kept
     const pd = Date.parse(j.date || '');
-    const f0 = firstScan ? Math.min(now, pd > 0 ? pd : now - 7 * DAY) : now; // a newly found company's old jobs aren't "new"
-    const rec = { t: j.title, c: j.c ? String(j.c).slice(0, 60) : co.n, l: (j.loc || '').slice(0, 120), w, u: j.url, p: j.date || '', f: prev ? prev.f : f0 };
+    const f0 = firstScan || (broadFirst && !wanted) ? Math.min(now, pd > 0 ? pd : now - 7 * DAY) : now; // a newly found company's old jobs aren't "new"
+    const rec = { t: j.title, c: j.c ? String(j.c).slice(0, 60) : co.n, l: (j.loc || '').slice(0, 120), w, u: j.url, p: j.date || '', f: prev ? prev.f : f0, m: wanted ? 1 : 0 };
     if (prev && prev.k) { rec.k = prev.k; rec.y = prev.y; }
     else {
-      if (desc === undefined && S.detail && details > 0) { details--; try { desc = await S.detail(cs.src.a, j, B); } catch { desc = ''; } }
+      if (desc === undefined && S.detail && wanted && details > 0) { details--; try { desc = await S.detail(cs.src.a, j, B); } catch { desc = ''; } }
       if (desc) { const x = L.extractSkills(j.title + '\n' + desc, L.SKILL_RX); rec.k = x.k; rec.y = x.y; }
     }
     out[String(j.id).slice(0, 160)] = rec;
@@ -181,10 +185,12 @@ async function scanTechmap(file) {
   const [ic, it, iy, iu, iupd] = ['company', 'title', 'city', 'url', 'updated'].map(ix);
   const old = (state.tm[file] || {}).jobs || {}, first = !Object.keys(old).length, out = {};
   for (const x of rows) {
-    if (!x[it] || !x[iu] || !L.titleWants(x[it], PROF)) continue;
+    if (!x[it] || !x[iu]) continue;
+    const wanted = L.titleWants(x[it], PROF);
+    if (!wanted && !ctx.broad) continue;
     const id = x[iu].split('?')[0].replace(/^https?:\/\/(www\.|il\.)?/, '').slice(0, 160);
     const prev = old[id];
-    out[id] = { t: x[it], c: x[ic], l: x[iy], w: L.locationMatch(x[iy]) || 'il', u: x[iu].split('?')[0], p: x[iupd] || '', f: prev ? prev.f : first ? now - 7 * DAY : now };
+    out[id] = { t: x[it], c: x[ic], l: x[iy], w: L.locationMatch(x[iy]) || 'il', u: x[iu].split('?')[0], p: x[iupd] || '', f: prev ? prev.f : first || (broadFirst && !wanted) ? now - 7 * DAY : now, m: wanted ? 1 : 0 };
   }
   state.tm[file] = { jobs: out, at: now };
 }
@@ -408,17 +414,19 @@ for (const f of TM_FILES) { try { await scanTechmap(f); } catch (e) { console.lo
 for (const n of Object.keys(state.companies)) if (!LIST.some(c => c.n === n)) delete state.companies[n];
 
 // ---------- outputs ----------
-const jobs = [], seen = new Set();
+const all = [], seen = new Set();
 const push = (id, r, src) => {
   if (!regionOk(r.w)) return;
   const key = (r.c + '|' + r.t).toLowerCase().replace(/[^a-z0-9א-ת|]/g, '');
   if (seen.has(key)) return; // the same job on a careers site and in techmap — keep the first (careers site)
-  seen.add(key); jobs.push({ id, ...r, src });
+  seen.add(key); all.push({ id, ...r, src });
 };
 function regionOk(w) { return PROF.region === 'all' ? true : PROF.region === 'center+' ? w === 'center' || w === 'il' : w === 'center'; }
 for (const [n, cs] of Object.entries(state.companies)) for (const [id, r] of Object.entries(cs.jobs || {})) push(id, r, cs.src ? cs.src.t : '');
 for (const [f, tm] of Object.entries(state.tm)) for (const [id, r] of Object.entries(tm.jobs || {})) push('tm:' + id, r, 'techmap');
-jobs.sort((a, b) => b.f - a.f);
+all.sort((a, b) => b.f - a.f);
+// the owner's jobs (titles in config.json): what jobs.json, new.json and sync.json carry, as before
+const jobs = all.filter(j => j.m !== 0).map(({ m, ...j }) => j);
 const fresh = jobs.filter(j => now - j.f < 36 * 3600e3);
 const status = LIST.map(co => { const cs = state.companies[co.n] || {}; return { n: co.n, src: cs.src ? cs.src.t + ':' + cs.src.a : '', ok: !!cs.ok, total: cs.total || 0, il: cs.il || 0, err: cs.err || '' }; });
 // changes since the previous run, kept for the last 30 runs — the morning Claude task copies them into the site
@@ -468,9 +476,13 @@ wr('sync.json', {
     best: r.added.filter(j => !j.was && j.w === 'center').map(j => ({ id: j.id, q: quickFit(j).score })).filter(x => x.q >= 60).sort((a, b) => b.q - a.q).slice(0, 8) })),
 });
 wr('changes.json', changes);
+// data/all.json — every Israeli job for the site, which filters by each user's titles (uploaded to the site by the morning task)
+const tiny = j => { const o = { id: j.id, t: j.t, c: j.c, l: String(j.l || '').split(' | ')[0].slice(0, 70), w: j.w, u: j.u, f: j.f }; if (j.k && j.k.length) o.k = j.k.slice(0, 8); if (j.y) o.y = j.y; return o; };
+fs.writeFileSync(path.join(DATA, 'all.json'), JSON.stringify({ at: new Date(now).toISOString(), count: all.length, status: { ok: status.filter(s => s.ok).length, total: status.length }, jobs: all.map(tiny) }));
+if (ctx.broad) state.broad = 1;
 wr('state.json', state);
 wr('jobs.json', { at: new Date(now).toISOString(), count: jobs.length, jobs });
 wr('new.json', { at: new Date(now).toISOString(), count: fresh.length, jobs: fresh });
 wr('status.json', { at: new Date(now).toISOString(), ok: status.filter(s => s.ok).length, total: status.length, seconds: Math.round((Date.now() - t0) / 1000), companies: status });
 fs.rmSync(LIB, { force: true });
-console.log(`done in ${Math.round((Date.now() - t0) / 1000)}s — sources OK ${status.filter(s => s.ok).length}/${status.length}, jobs ${jobs.length}, new ${fresh.length}`);
+console.log(`done in ${Math.round((Date.now() - t0) / 1000)}s — sources OK ${status.filter(s => s.ok).length}/${status.length}, all jobs ${all.length}, owner's jobs ${jobs.length}, new ${fresh.length}`);
