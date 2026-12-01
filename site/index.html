@@ -48,6 +48,25 @@ main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 .acts a,.acts button{flex:1 1 90px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Heebo,sans-serif;display:grid;place-items:center;text-decoration:none;cursor:pointer}
 .acts a{background:var(--green);border-color:var(--green);color:#fff}
 .acts button:focus-visible,.acts a:focus-visible,.tabs button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.sf{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.sf button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;font:500 14px Heebo,sans-serif;cursor:pointer;display:flex;gap:6px;align-items:center}
+.sf button i{font-style:normal;font-size:12px;border-radius:999px;padding:0 7px;background:var(--line)}
+.sf button::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot,var(--mute))}
+.sf button.st-all::before{display:none}
+.sf button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.sf button[aria-pressed=true] i{background:#ffffff33}
+.sf button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.st-act{--dot:#1a7f37;--sbg:light-dark(#e3f4e6,#173322);--sink:light-dark(#145c29,#9fe0ad)}
+.st-wait{--dot:#d29a00;--sbg:light-dark(#fff3cd,#3a3214);--sink:light-dark(#6b4e00,#f3d98a)}
+.st-rej{--dot:#d93025;--sbg:light-dark(#fde4e1,#3d1a17);--sink:light-dark(#a1251b,#ffb3aa)}
+.st-closed{--dot:#7a8580;--sbg:light-dark(#eceeed,#262d2a);--sink:light-dark(#4a5450,#b9c3bf)}
+.st-unk{--dot:#7b61c9;--sbg:light-dark(#ece7fb,#28213d);--sink:light-dark(#4b3596,#c9bbf7)}
+.ap{background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--dot);border-radius:14px;padding:12px 14px;margin:10px 0}
+.ap.st-rej,.ap.st-closed{background:linear-gradient(var(--sbg),var(--sbg)) padding-box;background:color-mix(in srgb,var(--sbg) 45%,var(--card))}
+.ap-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ap-t{font-weight:700;font-size:16px;overflow-wrap:anywhere}
+.badge{flex:none;font-size:13px;font-weight:500;border-radius:999px;padding:3px 10px;background:var(--sbg);color:var(--sink);white-space:nowrap}
+.ap-i{font-size:14px;margin-top:6px}
+.ap details{margin-top:6px;font-size:14px;color:var(--mute)}.ap summary{cursor:pointer;min-height:32px;display:flex;align-items:center}.ap details p{margin:4px 0 0}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}
 th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}th{color:var(--mute);font-weight:500}
 .empty{text-align:center;color:var(--mute);padding:40px 10px}
@@ -134,17 +153,33 @@ function render(){
   $('tabs').innerHTML=TABS.map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
   $('sTop').textContent=V.top.length;$('sNew').textContent=V.new.length;$('sAll').textContent=V.all.length;
   $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
-  if(tab==='sheet'){
-    $('list').innerHTML=ROWS.length?'<table class="stack"><thead><tr><th>חברה</th><th>תפקיד</th><th>הוגש</th><th>סטטוס</th></tr></thead><tbody>'+
-      ROWS.slice().reverse().map(r=>'<tr><td>'+esc(r.c)+'</td><td>'+esc(r.t)+'</td><td>'+esc(r.d)+'</td><td>'+esc(r.s)+'</td></tr>').join('')+'</tbody></table>'
-      :'<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
-    return;
-  }
+  if(tab==='sheet'){$('list').innerHTML=sheetView();return}
   const L=V[tab]||[];
   $('list').innerHTML=L.length?L.slice(0,shown).map(row).join('')+(L.length>shown?'<button class="more" id="more">עוד '+(L.length-shown)+' משרות</button>':'')
     :'<div class="empty">'+({top:'אין עדיין המלצות להיום — הן מתעדכנות בסיכום של הבוקר.',new:'אין משרות חדשות מהסריקה האחרונה.',applied:'עוד לא סימנת משרות שהגשת אליהן.',hidden:'אין משרות מוסתרות.'}[tab]||'אין משרות שמתאימות לחיפוש.')+'</div>';
 }
 
+// --- applications sheet view ---
+// status groups, in the order the filter shows them
+const ST=[['act','בתהליך',/תהליך|ראיון|מטלה|הצעה/],['wait','ממתינה לתשובה',/אין תשובה|הוגשה|^$/],['rej','נדחתה',/נדח/],['closed','המשרה נסגרה',/נסגר|אויש/],['unk','לא ברור',/./]];
+const stOf=r=>(ST.find(x=>x[2].test(r.s))||ST[4])[0];
+let sf=(()=>{try{return localStorage.getItem('jr_sf')||'all'}catch(e){return 'all'}})();
+const pd=x=>{const m=String(x||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);if(!m)return 0;const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()};
+function sheetView(){
+  if(!ROWS.length)return '<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
+  const q=normT($('q').value);
+  const base=ROWS.filter(r=>!q||normT(r.c+' '+r.t+' '+r.s+' '+r.n).includes(q));
+  const cnt={all:base.length};for(const r of base){const k=stOf(r);cnt[k]=(cnt[k]||0)+1}
+  const rows=base.filter(r=>sf==='all'||stOf(r)===sf).sort((a,b)=>(pd(b.u)||pd(b.d))-(pd(a.u)||pd(a.d))||b.k-a.k);
+  const f='<div class="sf" role="group" aria-label="סינון לפי סטטוס">'+[['all','הכל']].concat(ST.map(x=>[x[0],x[1]])).filter(([k])=>k==='all'||cnt[k]).map(([k,n])=>
+    '<button data-sf="'+k+'" class="st-'+k+'" aria-pressed="'+(sf===k)+'">'+n+' <i>'+(cnt[k]||0)+'</i></button>').join('')+'</div>';
+  const card=r=>{const k=stOf(r),lbl=r.s||'הוגשה';
+    return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+esc(lbl)+'</span></div>'+
+      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+'</div>'+
+      (r.i?'<div class="ap-i">ראיונות: '+esc(r.i)+'</div>':'')+
+      (r.n?'<details><summary>הערות</summary><p>'+esc(r.n).replace(/\n/g,'<br>')+'</p></details>':'')+'</article>'};
+  return f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
+}
 // --- events ---
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;shown=40;try{history.replaceState(null,'','#'+tab)}catch(x){location.hash=tab}render()});
 addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(TABS.some(x=>x[0]===t)&&t!==tab){tab=t;render()}});
@@ -152,6 +187,7 @@ $('q').addEventListener('input',()=>{shown=40;render()});
 $('center').addEventListener('change',()=>{try{localStorage.setItem('jr_center',$('center').checked?'1':'0')}catch(e){}render()});
 $('list').addEventListener('click',async e=>{
   if(e.target.id==='more'){shown+=40;render();return}
+  const fb=e.target.closest('button[data-sf]');if(fb){sf=fb.dataset.sf;try{localStorage.setItem('jr_sf',sf)}catch(x){}render();return}
   const b=e.target.closest('button[data-a]');if(!b)return;const id=b.closest('.job').dataset.id,a=b.dataset.a;
   if(a==='ai')return analyze(id,b);
   const m={hidden:{...(MARKS.hidden||{})},applied:{...(MARKS.applied||{})}};
@@ -201,8 +237,9 @@ let mcpState='loading';
   if(!mcp){mcpState='off';render();return}
   mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];const h=(v[0]||[]).map(String);
-      const ix=(re,d)=>{const i=h.findIndex(x=>re.test(x));return i>=0?i:d};const C={c:ix(/חברה/,0),t:ix(/תפקיד/,1),d:ix(/תאריך הגשה/,2),s:ix(/סטטוס/,3)};
-      ROWS=v.slice(1).filter(r=>r[C.c]).map(r=>({c:String(r[C.c]||''),t:String(r[C.t]||''),d:String(r[C.d]||''),s:String(r[C.s]||'')}));mcpState='ok';render()}
+      const ix=(re,d)=>{const i=h.findIndex(x=>re.test(x));return i>=0?i:d};const C={c:ix(/חברה/,0),t:ix(/תפקיד/,1),d:ix(/תאריך הגשה/,2),s:ix(/סטטוס/,3),u:ix(/עדכון/,4),v:ix(/דרך/,5),i:ix(/ראיונות/,6),n:ix(/הערות/,7)};
+      const g=(r,k)=>String(r[C[k]]||'').trim();
+      ROWS=v.slice(1).filter(r=>r[C.c]).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n')}));mcpState='ok';render()}
     else if(ev.type==='error'){mcpState='off';render()}
   },{refetchInterval:600000});
 })();
