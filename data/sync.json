@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T12:13:07.733Z",
- "count": 136,
+ "at": "2026-12-01T12:29:29.976Z",
+ "count": 140,
  "status": {
-  "ok": 611,
+  "ok": 597,
   "total": 763
  },
  "runs": [
@@ -2549,6 +2549,193 @@
     "97134476"
    ],
    "best": []
+  },
+  {
+   "run": "20261201122929",
+   "add": [
+    {
+     "id": "/job/Israel-Yokneam/Senior-Program-Manager--Networking-Clusters_JR2030406",
+     "t": "Senior Program Manager, Networking Clusters",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Program-Manager--Networking-Clusters_JR2030406",
+     "f": 1795564800000,
+     "k": [
+      "Planning",
+      "Stakeholders",
+      "Resource management",
+      "Executive communication",
+      "Project management",
+      "Architecture",
+      "Cybersecurity",
+      "Networking"
+     ]
+    },
+    {
+     "id": "/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1",
+     "t": "Manager, Project Management - Chip Design",
+     "c": "NVIDIA",
+     "l": "Israel, Tel Aviv",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1",
+     "f": 1795507081242,
+     "k": [
+      "Roadmap",
+      "Project management",
+      "Automation",
+      "Data analysis",
+      "Architecture",
+      "Embedded / hardware",
+      "Semiconductors"
+     ],
+     "was": "tm:linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409"
+    },
+    {
+     "id": "/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459",
+     "t": "Principal Engineer, Project Management - Chip Design",
+     "c": "NVIDIA",
+     "l": "Israel, Tel Aviv",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459",
+     "f": 1795507081242,
+     "k": [
+      "Roadmap",
+      "Project management",
+      "People management",
+      "Automation",
+      "Data analysis",
+      "Architecture",
+      "Embedded / hardware",
+      "Semiconductors"
+     ],
+     "was": "tm:linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/marketing-operations-manager-at-connecteam-4480976201",
+     "t": "Marketing Operations Manager",
+     "c": "Connecteam",
+     "l": "ראשון לציון",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/marketing-operations-manager-at-connecteam-4480976201",
+     "f": 1792408990000,
+     "was": "6227876004"
+    },
+    {
+     "id": "/job/Israel-Tel-Aviv/Senior-Customer-Program-Manager---OEMs_JR2021072",
+     "t": "Senior Customer Program Manager - OEMs",
+     "c": "NVIDIA",
+     "l": "Israel, Tel Aviv",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Tel-Aviv/Senior-Customer-Program-Manager---OEMs_JR2021072",
+     "f": 1795507081242,
+     "k": [
+      "Cross-functional",
+      "Planning",
+      "Risk management",
+      "Executive communication",
+      "Program management",
+      "Project management",
+      "Customer facing",
+      "Requirements"
+     ],
+     "was": "tm:linkedin.com/jobs/view/senior-customer-program-manager-oems-at-nvidia-4489098108"
+    },
+    {
+     "id": "/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
+     "t": "Director, Software Technical Program Management",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
+     "f": 1795392000000,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Executive communication",
+      "Program management",
+      "Requirements"
+     ],
+     "y": 5
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+     "t": "Senior Software Technical Program Manager",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+     "f": 1794960000000,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Executive communication",
+      "Project management",
+      "Requirements"
+     ]
+    },
+    {
+     "id": "54598811-7807-4f0e-bfdd-0c0e7ed4d253",
+     "t": "Technical Program Manager",
+     "c": "HiBob",
+     "l": "IL",
+     "w": "il",
+     "u": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/54598811-7807-4f0e-bfdd-0c0e7ed4d253",
+     "f": 1795507081242,
+     "k": [
+      "Cross-functional",
+      "AI / GenAI",
+      "HR / recruiting",
+      "Global environment"
+     ],
+     "was": "tm:linkedin.com/jobs/view/technical-program-manager-at-hibob-4491575040"
+    },
+    {
+     "id": "/job/Israel-Yokneam/Principal-Engineer--Project-Management---Chip-Power_JR2023204",
+     "t": "Principal Engineer, Project Management - Chip Power",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Principal-Engineer--Project-Management---Chip-Power_JR2023204",
+     "f": 1787011200000,
+     "k": [
+      "Project management",
+      "People management",
+      "Data analysis",
+      "Architecture",
+      "Embedded / hardware",
+      "Semiconductors",
+      "Automotive"
+     ]
+    }
+   ],
+   "gone": [
+    "tm:linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
+    "tm:linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
+    "tm:linkedin.com/jobs/view/technical-program-manager-at-hibob-4491575040",
+    "tm:linkedin.com/jobs/view/senior-customer-program-manager-oems-at-nvidia-4489098108",
+    "6227876004"
+   ],
+   "best": [
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+     "q": 94
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Program-Manager--Networking-Clusters_JR2030406",
+     "q": 90
+    },
+    {
+     "id": "/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
+     "q": 81
+    }
+   ]
   }
  ]
 }
