@@ -187,6 +187,16 @@ await pool(LIST, 10, async co => {
 // 2) Every run: read the "pg" careers pages in the browser.
 const ROLE_RX = /\b(manager|engineer|developer|director|lead|head|analyst|specialist|designer|architect|scientist|officer|coordinator|representative|executive|administrator|consultant|recruiter|partner|accountant|controller|intern|student|vp|devops|qa|sre|researcher|owner|expert|associate|advocate|writer|counsel|technician|operator)\b/i;
 const FOREIGN_RX = /\b(usa|u\.s\.|united states|new york|nyc|boston|san francisco|austin|chicago|seattle|atlanta|denver|toronto|canada|united kingdom|uk|london|germany|berlin|munich|france|paris|spain|madrid|barcelona|netherlands|amsterdam|poland|warsaw|krakow|ukraine|kyiv|india|bangalore|bengaluru|pune|singapore|japan|tokyo|australia|sydney|brazil|mexico|portugal|lisbon|romania|bulgaria|cyprus|dubai|ireland|dublin|switzerland|italy|sweden|denmark|emea|apac|latam|americas|north america|europe|bangkok|thailand|manila|philippines|vietnam|hong kong|shanghai|beijing|china|korea|seoul|taiwan|malaysia|kuala lumpur|indonesia|jakarta|hyderabad|chennai|delhi|mumbai|gurgaon|noida|cairo|istanbul|turkey|athens|greece|prague|budapest|vienna|zurich|stockholm|oslo|helsinki|copenhagen|belgrade|serbia|sofia|bucharest|cluj|lviv|tbilisi|armenia|yerevan|buenos aires|argentina|colombia|bogota|chile|santiago|sao paulo|costa rica|remote - us|remote, us)\b/i;
+const NO_OPENINGS_RX = /no (current |open )?(open )?(positions|openings|roles|vacancies|jobs)( available| at the moment| right now)?|not hiring|currently (no|not hiring|have no)|don.t have any open|no job openings|אין משרות|אין כרגע משרות/i;
+const BLOCKED_RX = /verifying your browser|access denied|bad gateway|forbidden|captcha|just a moment|attention required|error 50\d|request blocked|incident id|unusual traffic/i;
+// "see all jobs" style buttons on a careers page that has no list itself
+async function moreLinks(page) {
+  return page.evaluate(() => {
+    const tx = /(open positions|open roles|see (all )?(open )?(jobs|positions|roles|opportunities)|view (all )?(open )?(jobs|positions|roles|opportunities|openings)|all (jobs|positions|opportunities)|search (jobs|positions|openings)|current openings|job openings|explore (jobs|roles|opportunities|careers)|find (a job|jobs|your)|browse (jobs|roles)|join us|apply now|לכל המשרות|משרות פתוחות|חיפוש משרות|למשרות)/i;
+    const bad = h => !h || /linkedin|facebook|twitter|instagram|glassdoor|mailto:|tel:|javascript:/i.test(h) || h.split('#')[0] === location.href.split('#')[0];
+    return [...new Set([...document.querySelectorAll('a[href], button[onclick]')].filter(a => tx.test((a.innerText || '').trim().slice(0, 60))).map(a => a.href).filter(h => !bad(h)))].slice(0, 2);
+  }).catch(() => []);
+}
 async function readPage(page, u, reqs) {
   try { await page.goto(u, { waitUntil: 'domcontentloaded', timeout: 25000 }); } catch { }
   try { await page.waitForLoadState('networkidle', { timeout: 10000 }); } catch { }
@@ -263,17 +273,35 @@ async function browserPass() {
     const cs = state.companies[co.n];
     const { bctx, page, reqs } = await open();
     try {
-      const text = await readPage(page, cs.src.a, reqs);
-      const cands = L.detectSources(text); // the page moved to a hiring system — use it from now on
-      let switched = false;
-      for (const c of cands.slice(0, 2)) { try { await L.tryList(c, new L.Budget(40), ctx); cs.src = c; switched = true; break; } catch { } }
-      if (switched) await scanOne(co);
+      let cands = L.detectSources(await readPage(page, cs.src.a, reqs));
+      let jobs = cands.length ? [] : await pageJobs(page);
+      // no list here: follow an "open positions / see all jobs" button one step
+      if (!cands.length && !jobs.length) {
+        for (const link of await moreLinks(page)) {
+          cands = L.detectSources(await readPage(page, link, reqs));
+          if (cands.length) break;
+          jobs = await pageJobs(page);
+          if (jobs.length) { cs.src = { t: 'pg', a: page.url() }; break; }
+        }
+      }
+      let switched = false; // the page leads to a hiring system — use it from now on
+      for (const c of cands.slice(0, 2)) {
+        if (PAGE_ONLY.has(c.t)) { cs.src = c; switched = true; break; }
+        try { await L.tryList(c, new L.Budget(40), ctx); cs.src = c; switched = true; break; } catch { }
+      }
+      if (switched) { if (!PAGE_ONLY.has(cs.src.t)) await scanOne(co); else cs.err = 'found ' + cs.src.t + ' — read in the browser from the next run'; }
       else {
-        const jobs = await pageJobs(page);
-        if (!jobs.length) cs.pgdiag = { url: page.url(), links: await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => ((a.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 50) + ' → ' + a.href.replace(/^https?:\/\//, '').slice(0, 70))).filter(x => x.length > 6).slice(0, 60)).catch(() => []), text: await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 1500)).catch(() => '') };
-        else delete cs.pgdiag;
-        if (!jobs.length && /404|not found/i.test(await page.title().catch(() => ''))) throw new Error('careers page gone');
-        await scanOne(co, jobs); pgOk++;
+        if (jobs.length) { delete cs.pgdiag; await scanOne(co, jobs); pgOk++; }
+        else {
+          const text = await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 3000)).catch(() => '');
+          const title = await page.title().catch(() => '');
+          cs.pgdiag = { url: page.url(), text: text.slice(0, 1500), links: await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => ((a.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 50) + ' → ' + a.href.replace(/^https?:\/\//, '').slice(0, 70))).filter(x => x.length > 6).slice(0, 60)).catch(() => []) };
+          if (NO_OPENINGS_RX.test(text)) { await scanOne(co, []); cs.note = 'no open positions right now'; pgOk++; }
+          else {
+            const why = BLOCKED_RX.test(title + ' ' + text.slice(0, 400)) || text.length < 80 ? 'the careers page blocks automated access or did not load' : 'no job list on the careers page that the scanner can read (search portal or a different page)';
+            Object.assign(cs, { ok: false, total: 0, il: 0, err: why });
+          }
+        }
       }
     } catch (e) { Object.assign(cs, { ok: false, err: 'careers page: ' + String(e.message || e).slice(0, 150), fails: (cs.fails || 0) + 1 }); }
     await bctx.close().catch(() => { });
@@ -320,6 +348,13 @@ async function browserPass() {
         }
       }
       if (!cands.length && !jobs.length && careers) {
+        for (const link of await moreLinks(page)) {
+          cands = L.detectSources(await readPage(page, link, reqs));
+          if (cands.length) break;
+          const jj = await pageJobs(page); if (jj.length) { jobs = jj; pageUrl = page.url(); break; }
+        }
+      }
+      if (!cands.length && !jobs.length && careers) {
         // a careers page with no openings we can read — keep a sample of its links to improve the reader
         const sample = await page.evaluate(() => [...document.querySelectorAll('a[href]')].map(a => ((a.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 50) + ' → ' + a.href.replace(/^https?:\/\//, '').slice(0, 70))).filter(x => x.length > 6).slice(0, 60)).catch(() => []);
         cs.pgdiag = { url: careers, links: sample, text: (await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 1500)).catch(() => '')) };
@@ -338,7 +373,8 @@ async function browserPass() {
     }
     if (cs.src && !PAGE_ONLY.has(cs.src.t)) { try { await scanOne(co); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
     else if (cs.src) cs.err = 'found ' + cs.src.t + ' — read in the browser from the next run';
-    else if (jobs.length || careers) { cs.src = { t: 'pg', a: pageUrl || careers }; cs.v = DETECT_VER; delete cs.tried; found++; try { await scanOne(co, jobs); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    else if (jobs.length) { cs.src = { t: 'pg', a: pageUrl }; cs.v = DETECT_VER; delete cs.tried; found++; try { await scanOne(co, jobs); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    else if (careers) { cs.src = { t: 'pg', a: careers }; cs.v = DETECT_VER; delete cs.tried; Object.assign(cs, { ok: false, total: 0, il: 0, err: 'careers page found (' + careers.slice(0, 80) + ') — checked in the browser from the next run' }); }
     else cs.err = (cs.err + ' ; ' + (diag || (cands.length ? 'browser: candidates failed' : 'browser: nothing'))).slice(0, 1200);
   });
   await browser.close();
