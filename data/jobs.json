@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T08:07:09.031Z",
- "count": 129,
+ "at": "2026-12-01T08:16:40.393Z",
+ "count": 126,
  "jobs": [
   {
    "id": "7A.47C",
@@ -1942,17 +1942,6 @@
    "src": "ef"
   },
   {
-   "id": "99465218",
-   "t": "Product Operations Manager",
-   "c": "Stripe",
-   "l": "Chicago, IL, USA",
-   "w": "il",
-   "u": "https://stripe.com/careers/listing/product-operations-manager/8315943",
-   "p": "2026-11-10T12:46:57.000Z",
-   "f": 1794314817000,
-   "src": "getro"
-  },
-  {
    "id": "75.274",
    "t": "Project Manager",
    "c": "mPrest",
@@ -2270,35 +2259,6 @@
    "src": "getro"
   },
   {
-   "id": "4452359009",
-   "t": "Senior Project Manager - Security Systems",
-   "c": "TSG",
-   "l": "Chicago, IL",
-   "w": "il",
-   "u": "https://job-boards.greenhouse.io/tsg/jobs/4452359009",
-   "p": "2026-10-14T17:13:53-04:00",
-   "f": 1792012433000,
-   "k": [
-    "Project management",
-    "PMP / PMO",
-    "Customer facing",
-    "Requirements",
-    "Coaching / mentoring",
-    "Mobile",
-    "QA / testing",
-    "Architecture",
-    "Embedded / hardware",
-    "Cybersecurity",
-    "Legal / compliance",
-    "Healthcare / medical",
-    "Ad-tech",
-    "Automotive",
-    "Global environment"
-   ],
-   "y": 5,
-   "src": "gh"
-  },
-  {
    "id": "a0f7bc46-fd68-481a-a646-46c2a943e031",
    "t": "Technical Project Manager - EPGSW",
    "c": "Mobileye Petah Tikva",
@@ -2381,17 +2341,6 @@
    ],
    "y": 10,
    "src": "lveu"
-  },
-  {
-   "id": "95520006",
-   "t": "Business Operations Manager",
-   "c": "Honeycomb Insurance",
-   "l": "Chicago, IL, USA",
-   "w": "il",
-   "u": "https://boards.greenhouse.io/honeycombinsurance/jobs/4739747005",
-   "p": "2026-10-02T10:41:35.000Z",
-   "f": 1790937695000,
-   "src": "getro"
   },
   {
    "id": "8855377002",
