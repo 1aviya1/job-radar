@@ -16,6 +16,8 @@ function locationMatch(loc) {
   const l = (loc || '').toLowerCase();
   if (LOC_INCLUDE.some(c => l.includes(c))) return 'center';
   if (LOC_OTHER_IL.some(c => l.includes(c))) return 'other';
+  // ", IL" is also the US state of Illinois (Chicago, IL, USA) — only trust it when nothing points to the US
+  if (!/israel|ישראל/i.test(l) && /\b(usa|u\.s\.a?|united states|chicago|illinois)\b|,\s*il\s+\d{5}/i.test(l)) return null;
   if (ISRAEL_RE.test(loc || '')) return 'il';
   return null;
 }
