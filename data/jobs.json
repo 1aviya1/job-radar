@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T08:02:47.989Z",
+ "at": "2026-12-01T08:07:09.031Z",
  "count": 129,
  "jobs": [
   {
@@ -25,6 +25,37 @@
     "English"
    ],
    "y": 2,
+   "src": "cm"
+  },
+  {
+   "id": "0B.279",
+   "t": "Technical Project Manager",
+   "c": "Global-e",
+   "l": "Israel, Petah Tikva | Petah-Tikva | Israel",
+   "w": "center",
+   "u": "https://www.global-e.com/careers/0b-279/",
+   "p": "2026-12-01T07:07:49Z",
+   "f": 1796108869000,
+   "k": [
+    "Cross-functional",
+    "Roadmap",
+    "Stakeholders",
+    "Project management",
+    "Customer facing",
+    "AI / GenAI",
+    "Data analysis",
+    "Backend",
+    "Networking",
+    "Product management",
+    "Marketing",
+    "Customer success",
+    "Operations",
+    "Payments / fintech",
+    "E-commerce",
+    "Global environment",
+    "English"
+   ],
+   "y": 6,
    "src": "cm"
   },
   {
@@ -301,6 +332,33 @@
    "src": "cm"
   },
   {
+   "id": "EE.474",
+   "t": "GTM Operations Manager",
+   "c": "Kaltura",
+   "l": "Israel | Bnei Brak | Israel",
+   "w": "center",
+   "u": "https://corp.kaltura.com/careers/gtm-operations-manager/EE.474/",
+   "p": "2026-11-30T15:47:27Z",
+   "f": 1796053647000,
+   "k": [
+    "Customer facing",
+    "Requirements",
+    "Dashboards / reporting",
+    "Salesforce / CRM",
+    "AI / GenAI",
+    "Automation",
+    "Networking",
+    "Go-to-market",
+    "Marketing",
+    "Sales",
+    "Operations",
+    "Global environment",
+    "Startup"
+   ],
+   "y": 3,
+   "src": "cm"
+  },
+  {
    "id": "FE.572",
    "t": "Program Manager",
    "c": "DriveNets",
@@ -421,6 +479,39 @@
    "p": "2026-11-30T02:15:51.000Z",
    "f": 1796004951000,
    "src": "getro"
+  },
+  {
+   "id": "C8.E6A",
+   "t": "Senior R&D Program Manager",
+   "c": "Gett",
+   "l": "Tel Aviv, Israel | Tel Aviv | Israel",
+   "w": "center",
+   "u": "https://www.gett.com/careers/C8.E6A/",
+   "p": "2026-11-27T11:38:18Z",
+   "f": 1795779498000,
+   "k": [
+    "Agile / Scrum",
+    "Cross-functional",
+    "Multiple teams",
+    "Stakeholders",
+    "Process improvement",
+    "Program management",
+    "Project management",
+    "PMP / PMO",
+    "Customer facing",
+    "Coaching / mentoring",
+    "Jira",
+    "Dashboards / reporting",
+    "AI / GenAI",
+    "DevOps / CI-CD",
+    "Operations",
+    "HR / recruiting",
+    "Engineering degree",
+    "Industrial engineering",
+    "English"
+   ],
+   "y": 5,
+   "src": "cm"
   },
   {
    "id": "89a45913-8214-4647-9210-04f243901401",
@@ -879,17 +970,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:comeet.com/jobs/gett/A0.002/senior-rd-program-manager/C8.E6A",
-   "t": "Senior R&D Program Manager",
-   "c": "Gett",
-   "l": "פתח תקווה",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/gett/A0.002/senior-rd-program-manager/C8.E6A",
-   "p": "2026-11-27",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/technical-program-manager-at-nova-ltd-4494330256",
    "t": "Technical Program Manager",
    "c": "Nova Measuring Instruments",
@@ -1073,17 +1153,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/technical-program-manager-at-pango-4485455716",
    "p": "2026-11-02",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/global-e/62.002/technical-project-manager/0B.279",
-   "t": "Technical Project Manager",
-   "c": "Global-e",
-   "l": "פתח תקווה",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/global-e/62.002/technical-project-manager/0B.279",
-   "p": "2026-11-30",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -1275,17 +1344,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:comeet.com/jobs/jifiti/47.005/technical-delivery-project-manager/64.F6F",
-   "t": "Technical Delivery Project Manager",
-   "c": "Jifiti",
-   "l": "לוד",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/jifiti/47.005/technical-delivery-project-manager/64.F6F",
-   "p": "2026-11-17",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/project-management-team-lead-at-buildots-4490422508",
    "t": "Project Management Team Lead",
    "c": "Buildots",
@@ -1359,17 +1417,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4492600137",
    "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/kaltura/E2.00D/gtm-operations-manager/EE.474",
-   "t": "GTM Operations Manager",
-   "c": "Kaltura",
-   "l": "בני ברק",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/kaltura/E2.00D/gtm-operations-manager/EE.474",
-   "p": "2026-11-29",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -1799,6 +1846,48 @@
     "Engineering degree"
    ],
    "y": 5,
+   "src": "cm"
+  },
+  {
+   "id": "64.F6F",
+   "t": "Technical Delivery Project Manager",
+   "c": "Jifiti",
+   "l": "Israel, Modiin | Modiin-Maccabim-Reut | Israel",
+   "w": "center",
+   "u": "https://www.jifiti.com/jobs/co/israel-modiin/64.F6F/technical-delivery-project-manager/all/",
+   "p": "2026-11-17T11:43:36Z",
+   "f": 1794915816000,
+   "k": [
+    "Agile / Scrum",
+    "Kanban",
+    "SDLC",
+    "Cross-functional",
+    "Roadmap",
+    "Planning",
+    "Risk management",
+    "Stakeholders",
+    "Budget",
+    "Resource management",
+    "Project management",
+    "Vendor management",
+    "Customer facing",
+    "Implementation",
+    "Requirements",
+    "Jira",
+    "Confluence",
+    "Dashboards / reporting",
+    "AI / GenAI",
+    "Backend",
+    "QA / testing",
+    "Architecture",
+    "SaaS",
+    "Embedded / hardware",
+    "Finance",
+    "Payments / fintech",
+    "Global environment",
+    "English"
+   ],
+   "y": 8,
    "src": "cm"
   },
   {
