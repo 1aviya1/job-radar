@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T13:44:00.136Z",
- "ok": 604,
- "total": 768,
- "seconds": 639,
+ "at": "2026-12-01T13:57:22.845Z",
+ "ok": 603,
+ "total": 767,
+ "seconds": 634,
  "companies": [
   {
    "n": "Wix",
@@ -368,7 +368,7 @@
    "n": "Optimove",
    "src": "gh:optimove",
    "ok": true,
-   "total": 5,
+   "total": 3,
    "il": 1,
    "err": ""
   },
@@ -490,7 +490,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "NextSilicon",
@@ -838,11 +838,11 @@
   },
   {
    "n": "Unity (ironSource)",
-   "src": "pg:https://unity.com/careers",
+   "src": "gh:unity3d",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://unity.com/careers) — checked in the browser from the next run"
+   "err": "HTTP 404"
   },
   {
    "n": "Moon Active",
@@ -928,7 +928,7 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 389,
+   "total": 390,
    "il": 2,
    "err": ""
   },
@@ -961,7 +961,7 @@
    "src": "wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
    "ok": true,
    "total": 299,
-   "il": 174,
+   "il": 186,
    "err": ""
   },
   {
@@ -1986,7 +1986,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Fabric",
@@ -2144,8 +2144,8 @@
    "n": "Exodigo",
    "src": "cm:exodigo/89.005",
    "ok": true,
-   "total": 40,
-   "il": 13,
+   "total": 39,
+   "il": 12,
    "err": ""
   },
   {
@@ -2312,8 +2312,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 6,
-   "il": 6,
+   "total": 9,
+   "il": 9,
    "err": ""
   },
   {
@@ -2328,7 +2328,7 @@
    "n": "Windward",
    "src": "ab:windward",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "il": 3,
    "err": ""
   },
@@ -2592,7 +2592,7 @@
    "n": "General Motors",
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
-   "total": 3,
+   "total": 6,
    "il": 0,
    "err": ""
   },
@@ -2848,8 +2848,8 @@
    "n": "Medtronic",
    "src": "wd:medtronic.wd1.myworkdayjobs.com/medtronic/MedtronicCareers",
    "ok": true,
-   "total": 22,
-   "il": 22,
+   "total": 23,
+   "il": 23,
    "err": ""
   },
   {
@@ -3200,7 +3200,7 @@
    "n": "Snap",
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
-   "total": 193,
+   "total": 194,
    "il": 0,
    "err": ""
   },
@@ -4650,7 +4650,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Wolt",
@@ -4944,7 +4944,7 @@
    "n": "Seeking Alpha",
    "src": "cma:46.006/64625A4646C8C38761918323012D2C8C1F5E",
    "ok": true,
-   "total": 11,
+   "total": 12,
    "il": 3,
    "err": ""
   },
@@ -5112,24 +5112,16 @@
    "n": "VC: Grove Ventures",
    "src": "getro:careers.grovevc.com#9398",
    "ok": true,
-   "total": 37,
+   "total": 38,
    "il": 18,
    "err": ""
-  },
-  {
-   "n": "VC: Elron Ventures",
-   "src": "getro:careers.elronventures.com",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "HTTP 404"
   },
   {
    "n": "VC: TLV Partners",
    "src": "getro:jobs.tlv.partners",
    "ok": true,
-   "total": 20,
-   "il": 20,
+   "total": 64,
+   "il": 63,
    "err": ""
   },
   {
@@ -5143,25 +5135,25 @@
   {
    "n": "VC: Insight Partners",
    "src": "getro:jobs.insightpartners.com",
-   "ok": true,
+   "ok": false,
    "total": 20,
    "il": 17,
-   "err": ""
+   "err": "timeout"
   },
   {
    "n": "VC: Square Peg",
    "src": "getro:squarepeg.getro.com",
    "ok": true,
-   "total": 20,
-   "il": 7,
+   "total": 30,
+   "il": 15,
    "err": ""
   },
   {
    "n": "VC: Lux Capital",
    "src": "getro:jobs.luxcapital.com",
    "ok": true,
-   "total": 20,
-   "il": 15,
+   "total": 21,
+   "il": 16,
    "err": ""
   },
   {
@@ -5192,24 +5184,24 @@
    "n": "VC: b2venture",
    "src": "getro:jobs.b2venture.vc",
    "ok": true,
-   "total": 20,
-   "il": 20,
+   "total": 21,
+   "il": 21,
    "err": ""
   },
   {
    "n": "VC: Alumni Ventures",
    "src": "getro:jobs.av.vc",
    "ok": true,
-   "total": 20,
-   "il": 15,
+   "total": 33,
+   "il": 25,
    "err": ""
   },
   {
    "n": "VC: JVP",
-   "src": "lv:controlup",
+   "src": "pg:https://jobs.jvpvc.com/jobs",
    "ok": true,
-   "total": 13,
-   "il": 2,
+   "total": 43,
+   "il": 15,
    "err": ""
   },
   {
@@ -6040,8 +6032,8 @@
    "n": "VC: Vertex Ventures Israel",
    "src": "getro:jobs.vertexventures.co.il#238",
    "ok": true,
-   "total": 42,
-   "il": 31,
+   "total": 41,
+   "il": 30,
    "err": ""
   },
   {

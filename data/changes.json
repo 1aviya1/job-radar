@@ -4021,6 +4021,38 @@
    "at": "2026-12-01T13:44:00.136Z",
    "added": [],
    "removed": []
+  },
+  {
+   "run": "20261201135722",
+   "at": "2026-12-01T13:57:22.845Z",
+   "added": [
+    {
+     "id": "64709999",
+     "t": "Ad Operations Manager",
+     "c": "Anzu.io",
+     "l": "Israel | Asia",
+     "w": "il",
+     "u": "https://www.anzu.io/-ad-operations-manager",
+     "p": "2026-01-08T11:31:47.000Z",
+     "f": 1796133442845,
+     "src": "getro"
+    },
+    {
+     "id": "tm:comeet.com/jobs/exodigo/89.005/senior-product-manager---field-operations/4E.F66",
+     "t": "Senior Product Manager - Field Operations",
+     "c": "Exodigo",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/exodigo/89.005/senior-product-manager---field-operations/4E.F66",
+     "p": "2026-11-26",
+     "f": 1795680317000,
+     "src": "techmap",
+     "was": "4E.F66"
+    }
+   ],
+   "removed": [
+    "4E.F66"
+   ]
   }
  ]
 }

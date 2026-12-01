@@ -1,7 +1,18 @@
 {
- "at": "2026-12-01T13:44:00.136Z",
- "count": 20,
+ "at": "2026-12-01T13:57:22.845Z",
+ "count": 21,
  "jobs": [
+  {
+   "id": "64709999",
+   "t": "Ad Operations Manager",
+   "c": "Anzu.io",
+   "l": "Israel | Asia",
+   "w": "il",
+   "u": "https://www.anzu.io/-ad-operations-manager",
+   "p": "2026-01-08T11:31:47.000Z",
+   "f": 1796133442845,
+   "src": "getro"
+  },
   {
    "id": "563431015246211",
    "t": "Cybersecurity Program Manager",
@@ -92,8 +103,8 @@
    "c": "DealHub",
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
-   "u": "https://dealhub.io/careers/7A.47C/pmo/",
-   "p": "2026-12-01T11:45:48Z",
+   "u": "https://dealhub.io/careers/7a.47c/pmo/",
+   "p": "2026-12-01T13:55:56Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
