@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T08:21:33.198Z",
- "count": 123,
+ "at": "2026-12-01T08:46:18.957Z",
+ "count": 142,
  "jobs": [
   {
    "id": "7A.47C",
@@ -805,6 +805,311 @@
    "src": "cm"
   },
   {
+   "id": "valens.com/position/pmo-manager/#pmo-manager",
+   "t": "PMO Manager",
+   "c": "Valens",
+   "l": "Product, Application & Customer Success (PACS) PMO Manager Valens HQ, Hod Hasharon, Israel Product, Application & Custom",
+   "w": "center",
+   "u": "https://www.valens.com/position/pmo-manager/",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "PMP / PMO",
+    "Customer facing",
+    "Backend",
+    "Embedded / hardware",
+    "Customer success"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "infineon.com/product-table/optiga-trusted-platform-module-tpm#optiga-trusted-platform-module-tpm-",
+   "t": "OPTIGA™ Trusted Platform Module (TPM)",
+   "c": "Infineon",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://www.infineon.com/product-table/optiga-trusted-platform-module-tpm",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "infineon.com/careers#get-started-with-optiga-tpm",
+   "t": "Get started with OPTIGA™ TPM",
+   "c": "Infineon",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://www.infineon.com/careers#",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "infineon.com/careers#optiga-tpm-optiga-trust-certificates",
+   "t": "OPTIGA™ TPM & OPTIGA™ Trust certificates",
+   "c": "Infineon",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://www.infineon.com/careers#",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "rad.com/career/senior-project-manager-1365/#senior-project-manager-1365",
+   "t": "Senior Project Manager #1365",
+   "c": "Rad Data Communications",
+   "l": "#1365 Senior Project Manager #1365 R&D RAD Headquarters (Tel-Aviv)",
+   "w": "center",
+   "u": "https://www.rad.com/career/senior-project-manager-1365/",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "careers.snap.com/jobs#technical-program-manager",
+   "t": "Technical Program Manager",
+   "c": "Snap",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careers.snap.com/jobs",
+   "p": "",
+   "f": 1795509978957,
+   "src": "pg"
+  },
+  {
+   "id": "careers.snap.com/job#principal-technical-program-manager",
+   "t": "Principal Technical Program Manager",
+   "c": "Snap",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careers.snap.com/job?id=H226PTPM",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "careers.snap.com/job#security-technical-program-manager-threat-informed-defense",
+   "t": "Security Technical Program Manager , Threat Informed Defense",
+   "c": "Snap",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careers.snap.com/job?id=R0047266",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Cybersecurity",
+    "Defense"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "careers.snap.com/job#security-technical-program-manager-risk-compliance-level-5",
+   "t": "Security Technical Program Manager, Risk & Compliance, Level 5",
+   "c": "Snap",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careers.snap.com/job?id=R0047050",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Risk management",
+    "Cybersecurity",
+    "Legal / compliance"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "careers.snap.com/job#technical-program-manager-level-4",
+   "t": "Technical Program Manager - Level 4",
+   "c": "Snap",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careers.snap.com/job?id=R0047534",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "careers.snap.com/job#technical-program-manager-level-5",
+   "t": "Technical Program Manager - Level 5",
+   "c": "Snap",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careers.snap.com/job?id=R0045839",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "drsrada.com/careers#engineering-project-manager",
+   "t": "Engineering Project Manager",
+   "c": "DRS RADA Technologies",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://www.drsrada.com/careers",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "drsrada.com/careers#planning-project-manager",
+   "t": "Planning Project Manager",
+   "c": "DRS RADA Technologies",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://www.drsrada.com/careers",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Planning"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "hiskysat.com/about/careers/technical-project-manager#technical-project-manager",
+   "t": "Technical Project Manager",
+   "c": "hiSky SCS",
+   "l": "01 Sales Director - Military & Defense - Israel ↗ 02 Antenna Designer ↗ 03 Technical Project Manager ↗",
+   "w": "il",
+   "u": "https://hiskysat.com/about/careers/technical-project-manager",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Sales",
+    "Defense"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "labos.co/civijob/project-manager-rd/#project-manager-r-d-",
+   "t": "Project Manager (R&D)",
+   "c": "STMS",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://labos.co/civijob/project-manager-rd/",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Support"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "recruiting.paylocity.com/Recruiting/Jobs/Details/4664848#release-manager-interactive",
+   "t": "Release Manager- Interactive",
+   "c": "AGS",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4664848",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "recruiting.paylocity.com/Recruiting/Jobs/Details/4665926#associate-technical-project-manager",
+   "t": "Associate Technical Project Manager",
+   "c": "AGS",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4665926",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Gaming"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "recruiting.paylocity.com/Recruiting/Jobs/Details/4636478#technical-project-manager",
+   "t": "Technical Project Manager",
+   "c": "AGS",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4636478",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Operations"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "careersatagoda.com/job/8255564-project-management-associate-rocket-travel-by-agoda-10-months-contract-bangkok-#project-management-associate-rocket-travel-by-ago",
+   "t": "Project Management Associate – Rocket Travel By Agoda (10 months contract, Bangkok, Based)",
+   "c": "Agoda.com",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careersatagoda.com/job/8255564-project-management-associate-rocket-travel-by-agoda-10-months-contract-bangkok-based/",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Project management"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "netlinetech.com/project-manager-2/#project-manager",
+   "t": "Project Manager",
+   "c": "Netline",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://netlinetech.com/project-manager-2/",
+   "p": "",
+   "f": 1795509978957,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "lema.ai/careers/61.47B#operations-manager",
+   "t": "Operations Manager",
+   "c": "Lema",
+   "l": "SALES Account Executive - TOLA United State - Remote • Senior • Full-time PEOPLE & OPERATIONS Operations Manager Tel-Avi",
+   "w": "center",
+   "u": "https://www.lema.ai/careers/61.47B",
+   "p": "",
+   "f": 1795509978957,
+   "k": [
+    "Executive communication",
+    "Customer facing",
+    "Backend",
+    "Cybersecurity",
+    "Sales",
+    "Customer success",
+    "Operations"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
    "id": "/job/ISRAEL-Tel-Aviv-2A-Jabotinsky/Production-Director_R322814",
    "t": "Head of Project Management",
    "c": "SciPlay",
@@ -1219,17 +1524,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/senior-technical-project-manager-at-msd-4479200559",
    "p": "2026-11-26",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
-   "t": "Engineering Project Manager",
-   "c": "DRS RADA Technologies",
-   "l": "נתניה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
-   "p": "2026-11-25",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -2054,43 +2348,6 @@
    ],
    "y": 5,
    "src": "cm"
-  },
-  {
-   "id": "7483616",
-   "t": "Strategy & Operations Manager",
-   "c": "Wolt",
-   "l": "Ramat Gan, Israel",
-   "w": "center",
-   "u": "https://job-boards.greenhouse.io/wolt/jobs/7483616",
-   "p": "2026-10-29T09:32:28-04:00",
-   "f": 1793280748000,
-   "k": [
-    "Cross-functional",
-    "Roadmap",
-    "Dependencies",
-    "Planning",
-    "Risk management",
-    "Stakeholders",
-    "KPIs / metrics",
-    "Resource management",
-    "Executive communication",
-    "Process improvement",
-    "Program management",
-    "Implementation",
-    "Dashboards / reporting",
-    "Excel",
-    "AI / GenAI",
-    "Automation",
-    "Data analysis",
-    "Finance",
-    "Operations",
-    "HR / recruiting",
-    "Global environment",
-    "English",
-    "Hebrew"
-   ],
-   "y": 7,
-   "src": "gh"
   },
   {
    "id": "5015580101",
