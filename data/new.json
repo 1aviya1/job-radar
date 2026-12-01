@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T12:29:29.976Z",
- "count": 19,
+ "at": "2026-12-01T13:01:19.668Z",
+ "count": 18,
  "jobs": [
   {
    "id": "10.67F",
@@ -549,17 +549,6 @@
    ],
    "y": 2,
    "src": "lv"
-  },
-  {
-   "id": "100975676",
-   "t": "Board Design / Hardware Project Manager",
-   "c": "Veriti",
-   "l": "Tel Aviv-Yafo, Israel",
-   "w": "center",
-   "u": "https://careers.checkpoint.com/jobs/4172179/board-design-hardware-project-manager",
-   "p": "2026-11-30T02:15:51.000Z",
-   "f": 1796004951000,
-   "src": "getro"
   }
  ]
 }

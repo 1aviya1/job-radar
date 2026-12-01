@@ -1,6 +1,6 @@
 {
- "at": "2026-12-01T12:29:29.976Z",
- "count": 140,
+ "at": "2026-12-01T13:01:19.668Z",
+ "count": 135,
  "status": {
   "ok": 597,
   "total": 763
@@ -2736,6 +2736,52 @@
      "q": 81
     }
    ]
+  },
+  {
+   "run": "20261201130119",
+   "add": [
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
+     "t": "Principal Engineer, Project Management - Chip Design",
+     "c": "Nvidia",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
+     "f": 1795523369976,
+     "was": "/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
+     "t": "Manager, Project Management - Chip Design",
+     "c": "Nvidia",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
+     "f": 1795523369976,
+     "was": "/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "f": 1795437248000,
+     "was": "563431015246211"
+    }
+   ],
+   "gone": [
+    "100975676",
+    "/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1",
+    "/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459",
+    "563431015246211",
+    "97536727",
+    "96087156",
+    "10530892",
+    "69109763"
+   ],
+   "best": []
   }
  ]
 }
