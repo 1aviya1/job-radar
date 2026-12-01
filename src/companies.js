@@ -644,7 +644,6 @@ Frontegg|https://frontegg.com/careers|cm:frontegg/77.009
 Humanz|https://www.humanz.com/careers/|
 VC: Viola|https://careers.viola-group.com|getro:careers.viola-group.com#6263
 VC: Grove Ventures|https://careers.grovevc.com|getro:careers.grovevc.com#9398
-VC: Elron Ventures|https://careers.elronventures.com|getro:careers.elronventures.com
 VC: TLV Partners|https://jobs.tlv.partners|getro:jobs.tlv.partners
 VC: IBEX Investors|https://jobs.ibexinvestors.com|getro:jobs.ibexinvestors.com
 VC: Insight Partners|https://jobs.insightpartners.com|getro:jobs.insightpartners.com

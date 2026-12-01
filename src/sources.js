@@ -191,7 +191,7 @@ const SOURCES = {
         const i = html.indexOf('id="__NEXT_DATA__"');
         if (i < 0) { if (page > 1) break; throw new Error('Getro: no page data'); }
         // the page may name its collection ("network") id — the API with it is lighter, so use it when found
-        const net = !netTried && html.slice(i, i + 400000).match(/"network"\s*:\s*\{[^{}]*?"id"\s*:\s*(\d+)|"collectionId"\s*:\s*(\d+)/);
+        const net = !netTried && html.slice(i, i + 400000).match(/"network"\s*:\s*\{\s*"id"\s*:\s*"?(\d+)|"collectionId"\s*:\s*"?(\d+)/);
         netTried = true;
         if (net && ctx.broad) { try { const a = await getroApi(host, net[1] || net[2], B, ctx); if (a.length) return a; } catch (e) { if (e.message === 'BUDGET') throw e; } }
         const st = html.indexOf('>', i) + 1, en = html.indexOf('</script>', st);
