@@ -132,8 +132,8 @@ await pool(LIST, 10, async co => {
 //    request it makes and look for a known hiring system there. If there is none but the page lists jobs, the page itself
 //    becomes the source ("pg").
 // 2) Every run: read the "pg" careers pages in the browser.
-const ROLE_RX = /\b(manager|engineer|developer|director|lead|head|analyst|specialist|designer|architect|scientist|officer|coordinator|representative|executive|administrator|consultant|recruiter|partner|accountant|controller|intern|student|vp|devops|qa|sre|researcher|owner|expert|associate|advocate|writer|counsel|technician|operator|tpm|pmo)\b/i;
-const FOREIGN_RX = /\b(usa|u\.s\.|united states|new york|nyc|boston|san francisco|austin|chicago|seattle|atlanta|denver|toronto|canada|united kingdom|uk|london|germany|berlin|munich|france|paris|spain|madrid|barcelona|netherlands|amsterdam|poland|warsaw|krakow|ukraine|kyiv|india|bangalore|bengaluru|pune|singapore|japan|tokyo|australia|sydney|brazil|mexico|portugal|lisbon|romania|bulgaria|cyprus|dubai|ireland|dublin|switzerland|italy|sweden|denmark|emea|apac|latam|americas|north america|europe)\b/i;
+const ROLE_RX = /\b(manager|engineer|developer|director|lead|head|analyst|specialist|designer|architect|scientist|officer|coordinator|representative|executive|administrator|consultant|recruiter|partner|accountant|controller|intern|student|vp|devops|qa|sre|researcher|owner|expert|associate|advocate|writer|counsel|technician|operator)\b/i;
+const FOREIGN_RX = /\b(usa|u\.s\.|united states|new york|nyc|boston|san francisco|austin|chicago|seattle|atlanta|denver|toronto|canada|united kingdom|uk|london|germany|berlin|munich|france|paris|spain|madrid|barcelona|netherlands|amsterdam|poland|warsaw|krakow|ukraine|kyiv|india|bangalore|bengaluru|pune|singapore|japan|tokyo|australia|sydney|brazil|mexico|portugal|lisbon|romania|bulgaria|cyprus|dubai|ireland|dublin|switzerland|italy|sweden|denmark|emea|apac|latam|americas|north america|europe|bangkok|thailand|manila|philippines|vietnam|hong kong|shanghai|beijing|china|korea|seoul|taiwan|malaysia|kuala lumpur|indonesia|jakarta|hyderabad|chennai|delhi|mumbai|gurgaon|noida|cairo|istanbul|turkey|athens|greece|prague|budapest|vienna|zurich|stockholm|oslo|helsinki|copenhagen|belgrade|serbia|sofia|bucharest|cluj|lviv|tbilisi|armenia|yerevan|buenos aires|argentina|colombia|bogota|chile|santiago|sao paulo|costa rica|remote - us|remote, us)\b/i;
 async function readPage(page, u, reqs) {
   try { await page.goto(u, { waitUntil: 'domcontentloaded', timeout: 25000 }); } catch { }
   try { await page.waitForLoadState('networkidle', { timeout: 10000 }); } catch { }
@@ -160,9 +160,12 @@ async function pageJobs(page) {
     return out;
   }, ROLE_RX.source).catch(() => []);
   const base = page.url();
-  return raw.map(x => {
+  // a card without a location is assumed to be in Israel only when no card on the page names a place abroad
+  // (global companies list jobs from many countries on one page)
+  const anyForeign = raw.some(x => FOREIGN_RX.test(x.ctx) && !L.locationMatch(x.ctx));
+  return raw.filter(x => !/[™®]/.test(x.t)).map(x => {
     const w = L.locationMatch(x.ctx);
-    const loc = w ? x.ctx : FOREIGN_RX.test(x.ctx) ? 'abroad' : 'Israel';
+    const loc = w ? x.ctx : (anyForeign || FOREIGN_RX.test(x.ctx)) ? 'abroad' : 'Israel';
     const url = x.href || base;
     const slug = x.t.toLowerCase().replace(/[^a-z0-9א-ת]+/g, '-');
     return { id: ((x.href || base).replace(/^https?:\/\/(www\.)?/, '').split(/[?#]/)[0].slice(0, 110) + '#' + slug).slice(0, 160), title: x.t, url, loc, desc: x.ctx };
