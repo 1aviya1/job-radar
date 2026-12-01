@@ -11,7 +11,7 @@ class Budget {
     if (this.left <= 0) throw new Error('BUDGET');
     this.left--;
     const headers = { 'User-Agent': UA, 'Accept': 'application/json, text/html;q=0.9, */*;q=0.8', ...(init.headers || {}) };
-    const signal = typeof AbortSignal !== 'undefined' && AbortSignal.timeout ? AbortSignal.timeout(init.timeout || 9000) : undefined; // a slow site must never hang the whole run
+    const signal = typeof AbortSignal !== 'undefined' && AbortSignal.timeout ? AbortSignal.timeout(init.timeout || ((globalThis.process && process.env.GITHUB_ACTIONS) ? 20000 : 9000)) : undefined; // a slow site must never hang the whole run
     try { return await fetch(url, { ...init, headers, redirect: 'follow', cf: { cacheTtl: 0 }, signal }); }
     catch (e) { if (e && (e.name === 'TimeoutError' || e.name === 'AbortError')) { this.timeouts++; throw new Error('timeout'); } throw e; }
   }
@@ -101,7 +101,7 @@ const SOURCES = {
       const [slug, uid] = arg.split('/');
       const r = await B.fetch(`https://www.comeet.com/jobs/${arg}`);
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
-      const head = await readHead(r, 40000); // the full page carries every description (up to 2.5 MB) — too heavy to parse
+      const head = await readHead(r, (globalThis.process && process.env.GITHUB_ACTIONS) ? 160000 : 40000); // the full page carries every description (up to 2.5 MB) — too heavy to parse
       const tok = head.match(/["']token["']\s*:\s*["']([0-9A-F]{16,})["']/i);
       if (!tok) throw new Error('Comeet: no token — account deactivated or moved to another ATS');
       return comeetApiList(uid, tok[1], B);
