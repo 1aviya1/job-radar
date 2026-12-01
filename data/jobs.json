@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T10:25:46.048Z",
+ "at": "2026-12-01T10:38:20.636Z",
  "count": 137,
  "jobs": [
   {
@@ -1686,6 +1686,17 @@
    "src": "techmap"
   },
   {
+   "id": "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+   "t": "Project Operations Manager",
+   "c": "BIRD Aerosystems",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+   "p": "2026-11-17",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
    "id": "tm:linkedin.com/jobs/view/project-management-team-leader-at-drs-rada-technologies-4491715845",
    "t": "Project Management Team Leader",
    "c": "DRS RADA Technologies",
@@ -2025,33 +2036,6 @@
    ],
    "y": 6,
    "src": "cma"
-  },
-  {
-   "id": "A5.478",
-   "t": "Project Operations Manager",
-   "c": "BIRD Aerosystems",
-   "l": "Herzeliya | Herzliya | Israel",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
-   "p": "2026-11-17T14:25:03Z",
-   "f": 1794925503000,
-   "k": [
-    "Planning",
-    "Risk management",
-    "Budget",
-    "Resource management",
-    "Project management",
-    "Customer facing",
-    "Requirements",
-    "QA / testing",
-    "Finance",
-    "Operations",
-    "Procurement / supply chain",
-    "Engineering degree",
-    "Industrial engineering"
-   ],
-   "y": 0,
-   "src": "cm"
   },
   {
    "id": "C0.F51",
