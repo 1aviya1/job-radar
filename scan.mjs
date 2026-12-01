@@ -265,6 +265,60 @@ async function pageJobs(page) {
     return { id: ((x.href || base).replace(/^https?:\/\/(www\.)?/, '').split(/[?#]/)[0].slice(0, 110) + '#' + slug).slice(0, 160), title: x.t, url, loc, desc: x.ctx };
   }).filter(j => !/linkedin|facebook|twitter/i.test(j.url));
 }
+// ---------- AI reading of careers pages (Gemini, free tier) ----------
+// Only for pages the heuristic reader can't parse. Needs the repo secret GEMINI_API_KEY; without it nothing changes.
+// The free tier allows a few requests a minute, so calls are spaced out and capped per run.
+const GEMINI_KEY = process.env.GEMINI_API_KEY || '';
+const GEMINI_MODELS = (process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite,gemini-3.1-flash-lite,gemini-2.5-flash-lite,gemini-flash-lite-latest').split(',');
+let aiQueue = Promise.resolve(), aiCalls = 0, aiOk = 0, aiModel = '';
+async function gemini(prompt) {
+  for (const m of aiModel ? [aiModel] : GEMINI_MODELS) {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${GEMINI_KEY}`, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(60000),
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0, responseMimeType: 'application/json' } }),
+    });
+    if (r.status === 404 || r.status === 400 && !aiModel) continue; // model name not available — try the next one
+    if (!r.ok) throw new Error('Gemini HTTP ' + r.status);
+    aiModel = m;
+    const j = await r.json();
+    return (j.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('');
+  }
+  throw new Error('Gemini: no model available');
+}
+async function aiPageJobs(page, name) {
+  if (!GEMINI_KEY || aiCalls >= 80) return null;
+  aiCalls++;
+  const data = await page.evaluate(() => ({
+    url: location.href,
+    text: document.body.innerText.replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').slice(0, 14000),
+    links: [...document.querySelectorAll('a[href]')].map(a => [(a.innerText || '').trim().replace(/\s+/g, ' ').slice(0, 80), a.href]).filter(x => x[0] && /^https?:/.test(x[1])).slice(0, 200),
+  })).catch(() => null);
+  if (!data || data.text.length < 200) return null;
+  const prompt = `This is the careers page of the company "${name}" (${data.url}). List every open job position on it.
+Return JSON only: {"jobs":[{"title":"...","location":"...","url":"..."}]}. title: the job title exactly as written. location: as written on the page, "" if none.
+url: the link of that job, copied exactly from LINKS, or "" if none fits. Not jobs: departments, team names, generic "join us" or "open application" items, news, products.
+If the page lists no positions, return {"jobs":[]}.
+
+PAGE TEXT:
+${data.text}
+
+LINKS (text → url):
+${data.links.map(([t, h]) => t + ' → ' + h).join('\n').slice(0, 12000)}`;
+  // one request at a time, at least 5 s apart (free-tier rate limit)
+  const run = aiQueue.then(async () => { const t = Date.now(); try { return await gemini(prompt); } finally { const w = 5000 - (Date.now() - t); if (w > 0) await new Promise(r => setTimeout(r, w)); } });
+  aiQueue = run.catch(() => { });
+  let out;
+  try { out = JSON.parse(await run); } catch (e) { console.log('AI read failed for ' + name + ': ' + String(e.message || e).slice(0, 120)); return null; }
+  const links = new Set(data.links.map(x => x[1]));
+  const anyForeign = (out.jobs || []).some(x => FOREIGN_RX.test(x.location || '') && !L.locationMatch(x.location || ''));
+  return (out.jobs || []).filter(x => x && x.title && String(x.title).length < 120).map(x => {
+    const url = links.has(x.url) ? x.url : data.url;
+    const locTxt = String(x.location || '');
+    const loc = L.locationMatch(locTxt) ? locTxt : locTxt ? (FOREIGN_RX.test(locTxt) ? 'abroad' : locTxt) : anyForeign ? 'abroad' : 'Israel';
+    const slug = String(x.title).toLowerCase().replace(/[^a-z0-9א-ת]+/g, '-');
+    return { id: (url.replace(/^https?:\/\/(www\.)?/, '').split(/[?#]/)[0].slice(0, 110) + '#' + slug).slice(0, 160), title: String(x.title).trim(), url, loc };
+  });
+}
 async function browserPass() {
   const due = LIST.filter(co => { const cs = state.companies[co.n]; return cs && !cs.ok && !cs.src && cs.tried === now && (!cs.bt || now - cs.bt > 7 * DAY || cs.bv !== DETECT_VER); });
   const pgs = LIST.filter(co => { const cs = state.companies[co.n]; return cs && cs.src && cs.src.t === 'pg' && (cs.h || '') === co.h; });
@@ -332,8 +386,15 @@ async function browserPass() {
           if (/page not found|this page has moved|doesn.t exist|404/i.test(title + ' ' + text.slice(0, 200))) { Object.assign(cs, { ok: false, src: null, tried: 0, total: 0, il: 0, err: 'careers page moved (404) — searching again from the homepage' }); }
           else if (NO_OPENINGS_RX.test(text)) { await scanOne(co, []); cs.note = 'no open positions right now'; pgOk++; }
           else {
-            const why = BLOCKED_RX.test(title + ' ' + text.slice(0, 400)) || text.length < 80 ? 'the careers page blocks automated access or did not load' : 'no job list on the careers page that the scanner can read (search portal or a different page)';
-            Object.assign(cs, { ok: false, total: 0, il: 0, err: why });
+            const blocked = BLOCKED_RX.test(title + ' ' + text.slice(0, 400)) || text.length < 80;
+            // no list the heuristic reader understands: ask an AI model to read the page (free Gemini key, when set)
+            const ai = blocked ? null : await aiPageJobs(page, co.n);
+            if (ai && ai.length) { delete cs.pgdiag; await scanOne(co, ai); cs.note = 'read with AI'; pgOk++; aiOk++; }
+            else if (ai && !ai.length) { await scanOne(co, []); cs.note = 'no open positions right now (AI)'; pgOk++; }
+            else {
+              const why = blocked ? 'the careers page blocks automated access or did not load' : 'no job list on the careers page that the scanner can read (search portal or a different page)';
+              Object.assign(cs, { ok: false, total: 0, il: 0, err: why });
+            }
           }
         }
       }
@@ -412,6 +473,7 @@ async function browserPass() {
     else cs.err = (cs.err + ' ; ' + (diag || (cands.length ? 'browser: candidates failed' : 'browser: nothing'))).slice(0, 1200);
   });
   await browser.close();
+  console.log(`AI page reading: ${GEMINI_KEY ? `${aiOk} pages read of ${aiCalls} asked (model ${aiModel || 'none'})` : 'off (no GEMINI_API_KEY secret)'}`);
   console.log(`browser pass: careers pages read ${pgOk}/${pgs.length}; discovery ${found} found of ${tried} tried (${due.length} due) in ${Math.round((Date.now() - tStart) / 1000)}s`);
 }
 await browserPass();
