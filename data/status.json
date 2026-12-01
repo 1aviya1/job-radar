@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T09:51:56.013Z",
- "ok": 579,
- "total": 770,
- "seconds": 393,
+ "at": "2026-12-01T10:09:18.558Z",
+ "ok": 704,
+ "total": 763,
+ "seconds": 882,
  "companies": [
   {
    "n": "Wix",
@@ -134,11 +134,11 @@
   },
   {
    "n": "Papaya Global",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.papayaglobal.com/careers/, 919b) hosts:  ; gh:papayaglobal → HTTP 404 ; lv:papayaglobal → HTTP 404 ; ab:papayaglobal → HTTP 404 ; bz:papayaglobal → HTTP 404 ; rc:papayaglobal → HTTP 404 ; browser: no ATS and no job list (https://www.papayaglobal.com/careers/) hosts: "
+   "src": "pg:https://www.papayaglobal.com/careers/",
+   "ok": true,
+   "total": 40,
+   "il": 4,
+   "err": ""
   },
   {
    "n": "Wiz",
@@ -216,7 +216,7 @@
    "n": "Gong",
    "src": "gh:gongio",
    "ok": true,
-   "total": 77,
+   "total": 76,
    "il": 7,
    "err": ""
   },
@@ -390,11 +390,11 @@
   },
   {
    "n": "Radware",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.radware.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.radware.com/careers/, 118259b) hosts:  ; gh:radware → HTTP 404 ; lv:radware → HTTP 404 ; ab:radware → HTTP 404 ; bz:radware → HTTP 404 ; rc:radware → HTTP 404 ; browser: no ATS and no job list (https://www.radware.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "AudioCodes",
@@ -462,11 +462,11 @@
   },
   {
    "n": "Kornit Digital",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.kornit.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://careers.kornit.com/all-positions/: no ATS found ; careers page: no ATS found (HTTP 200, https://careers.kornit.com/, 69342b) hosts: gmpg.org browser.sentry-cdn.com kornit.com open.spotify.com help.comeet.co wordpress.org ; gh:kornitdigital → HTTP 404 ; lv:kornitdigital → HTTP 404 ; ab:kornitdigital → HTTP 404 ; bz:kornitdigital → HTTP 404 ; rc:kornitdigital → HTTP 404 ; browser: no ATS and no job list (https://www.kornit.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Stratasys",
@@ -592,8 +592,8 @@
    "n": "Port",
    "src": "cma:59.004/954414C02550414C4AA01BFC12A81BFC2550",
    "ok": true,
-   "total": 23,
-   "il": 7,
+   "total": 21,
+   "il": 6,
    "err": ""
   },
   {
@@ -646,11 +646,11 @@
   },
   {
    "n": "Oligo Security",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.oligo.security/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.oligo.security/careers, 5802b) hosts: cdn.prod.website-files.com d3e54v103j8qbb.cloudfront.net ; gh:oligosecurity → HTTP 404 ; lv:oligosecurity → HTTP 404 ; ab:oligosecurity → HTTP 404 ; bz:oligosecurity → HTTP 404 ; rc:oligosecurity → HTTP 404 ; browser: no ATS and no job list (https://www.oligo.security/careers) hosts: webflow.services redditstatic.com 6sc.co snitcher.com ahrefs.com amazonaws.com reddit.com hsadspixel.net hscollectedforms.net zi-scripts.com"
+   "err": ""
   },
   {
    "n": "Sygnia",
@@ -718,11 +718,11 @@
   },
   {
    "n": "StarkWare",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://starkware.co/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://starkware.co/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://starkware.co/careers/, 95608b) hosts: gmpg.org strk20.starknet.io github.com docs.starknet.io cairo-lang.org generatepress.com ; gh:starkware → HTTP 404 ; lv:starkware → HTTP 404 ; ab:starkware → HTTP 404 ; bz:starkware → HTTP 404 ; rc:starkware → HTTP 404 ; browser: no ATS and no job list (https://starkware.co/careers/) hosts: fullstory.com gspeech.io"
+   "err": ""
   },
   {
    "n": "eToro",
@@ -806,11 +806,11 @@
   },
   {
    "n": "Foretellix",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.foretellix.com/career/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.foretellix.com/career/: no ATS found ; careers page: no ATS found (HTTP 404, https://www.foretellix.com/careers/, 79175b) hosts: gmpg.org clarity.ms js.hsforms.net foretellix.cn js.hs-scripts.com ; gh:foretellix → HTTP 404 ; lv:foretellix → HTTP 404 ; ab:foretellix → HTTP 404 ; bz:foretellix → HTTP 404 ; rc:foretellix → HTTP 404 ; browser: no ATS and no job list (https://www.foretellix.com/career/) hosts: hscollectedforms.net hsadspixel.net hubapi.com"
+   "err": ""
   },
   {
    "n": "Cognata",
@@ -872,8 +872,8 @@
    "n": "Glassbox",
    "src": "gh:glassboxltd",
    "ok": true,
-   "total": 7,
-   "il": 3,
+   "total": 6,
+   "il": 2,
    "err": ""
   },
   {
@@ -886,11 +886,11 @@
   },
   {
    "n": "Cybereason",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.levelblue.com/company/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.levelblue.com/company/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.levelblue.com/, 108005b) hosts: js.hs-banner.com js.hs-analytics.net api.hubapi.com js-na1.hs-scripts.com fusion.trustwave.com console.us.mailmarshal.cloud nest.cybereason.com securitycolony.com ; gh:cybereason → HTTP 404 ; lv:cybereason → HTTP 404 ; ab:cybereason → HTTP 404 ; bz:cybereason → HTTP 404 ; rc:cybereason → HTTP 404 ; browser: no ATS and no job list (https://www.levelblue.com/company/careers) hosts: cybereason.com hscollectedforms.net hsadspixel.net usemessages.com hubapi.com neverbounce.com mouseflow.com webexperiences.com hsappstatic.net zi-scripts.com elfsightcdn.com elfsight.com"
+   "err": ""
   },
   {
    "n": "Okta",
@@ -1063,10 +1063,10 @@
   {
    "n": "Microsoft",
    "src": "ef:apply.careers.microsoft.com/microsoft.com",
-   "ok": false,
+   "ok": true,
    "total": 3,
    "il": 3,
-   "err": "HTTP 403"
+   "err": ""
   },
   {
    "n": "Amazon / AWS",
@@ -1206,11 +1206,11 @@
   },
   {
    "n": "Wochit",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.wochit.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.wochit.com/careers/, 15970b) hosts:  ; gh:wochit → HTTP 404 ; lv:wochit → HTTP 404 ; ab:wochit → HTTP 404 ; bz:wochit → HTTP 404 ; rc:wochit → HTTP 404 ; browser: no ATS and no job list (https://www.wochit.com/careers/) hosts: bootstrapcdn.com"
+   "err": ""
   },
   {
    "n": "Personetics",
@@ -1238,11 +1238,11 @@
   },
   {
    "n": "Spot by NetApp",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.netapp.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.netapp.com/careers/, 380b) hosts:  ; gh:spotbynetapp → HTTP 404 ; lv:spotbynetapp → HTTP 404 ; ab:spotbynetapp → HTTP 404 ; bz:spotbynetapp → HTTP 404 ; rc:spotbynetapp → HTTP 404 ; browser: no ATS and no job list (https://www.netapp.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Intuit Israel",
@@ -1358,19 +1358,19 @@
   },
   {
    "n": "Elbit Systems",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://elbitsystemscareer.com/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://elbitsystemscareer.com/, 10841b) hosts:  ; gh:elbitsystems → HTTP 404 ; lv:elbitsystems → HTTP 404 ; ab:elbitsystems → HTTP 404 ; bz:elbitsystems → HTTP 404 ; rc:elbitsystems → HTTP 404 ; browser: no ATS and no job list (https://elbitsystemscareer.com/) hosts: on.aws"
+   "err": ""
   },
   {
    "n": "IAI - Israel Aerospace Industries",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://jobs.iai.co.il/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 247, https://jobs.iai.co.il/, 576b) hosts:  ; gh:iaiisraelaerospaceindustries → HTTP 404 ; lv:iaiisraelaerospaceindustries → HTTP 404 ; ab:iaiisraelaerospaceindustries → HTTP 404 ; bz:iaiisraelaerospaceindustries → HTTP 404 ; rc:iaiisraelaerospaceindustries → HTTP 404 ; browser: no ATS and no job list (https://jobs.iai.co.il/) hosts: "
+   "err": ""
   },
   {
    "n": "Matrix",
@@ -1422,11 +1422,11 @@
   },
   {
    "n": "OpenWeb",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.openweb.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.openweb.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.openweb.com/careers/, 81732b) hosts: gmpg.org threads.net openwebdoc.readme.io ; gh:openweb → HTTP 404 ; lv:openweb → HTTP 404 ; ab:openweb → HTTP 404 ; bz:openweb → HTTP 404 ; rc:openweb → HTTP 404 ; browser: no ATS and no job list (https://www.openweb.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Altshare",
@@ -1438,11 +1438,11 @@
   },
   {
    "n": "Cheetah",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://gocheetah.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://gocheetah.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://gocheetah.com/careers/, 33418b) hosts:  ; gh:cheetah → HTTP 404 ; lv:cheetah → HTTP 404 ; ab:cheetah → HTTP 404 ; bz:cheetah → HTTP 404 ; rc:cheetah → HTTP 404 ; browser: no ATS and no job list (https://gocheetah.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "RedHill Biopharma",
@@ -1478,11 +1478,11 @@
   },
   {
    "n": "Microchip",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.microchip.com/en-us/about/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.microchip.com/en-us/about/careers, 402b) hosts:  ; gh:microchip → HTTP 404 ; lv:microchip → HTTP 404 ; ab:microchip → HTTP 404 ; bz:microchip → HTTP 404 ; rc:microchip → HTTP 404 ; browser: no ATS and no job list (https://www.microchip.com/en-us/about/careers) hosts: "
+   "err": ""
   },
   {
    "n": "Argus Cyber Security",
@@ -1502,11 +1502,11 @@
   },
   {
    "n": "Tata Consultancy Services",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.tcs.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.tcs.com/careers, 372b) hosts:  ; gh:tataconsultancyservices → HTTP 404 ; lv:tataconsultancyservices → HTTP 404 ; ab:tataconsultancyservices → HTTP 404 ; bz:tataconsultancyservices → HTTP 404 ; rc:tataconsultancyservices → HTTP 404 ; browser: no ATS and no job list (https://www.tcs.com/careers) hosts: "
+   "err": ""
   },
   {
    "n": "EX.CO",
@@ -1574,11 +1574,11 @@
   },
   {
    "n": "Factify",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.factify.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:A9.00F → HTTP 404 ; careers link https://www.factify.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.factify.com/careers, 29635b) hosts: calendly.com ; gh:factify → HTTP 404 ; lv:factify → HTTP 404 ; ab:factify → HTTP 404 ; bz:factify → HTTP 404 ; rc:factify → HTTP 404 ;  ; cm:A9.00F/DA.27B → Comeet: no token — account deactivated or moved to another A"
+   "err": ""
   },
   {
    "n": "Cyberbit",
@@ -1586,15 +1586,15 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:Cyberbit/C3.00E → Comeet: no token — account deactivated or moved to another ATS ; careers link https://www.cyberbit.com/company/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.cyberbit.com/, 213915b) hosts: gmpg.org b2bjsstore.s3.us-west-2.amazonaws.com readiness.cyber-range.com cyberbit-com.trustcenter.scytale.ai ; gh:cyberbit → HTTP 404 ; lv:cyberbit → HTTP 404 ; ab:cyberbit → HTTP 404 ; bz:cyberbit → HTTP 404 ; rc:cyberbit → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: cyberbit.com"
+   "err": "Source not found: cm:Cyberbit/C3.00E → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 200, https://www.cyberbit.com/, 212b) hosts:  ; gh:cyberbit → HTTP 404 ; lv:cyberbit → HTTP 404 ; ab:cyberbit → HTTP 404 ; bz:cyberbit → HTTP 404 ; rc:cyberbit → HTTP 404 ; browser: no ATS and no job list (https://www.cyberbit.com/careers/) hosts: mysitearea.com"
   },
   {
    "n": "Silentium",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.silentium.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.silentium.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.silentium.com/careers/, 78772b) hosts:  ; gh:silentium → HTTP 404 ; lv:silentium → HTTP 404 ; ab:silentium → HTTP 404 ; bz:silentium → HTTP 404 ; rc:silentium → HTTP 404 ; browser: no ATS and no job list (https://www.silentium.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Jifiti",
@@ -1622,11 +1622,11 @@
   },
   {
    "n": "Edusoft",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://edusoftlearning.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://edusoftlearning.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://edusoftlearning.com/careers/, 87213b) hosts: gmpg.org static.addtoany.com ; gh:edusoft → HTTP 404 ; lv:edusoft → HTTP 404 ; ab:edusoft → HTTP 404 ; bz:edusoft → HTTP 404 ; rc:edusoft → HTTP 404 ; browser: no ATS and no job list (https://edusoftlearning.com/careers/) hosts: addtoany.com"
+   "err": ""
   },
   {
    "n": "NTT",
@@ -1662,19 +1662,19 @@
   },
   {
    "n": "MASSIVit 3D Printing Technologies",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.massivit3d.com/career/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:massivit/39.007 → Comeet: no token — account deactivated or moved to another ATS ; careers link https://www.massivit3d.com/career/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.massivit3d.com/, 565018b) hosts: gmpg.org wponetap.com js.hs-scripts.com ; gh:massivit3dprintingtechnologies → HTTP 404 ; lv:massivit3dprintingtechnologies → HTTP 404 ; ab:massivit3dprintingtechnologies → HTTP 404 ; bz:massivit3dprintingtechnologies → HTTP 404 ; rc:massivit3dprintingtechnologies → HTTP 404 ; browser: no ATS and no job list (https://www.massivit3d.com/career/) hosts: hscollectedforms.net hsadspixel.net hubapi.com run.app"
+   "err": ""
   },
   {
    "n": "Bio-Rad Laboratories",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.bio-rad.com/en-in/corporate/careers?ID=1004",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.bio-rad.com/en-in/corporate/careers?ID=1004, 3926b) hosts:  ; gh:bioradlaboratories → HTTP 404 ; lv:bioradlaboratories → HTTP 404 ; ab:bioradlaboratories → HTTP 404 ; bz:bioradlaboratories → HTTP 404 ; rc:bioradlaboratories → HTTP 404 ; browser: no ATS and no job list (https://www.bio-rad.com/en-in/corporate/careers?ID=1004) hosts: "
+   "err": ""
   },
   {
    "n": "Placer.ai",
@@ -1720,8 +1720,8 @@
    "n": "Quantum Machines",
    "src": "cm:quantummachines/D6.000",
    "ok": true,
-   "total": 90,
-   "il": 25,
+   "total": 91,
+   "il": 26,
    "err": ""
   },
   {
@@ -1766,11 +1766,11 @@
   },
   {
    "n": "Whaleapp",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.whaleapp.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.whaleapp.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.whaleapp.com/careers-creative, 597808b) hosts: static.wixstatic.com static.parastorage.com siteassets.parastorage.com browser.sentry-cdn.com ; gh:whaleapp → HTTP 404 ; lv:whaleapp → HTTP 404 ; ab:whaleapp → HTTP 404 ; bz:whaleapp → HTTP 404 ; rc:whaleapp → HTTP 404 ; browser: no ATS and no job list (https://www.whaleapp.com/careers) hosts: wix.com wixapps.net"
+   "err": ""
   },
   {
    "n": "Paradox",
@@ -1806,11 +1806,11 @@
   },
   {
    "n": "Yahoo!",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.yahooinc.com/careers/contact-us.html",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://s.yimg.com/cv/apiv2/yahooincsites/careers/css/fonts_v2.1.min.css: no ATS found ; careers page: no ATS found (HTTP 200, https://www.yahooinc.com/careers/, 81079b) hosts: s.yimg.com cdn.prod.website-files.com legal.yahoo.com beboundless.jp ; gh:yahoo → HTTP 404 ; lv:yahoo → HTTP 404 ; ab:yahoo → HTTP 404 ; bz:yahoo → HTTP 404 ; rc:yahoo → HTTP 404 ; browser: no ATS and no job list (https://www.yahooinc.com/careers/) hosts: yimg.com yahoo.com"
+   "err": ""
   },
   {
    "n": "Contrast Security Israel",
@@ -1848,8 +1848,8 @@
    "n": "Mixtiles",
    "src": "gh:mixtiles",
    "ok": true,
-   "total": 13,
-   "il": 10,
+   "total": 14,
+   "il": 11,
    "err": ""
   },
   {
@@ -1862,11 +1862,11 @@
   },
   {
    "n": "Septier Communication",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.septier.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.septier.com/careers/, 3437b) hosts: answers.netlify.com ; gh:septiercommunication → HTTP 404 ; lv:septiercommunication → HTTP 404 ; ab:septiercommunication → HTTP 404 ; bz:septiercommunication → HTTP 404 ; rc:septiercommunication → HTTP 404 ; browser: no ATS and no job list (https://www.septier.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Browzwear",
@@ -1877,20 +1877,12 @@
    "err": ""
   },
   {
-   "n": "89bio",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.roche.com/innovation/partnering/areas-of-interest/cardiovascular-metabolic-dis, 451690b) hosts: assets.adobedtm.com nature.com who.int diabetesatlas.org ; gh:89bio → HTTP 404 ; lv:89bio → HTTP 404 ; ab:89bio → HTTP 404 ; bz:89bio → HTTP 404 ; rc:89bio → HTTP 404 ; browser: no ATS and no job list (https://www.roche.com/innovation/partnering/areas-of-interest/cardiovascular-met) hosts: 89bio.com adobedtm.com adobedc.net"
-  },
-  {
    "n": "Schneider Electric",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://careers.se.com/united-states",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.se.com/us/en/about-us/careers/overview.jsp, 423b) hosts:  ; gh:schneiderelectric → HTTP 404 ; lv:schneiderelectric → HTTP 404 ; ab:schneiderelectric → HTTP 404 ; bz:schneiderelectric → HTTP 404 ; rc:schneiderelectric → HTTP 404 ; browser: no ATS and no job list (https://careers.se.com/united-states) hosts: "
+   "err": ""
   },
   {
    "n": "Rail Vision",
@@ -1902,11 +1894,11 @@
   },
   {
    "n": "Loox",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://loox.app/careers?53496f12_page=2",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://loox.app/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://loox.app/careers, 186479b) hosts: cdn.prod.website-files.com use.typekit.net images.loox.io help.loox.io loox-demo-store.myshopify.com reviewers.com loox.io glassdoor.com apps.shopify.com d3e54v103j8qbb.cloudfront.net ; gh:loox → HTTP 404 ; lv:loox → HTTP 404 ; ab:loox → HTTP 404 ; bz:loox → HTTP 404 ; rc:loox → HTTP 404 ; browser: no ATS and no job list (https://loox.app/careers?53496f12_page=1) hosts: unpkg.com jetboost.io userway.org t.co"
+   "err": ""
   },
   {
    "n": "ScaleOps",
@@ -1918,11 +1910,11 @@
   },
   {
    "n": "Sharegain",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: tt:www → HTTP 404 ; gh:sharegain → HTTP 404 ; lv:sharegain → HTTP 404 ; ab:sharegain → HTTP 404 ; bz:sharegain → HTTP 404 ; rc:sharegain → HTTP 404 ;  ; tt:www → HTTP 404"
+   "src": "tt:careers.sharegain.com",
+   "ok": true,
+   "total": 7,
+   "il": 2,
+   "err": ""
   },
   {
    "n": "Harness",
@@ -1950,11 +1942,11 @@
   },
   {
    "n": "Toga Networks",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers link https://toganetworks.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://toganetworks.com/careers/, 31678b) hosts: gmpg.org toga-jobs.hunterhrms.com ; gh:toganetworks → HTTP 404 ; lv:toganetworks → HTTP 404 ; ab:toganetworks → HTTP 404 ; bz:toganetworks → HTTP 404 ; rc:toganetworks → HTTP 404 ; browser: no ATS and no job list (https://toganetworks.com/careers/) hosts: acsbapp.com"
+   "src": "pg:http://toga-jobs.hunterhrms.com/",
+   "ok": true,
+   "total": 17,
+   "il": 17,
+   "err": ""
   },
   {
    "n": "DoiT",
@@ -1970,7 +1962,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:airwayz/79.009 → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 200, https://www.airwayz.co/, 264027b) hosts: yours-tim.com ; gh:airwayzdrones → HTTP 404 ; lv:airwayzdrones → HTTP 404 ; ab:airwayzdrones → HTTP 404 ; bz:airwayzdrones → HTTP 404 ; rc:airwayzdrones → HTTP 404 ; browser: no ATS and no job list (https://www.airwayz.co/) hosts: "
+   "err": "Source not found: cm:airwayz/79.009 → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 200, https://www.airwayz.co/, 264027b) hosts: yours-tim.com ; gh:airwayzdrones → HTTP 404 ; lv:airwayzdrones → HTTP 404 ; ab:airwayzdrones → HTTP 404 ; bz:airwayzdrones → HTTP 404 ; rc:airwayzdrones → HTTP 404 ; browser: no ATS and no job list (https://www.airwayz.co/careers) hosts: "
   },
   {
    "n": "EViation Aircraft",
@@ -1978,31 +1970,23 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.eviation.com/careers/, 114b) hosts:  ; gh:eviationaircraft → HTTP 404 ; lv:eviationaircraft → HTTP 404 ; ab:eviationaircraft → HTTP 404 ; bz:eviationaircraft → HTTP 404 ; rc:eviationaircraft → HTTP 404 ; browser: no ATS and no job list (https://www.eviation.com/lander) hosts: wsimg.com godaddy.com secureserver.net trustpilot.com"
-  },
-  {
-   "n": "BiomX",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://tesserainc.ai/, 599537b) hosts: gmpg.org 1739174.ir365connect.com wponetap.com go.elementor.com ; gh:biomx → HTTP 404 ; lv:biomx → HTTP 404 ; ab:biomx → HTTP 404 ; bz:biomx → HTTP 404 ; rc:biomx → HTTP 404 ; browser: no ATS and no job list (https://tesserainc.ai/) hosts: biomx.com thlsq.ai t.co"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.eviation.com/careers/, 114b) hosts:  ; gh:eviationaircraft → HTTP 404 ; lv:eviationaircraft → HTTP 404 ; ab:eviationaircraft → HTTP 404 ; bz:eviationaircraft → HTTP 404 ; rc:eviationaircraft → HTTP 404 ; browser: no ATS and no job list (https://www.eviation.com/lander) hosts: wsimg.com godaddy.com trustpilot.com secureserver.net"
   },
   {
    "n": "Engageli",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.engageli.com/jobs",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.engageli.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.engageli.com/careers, 124529b) hosts: static.claydar.com js.hsforms.net ; gh:engageli → HTTP 404 ; lv:engageli → HTTP 404 ; ab:engageli → HTTP 404 ; bz:engageli → HTTP 404 ; rc:engageli → HTTP 404 ; browser: no ATS and no job list (https://www.engageli.com/jobs) hosts: claydar.com unpkg.com lfeeder.com hscollectedforms.net usemessages.com termly.io"
+   "err": ""
   },
   {
    "n": "Manpowergroup Israel Holdings",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.manpowergroup.com/en/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.manpowergroup.com/en/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.manpowergroup.com/en/careers, 86296b) hosts: js.live.net manpower.com experis.com mpgtalentsolutions.com privacy.truste.com privacy-policy.truste.com ; gh:manpowergroupisraelholdings → HTTP 404 ; lv:manpowergroupisraelholdings → HTTP 404 ; ab:manpowergroupisraelholdings → HTTP 404 ; bz:manpowergroupisraelholdings → HTTP 404 ; rc:manpowergroupisraelholdings → HTTP 404 ; browser: no ATS and no job list (https://www.manpowergroup.com/en/careers) hosts: "
+   "err": ""
   },
   {
    "n": "Fabric",
@@ -2038,11 +2022,11 @@
   },
   {
    "n": "BigaBid",
-   "src": "",
-   "ok": false,
+   "src": "pg:http://www.bigabid.com/careers/?ki-cf-botcl=1",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link http://www.bigabid.com/careers/?ki-cf-botcl=1: no ATS found ; careers page: no ATS found (HTTP 403, http://www.bigabid.com/careers/, 1360b) hosts:  ; gh:bigabid → HTTP 404 ; lv:bigabid → HTTP 404 ; ab:bigabid → HTTP 404 ; bz:bigabid → HTTP 404 ; rc:bigabid → HTTP 404 ; browser: no ATS and no job list (http://www.bigabid.com/careers/?ki-cf-botcl=1) hosts: "
+   "err": ""
   },
   {
    "n": "EyeClick",
@@ -2070,11 +2054,11 @@
   },
   {
    "n": "Access Fintech",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.accessfintech.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.accessfintech.com/careers/, 90772b) hosts: js-na2.hsforms.net js-na2.hs-scripts.com ; gh:accessfintech → HTTP 404 ; lv:accessfintech → HTTP 404 ; ab:accessfintech → HTTP 404 ; bz:accessfintech → HTTP 404 ; rc:accessfintech → HTTP 404 ; browser: no ATS and no job list (https://www.accessfintech.com/careers/) hosts: hsappstatic.net"
+   "err": ""
   },
   {
    "n": "vHive",
@@ -2126,19 +2110,19 @@
   },
   {
    "n": "SICK",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.sick.com/us/en/company/careers-at-sick/w/careers-listings",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.sick.com/us/en/company/careers-at-sick/w/careers-listings, 1809b) hosts:  ; gh:sick → HTTP 404 ; lv:sick → HTTP 404 ; ab:sick → HTTP 404 ; bz:sick → HTTP 404 ; rc:sick → HTTP 404 ; browser: no ATS and no job list (https://www.sick.com/us/en/company/careers-at-sick/w/careers-listings) hosts: "
+   "err": ""
   },
   {
    "n": "ImageSat International",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://imagesatintl.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://imagesatintl.com/careers/, 35919b) hosts: static.addtoany.com titan-branding.com codo.ltd eoidev.co.il widget.tabnav.com tabnav.com ; gh:imagesatinternational → HTTP 404 ; lv:imagesatinternational → HTTP 404 ; ab:imagesatinternational → HTTP 404 ; bz:imagesatinternational → HTTP 404 ; rc:imagesatinternational → HTTP 404 ; browser: no ATS and no job list (https://imagesatintl.com/careers/) hosts: addtoany.com tabnav.com co.il"
+   "err": ""
   },
   {
    "n": "SciPlay",
@@ -2150,11 +2134,11 @@
   },
   {
    "n": "Teva Pharmaceuticals",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.tevapharm.com/your-career/what-we-do/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.tevapharm.com/your-career/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.tevapharm.com/your-career/, 133180b) hosts: portal.allyable.com clarity.ms careers.teva tapi.com medis.is ; gh:tevapharmaceuticals → HTTP 404 ; lv:tevapharmaceuticals → HTTP 404 ; ab:tevapharmaceuticals → HTTP 404 ; bz:tevapharmaceuticals → HTTP 404 ; rc:tevapharmaceuticals → HTTP 404 ; browser: no ATS and no job list (https://www.tevapharm.com/your-career/applicant-security-disclaimer/) hosts: allyable.com azure.com"
+   "err": ""
   },
   {
    "n": "Exodigo",
@@ -2166,11 +2150,11 @@
   },
   {
    "n": "Pomvom",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.pomvom.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.pomvom.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.pomvom.com/careers, 478862b) hosts: static.wixstatic.com static.parastorage.com siteassets.parastorage.com browser.sentry-cdn.com ; gh:pomvom → HTTP 404 ; lv:pomvom → HTTP 404 ; ab:pomvom → HTTP 404 ; bz:pomvom → HTTP 404 ; rc:pomvom → HTTP 404 ; browser: no ATS and no job list (https://www.pomvom.com/careers) hosts: wix.com wixapps.net colinmakessoftware.com filesusr.com dropboardhq.com rsms.me"
+   "err": ""
   },
   {
    "n": "XTEND",
@@ -2190,19 +2174,19 @@
   },
   {
    "n": "Avgol",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.avgol.com/about-us/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.avgol.com/about-us/careers/, 149677b) hosts: gmpg.org designbyph.co.uk ; gh:avgol → HTTP 404 ; lv:avgol → HTTP 404 ; ab:avgol → HTTP 404 ; bz:avgol → HTTP 404 ; rc:avgol → HTTP 404 ; browser: no ATS and no job list (https://www.avgol.com/about-us/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Clariter",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://clariter.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://clariter.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://clariter.com/careers/, 50422b) hosts: clariter.traffit.com userway.org ; gh:clariter → HTTP 404 ; lv:clariter → HTTP 404 ; ab:clariter → HTTP 404 ; bz:clariter → HTTP 404 ; rc:clariter → HTTP 404 ; browser: no ATS and no job list (https://clariter.com/careers/) hosts: traffit.com chimpstatic.com userway.org"
+   "err": ""
   },
   {
    "n": "Oracle",
@@ -2230,11 +2214,11 @@
   },
   {
    "n": "BiltOn",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: tt:app → Teamtailor: no feed ; gh:bilton → HTTP 404 ; lv:bilton → HTTP 404 ; ab:bilton → HTTP 404 ; bz:bilton → HTTP 404 ; rc:bilton → HTTP 404 ;  ; tt:app → Teamtailor: no feed"
+   "src": "tt:careers.bilton.tech",
+   "ok": true,
+   "total": 5,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Cynet",
@@ -2254,11 +2238,11 @@
   },
   {
    "n": "PayEm",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.payem.co/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.payem.co/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.payem.co/careers, 101955b) hosts: app.payemcard.com ; gh:payem → HTTP 404 ; lv:payem → HTTP 404 ; ab:payem → HTTP 404 ; bz:payem → HTTP 404 ; rc:payem → HTTP 404 ; browser: no ATS and no job list (https://www.payem.co/careers) hosts: acsbapp.com"
+   "err": ""
   },
   {
    "n": "888",
@@ -2318,11 +2302,11 @@
   },
   {
    "n": "PeriGen",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://perigen.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://perigen.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://perigen.com/careers/, 105551b) hosts: assets.adobedtm.com halma.com awhonn.org foundationforsmfm.org synovaassociates.com aicpa.org ; gh:perigen → HTTP 404 ; lv:perigen → HTTP 404 ; ab:perigen → HTTP 404 ; bz:perigen → HTTP 404 ; rc:perigen → HTTP 404 ; browser: no ATS and no job list (https://perigen.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Allied Universal Electronic Monitoring International",
@@ -2334,11 +2318,11 @@
   },
   {
    "n": "Aspect Imaging",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://aspectimaging.com/about-us/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://aspectimaging.com/about-us/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://aspectimaging.com/about-us/careers/, 39140b) hosts:  ; gh:aspectimaging → HTTP 404 ; lv:aspectimaging → HTTP 404 ; ab:aspectimaging → HTTP 404 ; bz:aspectimaging → HTTP 404 ; rc:aspectimaging → HTTP 404 ; browser: no ATS and no job list (https://aspectimaging.com/about-us/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Windward",
@@ -2422,11 +2406,11 @@
   },
   {
    "n": "TEOCO",
-   "src": "",
-   "ok": false,
-   "total": 0,
+   "src": "pg:https://www.teoco.com/careers/",
+   "ok": true,
+   "total": 10,
    "il": 0,
-   "err": "Source not found: careers link https://www.teoco.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.teoco.com/, 375924b) hosts: teocoaircom.com ; gh:teoco → HTTP 404 ; lv:teoco → HTTP 404 ; ab:teoco → HTTP 404 ; bz:teoco → HTTP 404 ; rc:teoco → HTTP 404 ;  ; tt:na → HTTP 404"
+   "err": ""
   },
   {
    "n": "Daisy",
@@ -2446,11 +2430,11 @@
   },
   {
    "n": "EndoSpan",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.endospan.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.endospan.com/careers, 2046b) hosts: static.parastorage.com ; gh:endospan → HTTP 404 ; lv:endospan → HTTP 404 ; ab:endospan → HTTP 404 ; bz:endospan → HTTP 404 ; rc:endospan → HTTP 404 ; browser: no ATS and no job list (https://www.endospan.com/careers) hosts: wix.com"
+   "err": ""
   },
   {
    "n": "KMS Lighthouse",
@@ -2470,11 +2454,11 @@
   },
   {
    "n": "Ford Motor",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://corporate.ford.com/careers.html",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://corporate.ford.com/careers.html, 388b) hosts:  ; gh:fordmotor → HTTP 404 ; lv:fordmotor → HTTP 404 ; ab:fordmotor → HTTP 404 ; bz:fordmotor → HTTP 404 ; rc:fordmotor → HTTP 404 ; browser: no ATS and no job list (https://corporate.ford.com/careers.html) hosts: "
+   "err": ""
   },
   {
    "n": "ITI",
@@ -2534,11 +2518,11 @@
   },
   {
    "n": "TytoCare",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.tytocare.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.tytocare.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.tytocare.com/careers/, 116032b) hosts: userway.org fast.wistia.com ; gh:tytocare → HTTP 404 ; lv:tytocare → HTTP 404 ; ab:tytocare → HTTP 404 ; bz:tytocare → HTTP 404 ; rc:tytocare → HTTP 404 ; browser: no ATS and no job list (https://www.tytocare.com/careers/) hosts: wistia.com"
+   "err": ""
   },
   {
    "n": "BeeHero",
@@ -2622,11 +2606,11 @@
   },
   {
    "n": "AppCard",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.appcard.com/about-us/careers/, 26807b) hosts:  ; gh:appcard → HTTP 404 ; lv:appcard → HTTP 404 ; ab:appcard → HTTP 404 ; bz:appcard → HTTP 404 ; rc:appcard → HTTP 404 ; browser: no ATS and no job list (https://www.appcard.com/app/available-coupons(modal:login/phone)) hosts: userway.org"
+   "src": "pg:https://www.appcard.com/careers",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
   },
   {
    "n": "Octopus Systems",
@@ -2634,7 +2618,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: lv:octopus → HTTP 404 ; careers page: no ATS found (HTTP 200, https://octopus-app.com/, 195444b) hosts: octopus-cloud.com jpost.com thedefensepost.com techtimes.com africa.businessinsider.com financefeeds.com reuters.com octopusapp.statuspage.io ; gh:octopussystems → HTTP 404 ; lv:octopussystems → HTTP 404 ; ab:octopussystems → HTTP 404 ; bz:octopussystems → HTTP 404 ; rc:octopussystems → HTTP 404 ; browser: no ATS and no job list (https://octopus-app.com/) hosts: "
+   "err": "Source not found: lv:octopus → HTTP 404 ; careers page: no ATS found (HTTP 200, https://octopus-app.com/, 195444b) hosts: octopus-cloud.com jpost.com thedefensepost.com techtimes.com africa.businessinsider.com financefeeds.com reuters.com octopusapp.statuspage.io ; gh:octopussystems → HTTP 404 ; lv:octopussystems → HTTP 404 ; ab:octopussystems → HTTP 404 ; bz:octopussystems → HTTP 404 ; rc:octopussystems → HTTP 404 ; browser: no ATS and no job list (https://octopus-app.com/careers) hosts: "
   },
   {
    "n": "Cardo Systems",
@@ -2704,7 +2688,7 @@
    "n": "Elastic Technologies Israel",
    "src": "gh:elastic",
    "ok": true,
-   "total": 366,
+   "total": 365,
    "il": 2,
    "err": ""
   },
@@ -2719,10 +2703,10 @@
   {
    "n": "UBQ Materials",
    "src": "rc:ubqmaterials",
-   "ok": true,
+   "ok": false,
    "total": 1,
    "il": 0,
-   "err": ""
+   "err": "HTTP 500"
   },
   {
    "n": "Datadog",
@@ -2744,7 +2728,7 @@
    "n": "Hexagon",
    "src": "pg:https://hexagon.com/company/careers/job-listings#jl_country=United%20States&nearme=1",
    "ok": true,
-   "total": 15,
+   "total": 0,
    "il": 0,
    "err": ""
   },
@@ -2822,11 +2806,11 @@
   },
   {
    "n": "Identiq",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.identiq.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.identiq.com/careers/, 6359b) hosts: incode.com ; gh:identiq → HTTP 404 ; lv:identiq → HTTP 404 ; ab:identiq → HTTP 404 ; bz:identiq → HTTP 404 ; rc:identiq → HTTP 404 ; browser: no ATS and no job list (https://www.identiq.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Mavenir",
@@ -2886,19 +2870,11 @@
   },
   {
    "n": "Forescout Technologies",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.forescout.com/company/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.forescout.com/company/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.forescout.com/company/careers/, 280085b) hosts: cdn-ilepdfm.nitrocdn.com forescout.my.site.com forescout.de forescout.jp forescout.lat ; gh:forescouttechnologies → HTTP 404 ; lv:forescouttechnologies → HTTP 404 ; ab:forescouttechnologies → HTTP 404 ; bz:forescouttechnologies → HTTP 404 ; rc:forescouttechnologies → HTTP 404 ; browser: no ATS and no job list (https://www.forescout.com/company/careers/) hosts: "
-  },
-  {
-   "n": "Amobee",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: gh:nexxen → HTTP 404 ; careers page: no ATS found (HTTP 200, https://www.amobee.com/, 42893b) hosts: nexxen.com ; gh:amobee → HTTP 404 ; lv:amobee → HTTP 404 ; ab:amobee → HTTP 404 ; bz:amobee → HTTP 404 ; rc:amobee → HTTP 404 ; browser: no ATS and no job list (https://www.amobee.com/) hosts: "
+   "err": ""
   },
   {
    "n": "Okoora",
@@ -2974,11 +2950,11 @@
   },
   {
    "n": "CrazyLabs",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.crazylabs.com/careers/israel/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.crazylabs.com/careers/, 5740b) hosts:  ; gh:crazylabs → HTTP 404 ; lv:crazylabs → HTTP 404 ; ab:crazylabs → HTTP 404 ; bz:crazylabs → HTTP 404 ; rc:crazylabs → HTTP 404 ; browser: no ATS and no job list (https://www.crazylabs.com/careers/israel/) hosts: "
+   "err": ""
   },
   {
    "n": "Kissterra",
@@ -3026,7 +3002,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.irpsystems.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.irpsystems.com/careers/, 83525b) hosts: webto.salesforce.com firmabrands.com entry.co.il ; gh:irpsystems → HTTP 404 ; lv:irpsystems → HTTP 404 ; ab:irpsystems → HTTP 404 ; bz:irpsystems → HTTP 404 ; rc:irpsystems → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: irpsystems.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 202, https://www.irpsystems.com/careers/, 176b) hosts:  ; gh:irpsystems → HTTP 404 ; lv:irpsystems → HTTP 404 ; ab:irpsystems → HTTP 404 ; bz:irpsystems → HTTP 404 ; rc:irpsystems → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: irpsystems.com mysitearea.com"
   },
   {
    "n": "BigPanda",
@@ -3054,11 +3030,11 @@
   },
   {
    "n": "Iguazio",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.iguazio.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.iguazio.com/careers/, 70682b) hosts: gmpg.org static.addtoany.com i.ytimg.com github.com addtoany.com ; gh:iguazio → HTTP 404 ; lv:iguazio → HTTP 404 ; ab:iguazio → HTTP 404 ; bz:iguazio → HTTP 404 ; rc:iguazio → HTTP 404 ; browser: no ATS and no job list (https://www.iguazio.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "365Scores",
@@ -3126,19 +3102,19 @@
   },
   {
    "n": "Body Vision Medical",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.bodyvisionmedical.com/jobs",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.bodyvisionmedical.com/jobs, 2047b) hosts: static.parastorage.com ; gh:bodyvisionmedical → HTTP 404 ; lv:bodyvisionmedical → HTTP 404 ; ab:bodyvisionmedical → HTTP 404 ; bz:bodyvisionmedical → HTTP 404 ; rc:bodyvisionmedical → HTTP 404 ; browser: no ATS and no job list (https://www.bodyvisionmedical.com/jobs) hosts: wix.com"
+   "err": ""
   },
   {
    "n": "Addionics",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://addionics.com/career",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://addionics.com/career, 26521b) hosts:  ; gh:addionics → HTTP 404 ; lv:addionics → HTTP 404 ; ab:addionics → HTTP 404 ; bz:addionics → HTTP 404 ; rc:addionics → HTTP 404 ; browser: no ATS and no job list (https://addionics.com/career) hosts: "
+   "err": ""
   },
   {
    "n": "Syqe Medical",
@@ -3174,11 +3150,11 @@
   },
   {
    "n": "CyberProof",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: cm:cyberproof/75.00F → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 200, https://www.cyberproof.com/career-opportunities/, 246113b) hosts: usource.ripplehire.com glassdoor.com ; gh:cyberproof → HTTP 404 ; lv:cyberproof → HTTP 404 ; ab:cyberproof → HTTP 404 ; bz:cyberproof → HTTP 404 ; rc:cyberproof → HTTP 404 ; browser: no ATS and no job list (https://www.cyberproof.com/career-opportunities/) hosts: "
+   "src": "pg:https://usource.ripplehire.com/candidate/?token=xHQWoFn4C242POo7xMpH&source=CAREERSITE#list/search=CyberProof",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
   },
   {
    "n": "Corephotonics",
@@ -3246,19 +3222,19 @@
   },
   {
    "n": "Sight Diagnostics",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.sightdx.com/en-us/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.sightdx.com/en-us/careers, 2409b) hosts: static.parastorage.com ; gh:sightdiagnostics → HTTP 404 ; lv:sightdiagnostics → HTTP 404 ; ab:sightdiagnostics → HTTP 404 ; bz:sightdiagnostics → HTTP 404 ; rc:sightdiagnostics → HTTP 404 ; browser: no ATS and no job list (https://www.sightdx.com/en-us/careers) hosts: wix.com"
+   "err": ""
   },
   {
    "n": "aiOla",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://aiola.ai/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://aiola.ai/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://aiola.ai/careers/, 87468b) hosts: sdk.teamme.link jobs.teamme.io customer.support.aiola.com js.hsforms.net ; gh:aiola → HTTP 404 ; lv:aiola → HTTP 404 ; ab:aiola → HTTP 404 ; bz:aiola → HTTP 404 ; rc:aiola → HTTP 404 ; browser: no ATS and no job list (https://aiola.ai/careers/) hosts: aiola.com teamme.link teamme.io hsappstatic.net amazonaws.com t.co on.aws"
+   "err": ""
   },
   {
    "n": "Play Perfect",
@@ -3270,19 +3246,19 @@
   },
   {
    "n": "FundGuard",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.fundguard.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.fundguard.com/careers, 1662b) hosts:  ; gh:fundguard → HTTP 404 ; lv:fundguard → HTTP 404 ; ab:fundguard → HTTP 404 ; bz:fundguard → HTTP 404 ; rc:fundguard → HTTP 404 ; browser: no ATS and no job list (https://www.fundguard.com/careers) hosts: "
+   "err": ""
   },
   {
    "n": "Eaton",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.eaton.com/us/en-us/company/careers.html",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.eaton.com/us/en-us/company/careers.html, 416b) hosts:  ; gh:eaton → HTTP 404 ; lv:eaton → HTTP 404 ; ab:eaton → HTTP 404 ; bz:eaton → HTTP 404 ; rc:eaton → HTTP 404 ; browser: no ATS and no job list (https://www.eaton.com/us/en-us/company/careers.html) hosts: "
+   "err": ""
   },
   {
    "n": "Aitech",
@@ -3299,14 +3275,6 @@
    "total": 7,
    "il": 7,
    "err": ""
-  },
-  {
-   "n": "Astrix Security",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.cisco.com/site/us/en/solutions/security/identity-intelligence/index.html, 461b) hosts:  ; gh:astrixsecurity → HTTP 404 ; lv:astrixsecurity → HTTP 404 ; ab:astrixsecurity → HTTP 404 ; bz:astrixsecurity → HTTP 404 ; rc:astrixsecurity → HTTP 404 ; browser: no ATS and no job list (https://www.cisco.com/site/us/en/solutions/security/identity-intelligence/index.) hosts: astrix.security hlx.page go-mpulse.net akstat.io akamaihd.net tiqcdn.com demdex.net yahoo.com krxd.net yimg.com amazonaws.com en25.com"
   },
   {
    "n": "Ribbon Communications",
@@ -3366,11 +3334,11 @@
   },
   {
    "n": "Speedata",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.speedata.io/careers-23",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.speedata.io/careers-23, 2046b) hosts: static.parastorage.com ; gh:speedata → HTTP 404 ; lv:speedata → HTTP 404 ; ab:speedata → HTTP 404 ; bz:speedata → HTTP 404 ; rc:speedata → HTTP 404 ; browser: no ATS and no job list (https://www.speedata.io/careers-23) hosts: wix.com"
+   "err": ""
   },
   {
    "n": "Aerospike",
@@ -3382,19 +3350,19 @@
   },
   {
    "n": "Remilk",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.remilk.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.remilk.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.remilk.com/careers, 23844b) hosts: cdn.prod.website-files.com gad-remilk.co.il d3e54v103j8qbb.cloudfront.net cdn.enable.co.il ; gh:remilk → HTTP 404 ; lv:remilk → HTTP 404 ; ab:remilk → HTTP 404 ; bz:remilk → HTTP 404 ; rc:remilk → HTTP 404 ; browser: no ATS and no job list (https://www.remilk.com/careers) hosts: co.il"
+   "err": ""
   },
   {
    "n": "Aniview",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://aniview.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://aniview.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://aniview.com/careers/, 314134b) hosts: gmpg.org ; gh:aniview → HTTP 404 ; lv:aniview → HTTP 404 ; ab:aniview → HTTP 404 ; bz:aniview → HTTP 404 ; rc:aniview → HTTP 404 ; browser: no ATS and no job list (https://aniview.com/careers/) hosts: w3.org"
+   "err": ""
   },
   {
    "n": "Enercon",
@@ -3416,41 +3384,41 @@
    "n": "DRS RADA Technologies",
    "src": "pg:https://www.drsrada.com/careers",
    "ok": true,
-   "total": 46,
-   "il": 20,
+   "total": 0,
+   "il": 0,
    "err": ""
   },
   {
    "n": "Padagis",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.padagis.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.padagis.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.padagis.com/careers/, 135468b) hosts: recruiting.ultipro.com ; gh:padagis → HTTP 404 ; lv:padagis → HTTP 404 ; ab:padagis → HTTP 404 ; bz:padagis → HTTP 404 ; rc:padagis → HTTP 404 ; browser: no ATS and no job list (https://www.padagis.com/careers/) hosts: userway.org"
+   "err": ""
   },
   {
    "n": "EverC",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.everc.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.everc.com/careers, 2119b) hosts:  ; gh:everc → HTTP 404 ; lv:everc → HTTP 404 ; ab:everc → HTTP 404 ; bz:everc → HTTP 404 ; rc:everc → HTTP 404 ; browser: no ATS and no job list (https://www.everc.com/careers) hosts: "
+   "err": ""
   },
   {
    "n": "Eltek",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.nisteceltek.com/about-us/eltek-careers/Ifata@nisteceltek.com",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.nisteceltek.com/about-us/eltek-careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.nisteceltek.com/about-us/eltek-careers/, 134450b) hosts: gmpg.org stackpath.bootstrapcdn.com winweb.co.il moderate-v4.cleantalk.org ; gh:eltek → HTTP 404 ; lv:eltek → HTTP 404 ; ab:eltek → HTTP 404 ; bz:eltek → HTTP 404 ; rc:eltek → HTTP 404 ; browser: no ATS and no job list (https://www.nisteceltek.com/about-us/eltek-careers/Ifata@nisteceltek.com) hosts: bootstrapcdn.com magixite.com cleantalk.org co.il"
+   "err": ""
   },
   {
    "n": "Diagnostic Robotics",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://diagnosticrobotics.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://diagnosticrobotics.com/careers, 13356b) hosts:  ; gh:diagnosticrobotics → HTTP 404 ; lv:diagnosticrobotics → HTTP 404 ; ab:diagnosticrobotics → HTTP 404 ; bz:diagnosticrobotics → HTTP 404 ; rc:diagnosticrobotics → HTTP 404 ; browser: no ATS and no job list (https://diagnosticrobotics.com/careers) hosts: "
+   "err": ""
   },
   {
    "n": "hiSky SCS",
@@ -3478,11 +3446,11 @@
   },
   {
    "n": "Phytech",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.phytech.com/careersold",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.phytech.com/careersold, 2047b) hosts: static.parastorage.com ; gh:phytech → HTTP 404 ; lv:phytech → HTTP 404 ; ab:phytech → HTTP 404 ; bz:phytech → HTTP 404 ; rc:phytech → HTTP 404 ; browser: no ATS and no job list (https://www.phytech.com/careersold) hosts: wix.com"
+   "err": ""
   },
   {
    "n": "Team Cymru",
@@ -3526,11 +3494,11 @@
   },
   {
    "n": "Made 4 Net",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://made4net.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://made4net.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://made4net.com/careers/, 69673b) hosts: use.typekit.net kit.fontawesome.com made4net.pinpointhq.com widget-dev.deeto.ai ; gh:made4net → HTTP 404 ; lv:made4net → HTTP 404 ; ab:made4net → HTTP 404 ; bz:made4net → HTTP 404 ; rc:made4net → HTTP 404 ; browser: no ATS and no job list (https://made4net.com/careers/) hosts: deeto.ai crazyegg.com lfeeder.com amazonaws.com rlcdn.com hscollectedforms.net hsadspixel.net usemessages.com hubapi.com hsappstatic.net zi-scripts.com"
+   "err": ""
   },
   {
    "n": "BrandShield",
@@ -3674,15 +3642,15 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:storemaven/45.00F → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 403, https://www.storemaven.com/, 4918b) hosts:  ; gh:storemaven → HTTP 404 ; lv:storemaven → HTTP 404 ; ab:storemaven → HTTP 404 ; bz:storemaven → HTTP 404 ; rc:storemaven → HTTP 404 ; browser: no ATS and no job list (https://www.storemaven.com/) hosts: "
+   "err": "Source not found: cm:storemaven/45.00F → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 403, https://www.storemaven.com/, 4914b) hosts:  ; gh:storemaven → HTTP 404 ; lv:storemaven → HTTP 404 ; ab:storemaven → HTTP 404 ; bz:storemaven → HTTP 404 ; rc:storemaven → HTTP 404 ; browser: no ATS and no job list (https://www.storemaven.com/careers/) hosts: "
   },
   {
    "n": "Miraclon",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.miraclon.com/about/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.miraclon.com/about/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.miraclon.com/about/careers/, 54416b) hosts: outdatedbrowser.com workforcenow.adp.com venncreative.co.uk ; gh:miraclon → HTTP 404 ; lv:miraclon → HTTP 404 ; ab:miraclon → HTTP 404 ; bz:miraclon → HTTP 404 ; rc:miraclon → HTTP 404 ; browser: no ATS and no job list (https://www.miraclon.com/about/careers/) hosts: pardot.com"
+   "err": ""
   },
   {
    "n": "SolarWinds",
@@ -3736,8 +3704,8 @@
    "n": "AquaMaof",
    "src": "pg:https://www.aquamaof.com/careers/",
    "ok": true,
-   "total": 1,
-   "il": 1,
+   "total": 0,
+   "il": 0,
    "err": ""
   },
   {
@@ -3750,19 +3718,19 @@
   },
   {
    "n": "Applause",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.applause.com/job-opportunities/, 311117b) hosts: js.qualified.com utest.com ; gh:applause → HTTP 404 ; lv:applause → HTTP 404 ; ab:applause → HTTP 404 ; bz:applause → HTTP 404 ; rc:applause → HTTP 404 ; browser: no ATS and no job list (https://www.applause.com/job-opportunities/) hosts: qualified.com unpkg.com redditstatic.com marketo.net reddit.com mktoresp.com"
+   "src": "pg:https://www.applause.com/resources/videos/jobs-to-be-done/",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Rockwell Automation",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.rockwellautomation.com/en-us/company/careers.html",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.rockwellautomation.com/en-us/company/careers.html, 422b) hosts:  ; gh:rockwellautomation → HTTP 404 ; lv:rockwellautomation → HTTP 404 ; ab:rockwellautomation → HTTP 404 ; bz:rockwellautomation → HTTP 404 ; rc:rockwellautomation → HTTP 404 ; browser: no ATS and no job list (https://www.rockwellautomation.com/en-us/company/careers.html) hosts: "
+   "err": ""
   },
   {
    "n": "Digital Turbine",
@@ -3821,19 +3789,11 @@
    "err": ""
   },
   {
-   "n": "Dig Security",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: cm:dig/E7.00B → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 200, https://www.paloaltonetworks.com/prisma/cloud/cloud-data-security, 881892b) hosts: paloaltonetworks.lat paloaltonetworks.it paloaltonetworks.de paloaltonetworks.tw paloaltonetworks.co.kr paloaltonetworks.com.br paloaltonetworks.es paloaltonetworks.fr paloaltonetworks.cn paloaltonetworks.com.mx ; gh:digsecurity → HTTP 404 ; lv:digsecurity → HTTP 404 ; ab:digsecurity → HTTP 404 ; bz:digsecurity → HTTP 404 ; rc:digsecurity → HTTP 404 ; browser: no ATS and no job list (https://www.paloaltonetworks.com/prisma/cloud/cloud-data-security) hosts: dig.security go-mpulse.net adobedtm.com akstat.io demdex.net omtrdc.net adobedc.net demandbase.com company-target.com casalemedia.com tremorhub.com pubmatic.com"
-  },
-  {
    "n": "D-Fend Solutions",
    "src": "lv:d-fendsolutions",
    "ok": true,
-   "total": 35,
-   "il": 27,
+   "total": 36,
+   "il": 28,
    "err": ""
   },
   {
@@ -3990,11 +3950,11 @@
   },
   {
    "n": "ART Medical",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://artmedical.com/usa/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://artmedical.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://artmedical.com/careers/, 111841b) hosts:  ; gh:artmedical → HTTP 404 ; lv:artmedical → HTTP 404 ; ab:artmedical → HTTP 404 ; bz:artmedical → HTTP 404 ; rc:artmedical → HTTP 404 ; browser: no ATS and no job list (https://artmedical.com/usa/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Tribu",
@@ -4070,11 +4030,11 @@
   },
   {
    "n": "Espro Acoustiguide",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://acoustiguide.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://acoustiguide.com/careers/, 65645b) hosts:  ; gh:esproacoustiguide → HTTP 404 ; lv:esproacoustiguide → HTTP 404 ; ab:esproacoustiguide → HTTP 404 ; bz:esproacoustiguide → HTTP 404 ; rc:esproacoustiguide → HTTP 404 ; browser: no ATS and no job list (https://acoustiguide.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "CommScope",
@@ -4102,11 +4062,11 @@
   },
   {
    "n": "BlueWind Medical",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://bluewindmedical.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://bluewindmedical.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://bluewindmedical.com/careers/, 104466b) hosts: workforcenow.adp.com ; gh:bluewindmedical → HTTP 404 ; lv:bluewindmedical → HTTP 404 ; ab:bluewindmedical → HTTP 404 ; bz:bluewindmedical → HTTP 404 ; rc:bluewindmedical → HTTP 404 ; browser: no ATS and no job list (https://bluewindmedical.com/careers/) hosts: stackadapt.com t.co hscollectedforms.net"
+   "err": ""
   },
   {
    "n": "MDI Health",
@@ -4114,7 +4074,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.mdihealth.com/about/, 133028b) hosts: gmpg.org thehealthcaretechnologyreport.com beckerspayer.com ; gh:mdihealth → HTTP 404 ; lv:mdihealth → HTTP 404 ; ab:mdihealth → HTTP 404 ; bz:mdihealth → HTTP 404 ; rc:mdihealth → HTTP 404 ; browser: no ATS and no job list (https://www.mdihealth.com/about/) hosts: "
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.mdihealth.com/about/, 133028b) hosts: gmpg.org thehealthcaretechnologyreport.com beckerspayer.com ; gh:mdihealth → HTTP 404 ; lv:mdihealth → HTTP 404 ; ab:mdihealth → HTTP 404 ; bz:mdihealth → HTTP 404 ; rc:mdihealth → HTTP 404 ; browser: no ATS and no job list (https://www.mdihealth.com/careers/) hosts: "
   },
   {
    "n": "Texas Instruments",
@@ -4134,11 +4094,11 @@
   },
   {
    "n": "Inuitive",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://inuitive-tech.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://inuitive-tech.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://inuitive-tech.com/careers/, 48822b) hosts: snap.licdn.com ; gh:inuitive → HTTP 404 ; lv:inuitive → HTTP 404 ; ab:inuitive → HTTP 404 ; bz:inuitive → HTTP 404 ; rc:inuitive → HTTP 404 ; browser: no ATS and no job list (https://inuitive-tech.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Zynga",
@@ -4184,7 +4144,7 @@
    "n": "Vulcan Cyber",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 49,
+   "total": 48,
    "il": 6,
    "err": ""
   },
@@ -4198,11 +4158,11 @@
   },
   {
    "n": "YOOBIC",
-   "src": "",
-   "ok": false,
-   "total": 0,
+   "src": "tt:careers.yoobic.com",
+   "ok": true,
+   "total": 9,
    "il": 0,
-   "err": "Source not found: tt:tt → HTTP 404 ; gh:yoobic → HTTP 404 ; lv:yoobic → HTTP 404 ; ab:yoobic → HTTP 404 ; bz:yoobic → HTTP 404 ; rc:yoobic → HTTP 404 ;  ; tt:tt → HTTP 404"
+   "err": ""
   },
   {
    "n": "MantisVision",
@@ -4222,35 +4182,35 @@
   },
   {
    "n": "Homez",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.homez.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://wp.homez.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.homez.com/careers, 57061b) hosts: gmpg.org ; gh:homez → HTTP 404 ; lv:homez → HTTP 404 ; ab:homez → HTTP 404 ; bz:homez → HTTP 404 ; rc:homez → HTTP 404 ; browser: no ATS and no job list (https://www.homez.com/careers) hosts: mxpnl.com co.il"
+   "err": ""
   },
   {
    "n": "Lynx.MD",
-   "src": "",
-   "ok": false,
+   "src": "pg:http://careers.lynx.md/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: bz:lynx-md → HTTP 404 ; careers page: no ATS found (HTTP 409, http://careers.lynx.md/, 891b) hosts:  ; gh:lynxmd → HTTP 404 ; lv:lynxmd → HTTP 404 ; ab:lynxmd → HTTP 404 ; bz:lynxmd → HTTP 404 ; rc:lynxmd → HTTP 404 ; browser: no ATS and no job list (http://careers.lynx.md/) hosts: "
+   "err": ""
   },
   {
    "n": "NOVELSAT",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://novelsat.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://novelsat.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://novelsat.com/careers/, 92046b) hosts: static.addtoany.com codenroll.co.il ; gh:novelsat → HTTP 404 ; lv:novelsat → HTTP 404 ; ab:novelsat → HTTP 404 ; bz:novelsat → HTTP 404 ; rc:novelsat → HTTP 404 ; browser: no ATS and no job list (https://novelsat.com/careers/) hosts: addtoany.com userway.org"
+   "err": ""
   },
   {
    "n": "Bayer",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.bayer.com/en/career",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.bayer.com/en/career, 9672b) hosts:  ; gh:bayer → HTTP 404 ; lv:bayer → HTTP 404 ; ab:bayer → HTTP 404 ; bz:bayer → HTTP 404 ; rc:bayer → HTTP 404 ; browser: no ATS and no job list (https://www.bayer.com/en/career) hosts: "
+   "err": ""
   },
   {
    "n": "Anecdotes",
@@ -4269,20 +4229,12 @@
    "err": ""
   },
   {
-   "n": "Nuance Communications",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.microsoft.com/en-us/health-solutions, 168536b) hosts: rum.hlx.page play.vidyard.com marketplace.microsoft.com?icid=DSM_Footer_Marketplace&amp;ocid=cmm3atxvn98 aka.ms ; gh:nuancecommunications → HTTP 404 ; lv:nuancecommunications → HTTP 404 ; ab:nuancecommunications → HTTP 404 ; bz:nuancecommunications → HTTP 404 ; rc:nuancecommunications → HTTP 404 ; browser: no ATS and no job list (https://www.microsoft.com/en-us/health-solutions) hosts: nuance.com hlx.page vidyard.com s-microsoft.com adobedtm.com azurefd.net microsoftonline.com adobedc.net demdex.net msauth.net omtrdc.net live.com"
-  },
-  {
    "n": "Hi Auto",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://hi.auto/company/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://hi.auto/company/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://hi.auto/company/careers/, 770352b) hosts: cdn-ilenbbj.nitrocdn.com gmpg.org Lab2.online ; gh:hiauto → HTTP 404 ; lv:hiauto → HTTP 404 ; ab:hiauto → HTTP 404 ; bz:hiauto → HTTP 404 ; rc:hiauto → HTTP 404 ; browser: no ATS and no job list (https://hi.auto/company/careers/) hosts: nitrocdn.com 8scope.net getnitropack.com"
+   "err": ""
   },
   {
    "n": "CWT",
@@ -4290,7 +4242,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.mycwt.com/, 84082b) hosts: amexglobalbusinesstravel.com explorer.amexglobalbusinesstravel.com amexgbt.responsibledisclosure.com cdn.parsely.com ; gh:cwt → HTTP 404 ; lv:cwt → HTTP 404 ; ab:cwt → HTTP 404 ; bz:cwt → HTTP 404 ; rc:cwt → HTTP 404 ; browser: no ATS and no job list (https://www.mycwt.com/) hosts: parsely.com wp.com go-vip.net en25.com eloqua.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.mycwt.com/, 84082b) hosts: amexglobalbusinesstravel.com explorer.amexglobalbusinesstravel.com amexgbt.responsibledisclosure.com cdn.parsely.com ; gh:cwt → HTTP 404 ; lv:cwt → HTTP 404 ; ab:cwt → HTTP 404 ; bz:cwt → HTTP 404 ; rc:cwt → HTTP 404 ; browser: no ATS and no job list (https://careers.mycwt.com/careers/) hosts: parsely.com wp.com go-vip.net en25.com eloqua.com"
   },
   {
    "n": "AGS",
@@ -4302,11 +4254,11 @@
   },
   {
    "n": "SatixFy",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://mda.space/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://mda.space/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://mda.space/communications-satellites, 97331b) hosts: mda-en.investorroom.com images.prismic.io youtu.be ; gh:satixfy → HTTP 404 ; lv:satixfy → HTTP 404 ; ab:satixfy → HTTP 404 ; bz:satixfy → HTTP 404 ; rc:satixfy → HTTP 404 ; browser: no ATS and no job list (https://mda.space/careers) hosts: satixfy.com prismic.io ytimg.com"
+   "err": ""
   },
   {
    "n": "Nordson",
@@ -4326,11 +4278,11 @@
   },
   {
    "n": "CyberInt",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://careers.checkpoint.com/index.php?module=cpcareers&a=search&q=Cyberint, 919b) hosts:  ; gh:cyberint → HTTP 404 ; lv:cyberint → HTTP 404 ; ab:cyberint → HTTP 404 ; bz:cyberint → HTTP 404 ; rc:cyberint → HTTP 404 ; browser: no ATS and no job list (https://careers.checkpoint.com/index.php?module=cpcareers&a=search&q=Cyberint) hosts: cyberint.com"
+   "src": "sr:CheckPointSoftwareTechnologies2",
+   "ok": true,
+   "total": 44,
+   "il": 44,
+   "err": ""
   },
   {
    "n": "Magic Software Enterprises",
@@ -4366,27 +4318,27 @@
   },
   {
    "n": "Raicol Crystals",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://raicol.com/jobs/crystal_grow",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://raicol.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://raicol.com/careers, 295996b) hosts: snap.licdn.com code.jquery.com raicol-quantum.com rikover.com ; gh:raicolcrystals → HTTP 404 ; lv:raicolcrystals → HTTP 404 ; ab:raicolcrystals → HTTP 404 ; bz:raicolcrystals → HTTP 404 ; rc:raicolcrystals → HTTP 404 ; browser: no ATS and no job list (https://raicol.com/jobs/production_floor-2) hosts: "
+   "err": ""
   },
   {
    "n": "Nokia",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.nokia.com/about-us/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.nokia.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.nokia.com/careers/, 743585b) hosts: munchkin.marketo.net nokiafederal.com ngpcap.com lightreading.com nokia.career-inspiration.com ; gh:nokia → HTTP 404 ; lv:nokia → HTTP 404 ; ab:nokia → HTTP 404 ; bz:nokia → HTTP 404 ; rc:nokia → HTTP 404 ; browser: no ATS and no job list (https://www.nokia.com/about-us/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "TechSee Augmented Vision",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://techsee.com/company/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://techsee.com/company/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://techsee.com/company/careers/, 90709b) hosts: support.techsee.me careers.techsee.me ; gh:techseeaugmentedvision → HTTP 404 ; lv:techseeaugmentedvision → HTTP 404 ; ab:techseeaugmentedvision → HTTP 404 ; bz:techseeaugmentedvision → HTTP 404 ; rc:techseeaugmentedvision → HTTP 404 ; browser: no ATS and no job list (https://techsee.com/company/careers/) hosts: techsee.me bunny.net"
+   "err": ""
   },
   {
    "n": "Gevasol",
@@ -4406,11 +4358,11 @@
   },
   {
    "n": "REE Automotive",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://ree.auto/about/career",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:ree/D3.00B → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 404, https://ree.auto/about/career, 5758b) hosts:  ; gh:reeautomotive → HTTP 404 ; lv:reeautomotive → HTTP 404 ; ab:reeautomotive → HTTP 404 ; bz:reeautomotive → HTTP 404 ; rc:reeautomotive → HTTP 404 ; browser: no ATS and no job list (https://ree.auto/about/career) hosts: "
+   "err": ""
   },
   {
    "n": "IBM",
@@ -4454,11 +4406,11 @@
   },
   {
    "n": "GoTo",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://gotoglobal.com/en/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://gotoglobal.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://gotoglobal.com/careers/, 105091b) hosts: clarity.ms goto-israel.onelink.me autotel.co.il emmy-sharing.de ezfleet.energy portfolio.elevate.co.il ; gh:goto → HTTP 404 ; lv:goto → HTTP 404 ; ab:goto → HTTP 404 ; bz:goto → HTTP 404 ; rc:goto → HTTP 404 ; browser: no ATS and no job list (https://gotoglobal.com/en/careers/) hosts: syncle.io acsbapp.com taboola.com liadm.com"
+   "err": ""
   },
   {
    "n": "Thales",
@@ -4470,19 +4422,19 @@
   },
   {
    "n": "CYREBRO",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.cyrebro.io/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.cyrebro.io/careers, 3347b) hosts:  ; gh:cyrebro → HTTP 404 ; lv:cyrebro → HTTP 404 ; ab:cyrebro → HTTP 404 ; bz:cyrebro → HTTP 404 ; rc:cyrebro → HTTP 404 ; browser: no ATS and no job list (https://www.cyrebro.io/careers) hosts: run.app redditstatic.com g2crowd.com igodigital.com reddit.com g2.com"
+   "err": ""
   },
   {
    "n": "Fairmatic",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://leeoinsurance.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://leeoinsurance.com/careers, 3517b) hosts:  ; gh:fairmatic → HTTP 404 ; lv:fairmatic → HTTP 404 ; ab:fairmatic → HTTP 404 ; bz:fairmatic → HTTP 404 ; rc:fairmatic → HTTP 404 ; browser: no ATS and no job list (https://leeoinsurance.com/careers) hosts: fairmatic.com framerstatic.com"
+   "err": ""
   },
   {
    "n": "F5 Networks",
@@ -4510,11 +4462,11 @@
   },
   {
    "n": "Orchestra Group",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://orchestragroup.com/about/#careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://orchestragroup.com/about/, 167858b) hosts: gmpg.org login.harmony-iot.app ; gh:orchestragroup → HTTP 404 ; lv:orchestragroup → HTTP 404 ; ab:orchestragroup → HTTP 404 ; bz:orchestragroup → HTTP 404 ; rc:orchestragroup → HTTP 404 ; browser: no ATS and no job list (https://orchestragroup.com/about/#careers) hosts: "
+   "err": ""
   },
   {
    "n": "Descope Technologies",
@@ -4526,11 +4478,11 @@
   },
   {
    "n": "MediCane",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://medicane.net/.well-known/sgcaptcha/?r=%2Fcareers%2F&y=ipr:3.41.210.80:1796120474.280",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://medicane.net/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://medicane.net/careers/, 242909b) hosts: gmpg.org use.typekit.net daga.co.il floweb.co.il ; gh:medicane → HTTP 404 ; lv:medicane → HTTP 404 ; ab:medicane → HTTP 404 ; bz:medicane → HTTP 404 ; rc:medicane → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: medicane.net"
+   "err": ""
   },
   {
    "n": "FTS",
@@ -4550,11 +4502,11 @@
   },
   {
    "n": "StoreDot",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://store-dot.com/careers.html",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://storedot.xyz/careers.html: no ATS found ; careers page: no ATS found (HTTP 200, https://store-dot.com/careers, 10753b) hosts: storedot.xyz ; gh:storedot → HTTP 404 ; lv:storedot → HTTP 404 ; ab:storedot → HTTP 404 ; bz:storedot → HTTP 404 ; rc:storedot → HTTP 404 ; browser: no ATS and no job list (https://store-dot.com/careers.html) hosts: "
+   "err": ""
   },
   {
    "n": "Unit Finance",
@@ -4566,11 +4518,11 @@
   },
   {
    "n": "Cymbio",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://paypal.eightfold.ai/careers?query=cymbio&start=0&location=Ashburn%2C+Virginia%2C+US&sort_by=relevance&filter_distance=80&filter_include_remote=1&filter_include_relocation=0",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.cym.bio/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.cym.bio/careers/, 40651b) hosts: event.on24.com paypal.eightfold.ai js.hs-scripts.com js.hsforms.net ; gh:cymbio → HTTP 404 ; lv:cymbio → HTTP 404 ; ab:cymbio → HTTP 404 ; bz:cymbio → HTTP 404 ; rc:cymbio → HTTP 404 ; browser: no ATS and no job list (https://paypal.eightfold.ai/careers?query=cymbio&start=0&location=San+Antonio%2C) hosts: cym.bio hsadspixel.net hscollectedforms.net usemessages.com acsbapp.com apollo.io aplo-evnt.com hubapi.com hsappstatic.net liadm.com ytimg.com ggpht.com"
+   "err": ""
   },
   {
    "n": "Locusview",
@@ -4590,11 +4542,11 @@
   },
   {
    "n": "VITEC",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.vitec.com/about/careers/work-at-vitec/open-positions",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.vitec.com/about/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.vitec.com/about/careers, 283128b) hosts: wappler.systems ; gh:vitec → HTTP 404 ; lv:vitec → HTTP 404 ; ab:vitec → HTTP 404 ; bz:vitec → HTTP 404 ; rc:vitec → HTTP 404 ; browser: no ATS and no job list (https://www.vitec.com/about/careers/work-at-vitec/open-positions) hosts: ytimg.com ggpht.com intervieweb.it"
+   "err": ""
   },
   {
    "n": "BMC Software",
@@ -4614,17 +4566,17 @@
   },
   {
    "n": "Notal Vision",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://notalvision.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://notalvision.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://notalvision.com/careers, 30481b) hosts: secure.insightfulcompanyinsight.com ; gh:notalvision → HTTP 404 ; lv:notalvision → HTTP 404 ; ab:notalvision → HTTP 404 ; bz:notalvision → HTTP 404 ; rc:notalvision → HTTP 404 ; browser: no ATS and no job list (https://notalvision.com/careers) hosts: insightfulcompanyinsight.com hsadspixel.net hubapi.com"
+   "err": ""
   },
   {
    "n": "Tenable",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 49,
+   "total": 48,
    "il": 6,
    "err": ""
   },
@@ -4670,11 +4622,11 @@
   },
   {
    "n": "Magic Leap",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://resources.magicleap.cloud/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 500, https://resources.magicleap.cloud/careers, 12777b) hosts:  ; gh:magicleap → HTTP 404 ; lv:magicleap → HTTP 404 ; ab:magicleap → HTTP 404 ; bz:magicleap → HTTP 404 ; rc:magicleap → HTTP 404 ; browser: no ATS and no job list (https://resources.magicleap.cloud/careers) hosts: magicleap.com"
+   "err": ""
   },
   {
    "n": "Senstar Technologies",
@@ -4694,11 +4646,11 @@
   },
   {
    "n": "HolistiCyber",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://holisticyber.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://holisticyber.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://holisticyber.com/careers/, 163558b) hosts: gmpg.org ; gh:holisticyber → HTTP 404 ; lv:holisticyber → HTTP 404 ; ab:holisticyber → HTTP 404 ; bz:holisticyber → HTTP 404 ; rc:holisticyber → HTTP 404 ; browser: no ATS and no job list (https://holisticyber.com/careers/) hosts: mouseflow.com zi-scripts.com"
+   "err": ""
   },
   {
    "n": "Wolt",
@@ -4814,11 +4766,11 @@
   },
   {
    "n": "Aurora Labs",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.auroralabs.com/career",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.auroralabs.com/career: no ATS found ; careers page: no ATS found (HTTP 200, https://www.auroralabs.com/career, 61227b) hosts: calendly.com docs.loci-dev.net ; gh:auroralabs → HTTP 404 ; lv:auroralabs → HTTP 404 ; ab:auroralabs → HTTP 404 ; bz:auroralabs → HTTP 404 ; rc:auroralabs → HTTP 404 ; browser: no ATS and no job list (https://www.auroralabs.com/career) hosts: calendly.com apollo.io aplo-evnt.com"
+   "err": ""
   },
   {
    "n": "Pinecone",
@@ -4846,11 +4798,11 @@
   },
   {
    "n": "Redwood International Sports",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://redwoodinternationalsports.com/en/Home/OpenJobs",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://redwoodinternationalsports.com/en/Home/OpenJobs, 226786b) hosts: redwood code.jquery.com datascope.co.il k2design.co.il ; gh:redwoodinternationalsports → HTTP 404 ; lv:redwoodinternationalsports → HTTP 404 ; ab:redwoodinternationalsports → HTTP 404 ; bz:redwoodinternationalsports → HTTP 404 ; rc:redwoodinternationalsports → HTTP 404 ; browser: no ATS and no job list (https://redwoodinternationalsports.com/en/Home/OpenJobs) hosts: taboola.com jquery.com co.il"
+   "err": ""
   },
   {
    "n": "Arpeely",
@@ -4886,11 +4838,11 @@
   },
   {
    "n": "AstraZeneca",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://fusionpharma.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://careers.astrazeneca.com/saved-jobs: no ATS found ; careers page: no ATS found (HTTP 200, https://careers.astrazeneca.com/, 37120b) hosts: script.crazyegg.com bugherd.com job-search.astrazeneca.com job-search.astrazeneca.ru job-search.astrazeneca.de job-search.astrazeneca.fr job-search.astrazeneca.cn careers.alexion.com fusionpharma.com astrazeneca.eightfold.ai ; gh:astrazeneca → HTTP 404 ; lv:astrazeneca → HTTP 404 ; ab:astrazeneca → HTTP 404 ; bz:astrazeneca → HTTP 404 ; rc:astrazeneca → HTTP 404 ; browser: no ATS and no job list (https://careers.astrazeneca.com/saved-jobs) hosts: talentbrew.com tmpwebeng.com bugherd.com geojs.io crazyegg.com survale.com flashtalking.com acuityplatform.com on.aws 1rx.io rubiconproject.com tapad.com"
+   "err": ""
   },
   {
    "n": "Shinez",
@@ -5030,11 +4982,11 @@
   },
   {
    "n": "Spinomenal",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://spinomenal.com/careers/?ki-cf-botcl=1",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://spinomenal.com/careers/, 103b) hosts:  ; gh:spinomenal → HTTP 404 ; lv:spinomenal → HTTP 404 ; ab:spinomenal → HTTP 404 ; bz:spinomenal → HTTP 404 ; rc:spinomenal → HTTP 404 ; browser: no ATS and no job list (https://spinomenal.com/careers/?ki-cf-botcl=1) hosts: "
+   "err": ""
   },
   {
    "n": "Nominal",
@@ -5046,11 +4998,11 @@
   },
   {
    "n": "Zone7",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://zone7.ai/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://zone7.ai/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://zone7.ai/careers/, 111732b) hosts: svexa.com leadersinsport.com js.hs-scripts.com ; gh:zone7 → HTTP 404 ; lv:zone7 → HTTP 404 ; ab:zone7 → HTTP 404 ; bz:zone7 → HTTP 404 ; rc:zone7 → HTTP 404 ; browser: no ATS and no job list (https://zone7.ai/careers/) hosts: hscollectedforms.net"
+   "err": ""
   },
   {
    "n": "YouAppi",
@@ -5070,27 +5022,27 @@
   },
   {
    "n": "CONTROP Precision Technologies",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.controp.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.controp.com/careers/, 4548b) hosts:  ; gh:contropprecisiontechnologies → HTTP 404 ; lv:contropprecisiontechnologies → HTTP 404 ; ab:contropprecisiontechnologies → HTTP 404 ; bz:contropprecisiontechnologies → HTTP 404 ; rc:contropprecisiontechnologies → HTTP 404 ; browser: no ATS and no job list (https://www.controp.com/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Hyro",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.hyro.ai/careers/E8.378/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.hyro.ai/careers/, 5713b) hosts:  ; gh:hyro → HTTP 404 ; lv:hyro → HTTP 404 ; ab:hyro → HTTP 404 ; bz:hyro → HTTP 404 ; rc:hyro → HTTP 404 ; browser: no ATS and no job list (https://www.hyro.ai/careers/17.D60/) hosts: wistia.com openai.com wistia.net"
+   "err": ""
   },
   {
    "n": "Juganu",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.juganu.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.juganu.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.juganu.com/careers, 65205b) hosts: workable.com ; gh:juganu → HTTP 404 ; lv:juganu → HTTP 404 ; ab:juganu → HTTP 404 ; bz:juganu → HTTP 404 ; rc:juganu → HTTP 404 ; browser: no ATS and no job list (https://www.juganu.com/careers) hosts: workable.com"
+   "err": ""
   },
   {
    "n": "Nuvei",
@@ -5102,11 +5054,11 @@
   },
   {
    "n": "Thrive DX",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://thrivedx.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: cm:thrivedx/A7.009 → Comeet: no token — account deactivated or moved to another ATS ; careers page: no ATS found (HTTP 404, https://thrivedx.com/careers, 143b) hosts:  ; gh:thrivedx → HTTP 404 ; lv:thrivedx → HTTP 404 ; ab:thrivedx → HTTP 404 ; bz:thrivedx → HTTP 404 ; rc:thrivedx → HTTP 404 ; browser: no ATS and no job list (https://thrivedx.com/careers) hosts: "
+   "err": ""
   },
   {
    "n": "Sensi.ai",
@@ -5166,11 +5118,11 @@
   },
   {
    "n": "VC: Elron Ventures",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://careers.elronventures.com/not-found",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: getro:careers.elronventures.com → HTTP 404 ; careers page: no ATS found (HTTP 404, https://careers.elronventures.com/not-found, 21248b) hosts: an.getro.com cdn.getro.com ; gh:vcelronventures → HTTP 404 ; lv:vcelronventures → HTTP 404 ; ab:vcelronventures → HTTP 404 ; bz:vcelronventures → HTTP 404 ; rc:vcelronventures → HTTP 404 ; browser: no ATS and no job list (https://careers.elronventures.com/not-found) hosts: getro.com"
+   "err": ""
   },
   {
    "n": "VC: TLV Partners",
@@ -5242,7 +5194,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://masterschool.com/, 151723b) hosts: web.mit.edu ; gh:masterschool → HTTP 404 ; lv:masterschool → HTTP 404 ; ab:masterschool → HTTP 404 ; bz:masterschool → HTTP 404 ; rc:masterschool → HTTP 404 ; browser: no ATS and no job list (https://masterschool.com/) hosts: "
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://masterschool.com/, 151723b) hosts: web.mit.edu ; gh:masterschool → HTTP 404 ; lv:masterschool → HTTP 404 ; ab:masterschool → HTTP 404 ; bz:masterschool → HTTP 404 ; rc:masterschool → HTTP 404 ; browser: no ATS and no job list (https://masterschool.com/careers) hosts: "
   },
   {
    "n": "Finout",
@@ -5294,11 +5246,11 @@
   },
   {
    "n": "Swimm",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://swimm.io/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://swimm.io/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://swimm.io/, 150052b) hosts: assets.revenuehero.io gmpg.org github.com ; gh:swimm → HTTP 404 ; lv:swimm → HTTP 404 ; ab:swimm → HTTP 404 ; bz:swimm → HTTP 404 ; rc:swimm → HTTP 404 ; browser: no ATS and no job list (https://swimm.io/careers) hosts: "
+   "err": ""
   },
   {
    "n": "Laguna Health",
@@ -5330,7 +5282,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://openeyes.com/, 210641b) hosts: gmpg.org web.cmp.usercentrics.eu prnewswire.com ffnews.com maps.app.goo.gl youradchoices.com networkadvertising.org optout.aboutads.info youronlinechoices.eu ico.org.uk ; gh:openeyes → HTTP 404 ; lv:openeyes → HTTP 404 ; ab:openeyes → HTTP 404 ; bz:openeyes → HTTP 404 ; rc:openeyes → HTTP 404 ; browser: no ATS and no job list (https://openeyes.com/) hosts: usercentrics.eu"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://openeyes.com/, 210641b) hosts: gmpg.org web.cmp.usercentrics.eu prnewswire.com ffnews.com maps.app.goo.gl youradchoices.com networkadvertising.org optout.aboutads.info youronlinechoices.eu ico.org.uk ; gh:openeyes → HTTP 404 ; lv:openeyes → HTTP 404 ; ab:openeyes → HTTP 404 ; bz:openeyes → HTTP 404 ; rc:openeyes → HTTP 404 ; browser: no ATS and no job list (https://openeyes.com/careers/) hosts: usercentrics.eu"
   },
   {
    "n": "Lumen",
@@ -5362,7 +5314,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://incredo.com/, 27531b) hosts: cdn.prod.website-files.com d3e54v103j8qbb.cloudfront.net ; gh:incredo → HTTP 404 ; lv:incredo → HTTP 404 ; ab:incredo → HTTP 404 ; bz:incredo → HTTP 404 ; rc:incredo → HTTP 404 ; browser: no ATS and no job list (https://incredo.com/) hosts: incredosugar.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://incredo.com/, 27531b) hosts: cdn.prod.website-files.com d3e54v103j8qbb.cloudfront.net ; gh:incredo → HTTP 404 ; lv:incredo → HTTP 404 ; ab:incredo → HTTP 404 ; bz:incredo → HTTP 404 ; rc:incredo → HTTP 404 ; browser: no ATS and no job list (https://incredo.com/careers) hosts: incredosugar.com"
   },
   {
    "n": "Salvador Technologies",
@@ -5370,31 +5322,31 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://salvador-tech.com/, 449911b) hosts: cdn.tailwindcss.com placehold.co wponetap.com ; gh:salvadortechnologies → HTTP 404 ; lv:salvadortechnologies → HTTP 404 ; ab:salvadortechnologies → HTTP 404 ; bz:salvadortechnologies → HTTP 404 ; rc:salvadortechnologies → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: salvador-tech.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 202, https://www.salvador-tech.com/, 166b) hosts:  ; gh:salvadortechnologies → HTTP 404 ; lv:salvadortechnologies → HTTP 404 ; ab:salvadortechnologies → HTTP 404 ; bz:salvadortechnologies → HTTP 404 ; rc:salvadortechnologies → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: salvador-tech.com mysitearea.com"
   },
   {
    "n": "Knostic",
-   "src": "",
-   "ok": false,
+   "src": "cma:0A.007/A0746311E15281C32235A3F3C2A1E1550381E15",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.knostic.ai/, 503691b) hosts: js-eu1.hs-scripts.com cdn.sanity.io ; gh:knostic → HTTP 404 ; lv:knostic → HTTP 404 ; ab:knostic → HTTP 404 ; bz:knostic → HTTP 404 ; rc:knostic → HTTP 404 ; browser: no ATS and no job list (https://www.knostic.ai/) hosts: hsadspixel.net hscollectedforms.net sanity.io"
+   "err": ""
   },
   {
    "n": "Lumigo",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://lumigo.io/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://lumigo.io/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://lumigo.io/, 238556b) hosts: gmpg.org widget.intercom.io dash0.com github.com ; gh:lumigo → HTTP 404 ; lv:lumigo → HTTP 404 ; ab:lumigo → HTTP 404 ; bz:lumigo → HTTP 404 ; rc:lumigo → HTTP 404 ; browser: no ATS and no job list (https://lumigo.io/careers/) hosts: "
+   "err": ""
   },
   {
    "n": "Applicaster",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.applicaster.com/, 108099b) hosts: applicaster.monday.com js.hsforms.net ; gh:applicaster → HTTP 404 ; lv:applicaster → HTTP 404 ; ab:applicaster → HTTP 404 ; bz:applicaster → HTTP 404 ; rc:applicaster → HTTP 404 ; browser: no ATS and no job list (https://www.applicaster.com/) hosts: unpkg.com sf14g.com hsadspixel.net clearbitscripts.com hsappstatic.net"
+   "src": "pg:https://www.applicaster.com/careers-2025",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
   },
   {
    "n": "Medisafe",
@@ -5490,7 +5442,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://bloom.security/, 73435b) hosts: cdn.prod.website-files.com bloom-security.fra1.digitaloceanspaces.com d3e54v103j8qbb.cloudfront.net ; gh:bloomsecurity → HTTP 404 ; lv:bloomsecurity → HTTP 404 ; ab:bloomsecurity → HTTP 404 ; bz:bloomsecurity → HTTP 404 ; rc:bloomsecurity → HTTP 404 ; browser: no ATS and no job list (https://bloom.security/) hosts: digitaloceanspaces.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://bloom.security/, 73435b) hosts: cdn.prod.website-files.com bloom-security.fra1.digitaloceanspaces.com d3e54v103j8qbb.cloudfront.net ; gh:bloomsecurity → HTTP 404 ; lv:bloomsecurity → HTTP 404 ; ab:bloomsecurity → HTTP 404 ; bz:bloomsecurity → HTTP 404 ; rc:bloomsecurity → HTTP 404 ; browser: no ATS and no job list (https://bloom.security/careers) hosts: digitaloceanspaces.com"
   },
   {
    "n": "CopilotKit",
@@ -5522,23 +5474,15 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://kooply.com/, 912b) hosts: cdn.gpteng.co ; gh:kooply → HTTP 404 ; lv:kooply → HTTP 404 ; ab:kooply → HTTP 404 ; bz:kooply → HTTP 404 ; rc:kooply → HTTP 404 ; browser: no ATS and no job list (https://kooply.com/) hosts: gpteng.co"
-  },
-  {
-   "n": "LayerX Security",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.akamai.com/products/akamai-workforce-protector, 415b) hosts:  ; gh:layerxsecurity → HTTP 404 ; lv:layerxsecurity → HTTP 404 ; ab:layerxsecurity → HTTP 404 ; bz:layerxsecurity → HTTP 404 ; rc:layerxsecurity → HTTP 404 ; browser: no ATS and no job list (https://www.akamai.com/products/akamai-workforce-protector) hosts: layerxsecurity.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://kooply.com/, 912b) hosts: cdn.gpteng.co ; gh:kooply → HTTP 404 ; lv:kooply → HTTP 404 ; ab:kooply → HTTP 404 ; bz:kooply → HTTP 404 ; rc:kooply → HTTP 404 ; browser: no ATS and no job list (https://kooply.com/careers/) hosts: gpteng.co"
   },
   {
    "n": "Mitiga",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.mitiga.io/company/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.mitiga.io/company/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.mitiga.io/, 210643b) hosts: cdn.prod.website-files.com cybernews.com gartner.com bsky.app d3e54v103j8qbb.cloudfront.net cdn.schema-flow.com ; gh:mitiga → HTTP 404 ; lv:mitiga → HTTP 404 ; ab:mitiga → HTTP 404 ; bz:mitiga → HTTP 404 ; rc:mitiga → HTTP 404 ; browser: no ATS and no job list (https://www.mitiga.io/company/careers) hosts: schema-flow.com fastly.net refokus.com"
+   "err": ""
   },
   {
    "n": "Qedma",
@@ -5550,27 +5494,27 @@
   },
   {
    "n": "Refine Intelligence",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.refineintelligence.com/, 349734b) hosts: gmpg.org snap.licdn.com js-eu1.hs-scripts.com ; gh:refineintelligence → HTTP 404 ; lv:refineintelligence → HTTP 404 ; ab:refineintelligence → HTTP 404 ; bz:refineintelligence → HTTP 404 ; rc:refineintelligence → HTTP 404 ; browser: no ATS and no job list (https://www.refineintelligence.com/) hosts: "
-  },
-  {
-   "n": "Rewire",
-   "src": "rc:rewire",
+   "src": "pg:https://www.refineintelligence.com/careers",
    "ok": true,
-   "total": 12,
+   "total": 0,
    "il": 0,
    "err": ""
   },
   {
-   "n": "Shift Security",
-   "src": "",
+   "n": "Rewire",
+   "src": "rc:rewire",
    "ok": false,
+   "total": 12,
+   "il": 0,
+   "err": "HTTP 500"
+  },
+  {
+   "n": "Shift Security",
+   "src": "pg:https://www.shift.security/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.shift.security/, 152576b) hosts: cdn.prod.website-files.com s3.amazonaws.com publiccodeapp.com gambit.security d3e54v103j8qbb.cloudfront.net ; gh:shiftsecurity → HTTP 404 ; lv:shiftsecurity → HTTP 404 ; ab:shiftsecurity → HTTP 404 ; bz:shiftsecurity → HTTP 404 ; rc:shiftsecurity → HTTP 404 ; browser: no ATS and no job list (https://www.shift.security/) hosts: amazonaws.com publiccodeapp.com"
+   "err": ""
   },
   {
    "n": "Sola Security",
@@ -5598,11 +5542,11 @@
   },
   {
    "n": "Way Security",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.way.security/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.way.security/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.way.security/, 203091b) hosts: cdn.prod.website-files.com webflow-files-prod.global.ssl.fastly.net d3e54v103j8qbb.cloudfront.net ; gh:waysecurity → HTTP 404 ; lv:waysecurity → HTTP 404 ; ab:waysecurity → HTTP 404 ; bz:waysecurity → HTTP 404 ; rc:waysecurity → HTTP 404 ; browser: no ATS and no job list (https://www.way.security/careers) hosts: fastly.net"
+   "err": ""
   },
   {
    "n": "Zipher",
@@ -5666,15 +5610,15 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.hush.security/, 94196b) hosts: gmpg.org ; gh:hushsecurity → HTTP 404 ; lv:hushsecurity → HTTP 404 ; ab:hushsecurity → HTTP 404 ; bz:hushsecurity → HTTP 404 ; rc:hushsecurity → HTTP 404 ; browser: no ATS and no job list (https://www.hush.security/) hosts: redditstatic.com apollo.io expertise.ai vector.co delivr.ai hscollectedforms.net aplo-evnt.com reddit.com sitelytics.tech liadm.com lijit.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.hush.security/, 94196b) hosts: gmpg.org ; gh:hushsecurity → HTTP 404 ; lv:hushsecurity → HTTP 404 ; ab:hushsecurity → HTTP 404 ; bz:hushsecurity → HTTP 404 ; rc:hushsecurity → HTTP 404 ; browser: no ATS and no job list (https://www.hush.security/careers/) hosts: redditstatic.com apollo.io expertise.ai vector.co delivr.ai hscollectedforms.net reddit.com aplo-evnt.com liadm.com sitelytics.tech lijit.com w.org"
   },
   {
    "n": "Valence Security",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.valencesecurity.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.valencesecurity.com/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.valencesecurity.com/, 234128b) hosts: cdn.prod.website-files.com elfsightcdn.com gartner.com d3e54v103j8qbb.cloudfront.net ; gh:valencesecurity → HTTP 404 ; lv:valencesecurity → HTTP 404 ; ab:valencesecurity → HTTP 404 ; bz:valencesecurity → HTTP 404 ; rc:valencesecurity → HTTP 404 ; browser: no ATS and no job list (https://www.valencesecurity.com/careers) hosts: elfsightcdn.com webflow.services redditstatic.com elfsight.com reddit.com hscollectedforms.net hsadspixel.net hubapi.com finsweet.com"
+   "err": ""
   },
   {
    "n": "Autonomous Security",
@@ -5682,23 +5626,23 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://a16y.ai/, 202784b) hosts: chatgpt.com claude.ai perplexity.ai grok.com ; gh:autonomoussecurity → HTTP 404 ; lv:autonomoussecurity → HTTP 404 ; ab:autonomoussecurity → HTTP 404 ; bz:autonomoussecurity → HTTP 404 ; rc:autonomoussecurity → HTTP 404 ; browser: no ATS and no job list (https://a16y.ai/) hosts: getswan.com on.aws redditstatic.com datadoghq-browser-agent.com reddit.com t.co browser-intake-datadoghq.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://a16y.ai/, 202784b) hosts: chatgpt.com claude.ai perplexity.ai grok.com ; gh:autonomoussecurity → HTTP 404 ; lv:autonomoussecurity → HTTP 404 ; ab:autonomoussecurity → HTTP 404 ; bz:autonomoussecurity → HTTP 404 ; rc:autonomoussecurity → HTTP 404 ; browser: no ATS and no job list (https://a16y.ai/careers) hosts: getswan.com on.aws redditstatic.com datadoghq-browser-agent.com reddit.com t.co browser-intake-datadoghq.com"
   },
   {
    "n": "Eureka Security",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 49,
+   "total": 48,
    "il": 6,
    "err": ""
   },
   {
    "n": "Minimus",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.minimus.io/, 85908b) hosts: cdn.prod.website-files.com minimus-marketing-scripts.roy-eyal.workers.dev echo.ai reg.mini.dev g2.com bsky.app d3e54v103j8qbb.cloudfront.net js.knock-ai.com ; gh:minimus → HTTP 404 ; lv:minimus → HTTP 404 ; ab:minimus → HTTP 404 ; bz:minimus → HTTP 404 ; rc:minimus → HTTP 404 ; browser: no ATS and no job list (https://www.minimus.io/) hosts: workers.dev knock-ai.com redditstatic.com unpkg.com fullstory.com claydar.com hsadspixel.net reddit.com hubapi.com zi-scripts.com"
+   "src": "cm:minimus/19.00B",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
   },
   {
    "n": "Own",
@@ -5726,11 +5670,11 @@
   },
   {
    "n": "Classiq",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.classiq.io/, 200550b) hosts: cdn.prod.website-files.com cdn.weglot.com api.memberstack.io github.com js.hsforms.net d3e54v103j8qbb.cloudfront.net cdn.foxycart.com ; gh:classiq → HTTP 404 ; lv:classiq → HTTP 404 ; ab:classiq → HTTP 404 ; bz:classiq → HTTP 404 ; rc:classiq → HTTP 404 ; browser: no ATS and no job list (https://www.classiq.io/) hosts: weglot.com jetboost.io cdn-api-weglot.com clearbitscripts.com amazonaws.com hsadspixel.net hscollectedforms.net hubapi.com hsappstatic.net"
+   "src": "cma:F7.008/7F82FD01FE03FC037C87F87F82FD017E847B8",
+   "ok": true,
+   "total": 25,
+   "il": 11,
+   "err": ""
   },
   {
    "n": "Adaptive Shield",
@@ -5762,7 +5706,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://mybites.io/, 454104b) hosts: gmpg.org widget.intercom.io cdn.heapanalytics.com rec.smartlook.com mybiteshares.com influ2.com ; gh:bites → HTTP 404 ; lv:bites → HTTP 404 ; ab:bites → HTTP 404 ; bz:bites → HTTP 404 ; rc:bites → HTTP 404 ; browser: no ATS and no job list (https://mybites.io/) hosts: influ2.com amazonaws.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://mybites.io/, 454009b) hosts: gmpg.org widget.intercom.io cdn.heapanalytics.com rec.smartlook.com mybiteshares.com influ2.com ; gh:bites → HTTP 404 ; lv:bites → HTTP 404 ; ab:bites → HTTP 404 ; bz:bites → HTTP 404 ; rc:bites → HTTP 404 ; browser: no ATS and no job list (https://mybites.io/careers/) hosts: influ2.com amazonaws.com"
   },
   {
    "n": "Blings",
@@ -5770,7 +5714,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.blings.io/, 355089b) hosts: b2bjsstore.s3.us-west-2.amazonaws.com js.hsforms.net the-nala.com claude.ai chat.openai.com ; gh:blings → HTTP 404 ; lv:blings → HTTP 404 ; ab:blings → HTTP 404 ; bz:blings → HTTP 404 ; rc:blings → HTTP 404 ; browser: no ATS and no job list (https://www.blings.io/) hosts: amazonaws.com posthog.com hsappstatic.net"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.blings.io/, 355089b) hosts: b2bjsstore.s3.us-west-2.amazonaws.com js.hsforms.net the-nala.com claude.ai chat.openai.com ; gh:blings → HTTP 404 ; lv:blings → HTTP 404 ; ab:blings → HTTP 404 ; bz:blings → HTTP 404 ; rc:blings → HTTP 404 ; browser: no ATS and no job list (https://www.blings.io/careers/) hosts: amazonaws.com posthog.com hsappstatic.net usemessages.com hsadspixel.net redditstatic.com"
   },
   {
    "n": "Codefresh",
@@ -5806,11 +5750,11 @@
   },
   {
    "n": "EverAfter",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.everafter.ai/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers link https://www.everafter.ai/careers: no ATS found ; careers page: no ATS found (HTTP 200, https://www.everafter.ai/, 161394b) hosts: cdn.prod.website-files.com assets.calendly.com d3e54v103j8qbb.cloudfront.net ; gh:everafter → HTTP 404 ; lv:everafter → HTTP 404 ; ab:everafter → HTTP 404 ; bz:everafter → HTTP 404 ; rc:everafter → HTTP 404 ; browser: no ATS and no job list (https://www.everafter.ai/careers) hosts: calendly.com usemessages.com stripe.com stripe.network oktopost.com redditstatic.com g2crowd.com driftt.com 6sc.co getclicky.com reddit.com okt.to"
+   "err": ""
   },
   {
    "n": "Evinced",
@@ -5858,23 +5802,23 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.tensorleap.ai/, 97674b) hosts: clarity.ms static.claydar.com js.hs-scripts.com ; gh:tensorleap → HTTP 404 ; lv:tensorleap → HTTP 404 ; ab:tensorleap → HTTP 404 ; bz:tensorleap → HTTP 404 ; rc:tensorleap → HTTP 404 ; browser: no ATS and no job list (https://www.tensorleap.ai/) hosts: claydar.com hscollectedforms.net hsadspixel.net"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.tensorleap.ai/, 97674b) hosts: clarity.ms static.claydar.com js.hs-scripts.com ; gh:tensorleap → HTTP 404 ; lv:tensorleap → HTTP 404 ; ab:tensorleap → HTTP 404 ; bz:tensorleap → HTTP 404 ; rc:tensorleap → HTTP 404 ; browser: no ATS and no job list (https://www.tensorleap.ai/about-us/) hosts: claydar.com hscollectedforms.net hsadspixel.net"
   },
   {
    "n": "Upright",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.uprightpose.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120598.912",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.uprightpose.com/, 160040b) hosts: gmpg.org res.cloudinary.com static.klaviyo.com ; gh:upright → HTTP 404 ; lv:upright → HTTP 404 ; ab:upright → HTTP 404 ; bz:upright → HTTP 404 ; rc:upright → HTTP 404 ; browser: no ATS and no job list (https://www.uprightpose.com/) hosts: cloudinary.com klaviyo.com acsbap.com acsbapp.com klaviyomail.com"
+   "err": ""
   },
   {
    "n": "Watchful",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.watchful.io/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.watchful.io/careers, 555b) hosts:  ; gh:watchful → HTTP 404 ; lv:watchful → HTTP 404 ; ab:watchful → HTTP 404 ; bz:watchful → HTTP 404 ; rc:watchful → HTTP 404 ; browser: no ATS and no job list (https://www.watchful.io/careers) hosts: "
+   "err": ""
   },
   {
    "n": "Lightricks",
@@ -5914,7 +5858,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.panjaya.ai/, 520b) hosts:  ; gh:panjaya → HTTP 404 ; lv:panjaya → HTTP 404 ; ab:panjaya → HTTP 404 ; bz:panjaya → HTTP 404 ; rc:panjaya → HTTP 404 ; browser: no ATS and no job list (https://www.panjaya.ai/) hosts: "
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.panjaya.ai/, 107803b) hosts:  ; gh:panjaya → HTTP 404 ; lv:panjaya → HTTP 404 ; ab:panjaya → HTTP 404 ; bz:panjaya → HTTP 404 ; rc:panjaya → HTTP 404 ; browser: no ATS and no job list (https://www.panjaya.ai/) hosts: hscollectedforms.net"
   },
   {
    "n": "Backslash",
@@ -5970,7 +5914,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.definity.ai/, 105860b) hosts: cdn.prod.website-files.com clarity.ms app.definity.run d3e54v103j8qbb.cloudfront.net ; gh:definity → HTTP 404 ; lv:definity → HTTP 404 ; ab:definity → HTTP 404 ; bz:definity → HTTP 404 ; rc:definity → HTTP 404 ; browser: no ATS and no job list (https://www.definity.ai/) hosts: posthog.com vector.co apollo.io hscollectedforms.net aplo-evnt.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.definity.ai/, 105860b) hosts: cdn.prod.website-files.com clarity.ms app.definity.run d3e54v103j8qbb.cloudfront.net ; gh:definity → HTTP 404 ; lv:definity → HTTP 404 ; ab:definity → HTTP 404 ; bz:definity → HTTP 404 ; rc:definity → HTTP 404 ; browser: no ATS and no job list (https://www.definity.ai/careers) hosts: posthog.com vector.co apollo.io hscollectedforms.net aplo-evnt.com"
   },
   {
    "n": "Entro Security",
@@ -5986,15 +5930,15 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.frontitude.com/, 94721b) hosts: cdn.prod.website-files.com cdn.segment.com producthunt.com api.producthunt.com figma.com write.frontitude.com?utm_source=main-website d3e54v103j8qbb.cloudfront.net frontitude-public.s3.eu-west-1.amazonaws.com widget.intercom.io ; gh:frontitude → HTTP 404 ; lv:frontitude → HTTP 404 ; ab:frontitude → HTTP 404 ; bz:frontitude → HTTP 404 ; rc:frontitude → HTTP 404 ; browser: no ATS and no job list (https://www.frontitude.com/) hosts: posthog.com amazonaws.com producthunt.com customerioforms.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.frontitude.com/, 94721b) hosts: cdn.prod.website-files.com cdn.segment.com producthunt.com api.producthunt.com figma.com write.frontitude.com?utm_source=main-website d3e54v103j8qbb.cloudfront.net frontitude-public.s3.eu-west-1.amazonaws.com widget.intercom.io ; gh:frontitude → HTTP 404 ; lv:frontitude → HTTP 404 ; ab:frontitude → HTTP 404 ; bz:frontitude → HTTP 404 ; rc:frontitude → HTTP 404 ; browser: no ATS and no job list (https://www.frontitude.com/careers) hosts: posthog.com amazonaws.com producthunt.com customerioforms.com"
   },
   {
    "n": "Kovrr",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.kovrr.com/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.kovrr.com/careers, 5627b) hosts:  ; gh:kovrr → HTTP 404 ; lv:kovrr → HTTP 404 ; ab:kovrr → HTTP 404 ; bz:kovrr → HTTP 404 ; rc:kovrr → HTTP 404 ; browser: no ATS and no job list (https://www.kovrr.com/careers) hosts: getswan.com equally.ai on.aws hscollectedforms.net hsadspixel.net ip-api.com usbrowserspeed.com"
+   "err": ""
   },
   {
    "n": "NeuroBlade",
@@ -6014,11 +5958,11 @@
   },
   {
    "n": "RGo Robotics",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.rgorobotics.ai/about/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.rgorobotics.ai/, 668962b) hosts: static.wixstatic.com static.parastorage.com cs.iubenda.com iubenda.com siteassets.parastorage.com browser.sentry-cdn.com ; gh:rgorobotics → HTTP 404 ; lv:rgorobotics → HTTP 404 ; ab:rgorobotics → HTTP 404 ; bz:rgorobotics → HTTP 404 ; rc:rgorobotics → HTTP 404 ; browser: no ATS and no job list (https://www.rgorobotics.ai/) hosts: iubenda.com wix.com wixapps.net"
+   "err": ""
   },
   {
    "n": "SecondNature",
@@ -6074,7 +6018,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.cyber-ridge.com/, 61697b) hosts: cdn.prod.website-files.com medium.com studiostreetlight.com d3e54v103j8qbb.cloudfront.net ; gh:cyberridge → HTTP 404 ; lv:cyberridge → HTTP 404 ; ab:cyberridge → HTTP 404 ; bz:cyberridge → HTTP 404 ; rc:cyberridge → HTTP 404 ; browser: no ATS and no job list (https://www.cyber-ridge.com/) hosts: "
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.cyber-ridge.com/, 61697b) hosts: cdn.prod.website-files.com medium.com studiostreetlight.com d3e54v103j8qbb.cloudfront.net ; gh:cyberridge → HTTP 404 ; lv:cyberridge → HTTP 404 ; ab:cyberridge → HTTP 404 ; bz:cyberridge → HTTP 404 ; rc:cyberridge → HTTP 404 ; browser: no ATS and no job list (https://www.cyber-ridge.com/careers) hosts: "
   },
   {
    "n": "Red Access",
@@ -6114,31 +6058,31 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.breezesec.com/, 488b) hosts:  ; gh:breezesecurity → HTTP 404 ; lv:breezesecurity → HTTP 404 ; ab:breezesecurity → HTTP 404 ; bz:breezesecurity → HTTP 404 ; rc:breezesecurity → HTTP 404 ; browser: no ATS and no job list (https://www.breezesec.com/) hosts: "
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.breezesec.com/, 488b) hosts:  ; gh:breezesecurity → HTTP 404 ; lv:breezesecurity → HTTP 404 ; ab:breezesecurity → HTTP 404 ; bz:breezesecurity → HTTP 404 ; rc:breezesecurity → HTTP 404 ; browser: no ATS and no job list (https://www.breezesec.com/careers/) hosts: "
   },
   {
    "n": "Cyvers",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://cyvers.ai/careers",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://cyvers.ai/, 14370b) hosts: media.base44.com ; gh:cyvers → HTTP 404 ; lv:cyvers → HTTP 404 ; ab:cyvers → HTTP 404 ; bz:cyvers → HTTP 404 ; rc:cyvers → HTTP 404 ; browser: no ATS and no job list (https://cyvers.ai/) hosts: base44.com clearbit.com"
+   "err": ""
   },
   {
    "n": "Wonder Robotics",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://www.wonderbotics.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120626.988",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.wonderbotics.com/, 197501b) hosts:  ; gh:wonderrobotics → HTTP 404 ; lv:wonderrobotics → HTTP 404 ; ab:wonderrobotics → HTTP 404 ; bz:wonderrobotics → HTTP 404 ; rc:wonderrobotics → HTTP 404 ; browser: no ATS and no job list (https://www.wonderbotics.com/) hosts: "
+   "err": ""
   },
   {
    "n": "Zengo",
-   "src": "",
-   "ok": false,
+   "src": "pg:https://zengo.com/careers/",
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.zengo.com/, 4907b) hosts:  ; gh:zengo → HTTP 404 ; lv:zengo → HTTP 404 ; ab:zengo → HTTP 404 ; bz:zengo → HTTP 404 ; rc:zengo → HTTP 404 ; browser: no ATS and no job list (https://zengo.com/careers/) hosts: trustpilot.com"
+   "err": ""
   },
   {
    "n": "Aryon Security",
@@ -6150,11 +6094,11 @@
   },
   {
    "n": "Concentric AI",
-   "src": "",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://concentric.ai/, 694861b) hosts: dev.visualwebsiteoptimizer.com pi.pardot.com sc.lfeeder.com d2e64a5e.delivery.rocketcdn.me cdn.userway.org a.omappapi.com demo.arcade.software fast.wistia.com gartner.com ; gh:concentricai → HTTP 404 ; lv:concentricai → HTTP 404 ; ab:concentricai → HTTP 404 ; bz:concentricai → HTTP 404 ; rc:concentricai → HTTP 404 ; browser: no ATS and no job list (https://concentric.ai/) hosts: rocketcdn.me"
+   "src": "pg:https://concentric.ai/hiring/",
+   "ok": true,
+   "total": 4,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Edge226",
