@@ -79,6 +79,27 @@ function rescue(cs, text) {
 }
 for (const [n, cs] of Object.entries(state.companies)) if (!cs.src && rescue(cs, cs.err)) { cs.h = (LIST_ALL.find(c => c.n === n) || {}).h || ''; }
 
+// Undo sources that were only guessed from the company's name and never listed a job (earlier versions guessed
+// Workable/Breezy boards by name; those services answer an empty list for any name, so the guess "worked").
+// With a hint → go back to the hint; without → search for the source again.
+{
+  const slug = s => s.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
+  let fixed = 0;
+  for (const co of LIST_ALL) {
+    const cs = state.companies[co.n];
+    if (!cs || !cs.src || cs.total > 0 || Object.keys(cs.jobs || {}).length) continue;
+    const key = cs.src.t + ':' + cs.src.a;
+    if (co.h && key === co.h) continue; // the source is the curated hint itself
+    const guessed = ['wk', 'bz', 'gh', 'lv', 'ab', 'rc'].includes(cs.src.t) && cs.src.a.toLowerCase() === slug(co.n.split(/[\/(]/)[0]);
+    if (!guessed) continue;
+    if (co.h) { const [t, ...r] = co.h.split(':'); cs.src = { t, a: r.join(':') }; cs.h = co.h; cs.fails = 0; cs.v = DETECT_VER; }
+    else { cs.src = null; cs.tried = 0; cs.v = 0; }
+    Object.assign(cs, { ok: false, err: 'guessed source with no jobs — searching again', total: 0, il: 0 }); delete cs.bt;
+    fixed++;
+  }
+  if (fixed) console.log(`reset ${fixed} guessed sources that listed no jobs`);
+}
+
 // ---------- companies ----------
 async function scanOne(co, pre, B0) {
   const cs = state.companies[co.n] || { jobs: {} };
