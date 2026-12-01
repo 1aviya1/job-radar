@@ -652,6 +652,11 @@ VC: Square Peg|https://squarepeg.getro.com|getro:squarepeg.getro.com
 VC: Lux Capital|https://jobs.luxcapital.com|getro:jobs.luxcapital.com
 VC: Flashpoint|https://jobs.flashpointvc.com|getro:jobs.flashpointvc.com
 VC: Designer Fund|https://jobs.designerfund.com|getro:jobs.designerfund.com
+VC: Group 11|https://jobs.group11.vc|getro:jobs.group11.vc
+VC: b2venture|https://jobs.b2venture.vc|getro:jobs.b2venture.vc
+VC: Alumni Ventures|https://jobs.av.vc|getro:jobs.av.vc
+VC: JVP|https://jobs.jvpvc.com/jobs|
+VC: Team8 (portfolio + stealth)|https://team8.vc/careers/|cm:team8/61.003
 Quantum Source|https://www.qs-labs.com|
 Masterschool|https://www.masterschool.com/|
 Finout|https://www.finout.io/|

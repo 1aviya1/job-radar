@@ -187,6 +187,9 @@ const SOURCES = {
         const html = await r.text();
         const i = html.indexOf('id="__NEXT_DATA__"');
         if (i < 0) throw new Error('Getro: no page data');
+        // the page names its collection ("network") id — the API with it is paged and lighter, so use it when found
+        const net = html.slice(i, i + 400000).match(/"network"\s*:\s*\{[^{}]*?"id"\s*:\s*(\d+)/);
+        if (net && ctx.broad) { try { const a = await getroApi(host, net[1], B, ctx); if (a.length) return a; } catch (e) { if (e.message === 'BUDGET') throw e; } }
         const st = html.indexOf('>', i) + 1, en = html.indexOf('</script>', st);
         let data; try { data = JSON.parse(html.slice(st, en)); } catch (e) { throw new Error('Getro: bad page data'); }
         // find the jobs array anywhere in the page data
@@ -384,19 +387,23 @@ const SOURCES = {
 async function getroApi(host, cid, B, ctx) {
   const out = new Map();
   for (const q of ctx.broad ? ['Israel'] : ctx.queries) {
-    if (B.left < 3) break;
-    const r = await B.fetch(`https://api.getro.com/api/v2/collections/${cid}/search/jobs`, {
-      method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: `https://${host}`, Referer: `https://${host}/jobs` },
-      body: JSON.stringify({ hitsPerPage: 100, page: 0, filters: '', query: q }),
-    });
-    if (!r.ok) throw new Error(`Getro API HTTP ${r.status}`);
-    const j = await r.json();
-    for (const x of (j.results || j).jobs || []) {
-      const org = x.organization || {};
-      const id = String(x.id || x.slug);
-      out.set(id, { id, title: x.title, loc: (x.searchable_locations || x.locations || []).map(l => typeof l === 'string' ? l : l && l.name || '').filter(Boolean).join(' | '),
-        c: org.name || '', url: x.url && /^https?:/.test(x.url) ? x.url : `https://${host}/companies/${org.slug || ''}/jobs/${x.slug || id}`,
-        date: x.created_at ? new Date(x.created_at * 1000).toISOString() : '' });
+    // the API answers 20 jobs a page whatever hitsPerPage says — page through until a page adds nothing (max 40 pages)
+    for (let page = 0; page < (ctx.broad ? 40 : 3); page++) {
+      if (B.left < 3) break;
+      const r = await B.fetch(`https://api.getro.com/api/v2/collections/${cid}/search/jobs`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: `https://${host}`, Referer: `https://${host}/jobs` },
+        body: JSON.stringify({ hitsPerPage: 100, page, filters: '', query: q }),
+      });
+      if (!r.ok) { if (page) break; throw new Error(`Getro API HTTP ${r.status}`); }
+      const j = await r.json(), before = out.size, list = (j.results || j).jobs || [];
+      for (const x of list) {
+        const org = x.organization || {};
+        const id = String(x.id || x.slug);
+        out.set(id, { id, title: x.title, loc: (x.searchable_locations || x.locations || []).map(l => typeof l === 'string' ? l : l && l.name || '').filter(Boolean).join(' | '),
+          c: org.name || '', url: x.url && /^https?:/.test(x.url) ? x.url : `https://${host}/companies/${org.slug || ''}/jobs/${x.slug || id}`,
+          date: x.created_at ? new Date(x.created_at * 1000).toISOString() : '' });
+      }
+      if (!list.length || out.size === before) break;
     }
   }
   return [...out.values()];
@@ -476,6 +483,8 @@ function detectSources(text) {
   const tok = text.match(/comeet_token["'\s]*[:=]\s*["']([0-9A-F]{16,})["']/i) || text.match(/token["'\s]*[:=]\s*["']([0-9A-F]{16,})["']/i);
   if (uid && tok) found.unshift({ t: 'cma', a: `${uid[1]}/${tok[1]}` });
   // Teamtailor career site on the company's own domain (assets come from teamtailor-cdn)
+  // a Getro job board (VC portfolio boards) on any host
+  if (/__NEXT_DATA__/.test(text) && /getro/i.test(text) && !found.some(f => f.t === 'getro')) { const h = (text.match(/^https?:\/\/([^\/\s]+)/) || [])[1]; if (h) found.push({ t: 'getro', a: h }); }
   if (/teamtailor-cdn\.com/i.test(text) && !found.some(f => f.t === 'tt')) { const h = (text.match(/^https?:\/\/([^\/\s]+)/) || [])[1]; if (h) found.push({ t: 'tt', a: h }); }
   const api = text.match(/careers-api\/2\.0\/company\/([0-9A-F]{2}\.[0-9A-F]{3,})\/positions[^"'\s]*?[?&]token=([0-9A-F]{16,})/i);
   if (api) found.unshift({ t: 'cma', a: `${api[1]}/${api[2]}` });
