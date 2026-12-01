@@ -30,11 +30,39 @@ fs.mkdirSync(DATA, { recursive: true });
 
 // bump when discovery code changes, so failed companies are searched again right away
 const DETECT_VER = 7;
+// Sources that block plain requests from GitHub's servers (Workday sits behind Cloudflare; HiBob wants a browser session)
+// or that are plain careers pages are read in the browser pass instead of the main pass.
+const PAGE_HOME = {
+  wd: a => { const [host, , site] = a.split('/'); return `https://${host}/${site}`; },
+  hb: a => `https://${a}.careers.hibob.com/`,
+};
+function pageMode(co, cs) {
+  if (cs.src && (cs.h || '') === co.h) return cs.src.t === 'pg' || !!PAGE_HOME[cs.src.t];
+  if (!cs.src && co.h && PAGE_HOME[co.h.split(':')[0]]) return true;
+  return false;
+}
+// a Budget whose requests run inside an open page (same cookies and browser fingerprint as a visitor)
+class PageBudget {
+  constructor(page, n) { this.page = page; this.left = n; this.timeouts = 0; }
+  async json(url, init = {}) {
+    if (this.left-- <= 0) throw new Error('BUDGET');
+    const r = await this.page.evaluate(async ([u, i]) => {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
+      try { const r = await fetch(u, { method: i.m || 'GET', headers: i.h || { Accept: 'application/json' }, body: i.b, signal: ctl.signal, credentials: 'include' }); return { s: r.status, t: await r.text() }; }
+      catch (e) { return { s: 0, t: String(e) }; } finally { clearTimeout(t); }
+    }, [url, { m: init.method, h: init.headers, b: init.body }]);
+    if (!r.s) throw new Error('page fetch: ' + r.t.slice(0, 80));
+    if (r.s >= 400) throw new Error(`HTTP ${r.s}`);
+    return JSON.parse(r.t);
+  }
+  async fetch() { throw new Error('page mode: json only'); }
+}
+
 // ---------- companies ----------
-async function scanOne(co, pre) {
+async function scanOne(co, pre, B0) {
   const cs = state.companies[co.n] || { jobs: {} };
-  if (!pre && cs.src && cs.src.t === 'pg' && (cs.h || '') === co.h) return; // a plain careers page: read later in the browser pass
-  const B = new L.Budget(80);
+  if (!pre && !B0 && pageMode(co, cs)) return; // read later in the browser pass
+  const B = B0 || new L.Budget(80);
   // find the source again when: none yet (retry weekly), the hint changed, or it failed 3 runs in a row
   const verOk = cs.v === DETECT_VER;
   const nd = !cs.src ? (!verOk || !cs.tried || now - cs.tried > 7 * DAY || (cs.h || '') !== co.h) : ((cs.h || '') !== co.h || (cs.fails || 0) >= 3);
@@ -174,7 +202,8 @@ async function pageJobs(page) {
 async function browserPass() {
   const due = LIST.filter(co => { const cs = state.companies[co.n]; return cs && !cs.ok && !cs.src && cs.tried === now && (!cs.bt || now - cs.bt > 7 * DAY || cs.bv !== DETECT_VER); });
   const pgs = LIST.filter(co => { const cs = state.companies[co.n]; return cs && cs.src && cs.src.t === 'pg' && (cs.h || '') === co.h; });
-  if (!due.length && !pgs.length) return;
+  const apis = LIST.filter(co => { const cs = state.companies[co.n] = state.companies[co.n] || { jobs: {} }; return pageMode(co, cs) && !(cs.src && cs.src.t === 'pg'); });
+  if (!due.length && !pgs.length && !apis.length) return;
   let pw;
   try { pw = await import('playwright'); } catch { console.log('browser pass skipped: playwright not installed'); return; }
   const browser = await pw.chromium.launch();
@@ -188,6 +217,22 @@ async function browserPass() {
     page.on('request', r => { if (reqs.length < 600) reqs.push(r.url()); });
     return { bctx, page, reqs };
   };
+  // 0) hiring-system APIs that only answer a browser (Workday, HiBob)
+  let apiOk = 0;
+  await pool(apis, 3, async co => {
+    const cs = state.companies[co.n];
+    const src = (cs.src && (cs.h || '') === co.h) ? cs.src : (() => { const [t, ...r] = co.h.split(':'); return { t, a: r.join(':') }; })();
+    const { bctx, page } = await open();
+    try {
+      await page.goto(PAGE_HOME[src.t](src.a), { waitUntil: 'domcontentloaded', timeout: 30000 });
+      await page.waitForTimeout(4000);
+      Object.assign(cs, { src, h: co.h, fails: 0, v: DETECT_VER }); delete cs.tried;
+      await scanOne(co, undefined, new PageBudget(page, 60));
+      if (cs.ok) apiOk++;
+    } catch (e) { Object.assign(cs, { ok: false, err: `${src.t} in browser: ` + String(e.message || e).slice(0, 150), fails: (cs.fails || 0) + 1 }); }
+    await bctx.close().catch(() => { });
+  });
+  console.log(`browser API pass: ${apiOk}/${apis.length}`);
   // 2) careers pages read directly
   await pool(pgs, 5, async co => {
     const cs = state.companies[co.n];
@@ -233,10 +278,12 @@ async function browserPass() {
     } catch (e) { diag = 'browser: ' + String(e.message || e).slice(0, 120); }
     await bctx.close().catch(() => { });
     for (const c of cands.slice(0, 3)) {
+      if (PAGE_HOME[c.t]) { cs.src = c; cs.h = co.h; cs.v = DETECT_VER; delete cs.tried; found++; break; }
       try { await L.tryList(c, new L.Budget(40), ctx); cs.src = c; cs.v = DETECT_VER; delete cs.tried; found++; break; }
       catch (e) { diag += ` ; ${c.t}:${c.a} → ${String(e.message || e).slice(0, 60)}`; }
     }
-    if (cs.src) { try { await scanOne(co); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    if (cs.src && !PAGE_HOME[cs.src.t]) { try { await scanOne(co); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    else if (cs.src) cs.err = 'found ' + cs.src.t + ' — read in the browser from the next run';
     else if (jobs.length) { cs.src = { t: 'pg', a: pageUrl }; cs.v = DETECT_VER; delete cs.tried; found++; try { await scanOne(co, jobs); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
     else cs.err = (cs.err + ' ; ' + (diag || (cands.length ? 'browser: candidates failed' : 'browser: nothing'))).slice(0, 1200);
   });
