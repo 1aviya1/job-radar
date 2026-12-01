@@ -29,10 +29,11 @@ const state = rd('state.json', { companies: {}, tm: {} });
 fs.mkdirSync(DATA, { recursive: true });
 
 // bump when discovery code changes, so failed companies are searched again right away
-const DETECT_VER = 5;
+const DETECT_VER = 6;
 // ---------- companies ----------
-async function scanOne(co) {
+async function scanOne(co, pre) {
   const cs = state.companies[co.n] || { jobs: {} };
+  if (!pre && cs.src && cs.src.t === 'pg' && (cs.h || '') === co.h) return; // a plain careers page: read later in the browser pass
   const B = new L.Budget(80);
   // find the source again when: none yet (retry weekly), the hint changed, or it failed 3 runs in a row
   const verOk = cs.v === DETECT_VER;
@@ -40,14 +41,15 @@ async function scanOne(co) {
   if (!cs.src && !nd) return; // no source yet and not due for another search — keep last error
   let jobs;
   try {
-    if (nd) {
+    if (pre) jobs = pre;
+    else if (nd) {
       const log = [];
       const r = await L.discover(co, B, log, ctx);
       if (!r) { Object.assign(cs, { ok: false, src: null, tried: now, h: co.h, v: DETECT_VER, err: 'Source not found: ' + log.join(' ; ').slice(0, 900) }); state.companies[co.n] = cs; return; }
       cs.src = r.src; jobs = r.jobs; delete cs.tried; cs.v = DETECT_VER;
     } else jobs = await L.tryList(cs.src, B, ctx);
   } catch (e) { Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); state.companies[co.n] = cs; return; }
-  const S = L.SOURCES[cs.src.t];
+  const S = L.SOURCES[cs.src.t] || {};
   const firstScan = !cs.ok && !Object.keys(cs.jobs || {}).length;
   const old = cs.jobs || {}, out = {};
   let details = 8, il = 0;
@@ -126,59 +128,117 @@ await pool(LIST, 10, async co => {
 });
 // ---------- browser pass ----------
 // Many careers pages load their jobs with JavaScript (Webflow, Wix, Comeet/Greenhouse widgets) or block plain requests.
-// For companies whose source wasn't found, open the page in a real browser, record every request it makes,
-// and look for a known hiring system there. Each company is tried in the browser at most once a week.
+// 1) For companies whose source wasn't found (at most once a week each): open the page in a real browser, record every
+//    request it makes and look for a known hiring system there. If there is none but the page lists jobs, the page itself
+//    becomes the source ("pg").
+// 2) Every run: read the "pg" careers pages in the browser.
+const ROLE_RX = /\b(manager|engineer|developer|director|lead|head|analyst|specialist|designer|architect|scientist|officer|coordinator|representative|executive|administrator|consultant|recruiter|partner|accountant|controller|intern|student|vp|devops|qa|sre|researcher|owner|expert|associate|advocate|writer|counsel|technician|operator|tpm|pmo)\b/i;
+const FOREIGN_RX = /\b(usa|u\.s\.|united states|new york|nyc|boston|san francisco|austin|chicago|seattle|atlanta|denver|toronto|canada|united kingdom|uk|london|germany|berlin|munich|france|paris|spain|madrid|barcelona|netherlands|amsterdam|poland|warsaw|krakow|ukraine|kyiv|india|bangalore|bengaluru|pune|singapore|japan|tokyo|australia|sydney|brazil|mexico|portugal|lisbon|romania|bulgaria|cyprus|dubai|ireland|dublin|switzerland|italy|sweden|denmark|emea|apac|latam|americas|north america|europe)\b/i;
+async function readPage(page, u, reqs) {
+  try { await page.goto(u, { waitUntil: 'domcontentloaded', timeout: 25000 }); } catch { }
+  try { await page.waitForLoadState('networkidle', { timeout: 10000 }); } catch { }
+  try { for (let k = 0; k < 3; k++) { await page.evaluate(() => window.scrollBy(0, document.body.scrollHeight)); await page.waitForTimeout(900); } } catch { }
+  let html = ''; try { html = (await page.content()).slice(0, 2000000); } catch { }
+  return reqs.join('\n') + '\n' + page.frames().map(f => f.url()).join('\n') + '\n' + html;
+}
+// job-like lines on a rendered careers page: short texts that look like a role, with the link and the text of the card around them
+async function pageJobs(page) {
+  const raw = await page.evaluate((roleSrc) => {
+    const role = new RegExp(roleSrc, 'i'), out = [], seen = new Set();
+    const els = document.querySelectorAll('a, h1, h2, h3, h4, h5, li, [class*="title" i], [class*="position" i], [class*="job" i]');
+    for (const el of els) {
+      const t = (el.innerText || '').trim().split('\n')[0].trim();
+      if (t.length < 4 || t.length > 90 || !role.test(t) || /^(apply|view|see|learn|read|join|send|submit|all|open)\b/i.test(t) || /[.!?]$/.test(t)) continue;
+      const a = el.closest('a') || el.querySelector('a');
+      const href = a && a.href && !/^(mailto|tel|javascript):/.test(a.href) ? a.href : '';
+      let card = el; for (let k = 0; k < 3 && card.parentElement && (card.parentElement.innerText || '').length < 400; k++) card = card.parentElement;
+      const key = t.toLowerCase() + '|' + href;
+      if (seen.has(key)) continue; seen.add(key);
+      out.push({ t, href, ctx: (card.innerText || '').replace(/\s+/g, ' ').slice(0, 300) });
+      if (out.length >= 300) break;
+    }
+    return out;
+  }, ROLE_RX.source).catch(() => []);
+  const base = page.url();
+  return raw.map(x => {
+    const w = L.locationMatch(x.ctx);
+    const loc = w ? x.ctx : FOREIGN_RX.test(x.ctx) ? 'abroad' : 'Israel';
+    const url = x.href || base;
+    const slug = x.t.toLowerCase().replace(/[^a-z0-9א-ת]+/g, '-');
+    return { id: ((x.href || base).replace(/^https?:\/\/(www\.)?/, '').split(/[?#]/)[0].slice(0, 110) + '#' + slug).slice(0, 160), title: x.t, url, loc, desc: x.ctx };
+  }).filter(j => !/linkedin|facebook|twitter/i.test(j.url));
+}
 async function browserPass() {
   const due = LIST.filter(co => { const cs = state.companies[co.n]; return cs && !cs.ok && !cs.src && cs.tried === now && (!cs.bt || now - cs.bt > 7 * DAY || cs.bv !== DETECT_VER); });
-  if (!due.length) return;
+  const pgs = LIST.filter(co => { const cs = state.companies[co.n]; return cs && cs.src && cs.src.t === 'pg' && (cs.h || '') === co.h; });
+  if (!due.length && !pgs.length) return;
   let pw;
   try { pw = await import('playwright'); } catch { console.log('browser pass skipped: playwright not installed'); return; }
   const browser = await pw.chromium.launch();
-  const tStart = Date.now(), CAP = 20 * 60e3;
-  let found = 0, tried = 0;
+  const tStart = Date.now();
+  let found = 0, tried = 0, pgOk = 0;
   const own = u => { try { return new URL(u).hostname.replace(/^www\./, '').split('.').slice(-2).join('.'); } catch { return ''; } };
+  const open = async () => {
+    const bctx = await browser.newContext({ locale: 'en-US', userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' });
+    await bctx.route('**/*.{png,jpg,jpeg,gif,webp,svg,mp4,webm,woff,woff2,ttf}', r => r.abort()).catch(() => { });
+    const page = await bctx.newPage(); const reqs = [];
+    page.on('request', r => { if (reqs.length < 600) reqs.push(r.url()); });
+    return { bctx, page, reqs };
+  };
+  // 2) careers pages read directly
+  await pool(pgs, 5, async co => {
+    const cs = state.companies[co.n];
+    const { bctx, page, reqs } = await open();
+    try {
+      const text = await readPage(page, cs.src.a, reqs);
+      const cands = L.detectSources(text); // the page moved to a hiring system — use it from now on
+      let switched = false;
+      for (const c of cands.slice(0, 2)) { try { await L.tryList(c, new L.Budget(40), ctx); cs.src = c; switched = true; break; } catch { } }
+      if (switched) await scanOne(co);
+      else {
+        const jobs = await pageJobs(page);
+        if (!jobs.length && /404|not found/i.test(await page.title().catch(() => ''))) throw new Error('careers page gone');
+        await scanOne(co, jobs); pgOk++;
+      }
+    } catch (e) { Object.assign(cs, { ok: false, err: 'careers page: ' + String(e.message || e).slice(0, 150), fails: (cs.fails || 0) + 1 }); }
+    await bctx.close().catch(() => { });
+  });
+  // 1) discovery for companies without a source
+  const CAP = 22 * 60e3;
   await pool(due, 5, async co => {
     if (Date.now() - tStart > CAP) return;
     const cs = state.companies[co.n];
     cs.bt = now; cs.bv = DETECT_VER; tried++;
-    const bctx = await browser.newContext({ locale: 'en-US', userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' });
-    const page = await bctx.newPage();
-    const reqs = [];
-    page.on('request', r => { if (reqs.length < 600) reqs.push(r.url()); });
-    const visit = async u => {
-      try { await page.goto(u, { waitUntil: 'domcontentloaded', timeout: 25000 }); } catch { }
-      try { await page.waitForLoadState('networkidle', { timeout: 10000 }); } catch { }
-      try { await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight)); await page.waitForTimeout(2000); } catch { }
-      let html = ''; try { html = (await page.content()).slice(0, 2000000); } catch { }
-      return reqs.join('\n') + '\n' + page.frames().map(f => f.url()).join('\n') + '\n' + html;
-    };
-    let cands = [], diag = '';
+    const { bctx, page, reqs } = await open();
+    let cands = [], diag = '', jobs = [], pageUrl = '';
     try {
-      cands = L.detectSources(await visit(co.u));
+      cands = L.detectSources(await readPage(page, co.u, reqs));
+      const isCareers = u => /(careers?|jobs|join|positions|open-roles|work-with-us|vacancies|hiring)/i.test(u);
       if (!cands.length) {
+        if (isCareers(page.url())) { jobs = await pageJobs(page); pageUrl = page.url(); }
         const link = await page.evaluate(() => {
           const ok = h => /(careers?|jobs|join-us|joinus|positions|open-roles|work-with-us|open-positions|vacancies)(\/|$|\?|#|\.html)/i.test(h) && !/linkedin|facebook|twitter|instagram|glassdoor/i.test(h) && h.split('#')[0] !== location.href.split('#')[0];
           return ([...document.querySelectorAll('a[href]')].map(a => a.href).find(ok)) || '';
         }).catch(() => '');
-        if (link) cands = L.detectSources(await visit(link));
+        if (link && !jobs.length) { cands = L.detectSources(await readPage(page, link, reqs)); if (!cands.length) { jobs = await pageJobs(page); pageUrl = page.url(); } }
       }
-      if (!cands.length) {
+      if (!cands.length && !jobs.length) {
         const mine = own(page.url() || co.u);
-        const hosts = [...new Set(reqs.map(own))].filter(h => h && h !== mine && !/google|gstatic|doubleclick|facebook|linkedin|licdn|twitter|clarity|hotjar|hubspot|hs-|cloudflare|jsdelivr|typekit|fontawesome|youtube|vimeo|cookie|onetrust|consent|sentry|segment|intercom|zoominfo|bing|tiktok|website-files|cloudfront|wixstatic|parastorage|gmpg/i.test(h));
-        diag = `browser: no ATS (${String(page.url()).slice(0, 80)}) hosts: ${hosts.slice(0, 12).join(' ')}`;
+        const hosts = [...new Set(reqs.map(own))].filter(h => h && h !== mine && !/google|gstatic|doubleclick|facebook|linkedin|licdn|twitter|clarity|hotjar|hubspot|hs-|hsforms|cloudflare|jsdelivr|typekit|fontawesome|youtube|vimeo|cookie|onetrust|consent|sentry|segment|intercom|zoominfo|bing|tiktok|website-files|cloudfront|wixstatic|parastorage|gmpg/i.test(h));
+        diag = `browser: no ATS and no job list (${String(page.url()).slice(0, 80)}) hosts: ${hosts.slice(0, 12).join(' ')}`;
       }
     } catch (e) { diag = 'browser: ' + String(e.message || e).slice(0, 120); }
     await bctx.close().catch(() => { });
     for (const c of cands.slice(0, 3)) {
-      try { const B = new L.Budget(40); await L.tryList(c, B, ctx); cs.src = c; cs.v = DETECT_VER; delete cs.tried; found++; break; }
+      try { await L.tryList(c, new L.Budget(40), ctx); cs.src = c; cs.v = DETECT_VER; delete cs.tried; found++; break; }
       catch (e) { diag += ` ; ${c.t}:${c.a} → ${String(e.message || e).slice(0, 60)}`; }
     }
-    if (cs.src) {
-      try { await scanOne(co); } catch (e) { cs.err = String(e.message || e).slice(0, 200); }
-    } else cs.err = (cs.err + ' ; ' + (diag || (cands.length ? 'browser: candidates failed' : 'browser: nothing'))).slice(0, 1200);
+    if (cs.src) { try { await scanOne(co); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    else if (jobs.length) { cs.src = { t: 'pg', a: pageUrl }; cs.v = DETECT_VER; delete cs.tried; found++; try { await scanOne(co, jobs); } catch (e) { cs.err = String(e.message || e).slice(0, 200); } }
+    else cs.err = (cs.err + ' ; ' + (diag || (cands.length ? 'browser: candidates failed' : 'browser: nothing'))).slice(0, 1200);
   });
   await browser.close();
-  console.log(`browser pass: ${found} found of ${tried} tried (${due.length} due) in ${Math.round((Date.now() - tStart) / 1000)}s`);
+  console.log(`browser pass: careers pages read ${pgOk}/${pgs.length}; discovery ${found} found of ${tried} tried (${due.length} due) in ${Math.round((Date.now() - tStart) / 1000)}s`);
 }
 await browserPass();
 for (const f of TM_FILES) { try { await scanTechmap(f); } catch (e) { console.log(String(e.message || e)); } }
