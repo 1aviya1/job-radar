@@ -1,0 +1,6168 @@
+{
+ "at": "2026-12-01T07:58:01.242Z",
+ "ok": 288,
+ "total": 770,
+ "seconds": 134,
+ "companies": [
+  {
+   "n": "Wix",
+   "src": "sr:Wix2",
+   "ok": true,
+   "total": 38,
+   "il": 38,
+   "err": ""
+  },
+  {
+   "n": "monday.com",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:monday/41.00B → Comeet: no token — account deactivated or moved to another ATS ; lv:mondaycom → HTTP 404 ; ab:mondaycom → HTTP 404"
+  },
+  {
+   "n": "Check Point",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 403) ; gh:checkpoint → HTTP 404 ; lv:checkpoint → timeout"
+  },
+  {
+   "n": "CyberArk",
+   "src": "sr:Cyberark1",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Fiverr",
+   "src": "cm:fiverr/60.002",
+   "ok": true,
+   "total": 7,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Payoneer",
+   "src": "gh:payoneer",
+   "ok": true,
+   "total": 98,
+   "il": 21,
+   "err": ""
+  },
+  {
+   "n": "Taboola",
+   "src": "gh:taboola",
+   "ok": true,
+   "total": 33,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Outbrain",
+   "src": "gh:outbraininc",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Similarweb",
+   "src": "gh:similarweb",
+   "ok": true,
+   "total": 54,
+   "il": 17,
+   "err": ""
+  },
+  {
+   "n": "JFrog",
+   "src": "gh:jfrog",
+   "ok": true,
+   "total": 84,
+   "il": 23,
+   "err": ""
+  },
+  {
+   "n": "Riskified",
+   "src": "gh:riskified",
+   "ok": true,
+   "total": 46,
+   "il": 21,
+   "err": ""
+  },
+  {
+   "n": "Melio",
+   "src": "gh:melio",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Tipalti",
+   "src": "gh:tipaltisolutions",
+   "ok": true,
+   "total": 9,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Rapyd",
+   "src": "cm:rapyd/73.00E",
+   "ok": true,
+   "total": 14,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Lemonade",
+   "src": "ab:lemonade",
+   "ok": true,
+   "total": 40,
+   "il": 19,
+   "err": ""
+  },
+  {
+   "n": "HiBob",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: hb:hibob-fa0ad69d0cb34a → HTTP 401 ; lv:hibob → HTTP 404 ; ab:hibob → HTTP 404"
+  },
+  {
+   "n": "Papaya Global",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:papayaglobal → HTTP 404 ; lv:papayaglobal → HTTP 404 ; ab:papayaglobal → HTTP 404"
+  },
+  {
+   "n": "Wiz",
+   "src": "gh:wizinc",
+   "ok": true,
+   "total": 98,
+   "il": 27,
+   "err": ""
+  },
+  {
+   "n": "Cato Networks",
+   "src": "gh:catonetworks",
+   "ok": true,
+   "total": 117,
+   "il": 39,
+   "err": ""
+  },
+  {
+   "n": "Armis",
+   "src": "gh:armissecurity",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Axonius",
+   "src": "gh:axonius",
+   "ok": true,
+   "total": 18,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Island",
+   "src": "cm:island/09.00A",
+   "ok": true,
+   "total": 19,
+   "il": 13,
+   "err": ""
+  },
+  {
+   "n": "Cyera",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cyera → HTTP 404 ; lv:cyera → HTTP 404 ; ab:cyera → HTTP 404"
+  },
+  {
+   "n": "Orca Security",
+   "src": "gh:orcasecurity",
+   "ok": true,
+   "total": 12,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Pagaya",
+   "src": "gh:pagaya",
+   "ok": true,
+   "total": 9,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Lusha",
+   "src": "cm:lusha/73.00B",
+   "ok": true,
+   "total": 13,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "Gong",
+   "src": "gh:gongio",
+   "ok": true,
+   "total": 77,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "AppsFlyer",
+   "src": "gh:appsflyer",
+   "ok": true,
+   "total": 49,
+   "il": 23,
+   "err": ""
+  },
+  {
+   "n": "Playtika",
+   "src": "gh:playtikaltd",
+   "ok": true,
+   "total": 6,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "SentinelOne",
+   "src": "gh:sentinellabs",
+   "ok": true,
+   "total": 251,
+   "il": 18,
+   "err": ""
+  },
+  {
+   "n": "Snyk",
+   "src": "ab:snyk",
+   "ok": true,
+   "total": 35,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Navan",
+   "src": "gh:TripActions",
+   "ok": true,
+   "total": 228,
+   "il": 10,
+   "err": ""
+  },
+  {
+   "n": "NICE",
+   "src": "gh:nice",
+   "ok": true,
+   "total": 140,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "Amdocs",
+   "src": "ef:jobs.amdocs.com/amdocs.com",
+   "ok": true,
+   "total": 5,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Sapiens",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → timeout"
+  },
+  {
+   "n": "Varonis",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: jv:varonis → timeout ; careers page: no ATS found (HTTP 429)"
+  },
+  {
+   "n": "Imperva (Thales)",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → timeout"
+  },
+  {
+   "n": "Forter",
+   "src": "gh:forter",
+   "ok": true,
+   "total": 20,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Yotpo",
+   "src": "gh:yotpo",
+   "ok": true,
+   "total": 14,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Via",
+   "src": "gh:via",
+   "ok": true,
+   "total": 181,
+   "il": 15,
+   "err": ""
+  },
+  {
+   "n": "Gett",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:gett/A0.002 → timeout ; careers page: no ATS found (HTTP 403)"
+  },
+  {
+   "n": "Nayax",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nayax → HTTP 404 ; lv:nayax → HTTP 404 ; ab:nayax → HTTP 404"
+  },
+  {
+   "n": "Global-e",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:global-e/62.002 → timeout"
+  },
+  {
+   "n": "Kaltura",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:kaltura/E2.00D → timeout ; careers page: no ATS found (HTTP 403)"
+  },
+  {
+   "n": "Sisense",
+   "src": "ab:sisense",
+   "ok": true,
+   "total": 4,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Optimove",
+   "src": "gh:optimove",
+   "ok": true,
+   "total": 6,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "WalkMe",
+   "src": "lv:walkme",
+   "ok": true,
+   "total": 28,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Tufin",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:tufin/A1.00B → timeout ; careers link https://www.tufin.com/careers: no ATS found ; careers page: no ATS found (HTTP 200)"
+  },
+  {
+   "n": "Radware",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → timeout"
+  },
+  {
+   "n": "AudioCodes",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:audiocodes → HTTP 404 ; lv:audiocodes → HTTP 404 ; ab:audiocodes → HTTP 404"
+  },
+  {
+   "n": "Ceragon",
+   "src": "cma:D3.003/3D3131FF4C01AC57A61AC51E98131FF4C",
+   "ok": true,
+   "total": 25,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Gilat",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:gilat → HTTP 404 ; lv:gilat → HTTP 404 ; ab:gilat → HTTP 404"
+  },
+  {
+   "n": "Allot",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:allot → HTTP 404 ; lv:allot → HTTP 404 ; ab:allot → HTTP 404"
+  },
+  {
+   "n": "Cellebrite",
+   "src": "cm:Cellebrite/C3.00F",
+   "ok": true,
+   "total": 29,
+   "il": 12,
+   "err": ""
+  },
+  {
+   "n": "Verint",
+   "src": "ab:verint",
+   "ok": true,
+   "total": 25,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Cognyte",
+   "src": "cm:cognyte/F2.009",
+   "ok": true,
+   "total": 43,
+   "il": 10,
+   "err": ""
+  },
+  {
+   "n": "Nova",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nova → HTTP 404 ; lv:nova → HTTP 404 ; ab:nova → HTTP 404"
+  },
+  {
+   "n": "Kornit Digital",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:kornitdigital → HTTP 404 ; lv:kornitdigital → HTTP 404 ; ab:kornitdigital → HTTP 404"
+  },
+  {
+   "n": "Stratasys",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:stratasys → HTTP 404 ; lv:stratasys → HTTP 404 ; ab:stratasys → HTTP 404"
+  },
+  {
+   "n": "Valens",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:valens → HTTP 404 ; lv:valens → HTTP 404 ; ab:valens → HTTP 404"
+  },
+  {
+   "n": "Hailo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:hailo → HTTP 404 ; lv:hailo → HTTP 404 ; ab:hailo → HTTP 404"
+  },
+  {
+   "n": "NextSilicon",
+   "src": "cma:18.007/817308A2873102E1845308A308A40B8308A205C",
+   "ok": true,
+   "total": 23,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Pentera",
+   "src": "cm:pentera/C5.00D",
+   "ok": true,
+   "total": 27,
+   "il": 15,
+   "err": ""
+  },
+  {
+   "n": "Transmit Security",
+   "src": "gh:transmitsecurity",
+   "ok": true,
+   "total": 13,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Aqua Security",
+   "src": "cm:aquasec/91.001",
+   "ok": true,
+   "total": 6,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Claroty",
+   "src": "cm:Claroty/F2.004",
+   "ok": true,
+   "total": 42,
+   "il": 16,
+   "err": ""
+  },
+  {
+   "n": "Upwind",
+   "src": "cma:49.004/94440DC0944094401BCC12882510",
+   "ok": true,
+   "total": 97,
+   "il": 25,
+   "err": ""
+  },
+  {
+   "n": "XM Cyber",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:xmcyber → HTTP 404 ; lv:xmcyber → HTTP 404 ; ab:xmcyber → HTTP 404"
+  },
+  {
+   "n": "Torq",
+   "src": "gh:torq",
+   "ok": true,
+   "total": 34,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Silverfort",
+   "src": "cm:silverfort/54.007",
+   "ok": true,
+   "total": 34,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Salt Security",
+   "src": "gh:saltsecurity",
+   "ok": true,
+   "total": 16,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Coralogix",
+   "src": "cm:coralogix/06.004",
+   "ok": true,
+   "total": 59,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Komodor",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:komodor → HTTP 404 ; lv:komodor → HTTP 404 ; ab:komodor → HTTP 404"
+  },
+  {
+   "n": "Port",
+   "src": "cma:59.004/954414C02550414C4AA01BFC12A81BFC2550",
+   "ok": true,
+   "total": 23,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Zesty",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zesty → HTTP 404 ; lv:zesty → HTTP 404 ; ab:zesty → HTTP 404"
+  },
+  {
+   "n": "env0",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:env0 → HTTP 404 ; lv:env0 → HTTP 404 ; ab:env0 → HTTP 404"
+  },
+  {
+   "n": "Firebolt",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:firebolt → HTTP 404 ; lv:firebolt → HTTP 404 ; ab:firebolt → HTTP 404"
+  },
+  {
+   "n": "Pecan AI",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:pecanai → HTTP 404 ; lv:pecanai → HTTP 404 ; ab:pecanai → HTTP 404"
+  },
+  {
+   "n": "Hunters",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:hunters → HTTP 404 ; lv:hunters → HTTP 404 ; ab:hunters → HTTP 404"
+  },
+  {
+   "n": "Apiiro",
+   "src": "gh:apiiro",
+   "ok": true,
+   "total": 4,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Oligo Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 404) ; gh:oligosecurity → HTTP 404 ; lv:oligosecurity → timeout"
+  },
+  {
+   "n": "Sygnia",
+   "src": "cma:78.00A/87A32DC3B5687A196E2A6210F43B5610F43B56",
+   "ok": true,
+   "total": 22,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Cymulate",
+   "src": "gh:cymulate",
+   "ok": true,
+   "total": 8,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Guardio",
+   "src": "cm:guardio/57.000",
+   "ok": true,
+   "total": 13,
+   "il": 13,
+   "err": ""
+  },
+  {
+   "n": "Tabnine",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tabnine → HTTP 404 ; lv:tabnine → HTTP 404 ; ab:tabnine → HTTP 404"
+  },
+  {
+   "n": "AI21 Labs",
+   "src": "cma:E6.001/6E12946DC230276E13DE93708294637083708",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Elementor",
+   "src": "cma:A3.00F/3AF126BB0D161A3AF161A00B0D126B",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Bringg",
+   "src": "gh:bringg",
+   "ok": true,
+   "total": 2,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Fireblocks",
+   "src": "gh:fireblocks",
+   "ok": true,
+   "total": 37,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "StarkWare",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:starkware → HTTP 404 ; lv:starkware → HTTP 404 ; ab:starkware → HTTP 404"
+  },
+  {
+   "n": "eToro",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:etoro/41.009 → Comeet: no token — account deactivated or moved to another ATS ; lv:etoro → HTTP 404 ; ab:etoro → HTTP 404"
+  },
+  {
+   "n": "Next Insurance",
+   "src": "gh:nextinsurance66",
+   "ok": true,
+   "total": 29,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Bluevine",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bluevine → HTTP 404 ; lv:bluevine → HTTP 404 ; ab:bluevine → HTTP 404"
+  },
+  {
+   "n": "Earnix",
+   "src": "cma:93.00B/39B1207AD1AD1736736120739B193D736",
+   "ok": true,
+   "total": 28,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "Redis",
+   "src": "ab:redis",
+   "ok": true,
+   "total": 29,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Dynamic Yield (Mastercard)",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers → HTTP 429 ; lv:dynamicyield → HTTP 404 ; ab:dynamicyield → HTTP 404"
+  },
+  {
+   "n": "Optibus",
+   "src": "cm:optibus/D1.00C",
+   "ok": true,
+   "total": 6,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Tomorrow.io",
+   "src": "gh:tomorrow",
+   "ok": true,
+   "total": 17,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Arbe Robotics",
+   "src": "cma:C6.001/6C12886D821B0414432886144328862F472F47",
+   "ok": true,
+   "total": 8,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Innoviz",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:innoviz/52.004 → Comeet: no token — account deactivated or moved to another ATS ; gh:innoviz → HTTP 404 ; lv:innoviz → timeout"
+  },
+  {
+   "n": "Foretellix",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 404) ; gh:foretellix → HTTP 404 ; lv:foretellix → timeout"
+  },
+  {
+   "n": "Cognata",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cognata → HTTP 404 ; lv:cognata → HTTP 404 ; ab:cognata → HTTP 404"
+  },
+  {
+   "n": "Vayyar",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:vayyar → HTTP 404 ; lv:vayyar → HTTP 404 ; ab:vayyar → HTTP 404"
+  },
+  {
+   "n": "SolarEdge",
+   "src": "cm:SolarEdge/71.00A",
+   "ok": true,
+   "total": 102,
+   "il": 34,
+   "err": ""
+  },
+  {
+   "n": "Unity (ironSource)",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:unity3d → HTTP 404 ; lv:unity → HTTP 404 ; ab:unity → HTTP 404"
+  },
+  {
+   "n": "Moon Active",
+   "src": "ab:moonactive",
+   "ok": true,
+   "total": 19,
+   "il": 16,
+   "err": ""
+  },
+  {
+   "n": "Plarium",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 404) ; gh:plarium → HTTP 404 ; lv:plarium → timeout"
+  },
+  {
+   "n": "SuperPlay",
+   "src": "cma:28.003/82330D228AF208C208C493B30D2208C38F538F5",
+   "ok": true,
+   "total": 18,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "Glassbox",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:glassbox → HTTP 404 ; lv:glassbox → HTTP 404 ; ab:glassbox → HTTP 404"
+  },
+  {
+   "n": "BigID",
+   "src": "gh:bigid",
+   "ok": true,
+   "total": 13,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Cybereason",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cybereason → HTTP 404 ; lv:cybereason → HTTP 404 ; ab:cybereason → HTTP 404"
+  },
+  {
+   "n": "Okta",
+   "src": "gh:okta",
+   "ok": true,
+   "total": 358,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "ZoomInfo",
+   "src": "gh:zoominfo",
+   "ok": true,
+   "total": 89,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "LivePerson",
+   "src": "gh:liveperson",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Verbit",
+   "src": "jz:verbitsoftwareltd",
+   "ok": true,
+   "total": 6,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Zscaler",
+   "src": "gh:zscaler",
+   "ok": true,
+   "total": 390,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "CrowdStrike",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers → HTTP 429 ; lv:crowdstrike → HTTP 404 ; ab:crowdstrike → HTTP 404"
+  },
+  {
+   "n": "Palo Alto Networks",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:paloaltonetworks → HTTP 404 ; lv:paloaltonetworks → HTTP 404 ; ab:paloaltonetworks → HTTP 404"
+  },
+  {
+   "n": "Akamai",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:akamai.wd1.myworkdayjobs.com/akamai/akamaicareers → HTTP 429 ; lv:akamai → HTTP 404 ; ab:akamai → HTTP 404"
+  },
+  {
+   "n": "NVIDIA",
+   "src": "wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
+   "ok": true,
+   "total": 61,
+   "il": 45,
+   "err": ""
+  },
+  {
+   "n": "Intel",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:intel.wd1.myworkdayjobs.com/intel/External → HTTP 429 ; lv:intel → HTTP 404 ; ab:intel → HTTP 404"
+  },
+  {
+   "n": "Salesforce",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:salesforce.wd12.myworkdayjobs.com/salesforce/External_Career_Site → HTTP 429 ; lv:salesforce → HTTP 404 ; ab:salesforce → HTTP 404"
+  },
+  {
+   "n": "PayPal",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:paypal.wd1.myworkdayjobs.com/paypal/jobs → HTTP 429 ; lv:paypal → HTTP 404 ; ab:paypal → HTTP 404"
+  },
+  {
+   "n": "eBay",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:ebay.wd5.myworkdayjobs.com/ebay/apply → HTTP 429 ; lv:ebay → HTTP 404 ; ab:ebay → HTTP 404"
+  },
+  {
+   "n": "Dell",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:dell.wd1.myworkdayjobs.com/dell/External → HTTP 429 ; lv:dell → HTTP 404 ; ab:dell → HTTP 404"
+  },
+  {
+   "n": "HP",
+   "src": "gh:hp",
+   "ok": true,
+   "total": 27,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Autodesk",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:autodesk.wd1.myworkdayjobs.com/autodesk/Ext → HTTP 429 ; lv:autodesk → HTTP 404 ; ab:autodesk → HTTP 404"
+  },
+  {
+   "n": "Marvell",
+   "src": "wd:marvell.wd1.myworkdayjobs.com/marvell/MarvellCareers",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Broadcom",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:broadcom.wd1.myworkdayjobs.com/broadcom/External_Career → HTTP 429 ; lv:broadcom → HTTP 404 ; ab:broadcom → HTTP 404"
+  },
+  {
+   "n": "Applied Materials",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:amat.wd1.myworkdayjobs.com/amat/External → HTTP 429 ; lv:appliedmaterials → HTTP 404 ; ab:appliedmaterials → HTTP 404"
+  },
+  {
+   "n": "Motorola Solutions",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:motorolasolutions.wd5.myworkdayjobs.com/motorolasolutions/Careers → HTTP 429 ; lv:motorolasolutions → HTTP 404 ; ab:motorolasolutions → HTTP 404"
+  },
+  {
+   "n": "Citi Israel",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:citi.wd5.myworkdayjobs.com/citi/2 → HTTP 429 ; lv:citiisrael → HTTP 404 ; ab:citiisrael → HTTP 404"
+  },
+  {
+   "n": "Microsoft",
+   "src": "ef:apply.careers.microsoft.com/microsoft.com",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Amazon / AWS",
+   "src": "amz:-",
+   "ok": true,
+   "total": 12,
+   "il": 12,
+   "err": ""
+  },
+  {
+   "n": "Western Digital / SanDisk",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:westerndigital → HTTP 404 ; lv:westerndigital → HTTP 404 ; ab:westerndigital → HTTP 404"
+  },
+  {
+   "n": "Booking.com",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bookingcom → HTTP 404 ; lv:bookingcom → HTTP 404 ; ab:bookingcom → HTTP 404"
+  },
+  {
+   "n": "Riverside",
+   "src": "cm:riverside-fm/66.009",
+   "ok": true,
+   "total": 18,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Lightrun",
+   "src": "gh:lightrun",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Hippo",
+   "src": "gh:hippo70",
+   "ok": true,
+   "total": 19,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Obligo",
+   "src": "gh:obligo",
+   "ok": true,
+   "total": 4,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Mend.io",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mendio → HTTP 404 ; lv:mendio → HTTP 404 ; ab:mendio → HTTP 404"
+  },
+  {
+   "n": "Checkmarx",
+   "src": "cm:checkmarx/C0.008",
+   "ok": true,
+   "total": 21,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Perion",
+   "src": "gh:perionnetworkltd",
+   "ok": true,
+   "total": 3,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Tremor / Nexxen",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tremor → HTTP 404 ; lv:tremor → HTTP 404 ; ab:tremor → HTTP 404"
+  },
+  {
+   "n": "Kenshoo / Skai",
+   "src": "cm:skai/22.00A",
+   "ok": true,
+   "total": 37,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Taranis",
+   "src": "cma:34.003/43314FF14FF043314FF10CC10CC25CB866",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Deel Israel",
+   "src": "ab:deel",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Buildots",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:buildots → HTTP 404 ; lv:buildots → HTTP 404 ; ab:buildots → HTTP 404"
+  },
+  {
+   "n": "Cloudinary",
+   "src": "lv:cloudinary",
+   "ok": true,
+   "total": 10,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Zencity",
+   "src": "cma:56.00B/65B262265B1FC7131126220CB62622196C",
+   "ok": true,
+   "total": 2,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Wochit",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:wochit → HTTP 404 ; lv:wochit → HTTP 404 ; ab:wochit → HTTP 404"
+  },
+  {
+   "n": "Personetics",
+   "src": "cma:83.00A/38A11B2A9E018C60153C714A9E38A",
+   "ok": true,
+   "total": 9,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Unit21",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:unit21 → HTTP 404 ; lv:unit21 → HTTP 404 ; ab:unit21 → HTTP 404"
+  },
+  {
+   "n": "Lili",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:lili/A6.009 → Comeet: no token — account deactivated or moved to another ATS ; lv:lili → HTTP 404 ; ab:lili → HTTP 404"
+  },
+  {
+   "n": "Spot by NetApp",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:spotbynetapp → HTTP 404 ; lv:spotbynetapp → HTTP 404 ; ab:spotbynetapp → HTTP 404"
+  },
+  {
+   "n": "Intuit Israel",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:intuitisrael → HTTP 404 ; lv:intuitisrael → HTTP 404 ; ab:intuitisrael → HTTP 404"
+  },
+  {
+   "n": "Rapid7 Israel",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:rapid7israel → HTTP 404 ; lv:rapid7israel → HTTP 404 ; ab:rapid7israel → HTTP 404"
+  },
+  {
+   "n": "Datarails",
+   "src": "gh:datarails",
+   "ok": true,
+   "total": 11,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Atera",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:atera/63.00B → Comeet: no token — account deactivated or moved to another ATS ; lv:atera → HTTP 404 ; ab:atera → HTTP 404"
+  },
+  {
+   "n": "Jit",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:jit → HTTP 404 ; lv:jit → HTTP 404 ; ab:jit → HTTP 404"
+  },
+  {
+   "n": "Cycode",
+   "src": "cm:cycode/A8.00D",
+   "ok": true,
+   "total": 7,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Noma Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nomasecurity → HTTP 404 ; lv:nomasecurity → HTTP 404 ; ab:nomasecurity → HTTP 404"
+  },
+  {
+   "n": "Zenity",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zenity → HTTP 404 ; lv:zenity → HTTP 404 ; ab:zenity → HTTP 404"
+  },
+  {
+   "n": "Wilco / Unframe",
+   "src": "gh:unframe",
+   "ok": true,
+   "total": 25,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Lumen (Metaflow)",
+   "src": "ab:lumen",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Hour One",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → timeout"
+  },
+  {
+   "n": "D-ID",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:did → HTTP 404 ; lv:did → HTTP 404 ; ab:did → HTTP 404"
+  },
+  {
+   "n": "Fundbox",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:fundbox → HTTP 404 ; lv:fundbox → HTTP 404 ; ab:fundbox → HTTP 404"
+  },
+  {
+   "n": "Mobileye Petah Tikva",
+   "src": "lveu:mobileye",
+   "ok": true,
+   "total": 175,
+   "il": 145,
+   "err": ""
+  },
+  {
+   "n": "Elbit Systems",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:elbitsystems → HTTP 404 ; lv:elbitsystems → HTTP 404 ; ab:elbitsystems → HTTP 404"
+  },
+  {
+   "n": "IAI - Israel Aerospace Industries",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:iaiisraelaerospaceindustries → HTTP 404 ; lv:iaiisraelaerospaceindustries → HTTP 404 ; ab:iaiisraelaerospaceindustries → HTTP 404"
+  },
+  {
+   "n": "Matrix",
+   "src": "ab:matrix",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Panorays",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:panorays → HTTP 404 ; lv:panorays → HTTP 404 ; ab:panorays → HTTP 404"
+  },
+  {
+   "n": "CYE",
+   "src": "lv:CYE",
+   "ok": true,
+   "total": 9,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "ONE ZERO Digital Bank",
+   "src": "cm:onezerobank/36.00A",
+   "ok": true,
+   "total": 16,
+   "il": 15,
+   "err": ""
+  },
+  {
+   "n": "Pendo",
+   "src": "gh:pendo",
+   "ok": true,
+   "total": 19,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "ARMO",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:armo → HTTP 404 ; lv:armo → HTTP 404 ; ab:armo → HTTP 404"
+  },
+  {
+   "n": "OpenWeb",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:openweb → HTTP 404 ; lv:openweb → HTTP 404 ; ab:openweb → HTTP 404"
+  },
+  {
+   "n": "Altshare",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:altshare → HTTP 404 ; lv:altshare → HTTP 404 ; ab:altshare → HTTP 404"
+  },
+  {
+   "n": "Cheetah",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cheetah → HTTP 404 ; lv:cheetah → HTTP 404 ; ab:cheetah → HTTP 404"
+  },
+  {
+   "n": "RedHill Biopharma",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:redhillbiopharma → HTTP 404 ; lv:redhillbiopharma → HTTP 404 ; ab:redhillbiopharma → HTTP 404"
+  },
+  {
+   "n": "Kela Research and Strategy",
+   "src": "cma:2A.004/A2446FC1E6C512028905B44512032B45B441E6C",
+   "ok": true,
+   "total": 5,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "ScyllaDB",
+   "src": "cm:scylladb/E4.006",
+   "ok": true,
+   "total": 8,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "LawGeex",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:lawgeex → HTTP 404 ; lv:lawgeex → HTTP 404 ; ab:lawgeex → HTTP 404"
+  },
+  {
+   "n": "Microchip",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:microchip → HTTP 404 ; lv:microchip → HTTP 404 ; ab:microchip → HTTP 404"
+  },
+  {
+   "n": "Argus Cyber Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:arguscybersecurity → HTTP 404 ; lv:arguscybersecurity → HTTP 404 ; ab:arguscybersecurity → HTTP 404"
+  },
+  {
+   "n": "Cross River Technologies",
+   "src": "cm:crossriver/C7.00F",
+   "ok": true,
+   "total": 18,
+   "il": 18,
+   "err": ""
+  },
+  {
+   "n": "Tata Consultancy Services",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tataconsultancyservices → HTTP 404 ; lv:tataconsultancyservices → HTTP 404 ; ab:tataconsultancyservices → HTTP 404"
+  },
+  {
+   "n": "EX.CO",
+   "src": "cm:exco/F0.005",
+   "ok": true,
+   "total": 6,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Viber",
+   "src": "cm:viber/04.002",
+   "ok": true,
+   "total": 20,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "ZipRecruiter",
+   "src": "gh:ziprecruiter",
+   "ok": true,
+   "total": 51,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Meta",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:meta → HTTP 404 ; lv:meta → HTTP 404 ; ab:meta → HTTP 404"
+  },
+  {
+   "n": "Nerivio",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nerivio → HTTP 404 ; lv:nerivio → HTTP 404 ; ab:nerivio → HTTP 404"
+  },
+  {
+   "n": "Origene Seeds",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:origeneseeds → HTTP 404 ; lv:origeneseeds → HTTP 404 ; ab:origeneseeds → HTTP 404"
+  },
+  {
+   "n": "Nucleai",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nucleai → HTTP 404 ; lv:nucleai → HTTP 404 ; ab:nucleai → HTTP 404"
+  },
+  {
+   "n": "PlainID",
+   "src": "cm:plainid/C4.00C",
+   "ok": true,
+   "total": 7,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Factify",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:A9.00F → HTTP 404 ; lv:factify → HTTP 404 ; ab:factify → HTTP 404"
+  },
+  {
+   "n": "Cyberbit",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:Cyberbit/C3.00E → Comeet: no token — account deactivated or moved to another ATS ; lv:cyberbit → HTTP 404 ; ab:cyberbit → HTTP 404"
+  },
+  {
+   "n": "Silentium",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:silentium → HTTP 404 ; lv:silentium → HTTP 404 ; ab:silentium → HTTP 404"
+  },
+  {
+   "n": "Jifiti",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:jifiti/47.005 → Comeet: no token — account deactivated or moved to another ATS ; lv:jifiti → HTTP 404 ; ab:jifiti → HTTP 404"
+  },
+  {
+   "n": "Starburst Aerospace",
+   "src": "gh:starbursttalentcommunity",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "BioCatch",
+   "src": "cm:biocatch/03.00E",
+   "ok": true,
+   "total": 26,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "Edusoft",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:edusoft → HTTP 404 ; lv:edusoft → HTTP 404 ; ab:edusoft → HTTP 404"
+  },
+  {
+   "n": "NTT",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ntt → HTTP 404 ; lv:ntt → HTTP 404 ; ab:ntt → HTTP 404"
+  },
+  {
+   "n": "Webiks",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:webiks → HTTP 404 ; lv:webiks → HTTP 404 ; ab:webiks → HTTP 404"
+  },
+  {
+   "n": "Autobrains",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:autobrains → HTTP 404 ; lv:autobrains → HTTP 404 ; ab:autobrains → HTTP 404"
+  },
+  {
+   "n": "Abbott",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:abbott → HTTP 404 ; lv:abbott → HTTP 404 ; ab:abbott → HTTP 404"
+  },
+  {
+   "n": "MASSIVit 3D Printing Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:massivit/39.007 → Comeet: no token — account deactivated or moved to another ATS ; lv:massivit3dprintingtechnologies → HTTP 404 ; ab:massivit3dprintingtechnologies → HTTP 404"
+  },
+  {
+   "n": "Bio-Rad Laboratories",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bioradlaboratories → HTTP 404 ; lv:bioradlaboratories → HTTP 404 ; ab:bioradlaboratories → HTTP 404"
+  },
+  {
+   "n": "Placer.ai",
+   "src": "gh:placerlabs",
+   "ok": true,
+   "total": 21,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Natural Intelligence",
+   "src": "cma:71.001/1715C47357355C45C4A17CF9CF9735",
+   "ok": true,
+   "total": 5,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Imubit",
+   "src": "gh:imubit",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Anyword",
+   "src": "cma:30.00B/3BB12131D8EC1271D801271D8",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Exabeam",
+   "src": "gh:exabeam",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Quantum Machines",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:quantummachines → HTTP 404 ; lv:quantummachines → HTTP 404 ; ab:quantummachines → HTTP 404"
+  },
+  {
+   "n": "Vonage",
+   "src": "gh:vonage",
+   "ok": true,
+   "total": 37,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "INFINIDAT",
+   "src": "cm:infinidat/D6.003",
+   "ok": true,
+   "total": 38,
+   "il": 20,
+   "err": ""
+  },
+  {
+   "n": "Comunix",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:comunix/86.006 → Comeet: no token — account deactivated or moved to another ATS ; lv:comunix → HTTP 404 ; ab:comunix → HTTP 404"
+  },
+  {
+   "n": "Voyantis",
+   "src": "cm:voyantis/86.00B",
+   "ok": true,
+   "total": 6,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "WorldQuant",
+   "src": "gh:worldquant",
+   "ok": true,
+   "total": 77,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Whaleapp",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:whaleapp → HTTP 404 ; lv:whaleapp → HTTP 404 ; ab:whaleapp → HTTP 404"
+  },
+  {
+   "n": "Paradox",
+   "src": "ab:paradox",
+   "ok": true,
+   "total": 9,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Toka",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:toka/46.00D → Comeet: no token — account deactivated or moved to another ATS ; lv:toka → HTTP 404 ; ab:toka → HTTP 404"
+  },
+  {
+   "n": "Stream.Security",
+   "src": "cma:39.008/938375052F852F81BA8375037502E1852F849C0",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "DriveNets",
+   "src": "cm:drivenets/72.006",
+   "ok": true,
+   "total": 56,
+   "il": 47,
+   "err": ""
+  },
+  {
+   "n": "Yahoo!",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:yahoo → HTTP 404 ; lv:yahoo → HTTP 404 ; ab:yahoo → HTTP 404"
+  },
+  {
+   "n": "Contrast Security Israel",
+   "src": "ab:contrast-security",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Anchor",
+   "src": "cm:anchorfintech/87.00D",
+   "ok": true,
+   "total": 8,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Coro",
+   "src": "cma:08.00A/80A303C28320181E2028485A485A4050181E",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "8fig",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:8fig/08.004 → Comeet: no token — account deactivated or moved to another ATS ; lv:8fig → HTTP 404 ; ab:8fig → HTTP 404"
+  },
+  {
+   "n": "Mixtiles",
+   "src": "gh:mixtiles",
+   "ok": true,
+   "total": 13,
+   "il": 10,
+   "err": ""
+  },
+  {
+   "n": "GK8",
+   "src": "gh:galaxydigitalservices",
+   "ok": true,
+   "total": 50,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Septier Communication",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:septiercommunication → HTTP 404 ; lv:septiercommunication → HTTP 404 ; ab:septiercommunication → HTTP 404"
+  },
+  {
+   "n": "Browzwear",
+   "src": "cm:browzwear/03.000",
+   "ok": true,
+   "total": 6,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "89bio",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:89bio → HTTP 404 ; lv:89bio → HTTP 404 ; ab:89bio → HTTP 404"
+  },
+  {
+   "n": "Schneider Electric",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:schneiderelectric → HTTP 404 ; lv:schneiderelectric → HTTP 404 ; ab:schneiderelectric → HTTP 404"
+  },
+  {
+   "n": "Rail Vision",
+   "src": "cma:84.000/4801680168016802880D800D800480",
+   "ok": true,
+   "total": 5,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Loox",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:loox → HTTP 404 ; lv:loox → HTTP 404 ; ab:loox → HTTP 404"
+  },
+  {
+   "n": "ScaleOps",
+   "src": "gh:scaleops",
+   "ok": true,
+   "total": 55,
+   "il": 33,
+   "err": ""
+  },
+  {
+   "n": "Sharegain",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sharegain → HTTP 404 ; lv:sharegain → HTTP 404 ; ab:sharegain → HTTP 404"
+  },
+  {
+   "n": "Harness",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:harness → HTTP 404 ; lv:harness → HTTP 404 ; ab:harness → HTTP 404"
+  },
+  {
+   "n": "Zemingo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zemingo → HTTP 404 ; lv:zemingo → HTTP 404 ; ab:zemingo → HTTP 404"
+  },
+  {
+   "n": "Tonkean",
+   "src": "lv:tonkean",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Toga Networks",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:toganetworks → HTTP 404 ; lv:toganetworks → HTTP 404 ; ab:toganetworks → HTTP 404"
+  },
+  {
+   "n": "DoiT",
+   "src": "ab:doit",
+   "ok": true,
+   "total": 1023,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Airwayz Drones",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:airwayz/79.009 → Comeet: no token — account deactivated or moved to another ATS ; lv:airwayzdrones → HTTP 404 ; ab:airwayzdrones → HTTP 404"
+  },
+  {
+   "n": "EViation Aircraft",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:eviationaircraft → HTTP 404 ; lv:eviationaircraft → HTTP 404 ; ab:eviationaircraft → HTTP 404"
+  },
+  {
+   "n": "BiomX",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:biomx → HTTP 404 ; lv:biomx → HTTP 404 ; ab:biomx → HTTP 404"
+  },
+  {
+   "n": "Engageli",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:engageli → HTTP 404 ; lv:engageli → HTTP 404 ; ab:engageli → HTTP 404"
+  },
+  {
+   "n": "Manpowergroup Israel Holdings",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → timeout"
+  },
+  {
+   "n": "Fabric",
+   "src": "cma:52.009/25996412C8106FBBD152170B0E16259",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Darrow",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:darrow → HTTP 404 ; lv:darrow → HTTP 404 ; ab:darrow → HTTP 404"
+  },
+  {
+   "n": "GreenRoad Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:greenroadtechnologies → HTTP 404 ; lv:greenroadtechnologies → HTTP 404 ; ab:greenroadtechnologies → HTTP 404"
+  },
+  {
+   "n": "AposTherapy",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:apostherapy → HTTP 404 ; lv:apostherapy → HTTP 404 ; ab:apostherapy → HTTP 404"
+  },
+  {
+   "n": "BigaBid",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bigabid → HTTP 404 ; lv:bigabid → HTTP 404 ; ab:bigabid → HTTP 404"
+  },
+  {
+   "n": "EyeClick",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:eyeclick → HTTP 404 ; lv:eyeclick → HTTP 404 ; ab:eyeclick → HTTP 404"
+  },
+  {
+   "n": "Palantir",
+   "src": "lv:palantir",
+   "ok": true,
+   "total": 299,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "WaveBL",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:wavebl → HTTP 404 ; lv:wavebl → HTTP 404 ; ab:wavebl → HTTP 404"
+  },
+  {
+   "n": "Access Fintech",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:accessfintech → HTTP 404 ; lv:accessfintech → HTTP 404 ; ab:accessfintech → HTTP 404"
+  },
+  {
+   "n": "vHive",
+   "src": "cma:08.002/802300C2008481210041004280A380E4812802",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Merck",
+   "src": "wd:msd.wd5.myworkdayjobs.com/msd/SearchJobs",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Finastra",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:finastra → HTTP 404 ; lv:finastra → HTTP 404 ; ab:finastra → HTTP 404"
+  },
+  {
+   "n": "Infineon",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:infineon → HTTP 404 ; lv:infineon → HTTP 404 ; ab:infineon → HTTP 404"
+  },
+  {
+   "n": "Bookaway",
+   "src": "cm:Bookaway/64.006",
+   "ok": true,
+   "total": 8,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "TicTuk",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:tictuk/78.002 → Comeet: no token — account deactivated or moved to another ATS ; lv:tictuk → HTTP 404 ; ab:tictuk → HTTP 404"
+  },
+  {
+   "n": "SICK",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sick → HTTP 404 ; lv:sick → HTTP 404 ; ab:sick → HTTP 404"
+  },
+  {
+   "n": "ImageSat International",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:imagesatinternational → HTTP 404 ; lv:imagesatinternational → HTTP 404 ; ab:imagesatinternational → HTTP 404"
+  },
+  {
+   "n": "SciPlay",
+   "src": "wd:lnw.wd5.myworkdayjobs.com/lnw/SciPlayExternalCareersSite",
+   "ok": true,
+   "total": 7,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Teva Pharmaceuticals",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tevapharmaceuticals → HTTP 404 ; lv:tevapharmaceuticals → HTTP 404 ; ab:tevapharmaceuticals → HTTP 404"
+  },
+  {
+   "n": "Exodigo",
+   "src": "cm:exodigo/89.005",
+   "ok": true,
+   "total": 40,
+   "il": 13,
+   "err": ""
+  },
+  {
+   "n": "Pomvom",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:pomvom → HTTP 404 ; lv:pomvom → HTTP 404 ; ab:pomvom → HTTP 404"
+  },
+  {
+   "n": "XTEND",
+   "src": "cm:xtend/85.00A",
+   "ok": true,
+   "total": 19,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Matific",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:matific/62.000 → Comeet: no token — account deactivated or moved to another ATS ; lv:matific → HTTP 404 ; ab:matific → HTTP 404"
+  },
+  {
+   "n": "Avgol",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:avgol → HTTP 404 ; lv:avgol → HTTP 404 ; ab:avgol → HTTP 404"
+  },
+  {
+   "n": "Clariter",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:clariter → HTTP 404 ; lv:clariter → HTTP 404 ; ab:clariter → HTTP 404"
+  },
+  {
+   "n": "Oracle",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:oracle → HTTP 404 ; lv:oracle → HTTP 404 ; ab:oracle → HTTP 404"
+  },
+  {
+   "n": "CYMOTIVE Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:cymotive/F1.008 → Comeet: no token — account deactivated or moved to another ATS ; lv:cymotivetechnologies → HTTP 404 ; ab:cymotivetechnologies → HTTP 404"
+  },
+  {
+   "n": "Cornerstone OnDemand",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cornerstoneondemand → HTTP 404 ; lv:cornerstoneondemand → HTTP 404 ; ab:cornerstoneondemand → HTTP 404"
+  },
+  {
+   "n": "BiltOn",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bilton → HTTP 404 ; lv:bilton → HTTP 404 ; ab:bilton → HTTP 404"
+  },
+  {
+   "n": "Cynet",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:cynet/33.00D → Comeet: no token — account deactivated or moved to another ATS ; lv:cynet → HTTP 404 ; ab:cynet → HTTP 404"
+  },
+  {
+   "n": "Bionaut Labs",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bionautlabs → HTTP 404 ; lv:bionautlabs → HTTP 404 ; ab:bionautlabs → HTTP 404"
+  },
+  {
+   "n": "PayEm",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:payem → HTTP 404 ; lv:payem → HTTP 404 ; ab:payem → HTTP 404"
+  },
+  {
+   "n": "888",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:888 → HTTP 404 ; lv:888 → HTTP 404 ; ab:888 → HTTP 404"
+  },
+  {
+   "n": "DoControl",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:docontrol/07.003 → Comeet: no token — account deactivated or moved to another ATS ; lv:docontrol → HTTP 404 ; ab:docontrol → HTTP 404"
+  },
+  {
+   "n": "SodaStream",
+   "src": "cm:sodastream/40.008",
+   "ok": true,
+   "total": 12,
+   "il": 10,
+   "err": ""
+  },
+  {
+   "n": "Sompo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sompo → HTTP 404 ; lv:sompo → HTTP 404 ; ab:sompo → HTTP 404"
+  },
+  {
+   "n": "Yoom",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:yoom → HTTP 404 ; lv:yoom → HTTP 404 ; ab:yoom → HTTP 404"
+  },
+  {
+   "n": "Eitan Medical",
+   "src": "cm:eitanmedical/C6.00F",
+   "ok": true,
+   "total": 7,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Chargeflow",
+   "src": "cm:chargeflow/29.001",
+   "ok": true,
+   "total": 4,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "PeriGen",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:perigen → HTTP 404 ; lv:perigen → HTTP 404 ; ab:perigen → HTTP 404"
+  },
+  {
+   "n": "Allied Universal Electronic Monitoring International",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:allieduniversalelectronicmonitoringinternational → HTTP 404 ; lv:allieduniversalelectronicmonitoringinternational → HTTP 404 ; ab:allieduniversalelectronicmonitoringinternational → HTTP 404"
+  },
+  {
+   "n": "Aspect Imaging",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aspectimaging → HTTP 404 ; lv:aspectimaging → HTTP 404 ; ab:aspectimaging → HTTP 404"
+  },
+  {
+   "n": "Windward",
+   "src": "ab:windward",
+   "ok": true,
+   "total": 8,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Torii Labs",
+   "src": "gh:toriihq",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "abra",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:abra → HTTP 404 ; lv:abra → HTTP 404 ; ab:abra → HTTP 404"
+  },
+  {
+   "n": "Ultra Information Solutions",
+   "src": "cma:E3.004/3E41374F907C81B3C23041F207C813741B3C",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Astroscale",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:astroscale → HTTP 404 ; lv:astroscale → HTTP 404 ; ab:astroscale → HTTP 404"
+  },
+  {
+   "n": "Questar",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:questar → HTTP 404 ; lv:questar → HTTP 404 ; ab:questar → HTTP 404"
+  },
+  {
+   "n": "VAST Data",
+   "src": "cm:vastdata/43.001",
+   "ok": true,
+   "total": 264,
+   "il": 43,
+   "err": ""
+  },
+  {
+   "n": "Justt",
+   "src": "cm:justt/36.001",
+   "ok": true,
+   "total": 14,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Qlik",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:qlik → HTTP 404 ; lv:qlik → HTTP 404 ; ab:qlik → HTTP 404"
+  },
+  {
+   "n": "CHEQ",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cheq → HTTP 404 ; lv:cheq → HTTP 404 ; ab:cheq → HTTP 404"
+  },
+  {
+   "n": "TEOCO",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:teoco → HTTP 404 ; lv:teoco → HTTP 404 ; ab:teoco → HTTP 404"
+  },
+  {
+   "n": "Daisy",
+   "src": "cm:daisy/67.002",
+   "ok": true,
+   "total": 17,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Resident Home",
+   "src": "gh:ashleydigital",
+   "ok": true,
+   "total": 11,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "EndoSpan",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:endospan → HTTP 404 ; lv:endospan → HTTP 404 ; ab:endospan → HTTP 404"
+  },
+  {
+   "n": "KMS Lighthouse",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:kmslh/97.008 → Comeet: no token — account deactivated or moved to another ATS ; lv:kmslighthouse → HTTP 404 ; ab:kmslighthouse → HTTP 404"
+  },
+  {
+   "n": "Zero Networks",
+   "src": "cm:zeronetworks/39.00F",
+   "ok": true,
+   "total": 13,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Ford Motor",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:fordmotor → HTTP 404 ; lv:fordmotor → HTTP 404 ; ab:fordmotor → HTTP 404"
+  },
+  {
+   "n": "ITI",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:iti → HTTP 404 ; lv:iti → HTTP 404 ; ab:iti → HTTP 404"
+  },
+  {
+   "n": "Cyolo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cyolo → HTTP 404 ; lv:cyolo → HTTP 404 ; ab:cyolo → HTTP 404"
+  },
+  {
+   "n": "CallApp Software",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:callappsoftware → HTTP 404 ; lv:callappsoftware → HTTP 404 ; ab:callappsoftware → HTTP 404"
+  },
+  {
+   "n": "Rad Data Communications",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:raddatacommunications → HTTP 404 ; lv:raddatacommunications → HTTP 404 ; ab:raddatacommunications → HTTP 404"
+  },
+  {
+   "n": "Imprint",
+   "src": "ab:imprint",
+   "ok": true,
+   "total": 21,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Percepto",
+   "src": "cm:percepto/44.000",
+   "ok": true,
+   "total": 9,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "SAP",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sap → HTTP 404 ; lv:sap → HTTP 404 ; ab:sap → HTTP 404"
+  },
+  {
+   "n": "TytoCare",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tytocare → HTTP 404 ; lv:tytocare → HTTP 404 ; ab:tytocare → HTTP 404"
+  },
+  {
+   "n": "BeeHero",
+   "src": "cma:78.00E/87E32F43B7287E32F487E43F087E4C6E10FC",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Vishay",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:vishay → HTTP 404 ; lv:vishay → HTTP 404 ; ab:vishay → HTTP 404"
+  },
+  {
+   "n": "Orbit",
+   "src": "cma:2B.008/B284E184E184E1837C82178B2837C821782178",
+   "ok": true,
+   "total": 12,
+   "il": 12,
+   "err": ""
+  },
+  {
+   "n": "Mayple",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mayple → HTTP 404 ; lv:mayple → HTTP 404 ; ab:mayple → HTTP 404"
+  },
+  {
+   "n": "mPrest",
+   "src": "cm:mprest/38.005",
+   "ok": true,
+   "total": 11,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "UVeye",
+   "src": "cma:92.00F/29FA7C17971797FBA179753E53E0A7C",
+   "ok": true,
+   "total": 18,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Salto",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:salto → HTTP 404 ; lv:salto → HTTP 404 ; ab:salto → HTTP 404"
+  },
+  {
+   "n": "Kendago",
+   "src": "cma:49.00E/94E412201BEA2538053BE2E8653BE4122",
+   "ok": true,
+   "total": 10,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "General Motors",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:generalmotors → HTTP 404 ; lv:generalmotors → HTTP 404 ; ab:generalmotors → HTTP 404"
+  },
+  {
+   "n": "Vectorious Medical Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:vectoriousmedtech/68.003 → Comeet: no token — account deactivated or moved to another ATS ; lv:vectoriousmedicaltechnologies → HTTP 404 ; ab:vectoriousmedicaltechnologies → HTTP 404"
+  },
+  {
+   "n": "AppCard",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:appcard → HTTP 404 ; lv:appcard → HTTP 404 ; ab:appcard → HTTP 404"
+  },
+  {
+   "n": "Octopus Systems",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: lv:octopus → HTTP 404 ; lv:octopussystems → HTTP 404 ; ab:octopussystems → HTTP 404"
+  },
+  {
+   "n": "Cardo Systems",
+   "src": "cm:cardosystems/F2.003",
+   "ok": true,
+   "total": 12,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "AdMaven",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:admaven → HTTP 404 ; lv:admaven → HTTP 404 ; ab:admaven → HTTP 404"
+  },
+  {
+   "n": "Versatile",
+   "src": "cma:3A.00A/A3A479628E8033223D5C0147428E85C0A",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Quicklizard",
+   "src": "cma:C9.004/9C4445C13881D4C1D4C445C57E43A98445C1388",
+   "ok": true,
+   "total": 8,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Novartis",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:novartis → HTTP 404 ; lv:novartis → HTTP 404 ; ab:novartis → HTTP 404"
+  },
+  {
+   "n": "Vi Labs",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:vilabs → HTTP 404 ; lv:vilabs → HTTP 404 ; ab:vilabs → HTTP 404"
+  },
+  {
+   "n": "Cipia Vision",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cipiavision → HTTP 404 ; lv:cipiavision → HTTP 404 ; ab:cipiavision → HTTP 404"
+  },
+  {
+   "n": "NeoGames",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:neogames/16.00C → Comeet: no token — account deactivated or moved to another ATS ; lv:neogames → HTTP 404 ; ab:neogames → HTTP 404"
+  },
+  {
+   "n": "Elastic Technologies Israel",
+   "src": "gh:elastic",
+   "ok": true,
+   "total": 366,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "SAM Seamless Network",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:samseamlessnetwork → HTTP 404 ; lv:samseamlessnetwork → HTTP 404 ; ab:samseamlessnetwork → HTTP 404"
+  },
+  {
+   "n": "UBQ Materials",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ubqmaterials → HTTP 404 ; lv:ubqmaterials → HTTP 404 ; ab:ubqmaterials → HTTP 404"
+  },
+  {
+   "n": "Datadog",
+   "src": "gh:datadog",
+   "ok": true,
+   "total": 391,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "OpenLegacy",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:openlegacy → HTTP 404 ; lv:openlegacy → HTTP 404 ; ab:openlegacy → HTTP 404"
+  },
+  {
+   "n": "Hexagon",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:hexagon/62.00E → Comeet: no token — account deactivated or moved to another ATS ; lv:hexagon → HTTP 404 ; ab:hexagon → HTTP 404"
+  },
+  {
+   "n": "IONIX",
+   "src": "cm:ionix/08.003",
+   "ok": true,
+   "total": 15,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Proofpoint",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:proofpoint → HTTP 404 ; lv:proofpoint → HTTP 404 ; ab:proofpoint → HTTP 404"
+  },
+  {
+   "n": "Qwak",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:qwak → HTTP 404 ; lv:qwak → HTTP 404 ; ab:qwak → HTTP 404"
+  },
+  {
+   "n": "MKS Instruments",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mksinstruments → HTTP 404 ; lv:mksinstruments → HTTP 404 ; ab:mksinstruments → HTTP 404"
+  },
+  {
+   "n": "Compugen",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:compugen → HTTP 404 ; lv:compugen → HTTP 404 ; ab:compugen → HTTP 404"
+  },
+  {
+   "n": "Shield",
+   "src": "gh:shield",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Adcore",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:adcore → HTTP 404 ; lv:adcore → HTTP 404 ; ab:adcore → HTTP 404"
+  },
+  {
+   "n": "Gauzy",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:gauzy/C5.003 → Comeet: no token — account deactivated or moved to another ATS ; lv:gauzy → HTTP 404 ; ab:gauzy → HTTP 404"
+  },
+  {
+   "n": "Panaya",
+   "src": "cma:61.00C/16C5B071C444CCC16C5B044416C888",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Identiq",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:identiq → HTTP 404 ; lv:identiq → HTTP 404 ; ab:identiq → HTTP 404"
+  },
+  {
+   "n": "Mavenir",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mavenir → HTTP 404 ; lv:mavenir → HTTP 404 ; ab:mavenir → HTTP 404"
+  },
+  {
+   "n": "Tricentis Israel",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tricentisisrael → HTTP 404 ; lv:tricentisisrael → HTTP 404 ; ab:tricentisisrael → HTTP 404"
+  },
+  {
+   "n": "Semperis",
+   "src": "ab:semperis",
+   "ok": true,
+   "total": 32,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Bagira Systems",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bagirasystems → HTTP 404 ; lv:bagirasystems → HTTP 404 ; ab:bagirasystems → HTTP 404"
+  },
+  {
+   "n": "Medtronic",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:medtronic → HTTP 404 ; lv:medtronic → HTTP 404 ; ab:medtronic → HTTP 404"
+  },
+  {
+   "n": "Konnecto",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:konnecto/36.00C → Comeet: no token — account deactivated or moved to another ATS ; lv:konnecto → HTTP 404 ; ab:konnecto → HTTP 404"
+  },
+  {
+   "n": "Dataloop",
+   "src": "cma:B5.00A/5BA1CA2338A1CA2B741CA22816281616E85BA",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Forescout Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:forescouttechnologies → HTTP 404 ; lv:forescouttechnologies → HTTP 404 ; ab:forescouttechnologies → HTTP 404"
+  },
+  {
+   "n": "Amobee",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nexxen → HTTP 404 ; lv:amobee → HTTP 404 ; ab:amobee → HTTP 404"
+  },
+  {
+   "n": "Okoora",
+   "src": "cm:okoora/85.00C",
+   "ok": true,
+   "total": 8,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Wenrix",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:wenrix → HTTP 404 ; lv:wenrix → HTTP 404 ; ab:wenrix → HTTP 404"
+  },
+  {
+   "n": "Viz.ai",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:vizai → HTTP 404 ; lv:vizai → HTTP 404 ; ab:vizai → HTTP 404"
+  },
+  {
+   "n": "ThetaRay",
+   "src": "cm:thetaray/72.00F",
+   "ok": true,
+   "total": 13,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Tikal",
+   "src": "cma:68.00C/86C32883288436021B086C86C3AF486C4360",
+   "ok": true,
+   "total": 6,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Sayata",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sayata → HTTP 404 ; lv:sayata → HTTP 404 ; ab:sayata → HTTP 404"
+  },
+  {
+   "n": "Bulwarx",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bulwarx → HTTP 404 ; lv:bulwarx → HTTP 404 ; ab:bulwarx → HTTP 404"
+  },
+  {
+   "n": "Finonex",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:finonex → HTTP 404 ; lv:finonex → HTTP 404 ; ab:finonex → HTTP 404"
+  },
+  {
+   "n": "Tarci",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → timeout"
+  },
+  {
+   "n": "CrazyLabs",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:crazylabs → HTTP 404 ; lv:crazylabs → HTTP 404 ; ab:crazylabs → HTTP 404"
+  },
+  {
+   "n": "Kissterra",
+   "src": "cma:75.00A/57A1B622BD057A15E8AF4314A26561B622656",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Fetcherr",
+   "src": "cm:fetcherr/68.006",
+   "ok": true,
+   "total": 49,
+   "il": 20,
+   "err": ""
+  },
+  {
+   "n": "Orca AI",
+   "src": "cm:Orca-AI/86.003",
+   "ok": true,
+   "total": 8,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "TSG",
+   "src": "gh:tsg",
+   "ok": true,
+   "total": 101,
+   "il": 27,
+   "err": ""
+  },
+  {
+   "n": "Google",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:google → HTTP 404 ; lv:google → HTTP 404 ; ab:google → HTTP 404"
+  },
+  {
+   "n": "IRP Systems",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:irpsystems → HTTP 404 ; lv:irpsystems → HTTP 404 ; ab:irpsystems → HTTP 404"
+  },
+  {
+   "n": "BigPanda",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bigpanda → HTTP 404 ; lv:bigpanda → HTTP 404 ; ab:bigpanda → HTTP 404"
+  },
+  {
+   "n": "NEC Corporation",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:neccorporation → HTTP 404 ; lv:neccorporation → HTTP 404 ; ab:neccorporation → HTTP 404"
+  },
+  {
+   "n": "ASTERRA",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:asterra → HTTP 404 ; lv:asterra → HTTP 404 ; ab:asterra → HTTP 404"
+  },
+  {
+   "n": "Iguazio",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:iguazio → HTTP 404 ; lv:iguazio → HTTP 404 ; ab:iguazio → HTTP 404"
+  },
+  {
+   "n": "365Scores",
+   "src": "cm:365scores/B3.006",
+   "ok": true,
+   "total": 10,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Sidelines",
+   "src": "cma:0B.00D/B0D4D5B4D5B21272127021274D5B58684D5B",
+   "ok": true,
+   "total": 9,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Anzu.io",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:anzuio → HTTP 404 ; lv:anzuio → HTTP 404 ; ab:anzuio → HTTP 404"
+  },
+  {
+   "n": "SparkBeyond",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sparkbeyond → HTTP 404 ; lv:sparkbeyond → HTTP 404 ; ab:sparkbeyond → HTTP 404"
+  },
+  {
+   "n": "Centrical",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:centrical → HTTP 404 ; lv:centrical → HTTP 404 ; ab:centrical → HTTP 404"
+  },
+  {
+   "n": "Capitolis",
+   "src": "gh:capitolis",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Grip Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:gripsecurity → HTTP 404 ; lv:gripsecurity → HTTP 404 ; ab:gripsecurity → HTTP 404"
+  },
+  {
+   "n": "Mine",
+   "src": "cma:39.003/933373252CB4998499824CC2DFF01B990",
+   "ok": true,
+   "total": 3,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Body Vision Medical",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bodyvisionmedical → HTTP 404 ; lv:bodyvisionmedical → HTTP 404 ; ab:bodyvisionmedical → HTTP 404"
+  },
+  {
+   "n": "Addionics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:addionics → HTTP 404 ; lv:addionics → HTTP 404 ; ab:addionics → HTTP 404"
+  },
+  {
+   "n": "Syqe Medical",
+   "src": "cma:F1.00C/1FC7F0DE4FE0011DC1FC11DC07F0",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "SysAid",
+   "src": "cm:sysaid/43.00A",
+   "ok": true,
+   "total": 8,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Flash Networks",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:flashnetworks → HTTP 404 ; lv:flashnetworks → HTTP 404 ; ab:flashnetworks → HTTP 404"
+  },
+  {
+   "n": "Connatix",
+   "src": "gh:jwp",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "CyberProof",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:cyberproof/75.00F → Comeet: no token — account deactivated or moved to another ATS ; lv:cyberproof → HTTP 404 ; ab:cyberproof → HTTP 404"
+  },
+  {
+   "n": "Corephotonics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:corephotonics → HTTP 404 ; lv:corephotonics → HTTP 404 ; ab:corephotonics → HTTP 404"
+  },
+  {
+   "n": "AKA FOODS",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:aka_food/79.00D → Comeet: no token — account deactivated or moved to another ATS ; lv:akafoods → HTTP 404 ; ab:akafoods → HTTP 404"
+  },
+  {
+   "n": "Novidea Software",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:novidea/E5.00A → Comeet: no token — account deactivated or moved to another ATS ; lv:novideasoftware → HTTP 404 ; ab:novideasoftware → HTTP 404"
+  },
+  {
+   "n": "Moburst",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:moburst → HTTP 404 ; lv:moburst → HTTP 404 ; ab:moburst → HTTP 404"
+  },
+  {
+   "n": "Verix",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:verix → HTTP 404 ; lv:verix → HTTP 404 ; ab:verix → HTTP 404"
+  },
+  {
+   "n": "Snap",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:snap → HTTP 404 ; lv:snap → HTTP 404 ; ab:snap → HTTP 404"
+  },
+  {
+   "n": "GeoEdge",
+   "src": "cma:82.00A/28AA2816DAF3C11C600A28A281450",
+   "ok": true,
+   "total": 5,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "ST Engineering",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:stengineering → HTTP 404 ; lv:stengineering → HTTP 404 ; ab:stengineering → HTTP 404"
+  },
+  {
+   "n": "Sight Diagnostics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sightdiagnostics → HTTP 404 ; lv:sightdiagnostics → HTTP 404 ; ab:sightdiagnostics → HTTP 404"
+  },
+  {
+   "n": "aiOla",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aiola → HTTP 404 ; lv:aiola → HTTP 404 ; ab:aiola → HTTP 404"
+  },
+  {
+   "n": "Play Perfect",
+   "src": "cma:69.001/96141A70384609611C23258496112C2",
+   "ok": true,
+   "total": 9,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "FundGuard",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:fundguard → HTTP 404 ; lv:fundguard → HTTP 404 ; ab:fundguard → HTTP 404"
+  },
+  {
+   "n": "Eaton",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:eaton → HTTP 404 ; lv:eaton → HTTP 404 ; ab:eaton → HTTP 404"
+  },
+  {
+   "n": "Aitech",
+   "src": "cm:aitechsystems/88.004",
+   "ok": true,
+   "total": 14,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Rise",
+   "src": "cm:risecodes/A9.000",
+   "ok": true,
+   "total": 7,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Astrix Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:astrixsecurity → HTTP 404 ; lv:astrixsecurity → HTTP 404 ; ab:astrixsecurity → HTTP 404"
+  },
+  {
+   "n": "Ribbon Communications",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ribboncommunications → HTTP 404 ; lv:ribboncommunications → HTTP 404 ; ab:ribboncommunications → HTTP 404"
+  },
+  {
+   "n": "Pyramid Analytics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:pyramidanalytics → HTTP 404 ; lv:pyramidanalytics → HTTP 404 ; ab:pyramidanalytics → HTTP 404"
+  },
+  {
+   "n": "MMDSmart",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mmdsmart → HTTP 404 ; lv:mmdsmart → HTTP 404 ; ab:mmdsmart → HTTP 404"
+  },
+  {
+   "n": "Dazz",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:dazzinc → HTTP 404 ; lv:dazz → HTTP 404 ; ab:dazz → HTTP 404"
+  },
+  {
+   "n": "AKEYLESS",
+   "src": "cm:akeyless/27.006",
+   "ok": true,
+   "total": 9,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "eTeacher",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:eteacher → HTTP 404 ; lv:eteacher → HTTP 404 ; ab:eteacher → HTTP 404"
+  },
+  {
+   "n": "Tarya",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tarya → HTTP 404 ; lv:tarya → HTTP 404 ; ab:tarya → HTTP 404"
+  },
+  {
+   "n": "Speedata",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:speedata → HTTP 404 ; lv:speedata → HTTP 404 ; ab:speedata → HTTP 404"
+  },
+  {
+   "n": "Aerospike",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aerospike → HTTP 404 ; lv:aerospike → HTTP 404 ; ab:aerospike → HTTP 404"
+  },
+  {
+   "n": "Remilk",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:remilk → HTTP 404 ; lv:remilk → HTTP 404 ; ab:remilk → HTTP 404"
+  },
+  {
+   "n": "Aniview",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aniview → HTTP 404 ; lv:aniview → HTTP 404 ; ab:aniview → HTTP 404"
+  },
+  {
+   "n": "Enercon",
+   "src": "cm:enercon/A4.00D",
+   "ok": true,
+   "total": 11,
+   "il": 10,
+   "err": ""
+  },
+  {
+   "n": "Variantyx",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:variantyx → HTTP 404 ; lv:variantyx → HTTP 404 ; ab:variantyx → HTTP 404"
+  },
+  {
+   "n": "DRS RADA Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:drsradatechnologies → HTTP 404 ; lv:drsradatechnologies → HTTP 404 ; ab:drsradatechnologies → HTTP 404"
+  },
+  {
+   "n": "Padagis",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:padagis → HTTP 404 ; lv:padagis → HTTP 404 ; ab:padagis → HTTP 404"
+  },
+  {
+   "n": "EverC",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:everc → HTTP 404 ; lv:everc → HTTP 404 ; ab:everc → HTTP 404"
+  },
+  {
+   "n": "Eltek",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:eltek → HTTP 404 ; lv:eltek → HTTP 404 ; ab:eltek → HTTP 404"
+  },
+  {
+   "n": "Diagnostic Robotics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:diagnosticrobotics → HTTP 404 ; lv:diagnosticrobotics → HTTP 404 ; ab:diagnosticrobotics → HTTP 404"
+  },
+  {
+   "n": "hiSky SCS",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:hiskyscs → HTTP 404 ; lv:hiskyscs → HTTP 404 ; ab:hiskyscs → HTTP 404"
+  },
+  {
+   "n": "Onebeat",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:onebeat → HTTP 404 ; lv:onebeat → HTTP 404 ; ab:onebeat → HTTP 404"
+  },
+  {
+   "n": "Sealights Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:sealights/C5.008 → Comeet: no token — account deactivated or moved to another ATS ; lv:sealightstechnologies → HTTP 404 ; ab:sealightstechnologies → HTTP 404"
+  },
+  {
+   "n": "Phytech",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:phytech → HTTP 404 ; lv:phytech → HTTP 404 ; ab:phytech → HTTP 404"
+  },
+  {
+   "n": "Team Cymru",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:teamcymru → HTTP 404 ; lv:teamcymru → HTTP 404 ; ab:teamcymru → HTTP 404"
+  },
+  {
+   "n": "Duda",
+   "src": "gh:duda",
+   "ok": true,
+   "total": 4,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Zafran Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zafransecurity → HTTP 404 ; lv:zafransecurity → HTTP 404 ; ab:zafransecurity → HTTP 404"
+  },
+  {
+   "n": "CropX",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cropx → HTTP 404 ; lv:cropx → HTTP 404 ; ab:cropx → HTTP 404"
+  },
+  {
+   "n": "Believer Meats",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:believermeats → HTTP 404 ; lv:believermeats → HTTP 404 ; ab:believermeats → HTTP 404"
+  },
+  {
+   "n": "Made 4 Net",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:made4net → HTTP 404 ; lv:made4net → HTTP 404 ; ab:made4net → HTTP 404"
+  },
+  {
+   "n": "BrandShield",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:brandshield/13.002 → Comeet: no token — account deactivated or moved to another ATS ; lv:brandshield → HTTP 404 ; ab:brandshield → HTTP 404"
+  },
+  {
+   "n": "FullPath",
+   "src": "cm:fullpath/54.002",
+   "ok": true,
+   "total": 18,
+   "il": 13,
+   "err": ""
+  },
+  {
+   "n": "Verily Israel",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:verilyisrael → HTTP 404 ; lv:verilyisrael → HTTP 404 ; ab:verilyisrael → HTTP 404"
+  },
+  {
+   "n": "SeeTrue",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:seetrue → HTTP 404 ; lv:seetrue → HTTP 404 ; ab:seetrue → HTTP 404"
+  },
+  {
+   "n": "deepdub",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:deepdub → HTTP 404 ; lv:deepdub → HTTP 404 ; ab:deepdub → HTTP 404"
+  },
+  {
+   "n": "Trellix",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:trellix → HTTP 404 ; lv:trellix → HTTP 404 ; ab:trellix → HTTP 404"
+  },
+  {
+   "n": "Guardz",
+   "src": "gh:guardz",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Skybox Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:skyboxsecurity → HTTP 404 ; lv:skyboxsecurity → HTTP 404 ; ab:skyboxsecurity → HTTP 404"
+  },
+  {
+   "n": "Teridion Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:teridiontechnologies → HTTP 404 ; lv:teridiontechnologies → HTTP 404 ; ab:teridiontechnologies → HTTP 404"
+  },
+  {
+   "n": "Gloat",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:gloat/E5.000 → Comeet: no token — account deactivated or moved to another ATS ; lv:gloat → HTTP 404 ; ab:gloat → HTTP 404"
+  },
+  {
+   "n": "ada",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ada → HTTP 404 ; lv:ada → HTTP 404 ; ab:ada → HTTP 404"
+  },
+  {
+   "n": "AlgoSec",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:algosec → HTTP 404 ; lv:algosec → HTTP 404 ; ab:algosec → HTTP 404"
+  },
+  {
+   "n": "RAD",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:rad → HTTP 404 ; lv:rad → HTTP 404 ; ab:rad → HTTP 404"
+  },
+  {
+   "n": "Maxlinear",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:maxlinear → HTTP 404 ; lv:maxlinear → HTTP 404 ; ab:maxlinear → HTTP 404"
+  },
+  {
+   "n": "NeuReality",
+   "src": "cma:89.002/982428E9820428E390C55924C101C861C86",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Playstudios",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:playstudios/E2.00B → Comeet: no token — account deactivated or moved to another ATS ; lv:playstudios → HTTP 404 ; ab:playstudios → HTTP 404"
+  },
+  {
+   "n": "SailPoint",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sailpoint → HTTP 404 ; lv:sailpoint → HTTP 404 ; ab:sailpoint → HTTP 404"
+  },
+  {
+   "n": "Storemaven",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:storemaven/45.00F → Comeet: no token — account deactivated or moved to another ATS ; lv:storemaven → HTTP 404 ; ab:storemaven → HTTP 404"
+  },
+  {
+   "n": "Miraclon",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:miraclon → HTTP 404 ; lv:miraclon → HTTP 404 ; ab:miraclon → HTTP 404"
+  },
+  {
+   "n": "SolarWinds",
+   "src": "gh:solarwinds",
+   "ok": true,
+   "total": 82,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "ImmPACT Bio",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:immpactbio → HTTP 404 ; lv:immpactbio → HTTP 404 ; ab:immpactbio → HTTP 404"
+  },
+  {
+   "n": "Uniphore",
+   "src": "wd:uniphore.wd503.myworkdayjobs.com/uniphore/Uniphore",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Waterfall Security Solutions",
+   "src": "cma:C7.009/7C92EB61F241F244611F923E483E482EB63E48",
+   "ok": true,
+   "total": 5,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Bottomline Technologies",
+   "src": "gh:bottomlinetechnologies",
+   "ok": true,
+   "total": 46,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Jabil",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:jabil → HTTP 404 ; lv:jabil → HTTP 404 ; ab:jabil → HTTP 404"
+  },
+  {
+   "n": "AquaMaof",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aquamaof → HTTP 404 ; lv:aquamaof → HTTP 404 ; ab:aquamaof → HTTP 404"
+  },
+  {
+   "n": "Sequans Communications",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sequanscommunications → HTTP 404 ; lv:sequanscommunications → HTTP 404 ; ab:sequanscommunications → HTTP 404"
+  },
+  {
+   "n": "Applause",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:applause → HTTP 404 ; lv:applause → HTTP 404 ; ab:applause → HTTP 404"
+  },
+  {
+   "n": "Rockwell Automation",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:rockwellautomation → HTTP 404 ; lv:rockwellautomation → HTTP 404 ; ab:rockwellautomation → HTTP 404"
+  },
+  {
+   "n": "Digital Turbine",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: lv:digitalturbine → HTTP 404 ; gh:digitalturbine → HTTP 404 ; ab:digitalturbine → HTTP 404"
+  },
+  {
+   "n": "Rimed",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:rimed → HTTP 404 ; lv:rimed → HTTP 404 ; ab:rimed → HTTP 404"
+  },
+  {
+   "n": "Cylus",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cylus → HTTP 404 ; lv:cylus → HTTP 404 ; ab:cylus → HTTP 404"
+  },
+  {
+   "n": "Qwilt",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:qwilt → HTTP 404 ; lv:qwilt → HTTP 404 ; ab:qwilt → HTTP 404"
+  },
+  {
+   "n": "WSC Sports Technologies",
+   "src": "cma:93.007/39711F3AC5AC539701CB81CB8204FE5C",
+   "ok": true,
+   "total": 3,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Cybellum",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cybellum → HTTP 404 ; lv:cybellum → HTTP 404 ; ab:cybellum → HTTP 404"
+  },
+  {
+   "n": "Guesty",
+   "src": "cm:guesty/10.000",
+   "ok": true,
+   "total": 47,
+   "il": 10,
+   "err": ""
+  },
+  {
+   "n": "Dig Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:dig/E7.00B → Comeet: no token — account deactivated or moved to another ATS ; lv:digsecurity → HTTP 404 ; ab:digsecurity → HTTP 404"
+  },
+  {
+   "n": "D-Fend Solutions",
+   "src": "lv:d-fendsolutions",
+   "ok": true,
+   "total": 35,
+   "il": 27,
+   "err": ""
+  },
+  {
+   "n": "Bringoz Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bringoztechnologies → HTTP 404 ; lv:bringoztechnologies → HTTP 404 ; ab:bringoztechnologies → HTTP 404"
+  },
+  {
+   "n": "Lendbuzz",
+   "src": "lv:lendbuzz",
+   "ok": true,
+   "total": 54,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Deep Instinct",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:deepinstinct/72.00A → Comeet: no token — account deactivated or moved to another ATS ; lv:deepinstinct → HTTP 404 ; ab:deepinstinct → HTTP 404"
+  },
+  {
+   "n": "DealHub",
+   "src": "cm:dealhub/86.005",
+   "ok": true,
+   "total": 31,
+   "il": 22,
+   "err": ""
+  },
+  {
+   "n": "Seemplicity",
+   "src": "cma:67.00D/76D2C8E164733FB33FB1DB442D5042D5EDA",
+   "ok": true,
+   "total": 3,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "LiveU",
+   "src": "cm:liveu/90.00C",
+   "ok": true,
+   "total": 8,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "SafeBase",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:safebase → HTTP 404 ; lv:safebase → HTTP 404 ; ab:safebase → HTTP 404"
+  },
+  {
+   "n": "Aidoc",
+   "src": "gh:aidocmedical",
+   "ok": true,
+   "total": 35,
+   "il": 27,
+   "err": ""
+  },
+  {
+   "n": "Siemens",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:siemens → HTTP 404 ; lv:siemens → HTTP 404 ; ab:siemens → HTTP 404"
+  },
+  {
+   "n": "Accenture",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:accenture → HTTP 404 ; lv:accenture → HTTP 404 ; ab:accenture → HTTP 404"
+  },
+  {
+   "n": "SeeTree",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:seetree → HTTP 404 ; lv:seetree → HTTP 404 ; ab:seetree → HTTP 404"
+  },
+  {
+   "n": "Surecomp",
+   "src": "cm:Surecomp/24.00E",
+   "ok": true,
+   "total": 7,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Variscite",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:variscite → HTTP 404 ; lv:variscite → HTTP 404 ; ab:variscite → HTTP 404"
+  },
+  {
+   "n": "BIRD Aerosystems",
+   "src": "cm:birdaero/97.006",
+   "ok": true,
+   "total": 17,
+   "il": 17,
+   "err": ""
+  },
+  {
+   "n": "Twine Solutions",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:twinesolutions → HTTP 404 ; lv:twinesolutions → HTTP 404 ; ab:twinesolutions → HTTP 404"
+  },
+  {
+   "n": "Retym",
+   "src": "cm:retym/C6.003",
+   "ok": true,
+   "total": 32,
+   "il": 13,
+   "err": ""
+  },
+  {
+   "n": "Oosto",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:oosto → HTTP 404 ; lv:oosto → HTTP 404 ; ab:oosto → HTTP 404"
+  },
+  {
+   "n": "AutoFleet",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:autofleet → HTTP 404 ; lv:autofleet → HTTP 404 ; ab:autofleet → HTTP 404"
+  },
+  {
+   "n": "STMS",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:stms → HTTP 404 ; lv:stms → HTTP 404 ; ab:stms → HTTP 404"
+  },
+  {
+   "n": "ART Medical",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:artmedical → HTTP 404 ; lv:artmedical → HTTP 404 ; ab:artmedical → HTTP 404"
+  },
+  {
+   "n": "Tribu",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tribu → HTTP 404 ; lv:tribu → HTTP 404 ; ab:tribu → HTTP 404"
+  },
+  {
+   "n": "Netafim",
+   "src": "cm:netafim/B7.002",
+   "ok": true,
+   "total": 37,
+   "il": 20,
+   "err": ""
+  },
+  {
+   "n": "Zoomd",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zoomd → HTTP 404 ; lv:zoomd → HTTP 404 ; ab:zoomd → HTTP 404"
+  },
+  {
+   "n": "Hexa",
+   "src": "lv:hexa",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "CardinalOps",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:cardinalops/66.005 → Comeet: no token — account deactivated or moved to another ATS ; lv:cardinalops → HTTP 404 ; ab:cardinalops → HTTP 404"
+  },
+  {
+   "n": "Twist Bioscience",
+   "src": "gh:twistbioscience",
+   "ok": true,
+   "total": 68,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Essence Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:essencesecurity → HTTP 404 ; lv:essencesecurity → HTTP 404 ; ab:essencesecurity → HTTP 404"
+  },
+  {
+   "n": "Logz.io",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:logzio → HTTP 404 ; lv:logzio → HTTP 404 ; ab:logzio → HTTP 404"
+  },
+  {
+   "n": "GigaSpaces Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:gigaspaces/C5.00E → Comeet: no token — account deactivated or moved to another ATS ; lv:gigaspacestechnologies → HTTP 404 ; ab:gigaspacestechnologies → HTTP 404"
+  },
+  {
+   "n": "Espro Acoustiguide",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → timeout"
+  },
+  {
+   "n": "CommScope",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:commscope → HTTP 404 ; lv:commscope → HTTP 404 ; ab:commscope → HTTP 404"
+  },
+  {
+   "n": "Viaccess-Orca",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:viaccessorca → HTTP 404 ; lv:viaccessorca → HTTP 404 ; ab:viaccessorca → HTTP 404"
+  },
+  {
+   "n": "Start.io",
+   "src": "cma:B2.004/2B4D84056812EC185415A015A015A081C",
+   "ok": true,
+   "total": 4,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "BlueWind Medical",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bluewindmedical → HTTP 404 ; lv:bluewindmedical → HTTP 404 ; ab:bluewindmedical → HTTP 404"
+  },
+  {
+   "n": "MDI Health",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mdihealth → HTTP 404 ; lv:mdihealth → HTTP 404 ; ab:mdihealth → HTTP 404"
+  },
+  {
+   "n": "Texas Instruments",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:texasinstruments → HTTP 404 ; lv:texasinstruments → HTTP 404 ; ab:texasinstruments → HTTP 404"
+  },
+  {
+   "n": "Recipharm",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:recipharm → HTTP 404 ; lv:recipharm → HTTP 404 ; ab:recipharm → HTTP 404"
+  },
+  {
+   "n": "Inuitive",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:inuitive → HTTP 404 ; lv:inuitive → HTTP 404 ; ab:inuitive → HTTP 404"
+  },
+  {
+   "n": "Zynga",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zynga → HTTP 404 ; lv:zynga → HTTP 404 ; ab:zynga → HTTP 404"
+  },
+  {
+   "n": "Moonshot Marketing",
+   "src": "cma:87.005/7852D1E168F43AD2D1E2D1E168F1E1434A32599",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Blink",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:blink → HTTP 404 ; lv:blink → HTTP 404 ; ab:blink → HTTP 404"
+  },
+  {
+   "n": "Samsung Semiconductors",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:samsungsemiconductors → HTTP 404 ; lv:samsungsemiconductors → HTTP 404 ; ab:samsungsemiconductors → HTTP 404"
+  },
+  {
+   "n": "Leverate",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:leverate → HTTP 404 ; lv:leverate → HTTP 404 ; ab:leverate → HTTP 404"
+  },
+  {
+   "n": "Vulcan Cyber",
+   "src": "gh:tenableinc",
+   "ok": true,
+   "total": 50,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Eko",
+   "src": "gh:eko",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "YOOBIC",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:yoobic → HTTP 404 ; lv:yoobic → HTTP 404 ; ab:yoobic → HTTP 404"
+  },
+  {
+   "n": "MantisVision",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mantisvision → HTTP 404 ; lv:mantisvision → HTTP 404 ; ab:mantisvision → HTTP 404"
+  },
+  {
+   "n": "Prisma Photonics",
+   "src": "cm:prismaphotonics/18.00C",
+   "ok": true,
+   "total": 6,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Homez",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:homez → HTTP 404 ; lv:homez → HTTP 404 ; ab:homez → HTTP 404"
+  },
+  {
+   "n": "Lynx.MD",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: bz:lynx-md → HTTP 404 ; lv:lynxmd → HTTP 404 ; ab:lynxmd → HTTP 404"
+  },
+  {
+   "n": "NOVELSAT",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:novelsat → HTTP 404 ; lv:novelsat → HTTP 404 ; ab:novelsat → HTTP 404"
+  },
+  {
+   "n": "Bayer",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bayer → HTTP 404 ; lv:bayer → HTTP 404 ; ab:bayer → HTTP 404"
+  },
+  {
+   "n": "Anecdotes",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:anecdotes → HTTP 404 ; lv:anecdotes → HTTP 404 ; ab:anecdotes → HTTP 404"
+  },
+  {
+   "n": "Coinbase Israel",
+   "src": "gh:Coinbase",
+   "ok": true,
+   "total": 253,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Nuance Communications",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nuancecommunications → HTTP 404 ; lv:nuancecommunications → HTTP 404 ; ab:nuancecommunications → HTTP 404"
+  },
+  {
+   "n": "Hi Auto",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:hiauto → HTTP 404 ; lv:hiauto → HTTP 404 ; ab:hiauto → HTTP 404"
+  },
+  {
+   "n": "CWT",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cwt → HTTP 404 ; lv:cwt → HTTP 404 ; ab:cwt → HTTP 404"
+  },
+  {
+   "n": "AGS",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ags → HTTP 404 ; lv:ags → HTTP 404 ; ab:ags → HTTP 404"
+  },
+  {
+   "n": "SatixFy",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:satixfy → HTTP 404 ; lv:satixfy → HTTP 404 ; ab:satixfy → HTTP 404"
+  },
+  {
+   "n": "Nordson",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nordson → HTTP 404 ; lv:nordson → HTTP 404 ; ab:nordson → HTTP 404"
+  },
+  {
+   "n": "Genesys",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:genesys → HTTP 404 ; lv:genesys → HTTP 404 ; ab:genesys → HTTP 404"
+  },
+  {
+   "n": "CyberInt",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cyberint → HTTP 404 ; lv:cyberint → HTTP 404 ; ab:cyberint → HTTP 404"
+  },
+  {
+   "n": "Magic Software Enterprises",
+   "src": "cma:19.00F/91F36BA52172D9B0247C247C5217247C2D9B",
+   "ok": true,
+   "total": 30,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "CEVA",
+   "src": "cm:ceva/76.005",
+   "ok": true,
+   "total": 29,
+   "il": 16,
+   "err": ""
+  },
+  {
+   "n": "Agoda.com",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:agodacom → HTTP 404 ; lv:agodacom → HTTP 404 ; ab:agodacom → HTTP 404"
+  },
+  {
+   "n": "IdeoDigital",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ideodigital → HTTP 404 ; lv:ideodigital → HTTP 404 ; ab:ideodigital → HTTP 404"
+  },
+  {
+   "n": "Raicol Crystals",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:raicolcrystals → HTTP 404 ; lv:raicolcrystals → HTTP 404 ; ab:raicolcrystals → HTTP 404"
+  },
+  {
+   "n": "Nokia",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nokia → HTTP 404 ; lv:nokia → HTTP 404 ; ab:nokia → HTTP 404"
+  },
+  {
+   "n": "TechSee Augmented Vision",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:techseeaugmentedvision → HTTP 404 ; lv:techseeaugmentedvision → HTTP 404 ; ab:techseeaugmentedvision → HTTP 404"
+  },
+  {
+   "n": "Gevasol",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:gevasol → HTTP 404 ; lv:gevasol → HTTP 404 ; ab:gevasol → HTTP 404"
+  },
+  {
+   "n": "Beach Bum",
+   "src": "ab:beach-bum",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "REE Automotive",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:ree/D3.00B → Comeet: no token — account deactivated or moved to another ATS ; lv:reeautomotive → HTTP 404 ; ab:reeautomotive → HTTP 404"
+  },
+  {
+   "n": "IBM",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ibm → HTTP 404 ; lv:ibm → HTTP 404 ; ab:ibm → HTTP 404"
+  },
+  {
+   "n": "Holisto",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:holisto/76.001 → Comeet: no token — account deactivated or moved to another ATS ; lv:holisto → HTTP 404 ; ab:holisto → HTTP 404"
+  },
+  {
+   "n": "Aiven",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aiven36 → HTTP 404 ; lv:aiven → HTTP 404 ; ab:aiven → HTTP 404"
+  },
+  {
+   "n": "Attenti Electronic Monitoring Group",
+   "src": "cma:C2.00D/2CDE01010CEB3410CE59A139BB34867",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Artlist",
+   "src": "cma:85.003/5831B8F2C185832C182C181B8F319BB061089",
+   "ok": true,
+   "total": 25,
+   "il": 10,
+   "err": ""
+  },
+  {
+   "n": "GoTo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:goto → HTTP 404 ; lv:goto → HTTP 404 ; ab:goto → HTTP 404"
+  },
+  {
+   "n": "Thales",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:thales → HTTP 404 ; lv:thales → HTTP 404 ; ab:thales → HTTP 404"
+  },
+  {
+   "n": "CYREBRO",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cyrebro → HTTP 404 ; lv:cyrebro → HTTP 404 ; ab:cyrebro → HTTP 404"
+  },
+  {
+   "n": "Fairmatic",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:fairmatic → HTTP 404 ; lv:fairmatic → HTTP 404 ; ab:fairmatic → HTTP 404"
+  },
+  {
+   "n": "F5 Networks",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:f5networks → HTTP 404 ; lv:f5networks → HTTP 404 ; ab:f5networks → HTTP 404"
+  },
+  {
+   "n": "Agora",
+   "src": "cm:agora/08.007",
+   "ok": true,
+   "total": 6,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Upstream Security",
+   "src": "cm:upstream/E4.003",
+   "ok": true,
+   "total": 7,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Orchestra Group",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:orchestragroup → HTTP 404 ; lv:orchestragroup → HTTP 404 ; ab:orchestragroup → HTTP 404"
+  },
+  {
+   "n": "Descope Technologies",
+   "src": "gh:descope",
+   "ok": true,
+   "total": 6,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "MediCane",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:medicane → HTTP 404 ; lv:medicane → HTTP 404 ; ab:medicane → HTTP 404"
+  },
+  {
+   "n": "FTS",
+   "src": "gh:fts",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Novo Nordisk",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:novonordisk → HTTP 404 ; lv:novonordisk → HTTP 404 ; ab:novonordisk → HTTP 404"
+  },
+  {
+   "n": "StoreDot",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:storedot → HTTP 404 ; lv:storedot → HTTP 404 ; ab:storedot → HTTP 404"
+  },
+  {
+   "n": "Unit Finance",
+   "src": "ab:unit",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Cymbio",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cymbio → HTTP 404 ; lv:cymbio → HTTP 404 ; ab:cymbio → HTTP 404"
+  },
+  {
+   "n": "Locusview",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:locusview/25.002 → Comeet: no token — account deactivated or moved to another ATS ; lv:locusview → HTTP 404 ; ab:locusview → HTTP 404"
+  },
+  {
+   "n": "Cimatron",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cimatron → HTTP 404 ; lv:cimatron → HTTP 404 ; ab:cimatron → HTTP 404"
+  },
+  {
+   "n": "VITEC",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:vitec → HTTP 404 ; lv:vitec → HTTP 404 ; ab:vitec → HTTP 404"
+  },
+  {
+   "n": "BMC Software",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bmcsoftware → HTTP 404 ; lv:bmcsoftware → HTTP 404 ; ab:bmcsoftware → HTTP 404"
+  },
+  {
+   "n": "Sentrycs",
+   "src": "cma:88.002/882330C3B8E11043B8E1986330C19864C922A8A",
+   "ok": true,
+   "total": 19,
+   "il": 13,
+   "err": ""
+  },
+  {
+   "n": "Notal Vision",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:notalvision → HTTP 404 ; lv:notalvision → HTTP 404 ; ab:notalvision → HTTP 404"
+  },
+  {
+   "n": "Tenable",
+   "src": "gh:tenableinc",
+   "ok": true,
+   "total": 50,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Ultima Genomics",
+   "src": "gh:ultimagenomics",
+   "ok": true,
+   "total": 21,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Mindojo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mindojo → HTTP 404 ; lv:mindojo → HTTP 404 ; ab:mindojo → HTTP 404"
+  },
+  {
+   "n": "Netline",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200) ; gh:netline → HTTP 404 ; lv:netline → timeout"
+  },
+  {
+   "n": "Syte",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:syte → HTTP 404 ; lv:syte → HTTP 404 ; ab:syte → HTTP 404"
+  },
+  {
+   "n": "Tastewise",
+   "src": "cma:F8.000/8F035A047802CB047803E90478035A001AD0",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Magic Leap",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:magicleap → HTTP 404 ; lv:magicleap → HTTP 404 ; ab:magicleap → HTTP 404"
+  },
+  {
+   "n": "Senstar Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:senstartechnologies → HTTP 404 ; lv:senstartechnologies → HTTP 404 ; ab:senstartechnologies → HTTP 404"
+  },
+  {
+   "n": "Imagen",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:imagen-ai/78.00F → Comeet: no token — account deactivated or moved to another ATS ; lv:imagen → HTTP 404 ; ab:imagen → HTTP 404"
+  },
+  {
+   "n": "HolistiCyber",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:holisticyber → HTTP 404 ; lv:holisticyber → HTTP 404 ; ab:holisticyber → HTTP 404"
+  },
+  {
+   "n": "Wolt",
+   "src": "gh:wolt",
+   "ok": true,
+   "total": 196,
+   "il": 13,
+   "err": ""
+  },
+  {
+   "n": "FireArc",
+   "src": "cma:18.009/8193096287D103248E13096287D309648E1287D",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "LSports",
+   "src": "cm:lsports/26.002",
+   "ok": true,
+   "total": 12,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Barracuda Networks",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:barracudanetworks → HTTP 404 ; lv:barracudanetworks → HTTP 404 ; ab:barracudanetworks → HTTP 404"
+  },
+  {
+   "n": "Parallel Wireless",
+   "src": "lv:parallelwireless",
+   "ok": true,
+   "total": 55,
+   "il": 20,
+   "err": ""
+  },
+  {
+   "n": "Cynerio",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cynerio → HTTP 404 ; lv:cynerio → HTTP 404 ; ab:cynerio → HTTP 404"
+  },
+  {
+   "n": "Continuity",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:continuity → HTTP 404 ; lv:continuity → HTTP 404 ; ab:continuity → HTTP 404"
+  },
+  {
+   "n": "Reco",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:reco → HTTP 404 ; lv:reco → HTTP 404 ; ab:reco → HTTP 404"
+  },
+  {
+   "n": "SiteAware",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:siteaware → HTTP 404 ; lv:siteaware → HTTP 404 ; ab:siteaware → HTTP 404"
+  },
+  {
+   "n": "Flytrex Aviation",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:flytrexaviation → HTTP 404 ; lv:flytrexaviation → HTTP 404 ; ab:flytrexaviation → HTTP 404"
+  },
+  {
+   "n": "Avaya",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:avaya → HTTP 404 ; lv:avaya → HTTP 404 ; ab:avaya → HTTP 404"
+  },
+  {
+   "n": "ZOLL Medical",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zollmedical → HTTP 404 ; lv:zollmedical → HTTP 404 ; ab:zollmedical → HTTP 404"
+  },
+  {
+   "n": "NoTraffic",
+   "src": "cma:1A.00F/A1F46D91E5D46D9329B287C0287CA1FA1F",
+   "ok": true,
+   "total": 17,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Legit Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:legitsecurity.com/37.004 → Comeet: no token — account deactivated or moved to another ATS ; lv:legitsecurity → HTTP 404 ; ab:legitsecurity → HTTP 404"
+  },
+  {
+   "n": "Aurora Labs",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:auroralabs → HTTP 404 ; lv:auroralabs → HTTP 404 ; ab:auroralabs → HTTP 404"
+  },
+  {
+   "n": "Pinecone",
+   "src": "ab:pinecone",
+   "ok": true,
+   "total": 8,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Verifone",
+   "src": "gh:verifone",
+   "ok": true,
+   "total": 27,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Yaskawa",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:yaskawa → HTTP 404 ; lv:yaskawa → HTTP 404 ; ab:yaskawa → HTTP 404"
+  },
+  {
+   "n": "Redwood International Sports",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:redwoodinternationalsports → HTTP 404 ; lv:redwoodinternationalsports → HTTP 404 ; ab:redwoodinternationalsports → HTTP 404"
+  },
+  {
+   "n": "Arpeely",
+   "src": "cm:arpeely/57.001",
+   "ok": true,
+   "total": 11,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "Cisco Systems",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ciscosystems → HTTP 404 ; lv:ciscosystems → HTTP 404 ; ab:ciscosystems → HTTP 404"
+  },
+  {
+   "n": "ControlUp",
+   "src": "lv:controlup",
+   "ok": true,
+   "total": 12,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "MachineTranslation.com",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:machinetranslationcom → HTTP 404 ; lv:machinetranslationcom → HTTP 404 ; ab:machinetranslationcom → HTTP 404"
+  },
+  {
+   "n": "AstraZeneca",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:astrazeneca → HTTP 404 ; lv:astrazeneca → HTTP 404 ; ab:astrazeneca → HTTP 404"
+  },
+  {
+   "n": "Shinez",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:shinez → HTTP 404 ; lv:shinez → HTTP 404 ; ab:shinez → HTTP 404"
+  },
+  {
+   "n": "Align Technology",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aligntechnology → HTTP 404 ; lv:aligntechnology → HTTP 404 ; ab:aligntechnology → HTTP 404"
+  },
+  {
+   "n": "Beamr",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:beamr/A9.00B → Comeet: no token — account deactivated or moved to another ATS ; lv:beamr → HTTP 404 ; ab:beamr → HTTP 404"
+  },
+  {
+   "n": "Red Hat",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:redhat → HTTP 404 ; lv:redhat → HTTP 404 ; ab:redhat → HTTP 404"
+  },
+  {
+   "n": "Trigo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:trigo/A6.005 → Comeet: no token — account deactivated or moved to another ATS ; lv:trigo → HTTP 404 ; ab:trigo → HTTP 404"
+  },
+  {
+   "n": "DSG",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:dsg → HTTP 404 ; lv:dsg → HTTP 404 ; ab:dsg → HTTP 404"
+  },
+  {
+   "n": "Universal McCann",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:universalmccann → HTTP 404 ; lv:universalmccann → HTTP 404 ; ab:universalmccann → HTTP 404"
+  },
+  {
+   "n": "Xerox",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:xerox → HTTP 404 ; lv:xerox → HTTP 404 ; ab:xerox → HTTP 404"
+  },
+  {
+   "n": "NI",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ni → HTTP 404 ; lv:ni → HTTP 404 ; ab:ni → HTTP 404"
+  },
+  {
+   "n": "Bright Data",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200) ; gh:brightdata → HTTP 404 ; lv:brightdata → timeout"
+  },
+  {
+   "n": "E.ON",
+   "src": "ab:eon",
+   "ok": true,
+   "total": 8,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "KayHut",
+   "src": "cma:F0.00B/FB3EC1F66DD6DD01F62F12F1FB",
+   "ok": true,
+   "total": 5,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Seeking Alpha",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:seekingalpha → HTTP 404 ; lv:seekingalpha → HTTP 404 ; ab:seekingalpha → HTTP 404"
+  },
+  {
+   "n": "Medcase",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:medcase → HTTP 404 ; lv:medcase → HTTP 404 ; ab:medcase → HTTP 404"
+  },
+  {
+   "n": "Shopic",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:shopic/E6.002 → Comeet: no token — account deactivated or moved to another ATS ; lv:shopic → HTTP 404 ; ab:shopic → HTTP 404"
+  },
+  {
+   "n": "Media Force",
+   "src": "gh:mediaforceltd",
+   "ok": true,
+   "total": 5,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Incredibuild",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:incredibuild → HTTP 404 ; lv:incredibuild → HTTP 404 ; ab:incredibuild → HTTP 404"
+  },
+  {
+   "n": "Spinomenal",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:spinomenal → HTTP 404 ; lv:spinomenal → HTTP 404 ; ab:spinomenal → HTTP 404"
+  },
+  {
+   "n": "Nominal",
+   "src": "cm:nominal/E8.003",
+   "ok": true,
+   "total": 6,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Zone7",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zone7 → HTTP 404 ; lv:zone7 → HTTP 404 ; ab:zone7 → HTTP 404"
+  },
+  {
+   "n": "YouAppi",
+   "src": "cm:youappi/C9.00B",
+   "ok": true,
+   "total": 6,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "CTERA Networks",
+   "src": "cma:A0.003/A328CA332FA3032F1E932FA3",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "CONTROP Precision Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 403) ; gh:contropprecisiontechnologies → HTTP 404 ; lv:contropprecisiontechnologies → timeout"
+  },
+  {
+   "n": "Hyro",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:hyro → HTTP 404 ; lv:hyro → HTTP 404 ; ab:hyro → HTTP 404"
+  },
+  {
+   "n": "Juganu",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:juganu → HTTP 404 ; lv:juganu → HTTP 404 ; ab:juganu → HTTP 404"
+  },
+  {
+   "n": "Nuvei",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:nuvei → HTTP 404 ; lv:nuvei → HTTP 404 ; ab:nuvei → HTTP 404"
+  },
+  {
+   "n": "Thrive DX",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:thrivedx/A7.009 → Comeet: no token — account deactivated or moved to another ATS ; lv:thrivedx → HTTP 404 ; ab:thrivedx → HTTP 404"
+  },
+  {
+   "n": "Sensi.ai",
+   "src": "cma:E7.00F/7EF2F9A1FBC3F78017CD7EFFDE1FBC3789",
+   "ok": true,
+   "total": 16,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "NCR Corporation",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ncrcorporation → HTTP 404 ; lv:ncrcorporation → HTTP 404 ; ab:ncrcorporation → HTTP 404"
+  },
+  {
+   "n": "Driivz",
+   "src": "cm:driivz/C4.00B",
+   "ok": true,
+   "total": 12,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Frontegg",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: cm:frontegg/77.009 → Comeet: no token — account deactivated or moved to another ATS ; lv:frontegg → HTTP 404 ; ab:frontegg → HTTP 404"
+  },
+  {
+   "n": "Humanz",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:humanz → HTTP 404 ; lv:humanz → HTTP 404 ; ab:humanz → HTTP 404"
+  },
+  {
+   "n": "VC: Viola",
+   "src": "getro:careers.viola-group.com#6263",
+   "ok": true,
+   "total": 38,
+   "il": 12,
+   "err": ""
+  },
+  {
+   "n": "VC: Grove Ventures",
+   "src": "getro:careers.grovevc.com#9398",
+   "ok": true,
+   "total": 28,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "VC: Elron Ventures",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: getro:careers.elronventures.com → HTTP 404 ; lv:vcelronventures → HTTP 404 ; ab:vcelronventures → HTTP 404"
+  },
+  {
+   "n": "VC: TLV Partners",
+   "src": "getro:jobs.tlv.partners",
+   "ok": true,
+   "total": 38,
+   "il": 11,
+   "err": ""
+  },
+  {
+   "n": "VC: IBEX Investors",
+   "src": "getro:jobs.ibexinvestors.com",
+   "ok": true,
+   "total": 47,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "VC: Insight Partners",
+   "src": "getro:jobs.insightpartners.com",
+   "ok": true,
+   "total": 98,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "VC: Square Peg",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: getro:squarepeg.getro.com → timeout ; careers link https://squarepeg.getro.com/jobs: no ATS found ; careers page: no ATS found (HTTP 200)"
+  },
+  {
+   "n": "VC: Lux Capital",
+   "src": "getro:jobs.luxcapital.com",
+   "ok": true,
+   "total": 96,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "VC: Flashpoint",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: getro:jobs.flashpointvc.com → timeout ; careers link https://jobs.flashpointvc.com/jobs: no ATS found ; careers page: no ATS found (HTTP 200)"
+  },
+  {
+   "n": "VC: Designer Fund",
+   "src": "getro:jobs.designerfund.com",
+   "ok": true,
+   "total": 62,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Quantum Source",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:quantumsource → HTTP 404 ; lv:quantumsource → HTTP 404 ; ab:quantumsource → HTTP 404"
+  },
+  {
+   "n": "Masterschool",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:masterschool → HTTP 404 ; lv:masterschool → HTTP 404 ; ab:masterschool → HTTP 404"
+  },
+  {
+   "n": "Finout",
+   "src": "ab:finout",
+   "ok": true,
+   "total": 15,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "QuantHealth",
+   "src": "gh:quanthealth",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Brava Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bravasecurity → HTTP 404 ; lv:bravasecurity → HTTP 404 ; ab:bravasecurity → HTTP 404"
+  },
+  {
+   "n": "Magenta Medical",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:magentamedical → HTTP 404 ; lv:magentamedical → HTTP 404 ; ab:magentamedical → HTTP 404"
+  },
+  {
+   "n": "Volumez",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:volumez → HTTP 404 ; lv:volumez → HTTP 404 ; ab:volumez → HTTP 404"
+  },
+  {
+   "n": "Tailor Brands",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tailorbrands → HTTP 404 ; lv:tailorbrands → HTTP 404 ; ab:tailorbrands → HTTP 404"
+  },
+  {
+   "n": "Swimm",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:swimm → HTTP 404 ; lv:swimm → HTTP 404 ; ab:swimm → HTTP 404"
+  },
+  {
+   "n": "Laguna Health",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:lagunahealth → HTTP 404 ; lv:lagunahealth → HTTP 404 ; ab:lagunahealth → HTTP 404"
+  },
+  {
+   "n": "Nexite",
+   "src": "cma:37.000/7302B201590159023F040B01CC0730040B0",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Tabit",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tabit → HTTP 404 ; lv:tabit → HTTP 404 ; ab:tabit → HTTP 404"
+  },
+  {
+   "n": "OpenEyes",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:openeyes → HTTP 404 ; lv:openeyes → HTTP 404 ; ab:openeyes → HTTP 404"
+  },
+  {
+   "n": "Lumen",
+   "src": "ab:lumen",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Stream Elements",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:streamelements → HTTP 404 ; lv:streamelements → HTTP 404 ; ab:streamelements → HTTP 404"
+  },
+  {
+   "n": "Aquant",
+   "src": "ab:aquant",
+   "ok": true,
+   "total": 3,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Incredo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:incredo → HTTP 404 ; lv:incredo → HTTP 404 ; ab:incredo → HTTP 404"
+  },
+  {
+   "n": "Salvador Technologies",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:salvadortechnologies → HTTP 404 ; lv:salvadortechnologies → HTTP 404 ; ab:salvadortechnologies → HTTP 404"
+  },
+  {
+   "n": "Knostic",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:knostic → HTTP 404 ; lv:knostic → HTTP 404 ; ab:knostic → HTTP 404"
+  },
+  {
+   "n": "Lumigo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:lumigo → HTTP 404 ; lv:lumigo → HTTP 404 ; ab:lumigo → HTTP 404"
+  },
+  {
+   "n": "Applicaster",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:applicaster → HTTP 404 ; lv:applicaster → HTTP 404 ; ab:applicaster → HTTP 404"
+  },
+  {
+   "n": "Medisafe",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:medisafe → HTTP 404 ; lv:medisafe → HTTP 404 ; ab:medisafe → HTTP 404"
+  },
+  {
+   "n": "Perception Point",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:perceptionpoint → HTTP 404 ; lv:perceptionpoint → HTTP 404 ; ab:perceptionpoint → HTTP 404"
+  },
+  {
+   "n": "Blockaid",
+   "src": "cm:blockaid/69.00B",
+   "ok": true,
+   "total": 13,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Oasis",
+   "src": "gh:oasis",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Savvy",
+   "src": "ab:savvy",
+   "ok": true,
+   "total": 35,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Trustmi",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:trustmi → HTTP 404 ; lv:trustmi → HTTP 404 ; ab:trustmi → HTTP 404"
+  },
+  {
+   "n": "Lema",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:lema → HTTP 404 ; lv:lema → HTTP 404 ; ab:lema → HTTP 404"
+  },
+  {
+   "n": "accessiBe",
+   "src": "gh:accessibe",
+   "ok": true,
+   "total": 5,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Appcharge",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:appcharge → HTTP 404 ; lv:appcharge → HTTP 404 ; ab:appcharge → HTTP 404"
+  },
+  {
+   "n": "At-Bay",
+   "src": "gh:atbay",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Atmosec",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:atmosec → HTTP 404 ; lv:atmosec → HTTP 404 ; ab:atmosec → HTTP 404"
+  },
+  {
+   "n": "Bloom Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bloomsecurity → HTTP 404 ; lv:bloomsecurity → HTTP 404 ; ab:bloomsecurity → HTTP 404"
+  },
+  {
+   "n": "CopilotKit",
+   "src": "lv:copilotkit",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "DeVOcean Security",
+   "src": "cma:C5.00D/5CD1D013435289B343501D012E682E68289B",
+   "ok": true,
+   "total": 27,
+   "il": 15,
+   "err": ""
+  },
+  {
+   "n": "Healthee",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:healthee → HTTP 404 ; lv:healthee → HTTP 404 ; ab:healthee → HTTP 404"
+  },
+  {
+   "n": "Kooply",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:kooply → HTTP 404 ; lv:kooply → HTTP 404 ; ab:kooply → HTTP 404"
+  },
+  {
+   "n": "LayerX Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:layerxsecurity → HTTP 404 ; lv:layerxsecurity → HTTP 404 ; ab:layerxsecurity → HTTP 404"
+  },
+  {
+   "n": "Mitiga",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mitiga → HTTP 404 ; lv:mitiga → HTTP 404 ; ab:mitiga → HTTP 404"
+  },
+  {
+   "n": "Qedma",
+   "src": "cma:7A.006/A76493A344E14EC029D853B01F621F62A76",
+   "ok": true,
+   "total": 5,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Refine Intelligence",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:refineintelligence → HTTP 404 ; lv:refineintelligence → HTTP 404 ; ab:refineintelligence → HTTP 404"
+  },
+  {
+   "n": "Rewire",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:rewire → HTTP 404 ; lv:rewire → HTTP 404 ; ab:rewire → HTTP 404"
+  },
+  {
+   "n": "Shift Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:shiftsecurity → HTTP 404 ; lv:shiftsecurity → HTTP 404 ; ab:shiftsecurity → HTTP 404"
+  },
+  {
+   "n": "Sola Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:solasecurity → HTTP 404 ; lv:solasecurity → HTTP 404 ; ab:solasecurity → HTTP 404"
+  },
+  {
+   "n": "Statement",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:statement → HTTP 404 ; lv:statement → HTTP 404 ; ab:statement → HTTP 404"
+  },
+  {
+   "n": "Sweet Security",
+   "src": "gh:sweetsecurity",
+   "ok": true,
+   "total": 7,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Way Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:waysecurity → HTTP 404 ; lv:waysecurity → HTTP 404 ; ab:waysecurity → HTTP 404"
+  },
+  {
+   "n": "Zipher",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zipher → HTTP 404 ; lv:zipher → HTTP 404 ; ab:zipher → HTTP 404"
+  },
+  {
+   "n": "Bay",
+   "src": "ab:bay",
+   "ok": true,
+   "total": 13,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Novee",
+   "src": "cma:AA.008/AA84A983FF0002AA01FF8155035483FF0",
+   "ok": true,
+   "total": 10,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Native",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:native → HTTP 404 ; lv:native → HTTP 404 ; ab:native → HTTP 404"
+  },
+  {
+   "n": "Opti",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:opti → HTTP 404 ; lv:opti → HTTP 404 ; ab:opti → HTTP 404"
+  },
+  {
+   "n": "MIND",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:mind → HTTP 404 ; lv:mind → HTTP 404 ; ab:mind → HTTP 404"
+  },
+  {
+   "n": "Miggo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:miggo → HTTP 404 ; lv:miggo → HTTP 404 ; ab:miggo → HTTP 404"
+  },
+  {
+   "n": "Hush Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:hushsecurity → HTTP 404 ; lv:hushsecurity → HTTP 404 ; ab:hushsecurity → HTTP 404"
+  },
+  {
+   "n": "Valence Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:valencesecurity → HTTP 404 ; lv:valencesecurity → HTTP 404 ; ab:valencesecurity → HTTP 404"
+  },
+  {
+   "n": "Autonomous Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:autonomoussecurity → HTTP 404 ; lv:autonomoussecurity → HTTP 404 ; ab:autonomoussecurity → HTTP 404"
+  },
+  {
+   "n": "Eureka Security",
+   "src": "gh:tenableinc",
+   "ok": true,
+   "total": 50,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Minimus",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:minimus → HTTP 404 ; lv:minimus → HTTP 404 ; ab:minimus → HTTP 404"
+  },
+  {
+   "n": "Own",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:own → HTTP 404 ; lv:own → HTTP 404 ; ab:own → HTTP 404"
+  },
+  {
+   "n": "Apono",
+   "src": "ab:1password",
+   "ok": true,
+   "total": 83,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Blink Ops",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:blinkops → HTTP 404 ; lv:blinkops → HTTP 404 ; ab:blinkops → HTTP 404"
+  },
+  {
+   "n": "Classiq",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:classiq → HTTP 404 ; lv:classiq → HTTP 404 ; ab:classiq → HTTP 404"
+  },
+  {
+   "n": "Adaptive Shield",
+   "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Augury",
+   "src": "gh:augury",
+   "ok": true,
+   "total": 14,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Base",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:base → HTTP 404 ; lv:base → HTTP 404 ; ab:base → HTTP 404"
+  },
+  {
+   "n": "Bites",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:bites → HTTP 404 ; lv:bites → HTTP 404 ; ab:bites → HTTP 404"
+  },
+  {
+   "n": "Blings",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:blings → HTTP 404 ; lv:blings → HTTP 404 ; ab:blings → HTTP 404"
+  },
+  {
+   "n": "Codefresh",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:codefresh → HTTP 404 ; lv:codefresh → HTTP 404 ; ab:codefresh → HTTP 404"
+  },
+  {
+   "n": "Datos",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:datos → HTTP 404 ; lv:datos → HTTP 404 ; ab:datos → HTTP 404"
+  },
+  {
+   "n": "Dot Compliance",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:dotcompliance → HTTP 404 ; lv:dotcompliance → HTTP 404 ; ab:dotcompliance → HTTP 404"
+  },
+  {
+   "n": "EasySend",
+   "src": "cma:D5.009/5D91D3D34A134A134A12EC85D9118B1764118B",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "EverAfter",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200) ; gh:everafter → HTTP 404 ; lv:everafter → timeout"
+  },
+  {
+   "n": "Evinced",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:evinced → HTTP 404 ; lv:evinced → HTTP 404 ; ab:evinced → HTTP 404"
+  },
+  {
+   "n": "Firefly",
+   "src": "cma:39.000/930372052B04980126024C024C02DF09304050",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Navina",
+   "src": "cma:E6.00C/6EC2988DD837606EC376014C43E4C376014C4",
+   "ok": true,
+   "total": 12,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Quantum Art",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:quantumart → HTTP 404 ; lv:quantumart → HTTP 404 ; ab:quantumart → HTTP 404"
+  },
+  {
+   "n": "Seal Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:sealsecurity → HTTP 404 ; lv:sealsecurity → HTTP 404 ; ab:sealsecurity → HTTP 404"
+  },
+  {
+   "n": "TensorLeap",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:tensorleap → HTTP 404 ; lv:tensorleap → HTTP 404 ; ab:tensorleap → HTTP 404"
+  },
+  {
+   "n": "Upright",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:upright → HTTP 404 ; lv:upright → HTTP 404 ; ab:upright → HTTP 404"
+  },
+  {
+   "n": "Watchful",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:watchful → HTTP 404 ; lv:watchful → HTTP 404 ; ab:watchful → HTTP 404"
+  },
+  {
+   "n": "Lightricks",
+   "src": "gh:lightricks",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Connecteam",
+   "src": "gh:connecteam",
+   "ok": true,
+   "total": 73,
+   "il": 16,
+   "err": ""
+  },
+  {
+   "n": "SKAI",
+   "src": "cm:skai/22.00A",
+   "ok": true,
+   "total": 37,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Simply",
+   "src": "ab:simply",
+   "ok": true,
+   "total": 8,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Panjaya",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:panjaya → HTTP 404 ; lv:panjaya → HTTP 404 ; ab:panjaya → HTTP 404"
+  },
+  {
+   "n": "Backslash",
+   "src": "cma:98.004/89433783C0C22503378337889419BC33782AE4",
+   "ok": true,
+   "total": 3,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "BeamUp",
+   "src": "gh:beamup",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Canditech",
+   "src": "lv:canditech",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Capitalise",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:capitalise → HTTP 404 ; lv:capitalise → HTTP 404 ; ab:capitalise → HTTP 404"
+  },
+  {
+   "n": "DagsHub",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:dagshub → HTTP 404 ; lv:dagshub → HTTP 404 ; ab:dagshub → HTTP 404"
+  },
+  {
+   "n": "Swish AI",
+   "src": "gh:unframe",
+   "ok": true,
+   "total": 25,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Definity",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:definity → HTTP 404 ; lv:definity → HTTP 404 ; ab:definity → HTTP 404"
+  },
+  {
+   "n": "Entro Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: wd:sailpoint.wd1.myworkdayjobs.com/sailpoint/SailPoint → HTTP 429 ; gh:entrosecurity → HTTP 404 ; lv:entrosecurity → timeout"
+  },
+  {
+   "n": "Frontitude",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:frontitude → HTTP 404 ; lv:frontitude → HTTP 404 ; ab:frontitude → HTTP 404"
+  },
+  {
+   "n": "Kovrr",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:kovrr → HTTP 404 ; lv:kovrr → HTTP 404 ; ab:kovrr → HTTP 404"
+  },
+  {
+   "n": "NeuroBlade",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200) ; gh:neuroblade → HTTP 404 ; lv:neuroblade → timeout"
+  },
+  {
+   "n": "Parter",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:parter → HTTP 404 ; lv:parter → HTTP 404 ; ab:parter → HTTP 404"
+  },
+  {
+   "n": "RGo Robotics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:rgorobotics → HTTP 404 ; lv:rgorobotics → HTTP 404 ; ab:rgorobotics → HTTP 404"
+  },
+  {
+   "n": "SecondNature",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:secondnature → HTTP 404 ; lv:secondnature → HTTP 404 ; ab:secondnature → HTTP 404"
+  },
+  {
+   "n": "Sedric",
+   "src": "cm:sedric/0A.00F",
+   "ok": true,
+   "total": 4,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Staircase",
+   "src": "ab:gainsight",
+   "ok": true,
+   "total": 18,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Theator",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:theator → HTTP 404 ; lv:theator → HTTP 404 ; ab:theator → HTTP 404"
+  },
+  {
+   "n": "VC: Vertex Ventures Israel",
+   "src": "getro:jobs.vertexventures.co.il#238",
+   "ok": true,
+   "total": 28,
+   "il": 16,
+   "err": ""
+  },
+  {
+   "n": "Raven",
+   "src": "gh:raven",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "CyberRidge",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cyberridge → HTTP 404 ; lv:cyberridge → HTTP 404 ; ab:cyberridge → HTTP 404"
+  },
+  {
+   "n": "Red Access",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:redaccess → HTTP 404 ; lv:redaccess → HTTP 404 ; ab:redaccess → HTTP 404"
+  },
+  {
+   "n": "ZeroPort",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zeroport → HTTP 404 ; lv:zeroport → HTTP 404 ; ab:zeroport → HTTP 404"
+  },
+  {
+   "n": "Tamnoon",
+   "src": "ab:tamnoon",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Ironscales",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:ironscales → HTTP 404 ; lv:ironscales → HTTP 404 ; ab:ironscales → HTTP 404"
+  },
+  {
+   "n": "Breeze Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:breezesecurity → HTTP 404 ; lv:breezesecurity → HTTP 404 ; ab:breezesecurity → HTTP 404"
+  },
+  {
+   "n": "Cyvers",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:cyvers → HTTP 404 ; lv:cyvers → HTTP 404 ; ab:cyvers → HTTP 404"
+  },
+  {
+   "n": "Wonder Robotics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:wonderrobotics → HTTP 404 ; lv:wonderrobotics → HTTP 404 ; ab:wonderrobotics → HTTP 404"
+  },
+  {
+   "n": "Zengo",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:zengo → HTTP 404 ; lv:zengo → HTTP 404 ; ab:zengo → HTTP 404"
+  },
+  {
+   "n": "Aryon Security",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:aryonsecurity → HTTP 404 ; lv:aryonsecurity → HTTP 404 ; ab:aryonsecurity → HTTP 404"
+  },
+  {
+   "n": "Concentric AI",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:concentricai → HTTP 404 ; lv:concentricai → HTTP 404 ; ab:concentricai → HTTP 404"
+  },
+  {
+   "n": "Edge226",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: gh:edge226 → HTTP 404 ; lv:edge226 → HTTP 404 ; ab:edge226 → HTTP 404"
+  }
+ ]
+}
