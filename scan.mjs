@@ -90,6 +90,8 @@ for (const [n, cs] of Object.entries(state.companies)) if (!cs.src && rescue(cs,
   const slug = s => s.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '');
   let fixed = 0;
   for (const co of LIST_ALL) {
+    // a "pg:<url>" hint: that careers page is the source, read in the browser
+    if (co.h && co.h.startsWith('pg:')) { const cs0 = state.companies[co.n] = state.companies[co.n] || { jobs: {} }; if (!cs0.src || cs0.src.t !== 'pg' || cs0.h !== co.h) { Object.assign(cs0, { src: { t: 'pg', a: co.h.slice(3) }, h: co.h, ok: false, v: DETECT_VER, err: 'careers page set by hint — read in the browser' }); delete cs0.tried; } continue; }
     const cs = state.companies[co.n];
     if (!cs || !cs.src || cs.total > 0 || Object.keys(cs.jobs || {}).length) continue;
     const key = cs.src.t + ':' + cs.src.a;
