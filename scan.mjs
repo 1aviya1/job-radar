@@ -386,10 +386,21 @@ async function browserPass() {
           if (/page not found|this page has moved|doesn.t exist|404/i.test(title + ' ' + text.slice(0, 200))) { Object.assign(cs, { ok: false, src: null, tried: 0, total: 0, il: 0, err: 'careers page moved (404) — searching again from the homepage' }); }
           else if (NO_OPENINGS_RX.test(text)) { await scanOne(co, []); cs.note = 'no open positions right now'; pgOk++; }
           else {
-            const blocked = BLOCKED_RX.test(title + ' ' + text.slice(0, 400)) || text.length < 80;
+            let blocked = BLOCKED_RX.test(title + ' ' + text.slice(0, 400)) || text.length < 80, waited = null;
+            // bot checks ("just a moment…") often let the browser through after a few seconds — wait, reload once and look again
+            if (blocked) {
+              await page.waitForTimeout(8000);
+              try { await page.reload({ waitUntil: 'domcontentloaded', timeout: 25000 }); } catch { }
+              try { await page.waitForLoadState('networkidle', { timeout: 10000 }); } catch { }
+              const t2 = await page.evaluate(() => document.body.innerText.replace(/\s+/g, ' ').slice(0, 3000)).catch(() => '');
+              const ti2 = await page.title().catch(() => '');
+              blocked = BLOCKED_RX.test(ti2 + ' ' + t2.slice(0, 400)) || t2.length < 80;
+              if (!blocked) { const jj = await pageJobs(page); if (jj.length) waited = jj; }
+            }
             // no list the heuristic reader understands: ask an AI model to read the page (free Gemini key, when set)
-            const ai = blocked ? null : await aiPageJobs(page, co.n);
-            if (ai && ai.length) { delete cs.pgdiag; await scanOne(co, ai); cs.note = 'read with AI'; pgOk++; aiOk++; }
+            const ai = blocked || waited ? null : await aiPageJobs(page, co.n);
+            if (waited) { delete cs.pgdiag; await scanOne(co, waited); cs.note = 'read after the bot check'; pgOk++; }
+            else if (ai && ai.length) { delete cs.pgdiag; await scanOne(co, ai); cs.note = 'read with AI'; pgOk++; aiOk++; }
             else if (ai && !ai.length) { await scanOne(co, []); cs.note = 'no open positions right now (AI)'; pgOk++; }
             else {
               const why = blocked ? 'the careers page blocks automated access or did not load' : 'no job list on the careers page that the scanner can read (search portal or a different page)';
