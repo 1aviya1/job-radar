@@ -4,6 +4,8 @@ Every night GitHub Actions scans the careers sites of ~770 Israeli tech companie
 Comeet, Workday, SmartRecruiters, Eightfold, Jobvite, JazzHR, HiBob, Getro VC boards…) plus the techmap feed,
 and keeps the Center/Sharon jobs whose title matches `config.json`.
 
+- Careers pages that load jobs with JavaScript, block plain requests (Workday, HiBob) or list jobs without a hiring system
+  are read in a real browser (Playwright, installed by the workflow). Companies with no source are retried weekly.
 - `scan.mjs` — the scanner (`node scan.mjs`; `LIMIT=20 node scan.mjs` scans only the first 20 companies).
 - `src/` — company list and source readers (shared with the older Cloudflare version).
 - `config.json` — target titles, search words, region (`center`, `center+` = Center + rest of Israel, `all`).
