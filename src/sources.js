@@ -140,12 +140,19 @@ const SOURCES = {
       const [host, tenant, site] = arg.split('/');
       const api = `https://${host}/wday/cxs/${tenant}/${site}`;
       const out = new Map();
-      for (const q of ctx.queries.map(q => q + ' Israel')) {
-        const j = await B.json(`${api}/jobs`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ appliedFacets: {}, limit: 20, offset: 0, searchText: q }) });
-        for (const x of j.jobPostings || []) {
+      // broad scan: every job that mentions Israel, page by page (max 300); otherwise one page per title query
+      const reqs = ctx.broad ? Array.from({ length: 15 }, (_, p) => ['Israel', p * 20]) : ctx.queries.map(q => [q + ' Israel', 0]);
+      let total = 0;
+      for (const [q, offset] of reqs) {
+        if (B.left < 3) break;
+        const j = await B.json(`${api}/jobs`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ appliedFacets: {}, limit: 20, offset, searchText: q }) });
+        const P = j.jobPostings || [];
+        for (const x of P) {
           if (!x.externalPath) continue;
           out.set(x.externalPath, { id: x.externalPath, title: x.title, loc: x.locationsText || '', url: `https://${host}/${site}${x.externalPath}`, date: '', _api: api });
         }
+        if (j.total) total = j.total; // Workday sends the total on the first page only
+        if (ctx.broad && (P.length < 20 || offset + 20 >= total)) break;
       }
       return [...out.values()];
     },
@@ -173,7 +180,7 @@ const SOURCES = {
       const [host, cid] = arg.split('#');
       if (cid) return getroApi(host, cid, B, ctx); // getro:<host>#<collection id> — Getro's own search API (light JSON)
       const out = new Map(), t0 = B.timeouts;
-      for (const q of ctx.queries) {
+      for (const q of ctx.broad ? ['Israel'] : ctx.queries) {
         if (B.left < 3 || B.timeouts > t0) break;
         const r = await B.fetch(`https://${host}/jobs?q=${encodeURIComponent(q)}`, { headers: { Accept: 'text/html' } });
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
@@ -252,7 +259,7 @@ const SOURCES = {
     name: 'Amazon Jobs',
     async list(_, B, ctx) {
       const out = new Map();
-      for (const q of ctx.queries.slice(0, 3)) {
+      for (const q of ctx.broad ? [''] : ctx.queries.slice(0, 3)) {
         const j = await B.json(`https://www.amazon.jobs/en/search.json?base_query=${encodeURIComponent(q)}&country=ISR&result_limit=100&sort=recent`);
         for (const x of j.jobs || []) out.set(x.id_icims || x.id, {
           id: String(x.id_icims || x.id), title: x.title, loc: [x.normalized_location, x.location, x.city, 'Israel'].filter(Boolean).join(' | '),
@@ -351,7 +358,7 @@ const SOURCES = {
     async list(arg, B, ctx) {
       const [host, domain] = arg.split('/');
       const out = new Map();
-      for (const q of ctx.queries.slice(0, 3)) {
+      for (const q of ctx.broad ? [''] : ctx.queries.slice(0, 3)) {
         const r = await B.fetch(`https://${host}/api/pcsx/search?domain=${domain}&query=${encodeURIComponent(q)}&location=Israel&start=0`);
         if (r.ok) {
           const d = await r.json(), P = (d.data || d).positions || [];
@@ -376,7 +383,7 @@ const SOURCES = {
 // Getro search API — the same call the board page makes. One request per title query.
 async function getroApi(host, cid, B, ctx) {
   const out = new Map();
-  for (const q of ctx.queries) {
+  for (const q of ctx.broad ? ['Israel'] : ctx.queries) {
     if (B.left < 3) break;
     const r = await B.fetch(`https://api.getro.com/api/v2/collections/${cid}/search/jobs`, {
       method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json', Origin: `https://${host}`, Referer: `https://${host}/jobs` },
