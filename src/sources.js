@@ -180,20 +180,24 @@ const SOURCES = {
       const [host, cid] = arg.split('#');
       if (cid) return getroApi(host, cid, B, ctx); // getro:<host>#<collection id> — Getro's own search API (light JSON)
       const out = new Map(), t0 = B.timeouts;
+      let netTried = false;
       for (const q of ctx.broad ? ['Israel'] : ctx.queries) {
+        // the page shows 20 jobs; ?page=N gives the next ones — page until nothing new (broad scan: up to 30 pages)
+        for (let page = 1; page <= (ctx.broad ? 30 : 1); page++) {
         if (B.left < 3 || B.timeouts > t0) break;
-        const r = await B.fetch(`https://${host}/jobs?q=${encodeURIComponent(q)}`, { headers: { Accept: 'text/html' } });
-        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        const r = await B.fetch(`https://${host}/jobs?q=${encodeURIComponent(q)}${page > 1 ? '&page=' + page : ''}`, { headers: { Accept: 'text/html' } });
+        if (!r.ok) { if (page > 1) break; throw new Error(`HTTP ${r.status}`); }
         const html = await r.text();
         const i = html.indexOf('id="__NEXT_DATA__"');
-        if (i < 0) throw new Error('Getro: no page data');
-        // the page names its collection ("network") id — the API with it is paged and lighter, so use it when found
-        const net = html.slice(i, i + 400000).match(/"network"\s*:\s*\{[^{}]*?"id"\s*:\s*(\d+)/);
-        if (net && ctx.broad) { try { const a = await getroApi(host, net[1], B, ctx); if (a.length) return a; } catch (e) { if (e.message === 'BUDGET') throw e; } }
+        if (i < 0) { if (page > 1) break; throw new Error('Getro: no page data'); }
+        // the page may name its collection ("network") id — the API with it is lighter, so use it when found
+        const net = !netTried && html.slice(i, i + 400000).match(/"network"\s*:\s*\{[^{}]*?"id"\s*:\s*(\d+)|"collectionId"\s*:\s*(\d+)/);
+        netTried = true;
+        if (net && ctx.broad) { try { const a = await getroApi(host, net[1] || net[2], B, ctx); if (a.length) return a; } catch (e) { if (e.message === 'BUDGET') throw e; } }
         const st = html.indexOf('>', i) + 1, en = html.indexOf('</script>', st);
-        let data; try { data = JSON.parse(html.slice(st, en)); } catch (e) { throw new Error('Getro: bad page data'); }
+        let data; try { data = JSON.parse(html.slice(st, en)); } catch (e) { if (page > 1) break; throw new Error('Getro: bad page data'); }
         // find the jobs array anywhere in the page data
-        const found = [], seen = new Set();
+        const found = [], seen = new Set(), before = out.size;
         const walk = (o, d) => {
           if (!o || typeof o !== 'object' || d > 9 || seen.has(o)) return; seen.add(o);
           if (Array.isArray(o)) { if (o.length && o[0] && typeof o[0] === 'object' && o[0].title && (o[0].organization || o[0].companyName || o[0].company)) found.push(o); else o.forEach(x => walk(x, d + 1)); return; }
@@ -208,6 +212,8 @@ const SOURCES = {
           out.set(id, { id, title: x.title, loc: locs.join(' | '), c: org.name || x.companyName || '',
             url: x.url && /^https?:/.test(x.url) ? x.url : `https://${host}/companies/${oslug}/jobs/${slug}`,
             date: x.createdAt || x.created_at ? new Date(typeof (x.createdAt || x.created_at) === 'number' ? (x.createdAt || x.created_at) * ((x.createdAt || x.created_at) > 1e12 ? 1 : 1000) : (x.createdAt || x.created_at)).toISOString() : '' });
+        }
+        if (out.size === before) break;
         }
       }
       return [...out.values()];
