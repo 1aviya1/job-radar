@@ -3314,6 +3314,27 @@
     "drsrada.com/careers#planning-project-manager",
     "careersatagoda.com/job/8255564-project-management-associate-rocket-travel-by-agoda-10-months-contract-bangkok-#project-management-associate-rocket-travel-by-ago"
    ]
+  },
+  {
+   "run": "20261201091652",
+   "at": "2026-12-01T09:16:52.961Z",
+   "added": [
+    {
+     "id": "tm:linkedin.com/jobs/view/customer-delivery-manager-at-rapyd-4460061823",
+     "t": "Customer Delivery Manager",
+     "c": "Rapyd Financial Network",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/customer-delivery-manager-at-rapyd-4460061823",
+     "p": "2026-11-26",
+     "f": 1795507081242,
+     "src": "techmap",
+     "was": "tm:comeet.com/jobs/rapyd/73.00E/customer-delivery-manager/9D.178"
+    }
+   ],
+   "removed": [
+    "tm:comeet.com/jobs/rapyd/73.00E/customer-delivery-manager/9D.178"
+   ]
   }
  ]
 }
