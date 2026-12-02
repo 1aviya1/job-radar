@@ -4059,6 +4059,105 @@
    "at": "2026-12-01T14:20:23.259Z",
    "added": [],
    "removed": []
+  },
+  {
+   "run": "20261202023942",
+   "at": "2026-12-02T02:39:42.881Z",
+   "added": [
+    {
+     "id": "/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
+     "t": "Non-Technical Project / Program Manager IV",
+     "c": "Applied Materials",
+     "l": "Santa Clara,CA | Hsinchu,TWN | Bundang,KOR | Tokyo,JPN | Chandler,AZ | Austin,TX | Rehovot,ISR | United States of Americ",
+     "w": "center",
+     "u": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
+     "p": "2026-12-01",
+     "f": 1796179182881,
+     "k": [
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Resource management",
+      "Executive communication",
+      "Project management",
+      "Customer facing",
+      "Requirements",
+      "Dashboards / reporting",
+      "Power BI / Tableau",
+      "SAP / ERP",
+      "AI / GenAI",
+      "Data analysis",
+      "Embedded / hardware",
+      "Semiconductors",
+      "Sales",
+      "Operations",
+      "HR / recruiting",
+      "Legal / compliance",
+      "Defense",
+      "Engineering degree",
+      "Global environment"
+     ],
+     "y": 0,
+     "src": "wd"
+    },
+    {
+     "id": "drsrada.com/careers#technical-manager-programs",
+     "t": "Technical Manager Programs",
+     "c": "DRS RADA Technologies",
+     "l": "Technical Manager Programs Netanya",
+     "w": "center",
+     "u": "https://www.drsrada.com/careers",
+     "p": "",
+     "f": 1796179182881,
+     "k": [],
+     "y": 0,
+     "src": "pg"
+    },
+    {
+     "id": "hiskysat.com/about/careers/technical-project-manager/#technical-project-manager",
+     "t": "Technical Project Manager",
+     "c": "hiSky SCS",
+     "l": "01 Sales Director - Military & Defense - Israel ↗ 02 Antenna Designer ↗ 03 Technical Project Manager ↗",
+     "w": "il",
+     "u": "https://hiskysat.com/about/careers/technical-project-manager/",
+     "p": "",
+     "f": 1795509978957,
+     "k": [
+      "Sales",
+      "Defense"
+     ],
+     "y": 0,
+     "src": "pg",
+     "was": "hiskysat.com/about/careers/technical-project-manager#technical-project-manager"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
+     "t": "Operation Manager, Content Moderation",
+     "c": "Fiverr",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
+     "p": "2026-11-09",
+     "f": 1795507081242,
+     "src": "techmap"
+    },
+    {
+     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "p": "2026-12-01",
+     "f": 1796106570000,
+     "src": "techmap",
+     "was": "25.57A"
+    }
+   ],
+   "removed": [
+    "25.57A",
+    "hiskysat.com/about/careers/technical-project-manager#technical-project-manager"
+   ]
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
- "at": "2026-12-01T14:20:23.259Z",
- "count": 138,
+ "at": "2026-12-02T02:39:42.881Z",
+ "count": 141,
  "status": {
-  "ok": 653,
+  "ok": 646,
   "total": 767
  },
  "runs": [
@@ -2886,6 +2886,82 @@
    "add": [],
    "gone": [],
    "best": []
+  },
+  {
+   "run": "20261202023942",
+   "add": [
+    {
+     "id": "/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
+     "t": "Non-Technical Project / Program Manager IV",
+     "c": "Applied Materials",
+     "l": "Santa Clara,CA",
+     "w": "center",
+     "u": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
+     "f": 1796179182881,
+     "k": [
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Resource management",
+      "Executive communication",
+      "Project management",
+      "Customer facing",
+      "Requirements"
+     ]
+    },
+    {
+     "id": "drsrada.com/careers#technical-manager-programs",
+     "t": "Technical Manager Programs",
+     "c": "DRS RADA Technologies",
+     "l": "Technical Manager Programs Netanya",
+     "w": "center",
+     "u": "https://www.drsrada.com/careers",
+     "f": 1796179182881
+    },
+    {
+     "id": "hiskysat.com/about/careers/technical-project-manager/#technical-project-manager",
+     "t": "Technical Project Manager",
+     "c": "hiSky SCS",
+     "l": "01 Sales Director - Military & Defense - Israel ↗ 02 Antenna Designer ↗ 03 Techn",
+     "w": "il",
+     "u": "https://hiskysat.com/about/careers/technical-project-manager/",
+     "f": 1795509978957,
+     "k": [
+      "Sales",
+      "Defense"
+     ],
+     "was": "hiskysat.com/about/careers/technical-project-manager#technical-project-manager"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
+     "t": "Operation Manager, Content Moderation",
+     "c": "Fiverr",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
+     "f": 1795507081242
+    },
+    {
+     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "f": 1796106570000,
+     "was": "25.57A"
+    }
+   ],
+   "gone": [
+    "25.57A",
+    "hiskysat.com/about/careers/technical-project-manager#technical-project-manager"
+   ],
+   "best": [
+    {
+     "id": "/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
+     "q": 86
+    }
+   ]
   }
  ]
 }
