@@ -1,8 +1,8 @@
 {
- "at": "2026-12-03T13:15:44.083Z",
- "count": 123,
+ "at": "2026-12-03T13:39:31.212Z",
+ "count": 141,
  "status": {
-  "ok": 641,
+  "ok": 645,
   "total": 767
  },
  "runs": [
@@ -3131,6 +3131,321 @@
     {
      "id": "91.672",
      "q": 90
+    }
+   ]
+  },
+  {
+   "run": "20261203133931",
+   "add": [
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+     "t": "Senior Technical Operations Engineer",
+     "c": "Oracle",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+     "f": 1796266327063
+    },
+    {
+     "id": "EF.57A",
+     "t": "Product & R&D Operations",
+     "c": "WSC Sports Technologies",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://wsc-sports.com/career/product-rd-operations/?t=1796304298532",
+     "f": 1796179182881,
+     "k": [
+      "Agile / Scrum",
+      "Scaled agile",
+      "Cross-functional",
+      "Planning",
+      "KPIs / metrics",
+      "Executive communication",
+      "Program management",
+      "Project management"
+     ],
+     "y": 5
+    },
+    {
+     "id": "E0.E67",
+     "t": "Senior Security Operations Engineer",
+     "c": "Claroty",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://claroty.com/open-positions/E0.E67",
+     "f": 1796122760000,
+     "k": [
+      "Risk management",
+      "Vendor management",
+      "Customer facing",
+      "Implementation",
+      "AI / GenAI",
+      "Automation",
+      "Cloud (AWS/GCP/Azure)",
+      "Architecture"
+     ],
+     "y": 5
+    },
+    {
+     "id": "93.470",
+     "t": "Security Operations Engineer",
+     "c": "Cyera",
+     "l": "Tel Aviv",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/cyera/17.008/security-operations-engineer/93.470",
+     "f": 1796109304000,
+     "k": [
+      "Stakeholders",
+      "Customer facing",
+      "Coaching / mentoring",
+      "AI / GenAI",
+      "Automation",
+      "SQL",
+      "Python",
+      "Cloud (AWS/GCP/Azure)"
+     ],
+     "y": 4
+    },
+    {
+     "id": "3A.578",
+     "t": "Senior Sales & Business Operations Lead",
+     "c": "DriveNets",
+     "l": "Raanana, Israel",
+     "w": "center",
+     "u": "https://drivenets.com/careers/",
+     "f": 1795684897000,
+     "k": [
+      "Cross-functional",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget",
+      "Executive communication",
+      "Dashboards / reporting",
+      "Salesforce / CRM",
+      "SAP / ERP"
+     ],
+     "y": 7
+    },
+    {
+     "id": "/job/Office---Israel---Tel-Aviv/Sr-Staff-Engineer-Software--Cortex-R-D-Operation-_JR-023785",
+     "t": "Sr Staff Engineer Software (Cortex R&D Operation)",
+     "c": "Palo Alto Networks",
+     "l": "Office - Israel - Tel Aviv",
+     "w": "center",
+     "u": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Tel-Aviv/Sr-Staff-Engineer-Software--Cortex-R-D-Operation-_JR-023785",
+     "f": 1795525279668,
+     "k": [
+      "Cross-functional",
+      "Risk management",
+      "Program management",
+      "Customer facing",
+      "Implementation",
+      "AI / GenAI",
+      "Automation",
+      "Python"
+     ],
+     "y": 5
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/business-operations-associate-at-daisy-4492934335",
+     "t": "Business Operations Associate",
+     "c": "Daisy",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/business-operations-associate-at-daisy-4492934335",
+     "f": 1795525279668
+    },
+    {
+     "id": "tm:comeet.com/jobs/alice/D5.005/director-of-ai-research--data-operations/B1.47E",
+     "t": "Director of AI Research & Data Operations",
+     "c": "ActiveFence",
+     "l": "בנימינה גבעת עדה",
+     "w": "il",
+     "u": "https://www.comeet.com/jobs/alice/D5.005/director-of-ai-research--data-operations/B1.47E",
+     "f": 1795525279668
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/product-operation-lead-at-thales-4449648769",
+     "t": "Product Operation Lead",
+     "c": "Thales",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/product-operation-lead-at-thales-4449648769",
+     "f": 1795525279668
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/product-operations-lead-at-noma-4487687454",
+     "t": "Product Operations Lead",
+     "c": "Noma Security",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/product-operations-lead-at-noma-4487687454",
+     "f": 1795525279668
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-security-operations-engineer-at-chamelio-4491263793",
+     "t": "Senior Security Operations Engineer",
+     "c": "Chamelio",
+     "l": "רמת גן",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-security-operations-engineer-at-chamelio-4491263793",
+     "f": 1795525279668
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-operations-engineer-at-oracle-4444275360",
+     "t": "Principal Technical Operations Engineer",
+     "c": "Oracle",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-operations-engineer-at-oracle-4444275360",
+     "f": 1795525279668
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/systems-engineer-2-technical-operations-at-oracle-4484383397",
+     "t": "Systems Engineer 2, Technical Operations",
+     "c": "Oracle",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/systems-engineer-2-technical-operations-at-oracle-4484383397",
+     "f": 1795525279668
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/operations-technical-support-engineer-rayzone-group-subsidiary-at-rayzone-group-4490244427",
+     "t": "Operations & Technical Support Engineer - Rayzone Group Subsidiary",
+     "c": "Rayzone Group",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/operations-technical-support-engineer-rayzone-group-subsidiary-at-rayzone-group-4490244427",
+     "f": 1795525279668
+    },
+    {
+     "id": "10611277",
+     "t": "Data Center Chief Engineer, Data Center Engineering Operation",
+     "c": "Amazon / AWS",
+     "l": "Tel Aviv-Yafo, Tel Aviv, ISR",
+     "w": "center",
+     "u": "https://www.amazon.jobs/en/jobs/10611277/data-center-chief-engineer-data-center-engineering-operation",
+     "f": 1795392000000,
+     "k": [
+      "Planning",
+      "Resource management",
+      "Project management",
+      "Vendor management",
+      "Customer facing",
+      "Implementation",
+      "Requirements",
+      "Coaching / mentoring"
+     ],
+     "y": 5
+    },
+    {
+     "id": "C8.37D",
+     "t": "Product Operations",
+     "c": "Quantum Machines",
+     "l": "Israel, Tel Aviv Office",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/quantummachines/D6.000/product-operations/C8.37D",
+     "f": 1794991403000,
+     "k": [
+      "Cross-functional",
+      "Roadmap",
+      "Planning",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Delivery management",
+      "Customer facing",
+      "People management"
+     ],
+     "y": 5
+    },
+    {
+     "id": "2e02efbc-b0c5-49f3-8a76-9fa56ffe7242",
+     "t": "Head Of Business Operations",
+     "c": "Logz.io",
+     "l": "Tel Aviv",
+     "w": "center",
+     "u": "https://jobs.lever.co/logz/2e02efbc-b0c5-49f3-8a76-9fa56ffe7242",
+     "f": 1792054159647,
+     "k": [
+      "Cross-functional",
+      "Risk management",
+      "KPIs / metrics",
+      "Executive communication",
+      "Program management",
+      "PMP / PMO",
+      "Customer facing",
+      "Requirements"
+     ],
+     "y": 5
+    },
+    {
+     "id": "4650468006",
+     "t": "CTO Operations Engineer",
+     "c": "Wiz",
+     "l": "Tel Aviv",
+     "w": "center",
+     "u": "https://www.wiz.io/careers/job/4650468006/:title?gh_jid=4650468006",
+     "f": 1770127303000,
+     "k": [
+      "Cross-functional",
+      "Roadmap",
+      "KPIs / metrics",
+      "Customer facing",
+      "Dashboards / reporting",
+      "Git",
+      "AI / GenAI",
+      "Automation"
+     ],
+     "y": 3
+    },
+    {
+     "id": "4650468006",
+     "t": "CTO Operations Engineer",
+     "c": "Dazz",
+     "l": "Tel Aviv",
+     "w": "center",
+     "u": "https://www.wiz.io/careers/job/4650468006/:title?gh_jid=4650468006",
+     "f": 1770127303000,
+     "k": [
+      "Cross-functional",
+      "Roadmap",
+      "KPIs / metrics",
+      "Customer facing",
+      "Dashboards / reporting",
+      "Git",
+      "AI / GenAI",
+      "Automation"
+     ],
+     "y": 3
+    }
+   ],
+   "gone": [
+    "/job/Israel-Tel-Aviv/Senior-Customer-Program-Manager---OEMs_JR2021072"
+   ],
+   "best": [
+    {
+     "id": "EF.57A",
+     "q": 63
+    },
+    {
+     "id": "E0.E67",
+     "q": 63
+    },
+    {
+     "id": "93.470",
+     "q": 61
+    },
+    {
+     "id": "C8.37D",
+     "q": 61
+    },
+    {
+     "id": "4650468006",
+     "q": 61
+    },
+    {
+     "id": "4650468006",
+     "q": 61
     }
    ]
   }

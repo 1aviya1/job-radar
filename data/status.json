@@ -1,8 +1,8 @@
 {
- "at": "2026-12-03T13:15:44.083Z",
- "ok": 641,
+ "at": "2026-12-03T13:39:31.212Z",
+ "ok": 645,
  "total": 767,
- "seconds": 749,
+ "seconds": 684,
  "companies": [
   {
    "n": "Wix",
@@ -48,8 +48,8 @@
    "n": "Payoneer",
    "src": "gh:payoneer",
    "ok": true,
-   "total": 95,
-   "il": 23,
+   "total": 94,
+   "il": 22,
    "err": ""
   },
   {
@@ -88,8 +88,8 @@
    "n": "Riskified",
    "src": "gh:riskified",
    "ok": true,
-   "total": 45,
-   "il": 20,
+   "total": 47,
+   "il": 22,
    "err": ""
   },
   {
@@ -240,7 +240,7 @@
    "n": "SentinelOne",
    "src": "gh:sentinellabs",
    "ok": true,
-   "total": 234,
+   "total": 233,
    "il": 18,
    "err": ""
   },
@@ -264,8 +264,8 @@
    "n": "NICE",
    "src": "gh:nice",
    "ok": true,
-   "total": 138,
-   "il": 14,
+   "total": 137,
+   "il": 13,
    "err": ""
   },
   {
@@ -536,7 +536,7 @@
    "n": "Upwind",
    "src": "cma:49.004/94440DC0944094401BCC12882510",
    "ok": true,
-   "total": 97,
+   "total": 95,
    "il": 25,
    "err": ""
   },
@@ -719,10 +719,10 @@
   {
    "n": "StarkWare",
    "src": "pg:https://starkware.co/careers/",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
   },
   {
    "n": "eToro",
@@ -767,10 +767,10 @@
   {
    "n": "Dynamic Yield (Mastercard)",
    "src": "wd:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "HTTP 429"
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Optibus",
@@ -848,16 +848,16 @@
    "n": "Moon Active",
    "src": "ab:moonactive",
    "ok": true,
-   "total": 18,
-   "il": 15,
+   "total": 17,
+   "il": 14,
    "err": ""
   },
   {
    "n": "Plarium",
    "src": "pg:https://company.plarium.com/en/career/",
    "ok": true,
-   "total": 9,
-   "il": 6,
+   "total": 10,
+   "il": 8,
    "err": ""
   },
   {
@@ -928,17 +928,17 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 376,
+   "total": 377,
    "il": 2,
    "err": ""
   },
   {
    "n": "CrowdStrike",
    "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
-   "ok": true,
+   "ok": false,
    "total": 8,
    "il": 8,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Palo Alto Networks",
@@ -959,10 +959,10 @@
   {
    "n": "NVIDIA",
    "src": "wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
-   "ok": false,
+   "ok": true,
    "total": 300,
-   "il": 209,
-   "err": "HTTP 429"
+   "il": 215,
+   "err": ""
   },
   {
    "n": "Intel",
@@ -1039,10 +1039,10 @@
   {
    "n": "Applied Materials",
    "src": "wd:amat.wd1.myworkdayjobs.com/amat/External",
-   "ok": false,
-   "total": 86,
-   "il": 82,
-   "err": "HTTP 429"
+   "ok": true,
+   "total": 84,
+   "il": 80,
+   "err": ""
   },
   {
    "n": "Motorola Solutions",
@@ -1408,7 +1408,7 @@
    "n": "Pendo",
    "src": "gh:pendo",
    "ok": true,
-   "total": 19,
+   "total": 18,
    "il": 2,
    "err": ""
   },
@@ -1662,11 +1662,11 @@
   },
   {
    "n": "MASSIVit 3D Printing Technologies",
-   "src": "cm:massivit/39.007",
+   "src": "pg:https://www.massivit3d.com/career/",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Comeet: no token — account deactivated or moved to another ATS"
+   "err": "careers page found (https://www.massivit3d.com/career/) — checked in the browser from the next run"
   },
   {
    "n": "Bio-Rad Laboratories",
@@ -1760,7 +1760,7 @@
    "n": "WorldQuant",
    "src": "gh:worldquant",
    "ok": true,
-   "total": 78,
+   "total": 79,
    "il": 4,
    "err": ""
   },
@@ -2312,8 +2312,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 9,
-   "il": 9,
+   "total": 7,
+   "il": 7,
    "err": ""
   },
   {
@@ -2360,7 +2360,7 @@
    "n": "Astroscale",
    "src": "bh:astroscale",
    "ok": true,
-   "total": 53,
+   "total": 54,
    "il": 0,
    "err": ""
   },
@@ -3631,10 +3631,10 @@
   {
    "n": "SailPoint",
    "src": "wd:sailpoint.wd1.myworkdayjobs.com/sailpoint/SailPoint",
-   "ok": false,
+   "ok": true,
    "total": 1,
    "il": 0,
-   "err": "HTTP 429"
+   "err": ""
   },
   {
    "n": "Storemaven",
@@ -3647,16 +3647,16 @@
   {
    "n": "Miraclon",
    "src": "pg:https://www.miraclon.com/about/careers/",
-   "ok": false,
-   "total": 0,
+   "ok": true,
+   "total": 10,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "SolarWinds",
    "src": "gh:solarwinds",
    "ok": true,
-   "total": 81,
+   "total": 82,
    "il": 0,
    "err": ""
   },
@@ -3703,10 +3703,10 @@
   {
    "n": "AquaMaof",
    "src": "pg:https://www.aquamaof.com/careers/",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Sequans Communications",
@@ -3791,10 +3791,10 @@
   {
    "n": "D-Fend Solutions",
    "src": "lv:d-fendsolutions",
-   "ok": true,
+   "ok": false,
    "total": 34,
    "il": 26,
-   "err": ""
+   "err": "timeout"
   },
   {
    "n": "Bringoz Technologies",
@@ -4190,11 +4190,11 @@
   },
   {
    "n": "Lynx.MD",
-   "src": "bz:lynx-md",
+   "src": "pg:http://careers.lynx.md/",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "HTTP 404"
+   "err": "careers page found (http://careers.lynx.md/) — checked in the browser from the next run"
   },
   {
    "n": "NOVELSAT",
@@ -4367,10 +4367,10 @@
   {
    "n": "IBM",
    "src": "pg:https://www.ibm.com/careers/areas",
-   "ok": true,
-   "total": 30,
+   "ok": false,
+   "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Holisto",
@@ -4482,7 +4482,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "FTS",
@@ -4656,7 +4656,7 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 200,
+   "total": 201,
    "il": 12,
    "err": ""
   },
@@ -5104,8 +5104,8 @@
    "n": "VC: Viola",
    "src": "getro:careers.viola-group.com#6263",
    "ok": true,
-   "total": 55,
-   "il": 40,
+   "total": 56,
+   "il": 41,
    "err": ""
   },
   {
@@ -5130,7 +5130,7 @@
    "ok": false,
    "total": 18,
    "il": 4,
-   "err": "fetch failed"
+   "err": "timeout"
   },
   {
    "n": "VC: Insight Partners",
@@ -5160,8 +5160,8 @@
    "n": "VC: Flashpoint",
    "src": "getro:jobs.flashpointvc.com",
    "ok": true,
-   "total": 16,
-   "il": 13,
+   "total": 17,
+   "il": 14,
    "err": ""
   },
   {
