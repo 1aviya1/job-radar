@@ -1,0 +1,66 @@
+// Builds the standalone website (GitHub Pages, folder /docs) from the master page.
+//   node site/build-web.mjs
+// Output: docs/index.html (page), docs/all.json + docs/meta.json (from data/all.json), docs/community.json (kept; refreshed by the daily task),
+//         docs/config.js (created once: paste the Firebase web config there).
+// Sign-in is Google through Firebase Auth; each user's profile, CV and marks are stored in Firestore under users/<uid>/docs/<name>.
+// Without a Firebase config the page still works and keeps everything in the visitor's browser.
+import fs from 'node:fs';
+const here = (p) => new URL(p, import.meta.url);
+let s = fs.readFileSync(here('./index.html'), 'utf8');
+function rep(a, b, n = 1) {
+  const c = s.split(a).length - 1;
+  if (c !== n) throw new Error(`build-web: expected ${n} match(es) of «${a.slice(0, 50)}», found ${c}`);
+  s = s.split(a).join(b);
+}
+rep('claude.use(', 'jrUse(', 5);
+rep("fetch('/_blob/'+encodeURIComponent(allId))", "fetch('all.json')");
+rep('<title>Job Radar</title>', '<title>Job Radar Israel</title>');
+const head = `<script src="config.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<style>.authbar{max-width:880px;margin:0 auto;padding:10px max(5vw,16px) 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mute)}.authbar button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 16px;font:500 14px Heebo,sans-serif;cursor:pointer}.authbar .g{background:var(--green);border-color:var(--green);color:#fff}</style>
+</head>`;
+rep('</head>', head);
+const shim = `<script>
+// standalone site: jobs, meta and the community list are files next to the page; sign-in (Google, Firebase) is optional and keeps the profile per user
+const jrStatic={'feed/meta':'meta.json','feed/community':'community.json'};
+const jrDb={doc:p=>({get:async()=>{const f=jrStatic[p];if(!f)return{exists:false,data:()=>({})};try{const r=await fetch(f);if(!r.ok)throw 0;const d=await r.json();return{exists:true,data:()=>d}}catch(e){return{exists:false,data:()=>({})}}},
+  onSnapshot:(cb,err)=>{const f=jrStatic[p];if(!f){setTimeout(()=>cb({exists:false,data:()=>({}),metadata:{}}),0);return()=>{}}
+    fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>cb({exists:true,data:()=>d,metadata:{fromCache:false}})).catch(()=>{if(err)err({code:'load'})});return()=>{}},
+  set:async()=>{throw{code:'read_only'}}}),collection:()=>({onSnapshot:()=>()=>{}})};
+let fbUser=null,fdb=null,fbOn=false;
+const authReady=(async()=>{const c=window.JR_FIREBASE;if(!c||!c.apiKey||!window.firebase)return;
+  try{firebase.initializeApp(c);fdb=firebase.firestore();fbOn=true;await new Promise(res=>{let un=null,done=false;un=firebase.auth().onAuthStateChanged(u=>{fbUser=u;if(!done){done=true;res();if(un)un()}})})}catch(e){fbOn=false}})();
+const jrUse=async n=>{if(n==='db')return jrDb;if(n==='user'){await authReady;return{isOwner:async()=>false,id:async()=>fbUser?fbUser.uid:'public'}}return null};
+const lsRead=k=>{try{const v=localStorage.getItem(k);return v?JSON.parse(v):null}catch(e){return null}};
+window.jrStore=n=>{const lk='jr_u_public_'+n,ref=()=>fdb.doc('users/'+fbUser.uid+'/docs/'+n);
+  const read=async()=>{if(!fbOn||!fbUser)return lsRead(lk);const s=await ref().get();if(s.exists){try{return JSON.parse(s.data().json)}catch(e){return null}}
+    const l=lsRead(lk);if(l){ref().set({json:JSON.stringify(l),at:Date.now()}).catch(()=>{})}return l};
+  const snap=v=>({exists:!!v,data:()=>v||{},metadata:{fromCache:false,hasPendingWrites:false}});
+  return{set:async d=>{if(fbOn&&fbUser){await ref().set({json:JSON.stringify(d),at:Date.now()})}else{try{localStorage.setItem(lk,JSON.stringify(d))}catch(e){throw{code:'storage'}}}},
+    get:async()=>snap(await read().catch(()=>lsRead(lk))),onSnapshot:cb=>{read().catch(()=>lsRead(lk)).then(v=>cb(snap(v)));return()=>{}}}};
+addEventListener('DOMContentLoaded',async()=>{await authReady;if(!fbOn)return;const bar=document.createElement('div');bar.className='authbar';
+  const row=document.querySelector('.prow');row.parentNode.insertBefore(bar,row);
+  const draw=()=>{bar.innerHTML=fbUser?'<span>מחוברים כ-'+(fbUser.displayName||fbUser.email||'')+' · הפרופיל והסימונים נשמרים בחשבון</span><button type="button" id="jrOut">התנתקות</button>':'<span>התחברו כדי לשמור את הפרופיל והסימונים בכל מכשיר.</span><button type="button" class="g" id="jrIn">התחברות עם Google</button>';
+    const i=document.getElementById('jrIn'),o=document.getElementById('jrOut');
+    if(i)i.onclick=async()=>{try{await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider());location.reload()}catch(e){bar.insertAdjacentHTML('beforeend','<span>ההתחברות לא הצליחה. נסו שוב.</span>')}};
+    if(o)o.onclick=async()=>{await firebase.auth().signOut();location.reload()}};
+  draw()});
+</script>
+`;
+rep('<script>\n{\nconst $=', shim + '<script>\n{\nconst $=');
+rep('כל לילה נסרקות כל המשרות', 'ההתחברות אופציונלית: בלי התחברות הקורות חיים, התפקידים והסימונים נשמרים רק בדפדפן הזה; עם התחברות הם נשמרים בחשבון שלכם בכל מכשיר.</p><p class="hint">כל לילה נסרקות כל המשרות');
+fs.mkdirSync(here('../docs/'), { recursive: true });
+fs.writeFileSync(here('../docs/index.html'), s);
+// data files
+const all = JSON.parse(fs.readFileSync(here('../data/all.json'), 'utf8'));
+fs.copyFileSync(here('../data/all.json'), here('../docs/all.json'));
+const st = all.status || {};
+fs.writeFileSync(here('../docs/meta.json'), JSON.stringify({ at: Date.parse(all.at) || Date.now(), count: (all.jobs || []).length, status: st, note: st.ok ? `${st.ok}/${st.total} מקורות` : '', all: { id: 'all' } }));
+if (!fs.existsSync(here('../docs/community.json'))) fs.writeFileSync(here('../docs/community.json'), JSON.stringify({ at: Date.now(), members: [] }));
+if (!fs.existsSync(here('../docs/config.js'))) fs.writeFileSync(here('../docs/config.js'), `// Paste the Firebase web app config here (Firebase console > Project settings > Your apps). Empty = no sign-in, data stays in the browser.
+window.JR_FIREBASE = null;
+// window.JR_FIREBASE = { apiKey: "...", authDomain: "...firebaseapp.com", projectId: "...", appId: "..." };
+`);
+console.log('built docs/ (', s.length, 'bytes page,', (all.jobs || []).length, 'jobs )');
