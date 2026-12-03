@@ -312,7 +312,7 @@ function row(j){
       '<button data-a="hidden">'+(H[j.id]?'החזר':'הסתרה')+'</button>'+
       '<button class="v" data-a="up" aria-pressed="'+!!(FB[j.id]&&FB[j.id].v>0)+'" aria-label="מתאים לי" title="מתאים לי">👍</button>'+
       '<button class="v" data-a="down" aria-pressed="'+!!(FB[j.id]&&FB[j.id].v<0)+'" aria-label="לא מתאים לי" title="לא מתאים לי">👎</button>'+
-      (sample&&CV&&(!f||f.quick)?'<button data-a="ai">🤖 ניתוח</button>':'')+'</div>'+(PICK===j.id?pickRow():'')+'</article>';
+      (sample&&CV&&(!f||f.quick)?'<button data-a="ai">🤖 ניתוח</button>':'')+(!sample&&CV?'<button data-a="cp" title="מעתיק הנחיה מוכנה להדבקה ב-Claude שלך">🤖 ניתוח ב-Claude שלי</button>':'')+'</div>'+(PICK===j.id?pickRow():'')+'</article>';
 }
 function render(){
   if(LMd){LMd=false;buildModel()}
@@ -325,7 +325,7 @@ function render(){
   if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();return}
   if(tab==='sheet'){$('list').innerHTML=sheetView();return}
   const L=V[tab]||[];
-  $('list').innerHTML=L.length?L.slice(0,shown).map(row).join('')+(L.length>shown?'<button class="more" id="more">עוד '+(L.length-shown)+' משרות</button>':'')
+  $('list').innerHTML=L.length?(CV&&!sample?'<button class="more" id="cpAll">🤖 העתקת '+Math.min(15,L.length)+' המשרות הראשונות לניתוח ב-Claude שלי</button>':'')+L.slice(0,shown).map(row).join('')+(L.length>shown?'<button class="more" id="more">עוד '+(L.length-shown)+' משרות</button>':'')
     :'<div class="empty">'+({top:'אין עדיין המלצות להיום — הן מתעדכנות בסיכום של הבוקר.',new:'אין משרות חדשות מהסריקה האחרונה.',applied:'עוד לא סימנת משרות שהגשת אליהן.',hidden:'אין משרות מוסתרות.'}[tab]||'אין משרות שמתאימות לחיפוש.')+((tab==='new'||tab==='all')&&+$('minS').value?'<br><small>חלק מהמשרות מוסתרות בגלל הציון המינימלי — אפשר להוריד אותו למעלה.</small>':'')+'</div>';
 }
 
@@ -373,6 +373,7 @@ $('list').addEventListener('change',async e=>{
 });
 $('list').addEventListener('click',async e=>{
   if(e.target.id==='more'){shown+=40;render();return}
+  if(e.target.id==='cpAll'){copyPrompt((view()[tab]||[]).slice(0,15));return}
   const fb=e.target.closest('button[data-sf]');if(fb){sf=fb.dataset.sf;try{localStorage.setItem('jr_sf',sf)}catch(x){}render();return}
   const wb=e.target.closest('button[data-why]');if(wb){vote(wb.closest('.job').dataset.id,-1,wb.dataset.why);return}
   const ig=e.target.closest('button[data-ign]');if(ig){MARKS={...MARKS,ign:[...new Set([...(MARKS.ign||[]),ig.dataset.ign])]};LMd=true;drawLearn();persistMarks();return}
@@ -380,6 +381,7 @@ $('list').addEventListener('click',async e=>{
     r.dataset.sure='';r.textContent='איפוס הלמידה';MARKS={...MARKS,fb:{},ign:[]};LMd=true;drawLearn();persistMarks();return}
   const b=e.target.closest('button[data-a]');if(!b)return;const id=b.closest('.job').dataset.id,a=b.dataset.a;
   if(a==='ai')return analyze(id,b);
+  if(a==='cp')return copyPrompt([JOBS.find(x=>x.id===id)].filter(Boolean));
   if(a==='up'){const f=(MARKS.fb||{})[id];vote(id,f&&f.v>0?0:1);return}
   if(a==='down'){const f=(MARKS.fb||{})[id];if(f&&f.v<0){vote(id,0);return}PICK=PICK===id?null:id;render();return}
   const m={...MARKS,hidden:{...(MARKS.hidden||{})},applied:{...(MARKS.applied||{})}};
@@ -394,6 +396,15 @@ let saving=Promise.resolve();
 function saveMarks(){saving=saving.then(()=>udoc('marks').set(MARKS));return saving}
 function status(t){$('status').textContent=t;$('status').hidden=!t}
 
+// --- fit analysis in the viewer's own Claude: a ready prompt (CV + jobs) to paste into claude.ai ---
+function jobPromptLine(j,i){return (i+1)+'. '+j.t+' — '+j.c+' ('+(j.l||'Israel')+')'+((j.k||[]).length?'. Detected skills: '+j.k.join(', '):'')+(j.y?'. Years required: '+j.y:'')+(safeUrl(j.u)?'\n   '+j.u:'')}
+function copyPrompt(jobs){
+  if(!jobs.length||!CV)return;
+  const txt='You are an experienced recruiter in the Israeli tech industry. Assess how well my CV fits each job below. For every job return: a fit score 0-100, one short sentence on what matches, and up to 2 gaps. Only the title, company, location and a few detected skills are known for each job (no full description), so say so where it limits the judgement; open the link if you can read it. Finish with the jobs ranked by score. Answer in Hebrew.\n\nMY CV:\n'+CV.slice(0,9000)+'\n\nJOBS:\n'+jobs.map(jobPromptLine).join('\n');
+  const box=$('status'),done=()=>{box.hidden=false;box.innerHTML='ההנחיה הועתקה ✓ <a href="https://claude.ai/new" target="_blank" rel="noopener">פתיחת Claude</a> והדביקי אותה שם ('+jobs.length+' משרות).'};
+  const fallback=()=>{box.hidden=false;box.innerHTML='לא הצלחתי להעתיק אוטומטית. סמני את הטקסט, העתיקי והדביקי ב-<a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a>:<textarea id="cpTxt" rows="8" style="width:100%;margin-top:8px" readonly></textarea>';const t=$('cpTxt');t.value=txt;t.focus();t.select()};
+  try{navigator.clipboard.writeText(txt).then(done,fallback)}catch(e){fallback()}
+}
 // --- AI fit (asks Claude from the page) ---
 async function analyze(id,btn){
   const j=JOBS.find(x=>x.id===id);if(!j||!sample)return;btn.disabled=true;btn.textContent='מנתח…';
