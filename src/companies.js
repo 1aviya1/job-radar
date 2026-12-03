@@ -774,6 +774,11 @@ Zengo|https://www.zengo.com/|
 Aryon Security|https://www.aryon.security/|
 Concentric AI|https://concentric.ai/|
 Edge226|https://edge226.com/|
+ONE Technologies (staffing)|https://www.alljobs.co.il/Employer/HP/Default.aspx?cid=234465|pg:https://www.alljobs.co.il/Employer/HP/Default.aspx?cid=234465
+ONE Technological Solutions (staffing)|https://www.alljobs.co.il/m/p/company?cid=61904|pg:https://www.alljobs.co.il/m/p/company?cid=61904
+Taldor (staffing)|https://www.alljobs.co.il/Employer/HP/default.aspx?cid=313318|pg:https://www.alljobs.co.il/Employer/HP/default.aspx?cid=313318
+Taldor careers|https://www.taldor.co.il/|
+SQLink|https://www.sqlink.com/career/|pg:https://www.sqlink.com/career/
 `;
 const parseCompanies = txt => txt.trim().split("\n").map(l => l.split("|")).filter(p => p[1] && p[1].startsWith("http")).map(([n, u, h]) => ({ n: n.trim(), u: u.trim(), h: (h || "").trim() }));
 const COMPANIES = parseCompanies(COMPANIES_TXT);
