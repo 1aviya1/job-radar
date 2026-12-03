@@ -1,7 +1,113 @@
 {
- "at": "2026-12-02T02:39:42.881Z",
- "count": 141,
+ "at": "2026-12-03T02:52:07.063Z",
+ "count": 123,
  "jobs": [
+  {
+   "id": "25.57A",
+   "t": "Program Manager",
+   "c": "Fetcherr",
+   "l": "Netanya | Netanya | Israel",
+   "w": "center",
+   "u": "https://www.fetcherr.io/careers/position-25_57a",
+   "p": "2026-12-02T06:09:44Z",
+   "f": 1796266327063,
+   "k": [
+    "Agile / Scrum",
+    "SDLC",
+    "Cross-functional",
+    "Dependencies",
+    "Risk management",
+    "KPIs / metrics",
+    "Process improvement",
+    "Delivery management",
+    "Customer facing",
+    "Coaching / mentoring",
+    "Jira",
+    "Confluence",
+    "AI / GenAI",
+    "Data analysis",
+    "Architecture",
+    "Sales",
+    "Customer success",
+    "Finance",
+    "Engineering degree",
+    "Computer science",
+    "Global environment",
+    "English",
+    "Hebrew"
+   ],
+   "y": 4,
+   "src": "cm"
+  },
+  {
+   "id": "7E.57B",
+   "t": "Customer Project Manager",
+   "c": "LiveU",
+   "l": "Israel | Kefar Sava | Israel",
+   "w": "center",
+   "u": "https://www.comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B",
+   "p": "2026-12-02T11:11:12Z",
+   "f": 1796266327063,
+   "k": [
+    "Planning",
+    "Risk management",
+    "Budget",
+    "Executive communication",
+    "Project management",
+    "Customer facing",
+    "Implementation",
+    "Jira",
+    "Confluence",
+    "Dashboards / reporting",
+    "Salesforce / CRM",
+    "SAP / ERP",
+    "Embedded / hardware",
+    "Networking",
+    "Sales",
+    "Operations",
+    "Procurement / supply chain",
+    "Telecom",
+    "Engineering degree",
+    "Industrial engineering",
+    "Global environment",
+    "English"
+   ],
+   "y": 3,
+   "src": "cm"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/risk-and-compliance-operations-manager-at-nayax-4497607563",
+   "t": "Risk and Compliance Operations Manager",
+   "c": "Nayax",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/risk-and-compliance-operations-manager-at-nayax-4497607563",
+   "p": "2026-12-02",
+   "f": 1796266327063,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-cisco-4457897595",
+   "t": "Engineering Project Manager",
+   "c": "Cisco Systems",
+   "l": "נתניה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-cisco-4457897595",
+   "p": "2026-11-18",
+   "f": 1796266327063,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/sales-operations-manager-at-elsight-4496645220",
+   "t": "Sales Operations Manager",
+   "c": "ElSight",
+   "l": "גבעתיים",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/sales-operations-manager-at-elsight-4496645220",
+   "p": "2026-11-06",
+   "f": 1796266327063,
+   "src": "techmap"
+  },
   {
    "id": "/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
    "t": "Non-Technical Project / Program Manager IV",
@@ -9,7 +115,7 @@
    "l": "Santa Clara,CA | Hsinchu,TWN | Bundang,KOR | Tokyo,JPN | Chandler,AZ | Austin,TX | Rehovot,ISR | United States of Americ",
    "w": "center",
    "u": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
-   "p": "2026-12-01",
+   "p": "",
    "f": 1796179182881,
    "k": [
     "Planning",
@@ -95,8 +201,8 @@
    "c": "VC: Team8 (portfolio + stealth)",
    "l": "Tel Aviv, Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://team8.vc/career/company/team8-stealth-cyber-startup-operations-employee-experience-manager/",
-   "p": "2026-12-01T22:45:03Z",
+   "u": "https://team8.vc/career/team8/team8-stealth-cyber-startup-operations-employee-experience-manager/",
+   "p": "2026-12-02T14:23:03Z",
    "f": 1796131333000,
    "k": [
     "Planning",
@@ -152,24 +258,13 @@
    "src": "cma"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/customer-delivery-manager-at-rapyd-4460061823",
-   "t": "Customer Delivery Manager",
-   "c": "Rapyd Financial Network",
-   "l": "תל אביב-יפו",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/customer-delivery-manager-at-rapyd-4460061823",
-   "p": "2026-11-26",
-   "f": 1796116612961,
-   "src": "techmap"
-  },
-  {
    "id": "7A.47C",
    "t": "PMO",
    "c": "DealHub",
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
-   "u": "https://dealhub.io/careers/7a.47c/pmo/",
-   "p": "2026-12-01T17:33:04Z",
+   "u": "https://dealhub.io/careers/7A.47C/pmo/",
+   "p": "2026-12-02T20:04:16Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -193,8 +288,8 @@
    "c": "Global-e",
    "l": "Israel, Petah Tikva | Petah-Tikva | Israel",
    "w": "center",
-   "u": "https://www.global-e.com/en/careers/0b-279/",
-   "p": "2026-12-01T22:59:29Z",
+   "u": "https://www.global-e.com/careers/0b-279/",
+   "p": "2026-12-02T19:15:49Z",
    "f": 1796108869000,
    "k": [
     "Cross-functional",
@@ -244,7 +339,7 @@
    "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/25.C6B/technical-project-manager/all/",
-   "p": "2026-12-01T17:54:41Z",
+   "p": "2026-12-02T18:11:52Z",
    "f": 1796105958000,
    "k": [
     "Cross-functional",
@@ -265,7 +360,7 @@
    "l": "Tel Aviv - Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://www.comeet.com/jobs/port/59.004/program-manager-marketing/FF.476",
-   "p": "2026-12-01T06:04:37Z",
+   "p": "2026-12-02T12:04:05Z",
    "f": 1796105077000,
    "k": [
     "SDLC",
@@ -303,7 +398,7 @@
    "l": "Tel Aviv | Ramat Gan | Israel",
    "w": "center",
    "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all",
-   "p": "2026-12-01T21:21:47Z",
+   "p": "2026-12-02T20:10:46Z",
    "f": 1796079369000,
    "k": [
     "Risk management",
@@ -336,8 +431,8 @@
    "c": "Bagira Systems",
    "l": "Modiin, Israel | Modiin | Israel",
    "w": "center",
-   "u": "https://bagirasys.com/careers/co/modiin-israel/23.F61/construction-project-manager/",
-   "p": "2026-11-30T22:12:14Z",
+   "u": "https://bagirasys.com/careers/co/project-management/23.F61/construction-project-manager/",
+   "p": "2026-12-02T14:03:59Z",
    "f": 1796076734000,
    "k": [
     "Planning",
@@ -424,7 +519,7 @@
    "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://www.fiverr.com/jobs/ODMuMjcw",
-   "p": "2026-12-01T14:48:38Z",
+   "p": "2026-12-02T18:28:17Z",
    "f": 1796063099000,
    "k": [
     "Cross-functional",
@@ -457,7 +552,7 @@
    "l": "Israel | Bnei Brak | Israel",
    "w": "center",
    "u": "https://corp.kaltura.com/careers/gtm-operations-manager/EE.474/",
-   "p": "2026-12-01T09:06:25Z",
+   "p": "2026-12-02T13:23:00Z",
    "f": 1796053647000,
    "k": [
     "Customer facing",
@@ -483,8 +578,8 @@
    "c": "Buildots",
    "l": "Tel-Aviv | Tel-Aviv | Israel",
    "w": "center",
-   "u": "https://buildots.com/careers/0A.27C/",
-   "p": "2026-12-01T19:20:56Z",
+   "u": "https://buildots.com/careers/0A.27C/?t=1795962657179",
+   "p": "2026-12-03T02:07:06Z",
    "f": 1796053614000,
    "k": [
     "Cross-functional",
@@ -527,7 +622,7 @@
    "l": "Tel Aviv- Tozeret Haaretz | Tel Aviv | Israel",
    "w": "center",
    "u": "https://drivenets.com/careers/",
-   "p": "2026-12-01T21:13:47Z",
+   "p": "2026-12-02T09:48:03Z",
    "f": 1796049723000,
    "k": [
     "Agile / Scrum",
@@ -740,7 +835,7 @@
    "l": "Ra'anana, Israel (IL) | Ra'anana | Israel",
    "w": "center",
    "u": "https://www.ceva-ip.com/career/position/90.47E/",
-   "p": "2026-11-25T08:32:29Z",
+   "p": "2026-12-02T11:18:09Z",
    "f": 1795595549000,
    "k": [
     "Cross-functional",
@@ -1144,21 +1239,6 @@
    "src": "pg"
   },
   {
-   "id": "recruiting.paylocity.com/Recruiting/Jobs/Details/4636478#technical-project-manager",
-   "t": "Technical Project Manager",
-   "c": "AGS",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4636478",
-   "p": "",
-   "f": 1795509978957,
-   "k": [
-    "Operations"
-   ],
-   "y": 0,
-   "src": "pg"
-  },
-  {
    "id": "netlinetech.com/project-manager-2/#project-manager",
    "t": "Project Manager",
    "c": "Netline",
@@ -1294,17 +1374,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/project-infrastructure-operations-manager-at-iai-israel-aerospace-industries-4492383719",
-   "t": "Project Infrastructure & Operations Manager",
-   "c": "Israel Aerospace Industries",
-   "l": "לוד",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/project-infrastructure-operations-manager-at-iai-israel-aerospace-industries-4492383719",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/commercial-financial-project-manager-at-siemens-4442665342",
    "t": "Commercial & Financial Project Manager",
    "c": "Siemens",
@@ -1327,6 +1396,17 @@
    "src": "techmap"
   },
   {
+   "id": "tm:linkedin.com/jobs/view/technical-marketing-operations-manager-at-helfy-4488847567",
+   "t": "Technical Marketing Operations Manager",
+   "c": "Helfy",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/technical-marketing-operations-manager-at-helfy-4488847567",
+   "p": "2026-12-01",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
    "id": "tm:linkedin.com/jobs/view/marketing-operations-manager-at-au10tix-4493491842",
    "t": "Marketing Operations Manager",
    "c": "AU10TIX",
@@ -1334,17 +1414,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/marketing-operations-manager-at-au10tix-4493491842",
    "p": "2026-11-26",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/technical-release-manager-cortex-content-at-palo-alto-networks-4472171070",
-   "t": "Technical Release Manager (Cortex Content)",
-   "c": "Palo Alto Networks",
-   "l": "תל אביב-יפו",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/technical-release-manager-cortex-content-at-palo-alto-networks-4472171070",
-   "p": "2026-11-13",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -1360,57 +1429,13 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/technical-marketing-operations-manager-at-helfy-4488847567",
-   "t": "Technical Marketing Operations Manager",
-   "c": "Helfy",
+   "id": "tm:comeet.com/jobs/final/C0.009/technical-program-manager/FB.379",
+   "t": "Technical Program Manager",
+   "c": "Final",
    "l": "הרצליה",
    "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/technical-marketing-operations-manager-at-helfy-4488847567",
-   "p": "2026-11-09",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
-   "t": "Operation Manager, Content Moderation",
-   "c": "Fiverr",
-   "l": "תל אביב-יפו",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
-   "p": "2026-11-09",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/marketing-operations-manager-at-connecteam-4480976201",
-   "t": "Marketing Operations Manager",
-   "c": "Connecteam",
-   "l": "ראשון לציון",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/marketing-operations-manager-at-connecteam-4480976201",
-   "p": "2026-11-09",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-   "t": "Program Manager",
-   "c": "Fetcherr",
-   "l": "נתניה",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-   "p": "2026-12-01",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/exodigo/89.005/senior-product-manager---field-operations/4E.F66",
-   "t": "Senior Product Manager - Field Operations",
-   "c": "Exodigo",
-   "l": "תל אביב-יפו",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/exodigo/89.005/senior-product-manager---field-operations/4E.F66",
-   "p": "2026-11-26",
+   "u": "https://www.comeet.com/jobs/final/C0.009/technical-program-manager/FB.379",
+   "p": "2026-12-02",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -1459,12 +1484,12 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/senior-program-manager-temporary-at-dream-4484198840",
-   "t": "Senior Program Manager- Temporary",
-   "c": "Dream Security",
-   "l": "רמת גן",
+   "id": "tm:linkedin.com/jobs/view/program-manager-at-controp-precision-technologies-ltd-4492164243",
+   "t": "Program Manager",
+   "c": "CONTROP Precision Technologies",
+   "l": "הוד השרון",
    "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/senior-program-manager-temporary-at-dream-4484198840",
+   "u": "https://il.linkedin.com/jobs/view/program-manager-at-controp-precision-technologies-ltd-4492164243",
    "p": "2026-11-19",
    "f": 1795507081242,
    "src": "techmap"
@@ -1481,17 +1506,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/program-manager-at-controp-precision-technologies-ltd-4492164243",
-   "t": "Program Manager",
-   "c": "CONTROP Precision Technologies",
-   "l": "הוד השרון",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/program-manager-at-controp-precision-technologies-ltd-4492164243",
-   "p": "2026-11-19",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/technical-program-manager-growth-platforms-at-meta-4490883408",
    "t": "Technical Program Manager - Growth Platforms",
    "c": "Meta",
@@ -1499,17 +1513,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/technical-program-manager-growth-platforms-at-meta-4490883408",
    "p": "2026-11-18",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/final/C0.009/technical-program-manager/FB.379",
-   "t": "Technical Program Manager",
-   "c": "Final",
-   "l": "הרצליה",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/final/C0.009/technical-program-manager/FB.379",
-   "p": "2026-11-15",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -1525,12 +1528,12 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/director-release-management-technical-programs-at-weka-4481231200",
-   "t": "Director, Release Management & Technical Programs",
-   "c": "Weka",
-   "l": "תל אביב",
+   "id": "tm:linkedin.com/jobs/view/product-operations-manager-at-varonis-4488627578",
+   "t": "Product Operations Manager",
+   "c": "Varonis Systems",
+   "l": "הרצליה",
    "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/director-release-management-technical-programs-at-weka-4481231200",
+   "u": "https://il.linkedin.com/jobs/view/product-operations-manager-at-varonis-4488627578",
    "p": "2026-11-10",
    "f": 1795507081242,
    "src": "techmap"
@@ -1542,17 +1545,6 @@
    "l": "תל אביב-יפו",
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/technical-program-manager-fintech-at-sunbit-4489467341",
-   "p": "2026-11-10",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/product-operations-manager-at-varonis-4488627578",
-   "t": "Product Operations Manager",
-   "c": "Varonis Systems",
-   "l": "הרצליה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/product-operations-manager-at-varonis-4488627578",
    "p": "2026-11-10",
    "f": 1795507081242,
    "src": "techmap"
@@ -1635,28 +1627,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
-   "t": "Engineering Project Manager",
-   "c": "DRS RADA Technologies",
-   "l": "נתניה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
-   "p": "2026-11-25",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/project-manager-at-iai-israel-aerospace-industries-4492679984",
-   "t": "Project Manager",
-   "c": "Israel Aerospace Industries",
-   "l": "לוד",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/project-manager-at-iai-israel-aerospace-industries-4492679984",
-   "p": "2026-11-24",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:comeet.com/jobs/SolarEdge/71.00A/service-project-manager/55.766",
    "t": "Service Project Manager",
    "c": "SolarEdge Technologies",
@@ -1668,67 +1638,12 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/technical-project-manager-at-linnovate-4493626981",
-   "t": "Technical Project Manager",
-   "c": "Linnovate",
-   "l": "בני ברק",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/technical-project-manager-at-linnovate-4493626981",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/r-d-and-npi-project-manager-medical-devices-%D7%9E%D7%A0%D7%94%D7%9C-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A4%D7%99%D7%AA%D7%95%D7%97-",
    "t": "R&D and NPI Project Manager - Medical Devices מנהל פרויקט פיתוח והעברה לייוצר - מכשור רפואי",
    "c": "Dali Medical Devices",
    "l": "יבנה",
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/r-d-and-npi-project-manager-medical-devices-%D7%9E%D7%A0%D7%94%D7%9C-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%95%D7%94%D7%A2%D7%91%D7%A8%D7%94-%D7%9C%D7%99%D7%99%D7%95%D7%A6%D7%A8-%D7%9E%D7%9B%D7%A9%D7%95%D7%A8-%D7%A8%D7%A4%D7%95%D7%90%D7%99-at-dali-medical-devices-4492341998",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/antenna-project-manager-at-iai-israel-aerospace-industries-4492602138",
-   "t": "Antenna Project Manager",
-   "c": "Israel Aerospace Industries",
-   "l": "לוד",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/antenna-project-manager-at-iai-israel-aerospace-industries-4492602138",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/airborne-weapons-project-manager-at-iai-israel-aerospace-industries-4492382833",
-   "t": "Airborne Weapons Project Manager",
-   "c": "Israel Aerospace Industries",
-   "l": "לוד",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/airborne-weapons-project-manager-at-iai-israel-aerospace-industries-4492382833",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
-   "t": "Project Manager",
-   "c": "IMCO Industries",
-   "l": "נשר",
-   "w": "il",
-   "u": "https://il.linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/airborne-systems-development-project-manager-at-iai-israel-aerospace-industries-4492378992",
-   "t": "Airborne Systems Development Project Manager",
-   "c": "Israel Aerospace Industries",
-   "l": "לוד",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/airborne-systems-development-project-manager-at-iai-israel-aerospace-industries-4492378992",
    "p": "2026-11-23",
    "f": 1795507081242,
    "src": "techmap"
@@ -1752,39 +1667,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/r-d-project-manager-761-at-medinol-4492347815",
    "p": "2026-11-22",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-cisco-4458100601",
-   "t": "Engineering Project Manager",
-   "c": "Cisco Systems",
-   "l": "נתניה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-cisco-4458100601",
-   "p": "2026-11-18",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
-   "t": "Project Operations Manager",
-   "c": "BIRD Aerosystems",
-   "l": "הרצליה",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
-   "p": "2026-11-17",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/project-management-team-leader-at-drs-rada-technologies-4491715845",
-   "t": "Project Management Team Leader",
-   "c": "DRS RADA Technologies",
-   "l": "נתניה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/project-management-team-leader-at-drs-rada-technologies-4491715845",
-   "p": "2026-11-17",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -1822,39 +1704,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/release-manager-at-nvidia-4449798951",
-   "t": "Release Manager",
-   "c": "Nvidia",
-   "l": "תל אביב-יפו",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/release-manager-at-nvidia-4449798951",
-   "p": "2026-11-24",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4492600137",
-   "t": "Project Quality Manager",
-   "c": "Israel Aerospace Industries",
-   "l": "לוד",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4492600137",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/sales-operations-manager-at-coolautomation-4476732777",
-   "t": "Sales Operations Manager",
-   "c": "CoolAutomation",
-   "l": "פתח תקווה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/sales-operations-manager-at-coolautomation-4476732777",
-   "p": "2026-11-04",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/technical-salesforce-project-manager-at-payoneer-4487515430",
    "t": "Technical Salesforce Project Manager",
    "c": "Payoneer Global",
@@ -1866,13 +1715,13 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/customer-support-operations-manager-at-kendago-4494906664",
-   "t": "Customer Support Operations Manager",
-   "c": "Kendago",
-   "l": "קרית אונו",
-   "w": "il",
-   "u": "https://il.linkedin.com/jobs/view/customer-support-operations-manager-at-kendago-4494906664",
-   "p": "2026-11-25",
+   "id": "tm:linkedin.com/jobs/view/sales-operations-manager-at-coolautomation-4476732777",
+   "t": "Sales Operations Manager",
+   "c": "CoolAutomation",
+   "l": "פתח תקווה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/sales-operations-manager-at-coolautomation-4476732777",
+   "p": "2026-11-04",
    "f": 1795507081242,
    "src": "techmap"
   },
