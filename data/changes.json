@@ -4297,6 +4297,106 @@
     "tm:linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4492600137",
     "tm:linkedin.com/jobs/view/customer-support-operations-manager-at-kendago-4494906664"
    ]
+  },
+  {
+   "run": "20261203131544",
+   "at": "2026-12-03T13:15:44.083Z",
+   "added": [
+    {
+     "id": "91.672",
+     "t": "Program Manager",
+     "c": "Claroty",
+     "l": "Israel | Tel Aviv | Israel",
+     "w": "center",
+     "u": "https://claroty.com/open-positions/91.672",
+     "p": "2026-12-03T13:13:23Z",
+     "f": 1796303744083,
+     "k": [
+      "Agile / Scrum",
+      "Scaled agile",
+      "Kanban",
+      "Cross-functional",
+      "Roadmap",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Executive communication",
+      "Process improvement",
+      "Delivery management",
+      "Program management",
+      "Project management",
+      "PMP / PMO",
+      "Vendor management",
+      "Customer facing",
+      "Coaching / mentoring",
+      "People management",
+      "Jira",
+      "Confluence",
+      "Dashboards / reporting",
+      "AI / GenAI",
+      "Automation",
+      "Data analysis",
+      "Cloud (AWS/GCP/Azure)",
+      "Architecture",
+      "SaaS",
+      "Cybersecurity",
+      "Product management",
+      "Support",
+      "Operations",
+      "Legal / compliance",
+      "Ad-tech",
+      "Global environment",
+      "Startup",
+      "English",
+      "Hebrew"
+     ],
+     "y": 5,
+     "src": "cm"
+    },
+    {
+     "id": "/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
+     "t": "Construction Project Manager",
+     "c": "Intel",
+     "l": "Israel, Kiryat-Gat",
+     "w": "il",
+     "u": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
+     "p": "",
+     "f": 1796303744083,
+     "k": [
+      "Stakeholders",
+      "Budget",
+      "Project management",
+      "PMP / PMO",
+      "Semiconductors",
+      "Legal / compliance",
+      "Healthcare / medical",
+      "Defense",
+      "Engineering degree",
+      "Global environment"
+     ],
+     "y": 4,
+     "src": "wd"
+    },
+    {
+     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "p": "2026-12-02",
+     "f": 1796266327063,
+     "src": "techmap",
+     "was": "25.57A"
+    }
+   ],
+   "removed": [
+    "25.57A",
+    "10.67F",
+    "83.270"
+   ]
   }
  ]
 }

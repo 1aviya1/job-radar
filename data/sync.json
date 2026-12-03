@@ -1,8 +1,8 @@
 {
- "at": "2026-12-03T02:52:07.063Z",
+ "at": "2026-12-03T13:15:44.083Z",
  "count": 123,
  "status": {
-  "ok": 646,
+  "ok": 641,
   "total": 767
  },
  "runs": [
@@ -3065,6 +3065,72 @@
     {
      "id": "7E.57B",
      "q": 72
+    }
+   ]
+  },
+  {
+   "run": "20261203131544",
+   "add": [
+    {
+     "id": "91.672",
+     "t": "Program Manager",
+     "c": "Claroty",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://claroty.com/open-positions/91.672",
+     "f": 1796303744083,
+     "k": [
+      "Agile / Scrum",
+      "Scaled agile",
+      "Kanban",
+      "Cross-functional",
+      "Roadmap",
+      "Dependencies",
+      "Planning",
+      "Risk management"
+     ],
+     "y": 5
+    },
+    {
+     "id": "/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
+     "t": "Construction Project Manager",
+     "c": "Intel",
+     "l": "Israel, Kiryat-Gat",
+     "w": "il",
+     "u": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
+     "f": 1796303744083,
+     "k": [
+      "Stakeholders",
+      "Budget",
+      "Project management",
+      "PMP / PMO",
+      "Semiconductors",
+      "Legal / compliance",
+      "Healthcare / medical",
+      "Defense"
+     ],
+     "y": 4
+    },
+    {
+     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "f": 1796266327063,
+     "was": "25.57A"
+    }
+   ],
+   "gone": [
+    "25.57A",
+    "10.67F",
+    "83.270"
+   ],
+   "best": [
+    {
+     "id": "91.672",
+     "q": 90
     }
    ]
   }
