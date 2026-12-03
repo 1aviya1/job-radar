@@ -1,16 +1,16 @@
 # Job Radar sites
 
-Two claude.ai artifacts, one source:
+Two sites, one source:
 
-| | Artifact | Data | Personal data |
+| | Where | Data | Personal data |
 |---|---|---|---|
-| Private (owner) | CUwV5uPFRofKWyBW8ToeqY | claude.ai db + asset | owner's db |
-| Public (anyone with the link) | Y7t7zAuMt2EEcXHg9WAFs1 | files next to the page: all.json, meta.json, community.json | each visitor's browser |
+| Private (owner) | claude.ai artifact CUwV5uPFRofKWyBW8ToeqY | claude.ai db + asset | owner's db |
+| Public (anyone with the link) | https://1aviya1.github.io/job-radar/ (`/docs`) | all.json, meta.json, community.json | per-user Firebase login |
 
 - **`site/index.html` is the master.** Change the site here only.
-- `node site/build-public.mjs` generates `site/public/index.html` (the public page) from the master; it fails loudly if the master changed in a way the build no longer matches.
-- Data (jobs, community list) reaches both sites from the two scheduled tasks ("סיכום משרות מ-Job Radar" daily, "Job Radar – סריקה עכשיו" on demand) after each scan.
-- To ship a code change: edit `site/index.html` → run the build → publish `site/index.html` to the private artifact (keep its capabilities) and `site/public/index.html` to the public one (with the three data files, no capabilities).
+- `node site/build-web.mjs` generates `docs/` (the public site); the scan workflow runs it after every scan.
+- Community list: refreshed by the scheduled tasks ("סיכום משרות מ-Job Radar" daily, "Job Radar – סריקה עכשיו" on demand), which write the private artifact's db and `docs/community.json`.
+- To ship a code change: edit `site/index.html` → publish it to the private artifact (keep its capabilities) → push (the workflow/`build-web.mjs` rebuilds `docs/`).
 
 ## Standalone website with sign-in (GitHub Pages + Firebase)
 
