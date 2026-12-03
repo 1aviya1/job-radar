@@ -4847,6 +4847,59 @@
    "removed": [
     "/job/Israel-Tel-Aviv/Senior-Customer-Program-Manager---OEMs_JR2021072"
    ]
+  },
+  {
+   "run": "20261203174358",
+   "at": "2026-12-03T17:43:58.052Z",
+   "added": [
+    {
+     "id": "10.67F",
+     "t": "Operations Project Manager",
+     "c": "Orbit",
+     "l": "Israel | Netanya | Israel",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operations-project-manager/10.67F",
+     "p": "2026-12-03T16:04:13Z",
+     "f": 1796319838052,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Project management",
+      "PMP / PMO",
+      "Customer facing",
+      "Requirements",
+      "SAP / ERP",
+      "AI / GenAI",
+      "QA / testing",
+      "Sales",
+      "Operations",
+      "Defense",
+      "Engineering degree",
+      "Industrial engineering",
+      "Global environment",
+      "English"
+     ],
+     "y": 3,
+     "src": "cma"
+    },
+    {
+     "id": "tm:comeet.com/jobs/drivenets/72.006/hardware-project-manager--ai-data-center/B1.473",
+     "t": "Hardware Project Manager – AI Data Center",
+     "c": "DriveNets",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/drivenets/72.006/hardware-project-manager--ai-data-center/B1.473",
+     "p": "2026-11-24",
+     "f": 1795524600000,
+     "src": "techmap",
+     "was": "B1.473"
+    }
+   ],
+   "removed": [
+    "B1.473",
+    "recruiting.paylocity.com/Recruiting/Jobs/Details/4664848#release-manager-interactive"
+   ]
   }
  ]
 }
