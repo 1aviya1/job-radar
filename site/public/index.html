@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Radar Israel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm work tool, a daily radar board — clear, fast to scan on a phone
+   IDEA: a departures board for jobs: each job is a row with a big fit number, status chips like platform signals
+   PICTURE: the live list itself under a deep-green header band carrying today's counts
+   COLOUR and TYPE: deep green #00463c band, white rows, lime-white chips #e6f5c8, coral #ff6f59 for rejected/closed; Heebo 800/500
+   LAYOUT: header band (title + counts) → tabs → filters → job rows; one column, max 880px */
+:root{color-scheme:light dark;--bg:light-dark(#f4f6f4,#0e1513);--card:light-dark(#fff,#16201d);--ink:light-dark(#10201c,#e8efec);--mute:light-dark(#5b6b66,#9fb0aa);--line:light-dark(#dde5e2,#26332f);--green:#00463c;--lime:light-dark(#e6f5c8,#20381b);--lime-ink:light-dark(#1d4a12,#cdeab0);--coral:#ff6f59;--coral-bg:light-dark(#ffe5e0,#3a1d18);--blue:light-dark(#0b57d0,#8ab4ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Heebo,system-ui,sans-serif;overflow-x:clip}
+.band{background:var(--green);color:#fff;padding:clamp(22px,4vw,44px) max(5vw,16px) 20px}
+.wrap{max-width:880px;margin:0 auto}
+h1{margin:0;font-size:clamp(30px,6vw,46px);line-height:1.05;font-weight:800;text-wrap:balance}
+.sub{opacity:.85;margin:6px 0 16px}
+.stats{display:flex;flex-wrap:wrap;gap:10px}
+.stat{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;min-width:96px}
+.stat b{display:block;font-size:28px;line-height:1;font-weight:800}.stat span{font-size:13px;opacity:.85}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:14px max(5vw,16px) 0;max-width:880px;margin:0 auto}
+.tabs button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font:500 15px Heebo,sans-serif;min-height:44px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.tabs i{font-style:normal;opacity:.7;margin-inline-start:6px}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:12px max(5vw,16px);max-width:880px;margin:0 auto}
+.tools input[type=search]{flex:1 1 220px;font:16px Heebo,sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:44px}
+.tools select{font:15px Heebo,sans-serif;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:40px}
+.tools label{font-size:14px;color:var(--mute);display:flex;gap:6px;align-items:center;min-height:44px}
+main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0;color:var(--mute);font-size:15px}
+.job{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px}
+.job h3{margin:0;font-size:18px;line-height:1.3;font-weight:700;direction:ltr;text-align:right}
+.co{color:var(--blue);font-weight:500}
+.meta{color:var(--mute);font-size:14px}
+.fit{grid-row:1/3;grid-column:2;align-self:start;width:60px;height:60px;border-radius:14px;display:grid;place-items:center;font:800 22px Heebo,sans-serif;background:var(--lime);color:var(--lime-ink)}
+.fit.mid{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}.fit.low{background:var(--line);color:var(--mute)}.fit.none{font-size:13px;font-weight:500}.fit small{font-size:13px;font-weight:500;opacity:.7}
+.chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:13px;border-radius:8px;padding:3px 8px;background:var(--lime);color:var(--lime-ink)}
+.chip.new{background:#1a7f37;color:#fff}.chip.miss{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}
+.why{grid-column:1/-1;font-size:14px;margin-top:6px;line-height:1.45}
+.app{grid-column:1/-1;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:500;background:var(--coral-bg);color:light-dark(#8a2a1b,#ffb4a6);border-inline-start:4px solid var(--coral)}
+.app.ok{background:var(--lime);color:var(--lime-ink);border-color:#1a7f37}
+.know{grid-column:1/-1;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:14px;background:light-dark(#e8f0fe,#1c2740);color:light-dark(#174ea6,#aecbfa);border-inline-start:4px solid #4285f4;line-height:1.6}.know a{color:inherit;font-weight:700}
+.acts{grid-column:1/-1;display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.acts a,.acts button{flex:1 1 90px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Heebo,sans-serif;display:grid;place-items:center;text-decoration:none;cursor:pointer}
+.acts a{background:var(--green);border-color:var(--green);color:#fff}
+.acts button:focus-visible,.acts a:focus-visible,.tabs button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.sf{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 12px}
+.sf button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;min-height:44px;font:500 14px Heebo,sans-serif;cursor:pointer;display:flex;gap:6px;align-items:center}
+.sf button i{font-style:normal;font-size:12px;border-radius:999px;padding:0 7px;background:var(--line)}
+.sf button::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--dot,var(--mute))}
+.sf button.st-all::before{display:none}
+.sf button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}.sf button[aria-pressed=true] i{background:#ffffff33}
+.sf button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.st-act{--dot:#1a7f37;--sbg:light-dark(#e3f4e6,#173322);--sink:light-dark(#145c29,#9fe0ad)}
+.st-wait{--dot:#d29a00;--sbg:light-dark(#fff3cd,#3a3214);--sink:light-dark(#6b4e00,#f3d98a)}
+.st-rej{--dot:#d93025;--sbg:light-dark(#fde4e1,#3d1a17);--sink:light-dark(#a1251b,#ffb3aa)}
+.st-closed{--dot:#7a8580;--sbg:light-dark(#eceeed,#262d2a);--sink:light-dark(#4a5450,#b9c3bf)}
+.st-unk{--dot:#7b61c9;--sbg:light-dark(#ece7fb,#28213d);--sink:light-dark(#4b3596,#c9bbf7)}
+.ap{background:var(--card);border:1px solid var(--line);border-inline-start:6px solid var(--dot);border-radius:14px;padding:12px 14px;margin:10px 0}
+.ap.st-rej,.ap.st-closed{background:linear-gradient(var(--sbg),var(--sbg)) padding-box;background:color-mix(in srgb,var(--sbg) 45%,var(--card))}
+.ap-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+.ap-t{font-weight:700;font-size:16px;overflow-wrap:anywhere}
+.badge{flex:none;font-size:13px;font-weight:500;border-radius:999px;padding:3px 10px;background:var(--sbg);color:var(--sink);white-space:nowrap}
+.ap-i{font-size:14px;margin-top:6px}
+.ap details{margin-top:6px;font-size:14px;color:var(--mute)}.ap summary{cursor:pointer;min-height:32px;display:flex;align-items:center}.ap details p{margin:4px 0 0}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}th{color:var(--mute);font-weight:500}
+.empty{text-align:center;color:var(--mute);padding:40px 10px}
+.prow{max-width:880px;margin:0 auto;padding:14px max(5vw,16px) 0;display:flex}
+.profb{display:flex;align-items:center;gap:8px;border:1px solid var(--green);background:var(--card);color:var(--green);border-radius:999px;padding:8px 18px;min-height:44px;font:700 15px Heebo,sans-serif;cursor:pointer}
+:root[data-theme=dark] .profb{color:#cdeab0;border-color:#cdeab0}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .profb{color:#cdeab0;border-color:#cdeab0}}
+.profb[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.profb:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.tabs{padding-top:10px!important}
+.pf{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0}
+.pf h2{font-size:20px;line-height:1.2;margin:8px 0 2px}
+.hint{color:var(--mute);font-size:14px;margin:4px 0 10px}.hint.wide{width:100%;margin:0}
+.pf textarea,.pf input[type=number]{width:100%;font:16px/1.5 Heebo,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink)}
+.pf textarea:focus-visible,.pf input:focus-visible,.save:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+#pfT,#pfCv{direction:ltr;text-align:left}
+.up{display:flex;flex-direction:column;gap:6px;font-weight:500;margin-bottom:10px}.up input{font:15px Heebo,sans-serif;min-height:44px}
+.yr{display:flex;align-items:center;gap:10px;margin:12px 0;font-weight:500}.yr input{max-width:110px}
+.sk{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 18px}
+.pfa{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:4px 0 8px}
+.save{min-height:44px;border-radius:10px;border:0;background:var(--green);color:#fff;font:700 16px Heebo,sans-serif;padding:0 20px;cursor:pointer}
+#pfMsg{font-size:14px;color:var(--ink)}
+.acts button.v{flex:0 0 56px}.acts button[aria-pressed=true]{background:var(--lime);color:var(--lime-ink);border-color:transparent}
+.wpk{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px;font-size:14px;color:var(--mute)}
+.wpk button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 14px;font:500 14px Heebo,sans-serif;cursor:pointer}
+.wpk button:focus-visible,.lrn button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.lrn button.chip{border:0;cursor:pointer;min-height:36px;font:500 14px Heebo,sans-serif}.chip.w{background:var(--coral-bg);color:light-dark(#8a2a1b,#ffb4a6)}
+.tools select{font:15px Heebo,sans-serif;min-height:36px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+.more{display:block;width:100%;min-height:44px;margin:14px 0;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Heebo,sans-serif;cursor:pointer}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}.fit{width:52px;height:52px;font-size:19px}}
+@media(prefers-reduced-motion:no-preference){.job{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(4px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <h1>Job Radar</h1>
+  <div class="sub" id="sub">טוען משרות…</div>
+  <div class="stats">
+    <div class="stat"><b id="sTop">–</b><span>מומלצות היום</span></div>
+    <div class="stat"><b id="sNew">–</b><span>חדשות (36 שעות)</span></div>
+    <div class="stat"><b id="sAll">–</b><span>כל המשרות</span></div>
+    <div class="stat"><b id="sSrc">–</b><span>אתרי חברות תקינים</span></div>
+  </div>
+</div></header>
+<div class="prow"><button type="button" id="profBtn" class="profb" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>הפרופיל שלי</button><button type="button" id="scanBtn" class="profb" style="display:none">🔄 סריקה עכשיו</button></div>
+<nav class="tabs" id="tabs" aria-label="תצוגות"></nav>
+<div class="tools">
+  <input type="search" id="q" placeholder="חיפוש לפי תפקיד, חברה או עיר" aria-label="חיפוש">
+  <label><input type="checkbox" id="center"> רק מרכז ושרון</label>
+  <label><input type="checkbox" id="mine" checked> רק התפקידים שבחרתי</label>
+  <label>מיון <select id="sort"><option value="fit">לפי התאמה</option><option value="date">לפי תאריך</option></select></label>
+  <label>ציון מינימלי <select id="minS"><option value="0">הכל</option><option value="40">40+</option><option value="50" selected>50+</option><option value="60">60+</option><option value="70">70+</option></select></label>
+</div>
+<main id="main"><div class="note" id="status">מתחבר לנתונים…</div><div id="list"></div></main>
+
+<script>
+// public page: no sign-in and no server writes — jobs and the community list are files published next to the page; everything personal lives in this browser
+const jrStatic={'feed/meta':'meta.json','feed/community':'community.json'};
+const jrDb={doc:p=>({get:async()=>{const f=jrStatic[p];if(!f)return{exists:false,data:()=>({})};try{const r=await fetch(f);if(!r.ok)throw 0;const d=await r.json();return{exists:true,data:()=>d}}catch(e){return{exists:false,data:()=>({})}}},
+  onSnapshot:(cb,err)=>{const f=jrStatic[p];if(!f){setTimeout(()=>cb({exists:false,data:()=>({}),metadata:{}}),0);return()=>{}}
+    fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>cb({exists:true,data:()=>d,metadata:{fromCache:false}})).catch(()=>{if(err)err({code:'load'})});return()=>{}},
+  set:async()=>{throw{code:'read_only'}}}),collection:()=>({onSnapshot:()=>()=>{}})};
+const jrUse=async n=>n==='db'?jrDb:n==='user'?{isOwner:async()=>false,id:async()=>'public'}:null;
+</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
+const SHEET='1ieXqWM-zjZW82U8wvBHhTLkimho2UzW_5mm51ErJRAg', RANGE="'מעקב הגשות'!A1:H400";
+const TABS=[['top','מומלצות היום'],['new','חדשות'],['all','כל המשרות'],['applied','הגשתי'],['hidden','מוסתרות'],['sheet','מעקב הגשות']];
+const okTab=t=>t==='profile'||TABS.some(x=>x[0]===t);
+let tab=(location.hash||'').slice(1); if(!okTab(tab)) tab='top';
+let OWNER=false,UID='',ALL=null,allId='',PROF={titles:['Technical Program Manager','Program Manager','Technical Project Manager','Project Manager','Delivery Manager','Release Manager','Operations Manager','PMO'],years:0},CVK=null,JOBS=[],META=null,DIGEST=null,MARKS={hidden:{},applied:{}},AI={},CV='',ROWS=[],shown=40,db=null,sample=null;
+try{$('center').checked=localStorage.getItem('jr_center')==='1';$('mine').checked=localStorage.getItem('jr_mine')!=='0'}catch(e){}
+
+// --- already applied? (company + acquisition groups, then role) ---
+const GROUPS=[['workday','hiredscore','paradox'],['outbrain','teads'],['ironsource','unity'],['kenshoo','skai'],['tripactions','navan']];
+const normC=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,'').replace(/\b(ltd|inc|technologies|technology|software|systems|israel|group|labs|security|networks|the)\b/g,'').replace(/[^a-z0-9א-ת]/g,'');
+const grp=s=>GROUPS.findIndex(g=>g.some(m=>s.startsWith(m)));
+function sameCo(a,b){const x=normC(a),y=normC(b);if(!x||!y)return false;if(x===y||(Math.min(x.length,y.length)>=4&&(x.startsWith(y)||y.startsWith(x))))return true;const g=grp(x);return g>=0&&g===grp(y)}
+const normT=s=>String(s||'').toLowerCase().replace(/[^a-z0-9א-ת]+/g,' ').trim();
+function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;const t=normT(j.t);
+  const same=rs.find(r=>{const x=normT(r.t);return x&&(x===t||x.includes(t)||t.includes(x))});return {same,count:rs.length,any:rs[0]}}
+// --- community members (feed/community, shared with every viewer): who works at the company of a job ---
+let COMM=[],COMM_LIVE=false;
+const COMM_SHEET='1q8p7dCHNXcuJciRitIqSf6H0_fqTL8fkwZIbJUovSJ0',COMM_RANGE='גיליון1!A1:D3000',JUNK_CO=/^(-|none|n\/a|freelance|self[- ]employed|)$/i;
+const commFrom=rows=>rows.map(r=>({n:String(r[0]||'').trim(),t:String(r[1]||'').trim(),c:String(r[2]||'').trim(),u:String(r[3]||'').trim()})).filter(m=>m.n&&!JUNK_CO.test(m.c));
+const REL_RX=/program|project|pmo|delivery|operations|\bops\b|release|scrum|agile|product|r&d|engineering manager|vp|head|director|manager|מנהל|תפעול|פרויקט|תוכנית/i;
+function knowAt(j){if(!COMM.length)return[];const out=COMM.filter(m=>sameCo(m.c,j.c));return out.sort((a,b)=>(REL_RX.test(b.t)?1:0)-(REL_RX.test(a.t)?1:0))}
+const bad=s=>/נדח|נסגר|reject|closed/i.test(s||'');
+
+// --- profile: CV + target titles (saved in me/cv and me/profile) ---
+const SCAN_T=['Technical Program Manager','Program Manager','Technical Project Manager','Project Manager','Delivery Manager','Release Manager','Operations Manager','PMO'];
+const SKILLS=[["Agile / Scrum","\\bagile\\b|\\bscrum\\b"],["Scaled agile","\\bsafe\\b|scaled agile|scrum@scale|scrum of scrums|large[- ]scale agile"],["Kanban","\\bkanban\\b"],["SDLC","\\bsdlc\\b|software development life ?cycle|software delivery"],["Cross-functional","cross[- ]functional|cross[- ]team|cross[- ]organi[sz]ational"],["Multiple teams","multiple (engineering |r&d |development |scrum )?teams|several teams|multi[- ]team|\\d+ (engineering |scrum |development )?teams"],["Roadmap","road[- ]?maps?"],["Dependencies","dependenc"],["Planning","quarterly planning|pi planning|capacity planning|release planning|work ?plans?|planning"],["Risk management","\\brisks?\\b"],["Stakeholders","stakeholder"],["KPIs / metrics","\\bkpis?\\b|\\bmetrics\\b|\\bokrs?\\b"],["Budget","budget"],["Resource management","resource allocation|resource management|resourcing|\\bresources\\b"],["Executive communication","executive|c-level|senior leadership|leadership team"],["Process improvement","process improvement|continuous improvement|optimi[sz]e (processes|workflows)|operational excellence|process optimi"],["Release management","release management|release (process|cycle|cadence|train)"],["Delivery management","delivery management|delivery predictab|end[- ]to[- ]end delivery"],["Program management","program management|programme management"],["Project management","project management|managing projects"],["PMP / PMO","\\bpmp\\b|\\bpmo\\b|prince2"],["Vendor management","vendor management|vendors?\\b|third[- ]party"],["Customer facing","customer[- ]facing|customers?\\b|client[- ]facing"],["Implementation","implementation|onboarding|rollout|deployment projects"],["Requirements","requirements|specifications|\\bprd\\b"],["Coaching / mentoring","coaching|mentor"],["People management","people management|manage (a )?team of|direct reports|team lead"],["Jira","\\bjira\\b"],["Confluence","confluence"],["Dashboards / reporting","dashboard|eazybi|reporting"],["Power BI / Tableau","power ?bi|tableau|looker"],["Excel","\\bexcel\\b|spreadsheets"],["Salesforce / CRM","salesforce|\\bcrm\\b|hubspot"],["SAP / ERP","\\bsap\\b|\\berp\\b|netsuite|priority erp"],["Monday / Asana","monday\\.com|\\basana\\b|smartsheet|ms project|microsoft project"],["Figma","\\bfigma\\b"],["Git","\\bgit\\b|github|gitlab|bitbucket"],["AI / GenAI","\\bai\\b|\\bgenai\\b|generative ai|artificial intelligence|\\bllms?\\b"],["Machine learning","machine learning|\\bml\\b|deep learning|\\bnlp\\b|computer vision"],["Automation","automation|automate|\\bn8n\\b|zapier|\\brpa\\b"],["Data analysis","data analy|analytical|analytics"],["SQL","\\bsql\\b|postgres|mysql|bigquery|snowflake"],["Data engineering","data pipelines?|\\betl\\b|data warehouse|spark|airflow|kafka|databricks"],["Statistics","statistic|a/b test"],["Python","\\bpython\\b"],["Java","\\bjava\\b"],["JavaScript / TypeScript","javascript|typescript|\\bnode(\\.js)?\\b"],["React / Frontend","\\breact\\b|frontend|front[- ]end|angular|\\bvue\\b"],["Backend","backend|back[- ]end|microservices|\\bapis?\\b|rest(ful)?\\b"],["C / C++ / Go","c\\+\\+|\\bc#|\\bgolang\\b"],["Mobile","\\bios\\b|android|mobile"],["Cloud (AWS/GCP/Azure)","\\baws\\b|\\bgcp\\b|azure|cloud"],["Kubernetes / Docker","kubernetes|\\bk8s\\b|docker|containers"],["DevOps / CI-CD","devops|ci/cd|\\bci\\b|jenkins|terraform|infrastructure as code"],["QA / testing","\\bqa\\b|quality assurance|testing|test automation"],["Architecture","architecture|system design"],["SaaS","\\bsaas\\b|b2b software"],["Embedded / hardware","embedded|hardware|firmware|\\bfpga\\b|electronics"],["Semiconductors","silicon|\\basic\\b|\\bchip\\b|semiconductor|vlsi|tape[- ]?out"],["Cybersecurity","cyber|security|\\bsoc\\b|threat|vulnerab"],["Networking","networking|tcp/ip|\\blan\\b|\\bwan\\b|routing"],["Product management","product management|product strategy|product roadmap|product discovery"],["UX / UI","\\bux\\b|\\bui\\b|user experience|user research|usability"],["Go-to-market","go[- ]to[- ]market|\\bgtm\\b|product launch"],["Marketing","marketing|\\bseo\\b|\\bsem\\b|campaigns?|brand"],["Content","content (creation|writing|strategy)|copywriting"],["Sales","\\bsales\\b|quota|pipeline|business development"],["Customer success","customer success|account management|retention|churn"],["Support","customer support|technical support|helpdesk"],["Finance","finance|financial|\\bp&l\\b|forecast|fp&a|accounting"],["Operations","operations|operational"],["Procurement / supply chain","procurement|supply chain|logistics|purchasing"],["HR / recruiting","recruit|talent acquisition|\\bhr\\b|human resources|people ops"],["Legal / compliance","legal|compliance|regulat|\\bgdpr\\b|\\bsoc ?2\\b|\\biso\\b"],["Payments / fintech","payments?\\b|fintech|financial services|banking|commerce"],["Healthcare / medical","medical|healthcare|medtech|health tech|clinical"],["Defense","defense|defence|radar|military"],["Gaming","gaming|\\bgames?\\b"],["Ad-tech","ad[- ]?tech|advertising|programmatic"],["E-commerce","e-?commerce|marketplace|retail"],["Automotive","automotive|autonomous|vehicle"],["Telecom","telecom|\\b5g\\b|wireless"],["Engineering degree","b\\.?sc|bachelor|engineering degree|degree in (industrial|computer|electrical|software) engineering"],["Industrial engineering","industrial engineering"],["Computer science","computer science"],["MBA","\\bmba\\b"],["Global environment","global|international|distributed teams|multiple (sites|time ?zones)"],["Startup","start-?up|fast[- ]paced"],["English","\\benglish\\b"],["Hebrew","\\bhebrew\\b"]];
+const SKRX=SKILLS.map(([l,p])=>[l,new RegExp(p,'i')]);
+// a role held ("Program Manager") counts as that skill even when the CV never writes "program management"
+const ROLE_SK=[['Program management',/program manager|\btpm\b/i],['Project management',/project manager|project lead/i],['Delivery management',/delivery manager/i],['Release management',/release manager/i],['PMP / PMO',/\bpmo\b|\bpmp\b/i]];
+const cvSkills=t=>{const s=String(t||'').slice(0,25000);const k=SKRX.filter(([,re])=>re.test(s)).map(([l])=>l);for(const [l,re] of ROLE_SK)if(re.test(s)&&!k.includes(l))k.push(l);return k};
+const cvYears=t=>{const ex=String(t||'').split(/\b(?:EDUCATION|Education|השכלה)\b/)[0];const ys=[...ex.matchAll(/\b(19\d\d|20\d\d)\s*[-–]/g)].map(m=>+m[1]);return ys.length?Math.max(0,new Date().getFullYear()-Math.min(...ys)):0};
+// words of a title: Manager/Management → one word, plurals folded, TPM spelled out — so "Project Manager" also finds "Project Management Team Lead"
+const tw=s=>normT(String(s||'').replace(/\btpm\b/ig,'technical program manager')).split(' ').filter(Boolean).map(w=>/^manag/.test(w)?'manag':w.length>3?w.replace(/s$/,''):w);
+const wantT=t=>{const x=new Set(tw(t));return PROF.titles.some(p=>{const w=tw(p);return w.length&&w.every(v=>x.has(v))})};
+const mineOn=()=>$('mine').checked&&PROF.titles.length>0;
+let CVMETA='',FNAME='',pfDirty=false;
+// where this viewer's own data lives: the owner keeps me/* (the morning summary reads it); everyone else a private data/users/<id>/*
+const P=n=>OWNER?'me/'+n:'data/users/'+UID+'/'+n;
+// viewers (view-only role) cannot write shared data, so their profile, CV and marks live in this browser; the owner keeps them in me/*
+const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+function udoc(n){if(OWNER)return db.doc('me/'+n);const k='jr_u_'+UID+'_'+n,rd=()=>{const v=lsGet(k);try{return v?JSON.parse(v):null}catch(e){return null}},snap=()=>{const v=rd();return {exists:!!v,data:()=>v||{},metadata:{fromCache:false,hasPendingWrites:false}}};
+  return {set:async d=>{try{localStorage.setItem(k,JSON.stringify(d))}catch(e){throw {code:'storage'}}},get:async()=>snap(),onSnapshot:cb=>{setTimeout(()=>cb(snap()),0);return()=>{}}}}
+
+// a title in another field than the CV shows (e.g. Marketing Operations for a TPM) scores lower
+const DOM_RX=[['Marketing',/marketing|\bseo\b|content|brand|communications/],['Sales',/\bsales\b|revenue|business development/],['HR / recruiting',/\bhr\b|people|recruit|talent/],['Embedded / hardware',/hardware|board design|\bchip\b|antenna|firmware/],['Finance',/finance|financial|accounting|controller/],['Procurement / supply chain',/procurement|supply chain|logistics/],['Support',/support|helpdesk/],['Customer success',/customer success/],['Go-to-market',/\bgtm\b|go-to-market/],['Healthcare / medical',/medical|clinical/],['Construction',/construction|civil/]];
+const skHtml=k=>k.length?'<span class="hint wide">זוהו '+k.length+' מיומנויות מקורות החיים:</span>'+k.map(x=>'<span class="chip">'+esc(x)+'</span>').join(''):'<span class="hint wide">עוד לא זוהו מיומנויות — העלי קובץ או הדביקי טקסט.</span>';
+function profView(){
+  return '<form class="pf" id="pf" novalidate>'+
+  '<h2>קורות החיים שלך</h2><p class="hint">הציון של כל משרה, ההתאמה בסיכום הבוקר וניתוח 🤖 מחושבים מול הטקסט הזה.'+(CVMETA?' נשמר: '+esc(CVMETA)+'.':'')+'</p>'+
+  '<label class="up">העלאת קובץ (PDF או טקסט)<input type="file" id="pfFile" accept=".pdf,.txt,.md,application/pdf,text/plain"></label>'+
+  '<textarea id="pfCv" rows="12" aria-label="טקסט קורות החיים" placeholder="או הדביקי כאן את הטקסט של קורות החיים">'+esc(CV)+'</textarea>'+
+  '<div class="sk" id="pfSk">'+skHtml(cvSkills(CV))+'</div>'+
+  '<h2>התפקידים שמעניינים אותך</h2><p class="hint">משרה מוצגת כשהכותרת שלה כוללת את כל המילים של אחד מהם (למשל "Project Manager" תופס גם "Senior Project Manager" ו-"Project Management Team Lead"). שורה לכל תפקיד.</p>'+
+  '<textarea id="pfT" rows="7" aria-label="תפקידים" placeholder="למשל:\nData Analyst\nBI Analyst">'+esc(PROF.titles.join('\n'))+'</textarea>'+
+  '<label class="yr">שנות ניסיון <input type="number" id="pfY" min="0" max="40" inputmode="numeric" value="'+esc(PROF.years||cvYears(CV)||'')+'"></label>'+
+  '<div class="pfa"><button type="submit" class="save">שמירה ועדכון הציונים</button><span id="pfMsg" role="status"></span></div>'+
+  '<h2>🧠 מה למדתי מהסימונים שלך</h2><p class="hint">👍/👎, "הגשתי" ו"הסתרה" מעלים או מורידים את הציון המהיר של משרות דומות. לחיצה על פריט שוכחת אותו.</p><div class="sk lrn" id="learn"></div><button type="button" class="more" id="lreset">איפוס הלמידה</button>'+
+  '<p class="hint">הקורות חיים, התפקידים והסימונים שלך נשמרים רק בדפדפן הזה ולא נשלחים לשום מקום; במכשיר או דפדפן אחר תצטרכו להעלות אותם שוב.</p><p class="hint">כל לילה נסרקות כל המשרות בישראל בכ-760 חברות הייטק במרכז ובשרון ובמאגר techmap, בכל התחומים — והרשימות כאן מסוננות לפי התפקידים שלך.</p></form>';
+}
+function loadScript(src){return new Promise((ok,no)=>{const s=document.createElement('script');s.src=src;s.onload=ok;s.onerror=no;document.head.appendChild(s)})}
+async function pdfText(buf){
+  if(!window.pdfjsLib){const B='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/';await loadScript(B+'pdf.min.js');await loadScript(B+'pdf.worker.min.js');pdfjsLib.GlobalWorkerOptions.workerSrc=B+'pdf.worker.min.js'}
+  const pdf=await pdfjsLib.getDocument({data:buf}).promise;let t='';
+  for(let i=1;i<=Math.min(pdf.numPages,8);i++){const c=await (await pdf.getPage(i)).getTextContent();let y=null;for(const it of c.items){const yy=it.transform&&it.transform[5];if(y!==null&&Math.abs(yy-y)>2)t+='\n';else if(t&&!t.endsWith(' '))t+=' ';t+=it.str;y=yy}t+='\n'}
+  return t.replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+}
+const pfMsg=t=>{const m=$('pfMsg');if(m)m.textContent=t};
+async function saveProfile(){
+  const text=$('pfCv').value.trim(),titles=[...new Set($('pfT').value.split(/\n|,/).map(s=>s.trim()).filter(Boolean))].slice(0,20),years=Math.max(0,Math.min(40,Math.round(+$('pfY').value||0)));
+  if(!titles.length){pfMsg('צריך לפחות תפקיד אחד.');$('pfT').focus();return}
+  if(text.length<200){pfMsg('הטקסט של קורות החיים קצר מדי — כדאי להעלות את הקובץ או להדביק את כולו.');return}
+  if(!db){pfMsg('אין חיבור לשמירה — צריך להיות מחוברת ל-claude.ai.');return}
+  const changed=text!==CV;pfMsg('שומר…');
+  try{
+    await udoc('profile').set({titles,years,at:Date.now()});
+    if(changed){await udoc('cv').set({text,source:FNAME||'הודבק בדף',at:Date.now()});AI={};udoc('ai').set({scores:{}}).catch(()=>{})}
+    PROF={titles,years};CV=text;CVK=cvSkills(text);if(changed)CVMETA=(FNAME||'הודבק בדף')+' · '+new Date().toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'});pfDirty=false;
+    render();pfMsg('נשמר ✓ הציונים והרשימות עודכנו.'+(changed?' ניתוחי 🤖 קודמים נמחקו כי קורות החיים השתנו; סיכום הבוקר הבא ינתח מולם.':''));
+  }catch(err){pfMsg('השמירה לא הצליחה ('+(err&&err.code||'שגיאה')+'). נסי שוב.')}
+}
+
+// --- rendering ---
+let WAS={};
+const srt=L=>$('sort').value==='fit'?L.map(j=>[j,(fitOf(j)||{}).score||0]).sort((a,b)=>b[1]-a[1]||b[0].f-a[0].f).map(x=>x[0]):L;
+const isNew=j=>Date.now()-j.f<36*3600e3;
+function view(){
+  const q=normT($('q').value), cOnly=$('center').checked;
+  const base=(!OWNER&&!PROF.titles.length)?[]:JOBS.filter(j=>(!cOnly||j.w==='center')&&(!mineOn()||wantT(j.t))&&(!q||normT(j.t+' '+j.c+' '+j.l).includes(q)));
+  // a job found again through another source keeps the marks of its old id (j.was)
+  const H0=MARKS.hidden||{},A0=MARKS.applied||{};
+  const H=new Proxy({},{get:(_,id)=>H0[id]||(WAS[id]&&H0[WAS[id]])}),A=new Proxy({},{get:(_,id)=>A0[id]||(WAS[id]&&A0[WAS[id]])});
+  const open=j=>!H[j.id]&&!A[j.id]&&!fbHid(j)&&!(appFor(j)||{}).same;
+  const ms=+$('minS').value||0,okS=j=>!ms||(fitOf(j)||{}).score>=ms;
+  const topIds=new Map(((DIGEST&&DIGEST.items)||[]).map(x=>[x.id,x]));
+  return {top:!OWNER?base.filter(j=>open(j)&&quickFit(j).score>=72).sort((a,b)=>quickFit(b).score-quickFit(a).score||b.f-a.f).slice(0,15):base.filter(j=>topIds.has(j.id)&&!H[j.id]&&!A[j.id]).sort((a,b)=>(topIds.get(b.id).fit||0)-(topIds.get(a.id).fit||0)),
+    new:srt(base.filter(j=>isNew(j)&&open(j)&&okS(j))),all:srt(base.filter(j=>open(j)&&okS(j))),applied:base.filter(j=>A[j.id]||(appFor(j)||{}).same),hidden:base.filter(j=>H[j.id]||fbHid(j))};
+}
+// quick estimate for every job (title, seniority, years and skills against the CV); a full analysis replaces it
+const CV_SKILLS=new Set(['Agile / Scrum','Scaled agile','SDLC','Cross-functional','Multiple teams','Roadmap','Dependencies','Planning','Risk management','Stakeholders','KPIs / metrics','Resource management','Executive communication','Process improvement','Delivery management','Program management','Project management','PMP / PMO','Jira','Confluence','Dashboards / reporting','AI / GenAI','Automation','Budget','Salesforce / CRM','SAP / ERP','Excel','Customer facing','Coaching / mentoring','Implementation','Requirements','Payments / fintech','Defense','Healthcare / medical','Engineering degree','Industrial engineering','Global environment','English','Hebrew','SaaS','Release management','Vendor management']);
+const HARD_SKILLS=new Set(['Embedded / hardware','Semiconductors','C / C++ / Go','Python','Machine learning','JavaScript / TypeScript','Statistics','Mobile']);
+function quickFit(j){
+  const t=(j.t||'').toLowerCase();let sc,role;
+  // the title against the viewer's own titles: the first one listed counts most
+  const jw=new Set(tw(j.t)),ti=PROF.titles.findIndex(p=>{const w=tw(p);return w.length&&w.every(v=>jw.has(v))});
+  if(ti>=0){sc=88-Math.min(ti,6)*3;role=PROF.titles[ti]}else{sc=40;role=''}
+  const gaps=[];
+  if(/\b(director|head of|vp|vice president|chief)\b/.test(t)){sc-=15;gaps.push('תפקיד בכיר מהניסיון')}
+  else if(/principal|staff/.test(t)){sc-=5;gaps.push('דרג principal')}
+  if(/\b(associate|junior|coordinator|intern|student|assistant)\b/.test(t)){sc-=15;gaps.push('דרג נמוך מהניסיון')}
+  if(/temporary|temp\b|maternity|contract|fixed-term|זמני/.test(t))gaps.push('משרה זמנית');
+  const myY=PROF.years||cvYears(CV)||8;if(j.y>myY+1){sc-=10;gaps.push(j.y+'+ שנים')}else if(j.y>=myY)sc-=3;
+  const CVS=CVK&&CVK.length?new Set(CVK):OWNER?CV_SKILLS:new Set();for(const [l,re] of DOM_RX)if(re.test(t)&&!CVS.has(l)){sc-=18;gaps.push('תחום אחר: '+l);break}const k=j.k||[],hit=k.filter(x=>CVS.has(x)),hard=k.filter(x=>HARD_SKILLS.has(x)&&!CVS.has(x));
+  sc+=Math.min(8,hit.length*1.5)-Math.min(6,hard.length*2);
+  if(hard.length)gaps.push('דרישות טכניות: '+hard.slice(0,2).join(', '));
+  if(j.w&&j.w!=='center'){sc-=5;gaps.push('מחוץ למרכז')}
+  sc=Math.max(10,Math.min(95,Math.round(sc)));
+  const why=[role,hit.length?'מיומנויות: '+hit.slice(0,3).join(', '):''].filter(Boolean).join(' · ');
+  return {score:sc,why,gap:gaps.join(' · '),by:'הערכה מהירה לפי כותרת ומיומנויות — לניתוח מלא לחצי 🤖',quick:true};
+}
+// --- learning from 👍/👎, "הגשתי" and "הסתרה" — the same model as the Cloudflare site; changes the quick score only ---
+const STOPW=new Set('manager managers management senior sr lead the and of for to in at a an with israel tel aviv ii iii iv principal staff program programs project projects technical tech team temporary temp maternity leave replacement contract position role'.split(' '));
+const SEN=[{k:'director',re:/\b(director|head of|vp|vice president)\b/i,l:'Director/Head'},{k:'principal',re:/\b(principal|staff)\b/i,l:'Principal'},{k:'senior',re:/\b(senior|sr)\b/i,l:'Senior'},{k:'junior',re:/\b(junior|associate|entry)\b/i,l:'Junior'},{k:'mgr',re:/^manager\b|manager of|group manager/i,l:'ניהול מנהלים'}];
+const WHY=[['field','סוג התפקיד / התחום'],['seniority','הבכירות'],['company','החברה'],['location','המיקום'],['other','סיבה אחרת']];
+const toks=t=>[...new Set(String(t).toLowerCase().replace(/[^a-z0-9א-ת+#]+/g,' ').split(' ').filter(w=>w.length>1&&!STOPW.has(w)&&!/^\d+$/.test(w)))];
+const cityOf=l=>String(l||'').split(/[,|]/)[0].trim().toLowerCase();
+let LM={tok:{},tc:{},co:{},loc:{},sen:{},n:0},LMd=true,PICK=null,FBK=new Set();
+// her 👎 votes on the Cloudflare site (30/11–1/12), copied once into the learning: [title, company, location, vote, reason]
+const CF_FB=[["Board Design / Hardware Project Manager","Veriti","Tel Aviv-Yafo",-1,"field"],["Technical Salesforce Project Manager","Payoneer","Herzliya",-1,"field"],["SEO Project Manager","Sidelines","Tel Aviv",-1,"field"],["Board Design / Hardware Project Manager","Check Point","Tel Aviv-Yafo",-1,"field"],["Senior Technical Salesforce Project Manager","Payoneer","Herzliya",-1,"field"],["IT & AI Innovation Project Manager","Teva Pharmaceuticals","שוהם",-1,"field"],["Experienced Technical Project Manager","Mobileye","Petah Tikva",-1,"field"],["1708252 Computing Project manager","Applied Materials","Rehovot",-1,"field"],["Technical R&D Project Manager","Applied Materials","Rehovot",-1,"field"],["Technical R&D Program Manager – Data Products","Applied Materials","Rehovot",-1,"field"],["Technical Project Manager - EPGSW","Mobileye","Petah Tikva",-1,"field"],["Head of Project Management","SciPlay","Tel Aviv",-1,"seniority"],["Program Manager","Fetcherr","Netanya",-1,"location"],["Project Manager for Products","BIRD Aerosystems","Herzliya",-1,"field"],["Technical Release Manager (Cortex Content)","Palo Alto Networks","תל אביב-יפו",-1,"field"],["Senior Technical Program Manager - API Security - TLV","Akamai Technologies","תל אביב-יפו",-1,"field"],["Engineering Project Manager","DRS RADA Technologies","נתניה",-1,"location"],["Project Management Team Lead","Buildots","תל אביב-יפו",-1,"seniority"],["Board Design / Hardware Project Manager","CyberInt","Tel Aviv-Yafo",-1,"field"],["Senior Software Engineer & Scrum Master","Applied Materials","Rehovot",-1,"field"],["Technical Release Manager (Cortex Content)","Chronosphere","Tel Aviv-Yafo",-1,"field"],["Technical Program Manager","Quantum Machines","תל אביב-יפו",-1,"field"],["Senior Project Manager","Comda","תל אביב-יפו",-1,"field"],["Implementation Project Manager","Priority Software","ראש העין",-1,"field"],["Senior Project Manager #1365","RAD","תל אביב-יפו",-1,"field"],["Senior Technical Project Manager (Autonomous Driving)","Mobileye","Petah Tikva",-1,"field"],["Director, Software Technical Program Management","NVIDIA","Yokneam",-1,"seniority"],["Senior Program Manager, Networking Clusters","NVIDIA","Yokneam",-1,"field"],["Senior Customer Program Manager - OEMs","NVIDIA","Tel Aviv",-1,"seniority"],["Technical Program Manager - Growth Platforms","Meta","תל אביב-יפו",-1,"field"],["Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security","Microsoft","הרצליה",-1,"seniority"],["Senior Software Technical Program Manager","NVIDIA","Yokneam",-1,"seniority"]];
+const fbKey=(c,t)=>normC(c)+'|'+normT(t);
+const fbHid=j=>FBK.has(fbKey(j.c,j.t));
+function buildModel(){const M={tok:{},tc:{},co:{},loc:{},sen:{},n:0},ign=new Set(MARKS.ign||[]),fb=MARKS.fb||{},JI=new Map(JOBS.map(j=>[j.id,j]));
+  const add=(m,w,why)=>{if(!m||!m.t)return;M.n++;const co=normC(m.c);
+    if(why==='company'){if(!ign.has('co:'+co))M.co[co]=(M.co[co]||0)+w*3;return}
+    if(why==='location'){const c=cityOf(m.l);if(c&&!ign.has('loc:'+c))M.loc[c]=(M.loc[c]||0)+w*3;return}
+    if(why==='seniority'){for(const s of SEN)if(s.re.test(m.t)&&!ign.has('sen:'+s.k))M.sen[s.k]=(M.sen[s.k]||0)+w*3;return}
+    const T=toks(m.t).filter(t=>!ign.has(t));for(const t of T){M.tok[t]=(M.tok[t]||0)+w;M.tc[t]=(M.tc[t]||0)+(T.length===1?2:1)}
+    if(w>0&&!ign.has('co:'+co))M.co[co]=(M.co[co]||0)+w*0.5};
+  for(const [id,f] of Object.entries(fb))add(f.t?f:JI.get(id),f.v>0?1:-1.5,f.why);
+  for(const id in (MARKS.applied||{}))add(JI.get(id),0.7);
+  for(const id in (MARKS.hidden||{}))if(!fb[id])add(JI.get(id),-0.5);
+  LM=M;FBK=new Set(Object.values(fb).filter(f=>f.v<0&&f.t).map(f=>fbKey(f.c,f.t)))}
+function learnFit(j,r){if(!LM.n)return r;let adj=0;const why=[];
+  const co=LM.co[normC(j.c)];if(co<=-2){adj-=40;why.push('חברה שסימנת 👎')}else if(co>=1)adj+=3;
+  const c=cityOf(j.l);if(LM.loc[c]<=-2){adj-=20;why.push('מיקום: '+c)}
+  for(const s of SEN)if(s.re.test(j.t)&&LM.sen[s.k]<=-2){adj-=15;why.push('בכירות: '+s.l)}
+  let ta=0,best=null;for(const t of toks(j.t)){const w=LM.tok[t];if(w==null||(LM.tc[t]||0)<2)continue;const v=Math.max(-3,Math.min(2,w));ta+=v;if(!best||Math.abs(v)>Math.abs(best.v))best={t,v}}
+  ta=Math.max(-6,Math.min(3,ta));if(Math.abs(ta)>=1){adj+=Math.round(ta*4);if(best)why.push('המילה "'+best.t+'"')}
+  if(!adj)return r;
+  return {...r,score:Math.max(10,Math.min(95,r.score+adj)),gap:[r.gap,(adj<0?'↓ ':'↑ ')+'למדתי מהסימונים שלך: '+why.join(', ')].filter(Boolean).join(' · '),learn:adj}}
+function drawLearn(){const el=$('learn');if(!el)return;if(LMd){LMd=false;buildModel()}const items=[];
+  for(const [t,w] of Object.entries(LM.tok))if(Math.abs(w)>=1&&(LM.tc[t]||0)>=2)items.push([t,w,t]);
+  for(const [c,w] of Object.entries(LM.co))if(w<=-2)items.push(['חברה: '+c,w,'co:'+c]);
+  for(const [c,w] of Object.entries(LM.loc))if(w<=-2)items.push(['מיקום: '+c,w,'loc:'+c]);
+  for(const s of SEN)if(LM.sen[s.k]<=-2)items.push(['בכירות: '+s.l,LM.sen[s.k],'sen:'+s.k]);
+  items.sort((a,b)=>a[1]-b[1]);
+  el.innerHTML=items.length?items.slice(0,40).map(([l,w,k])=>'<button type="button" class="chip'+(w<0?' w':'')+'" data-ign="'+esc(k)+'" title="לחיצה שוכחת את זה">'+(w<0?'↓ ':'↑ ')+esc(l)+' ✕</button>').join(''):'<span class="hint wide">עוד לא למדתי כלום. 👍/👎 על משרות מלמדים אותי.</span>'}
+const pickRow=()=>'<div class="wpk">למה לא מתאים? '+WHY.map(([k,l])=>'<button type="button" data-why="'+k+'">'+l+'</button>').join('')+'</div>';
+function persistMarks(){if(!db){status('אין חיבור לשמירה — הסימון יישאר רק עד רענון הדף.');return}saveMarks().catch(err=>status('הסימון לא נשמר ('+(err&&err.code||'שגיאה')+'). נסי שוב בעוד רגע.'))}
+function vote(id,v,why){const j=JOBS.find(x=>x.id===id),fb={...(MARKS.fb||{})},hidden={...(MARKS.hidden||{})};
+  if(!v)delete fb[id];else fb[id]={v,why:why||'',t:j?j.t:'',c:j?j.c:'',l:j?j.l||'':'',at:Date.now()};
+  if(v<0)hidden[id]=Date.now();
+  MARKS={...MARKS,fb,hidden};PICK=null;LMd=true;render();persistMarks()}
+function fitOf(j){const d=OWNER&&DIGEST&&DIGEST.items&&DIGEST.items.find(x=>x.id===j.id);if(d)return {score:d.fit,why:d.why,gap:d.gap,by:'סיכום הבוקר'};const a=AI[j.id];if(a)return {score:a.score,why:a.why,gap:(a.cons||[]).join(' · '),by:'ניתוח'};return learnFit(j,quickFit(j))}
+function row(j){
+  const f=fitOf(j),u=safeUrl(j.u),ap=appFor(j);
+  const cls=!f?'none':f.score>=70?'':f.score>=50?'mid':'low';
+  let banner='';
+  if(ap&&ap.same)banner='<div class="app'+(bad(ap.same.s)?'':' ok')+'">'+(bad(ap.same.s)?'⛔ ':'📨 ')+'כבר הגשת למשרה הזו — '+esc(ap.same.s||'')+(ap.same.d?' · '+esc(ap.same.d):'')+'</div>';
+  else if(ap)banner='<div class="app ok">ℹ️ הגשת בעבר ל-'+esc(ap.any.c)+': '+esc(ap.any.t)+' — '+esc(ap.any.s||'')+'</div>';
+  const kn=knowAt(j);
+  if(kn.length)banner+='<div class="know">👥 '+(kn.length>1?'בקהילה: '+kn.length+' אנשים שעובדים ב-'+esc(j.c):'בקהילה: מישהו שעובד ב-'+esc(j.c))+' — '+kn.slice(0,3).map(m=>{const u=safeUrl(m.u);return (u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(m.n)+'</a>':esc(m.n))+(m.t?' ('+esc(m.t)+')':'')}).join(' · ')+(kn.length>3?' · ועוד '+(kn.length-3):'')+'</div>';
+  const chips=(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
+  const A=MARKS.applied||{},H=MARKS.hidden||{},FB=MARKS.fb||{};
+  return '<article class="job" data-id="'+esc(j.id)+'">'+
+    '<h3>'+esc(j.t)+'</h3><div class="fit '+cls+'" title="'+(f?esc(f.by):'אין עדיין ציון')+'">'+(f?(f.quick?'<small>≈</small>':'')+esc(f.score):'—')+'</div>'+
+    '<div class="meta"><span class="co">'+esc(j.c)+'</span> · '+esc(j.l||'ישראל')+(j.p?' · '+esc(String(j.p).slice(0,10)):'')+'</div>'+
+    (chips?'<div class="chips">'+chips+'</div>':'')+
+    (f&&(f.why||f.gap)?'<div class="why">'+(f.why?'✅ '+esc(f.why):'')+(f.gap?'<br>⚠️ '+esc(f.gap):'')+'</div>':'')+banner+
+    '<div class="acts">'+(u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">פתיחה ↗</a>':'')+
+      '<button data-a="applied">'+(A[j.id]?'בטל "הגשתי"':'הגשתי')+'</button>'+
+      '<button data-a="hidden">'+(H[j.id]?'החזר':'הסתרה')+'</button>'+
+      '<button class="v" data-a="up" aria-pressed="'+!!(FB[j.id]&&FB[j.id].v>0)+'" aria-label="מתאים לי" title="מתאים לי">👍</button>'+
+      '<button class="v" data-a="down" aria-pressed="'+!!(FB[j.id]&&FB[j.id].v<0)+'" aria-label="לא מתאים לי" title="לא מתאים לי">👎</button>'+
+      (sample&&CV&&(!f||f.quick)?'<button data-a="ai">🤖 ניתוח</button>':'')+'</div>'+(PICK===j.id?pickRow():'')+'</article>';
+}
+function render(){
+  if(LMd){LMd=false;buildModel()}
+  const V=view();
+  $('tabs').innerHTML=TABS.filter(t=>OWNER||t[0]!=='sheet').map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
+  $('sTop').textContent=V.top.length;$('sNew').textContent=V.new.length;$('sAll').textContent=V.all.length;
+  $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
+  $('profBtn').setAttribute('aria-pressed',tab==='profile');
+  if(tab!=='profile'&&!OWNER&&UID&&!PROF.titles.length){$('list').innerHTML='<div class="empty">ברוכים הבאים! כדי לראות משרות, פתחו את <b>הפרופיל שלי</b>, העלו קורות חיים ובחרו את התפקידים שאתם מחפשים.</div>';return}
+  if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();return}
+  if(tab==='sheet'){$('list').innerHTML=sheetView();return}
+  const L=V[tab]||[];
+  $('list').innerHTML=L.length?L.slice(0,shown).map(row).join('')+(L.length>shown?'<button class="more" id="more">עוד '+(L.length-shown)+' משרות</button>':'')
+    :'<div class="empty">'+({top:'אין עדיין המלצות להיום — הן מתעדכנות בסיכום של הבוקר.',new:'אין משרות חדשות מהסריקה האחרונה.',applied:'עוד לא סימנת משרות שהגשת אליהן.',hidden:'אין משרות מוסתרות.'}[tab]||'אין משרות שמתאימות לחיפוש.')+((tab==='new'||tab==='all')&&+$('minS').value?'<br><small>חלק מהמשרות מוסתרות בגלל הציון המינימלי — אפשר להוריד אותו למעלה.</small>':'')+'</div>';
+}
+
+// --- applications sheet view ---
+// status groups, in the order the filter shows them
+const ST=[['act','בתהליך',/תהליך|ראיון|מטלה|הצעה/],['wait','ממתינה לתשובה',/אין תשובה|הוגשה|^$/],['rej','נדחתה',/נדח/],['closed','המשרה נסגרה',/נסגר|אויש/],['unk','לא ברור',/./]];
+const stOf=r=>(ST.find(x=>x[2].test(r.s))||ST[4])[0];
+let sf=(()=>{try{return localStorage.getItem('jr_sf')||'all'}catch(e){return 'all'}})();
+const pd=x=>{const m=String(x||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);if(!m)return 0;const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()};
+function sheetView(){
+  if(!ROWS.length)return '<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
+  const q=normT($('q').value);
+  const base=ROWS.filter(r=>!q||normT(r.c+' '+r.t+' '+r.s+' '+r.n).includes(q));
+  const cnt={all:base.length};for(const r of base){const k=stOf(r);cnt[k]=(cnt[k]||0)+1}
+  const rows=base.filter(r=>sf==='all'||stOf(r)===sf).sort((a,b)=>(pd(b.u)||pd(b.d))-(pd(a.u)||pd(a.d))||b.k-a.k);
+  const f='<div class="sf" role="group" aria-label="סינון לפי סטטוס">'+[['all','הכל']].concat(ST.map(x=>[x[0],x[1]])).filter(([k])=>k==='all'||cnt[k]).map(([k,n])=>
+    '<button data-sf="'+k+'" class="st-'+k+'" aria-pressed="'+(sf===k)+'">'+n+' <i>'+(cnt[k]||0)+'</i></button>').join('')+'</div>';
+  const card=r=>{const k=stOf(r),lbl=r.s||'הוגשה';
+    return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+esc(lbl)+'</span></div>'+
+      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+'</div>'+
+      (r.i?'<div class="ap-i">ראיונות: '+esc(r.i)+'</div>':'')+
+      (r.n?'<details><summary>הערות</summary><p>'+esc(r.n).replace(/\n/g,'<br>')+'</p></details>':'')+'</article>'};
+  return f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
+}
+// --- events ---
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;shown=40;try{history.replaceState(null,'','#'+tab)}catch(x){location.hash=tab}render()});
+addEventListener('hashchange',()=>{const t=location.hash.slice(1);if(okTab(t)&&t!==tab){tab=t;render()}});
+$('q').addEventListener('input',()=>{shown=40;render()});
+try{const v=localStorage.getItem('jr_sort');if(v)$('sort').value=v}catch(e){}
+$('sort').addEventListener('change',()=>{try{localStorage.setItem('jr_sort',$('sort').value)}catch(e){}shown=40;render()});
+try{const v=localStorage.getItem('jr_min');if(v!==null)$('minS').value=v}catch(e){}
+$('minS').addEventListener('change',()=>{try{localStorage.setItem('jr_min',$('minS').value)}catch(e){}shown=40;render()});
+$('center').addEventListener('change',()=>{try{localStorage.setItem('jr_center',$('center').checked?'1':'0')}catch(e){}render()});
+$('profBtn').addEventListener('click',()=>{tab='profile';try{history.replaceState(null,'','#profile')}catch(x){location.hash='profile'}render();$('list').scrollIntoView({block:'start'})});
+$('mine').addEventListener('change',()=>{try{localStorage.setItem('jr_mine',$('mine').checked?'1':'0')}catch(e){}shown=40;render()});
+$('list').addEventListener('submit',e=>{if(e.target.id==='pf'){e.preventDefault();saveProfile()}});
+$('list').addEventListener('input',e=>{if(e.target.id==='pfCv'){pfDirty=true;FNAME='';$('pfSk').innerHTML=skHtml(cvSkills(e.target.value));if(!$('pfY').value){const y=cvYears(e.target.value);if(y)$('pfY').value=y}}else if(e.target.closest&&e.target.closest('#pf'))pfDirty=true});
+$('list').addEventListener('change',async e=>{
+  if(e.target.id!=='pfFile')return;const f=e.target.files[0];if(!f)return;pfMsg('קורא את הקובץ…');
+  try{const t=/pdf/i.test(f.type)||/\.pdf$/i.test(f.name)?await pdfText(await f.arrayBuffer()):await f.text();
+    if(!t||t.length<100){pfMsg('לא הצלחתי לחלץ טקסט מהקובץ (אולי זה PDF סרוק) — אפשר להדביק את הטקסט בתיבה.');return}
+    $('pfCv').value=t;FNAME=f.name;pfDirty=true;$('pfSk').innerHTML=skHtml(cvSkills(t));const y=cvYears(t);if(y)$('pfY').value=y;
+    pfMsg('הקובץ נקרא ✓ בדקי את הטקסט ולחצי "שמירה".')}
+  catch(err){pfMsg('לא הצלחתי לקרוא את הקובץ — אפשר להדביק את הטקסט בתיבה.')}
+});
+$('list').addEventListener('click',async e=>{
+  if(e.target.id==='more'){shown+=40;render();return}
+  const fb=e.target.closest('button[data-sf]');if(fb){sf=fb.dataset.sf;try{localStorage.setItem('jr_sf',sf)}catch(x){}render();return}
+  const wb=e.target.closest('button[data-why]');if(wb){vote(wb.closest('.job').dataset.id,-1,wb.dataset.why);return}
+  const ig=e.target.closest('button[data-ign]');if(ig){MARKS={...MARKS,ign:[...new Set([...(MARKS.ign||[]),ig.dataset.ign])]};LMd=true;drawLearn();persistMarks();return}
+  if(e.target.id==='lreset'){const r=e.target;if(r.dataset.sure!=='1'){r.dataset.sure='1';r.textContent='בטוחה? לחיצה נוספת מוחקת את כל הלמידה';return}
+    r.dataset.sure='';r.textContent='איפוס הלמידה';MARKS={...MARKS,fb:{},ign:[]};LMd=true;drawLearn();persistMarks();return}
+  const b=e.target.closest('button[data-a]');if(!b)return;const id=b.closest('.job').dataset.id,a=b.dataset.a;
+  if(a==='ai')return analyze(id,b);
+  if(a==='up'){const f=(MARKS.fb||{})[id];vote(id,f&&f.v>0?0:1);return}
+  if(a==='down'){const f=(MARKS.fb||{})[id];if(f&&f.v<0){vote(id,0);return}PICK=PICK===id?null:id;render();return}
+  const m={...MARKS,hidden:{...(MARKS.hidden||{})},applied:{...(MARKS.applied||{})}};
+  if(m[a][id])delete m[a][id];else m[a][id]=Date.now();
+  // "החזר" on a job hidden by a 👎 (also one copied from the Cloudflare site) removes that 👎
+  if(a==='hidden'&&!m.hidden[id]){const j=JOBS.find(x=>x.id===id);if(j){const k=fbKey(j.c,j.t),fb={...(m.fb||{})};for(const [x,f] of Object.entries(fb))if(f.v<0&&f.t&&fbKey(f.c,f.t)===k)delete fb[x];m.fb=fb}}
+  MARKS=m;LMd=true;render();
+  if(!db){status('אין חיבור לשמירה — הסימון יישאר רק עד רענון הדף.');return}
+  try{await saveMarks()}catch(err){status('הסימון לא נשמר ('+esc(err&&err.code||'שגיאה')+'). נסי שוב בעוד רגע.')}
+});
+let saving=Promise.resolve();
+function saveMarks(){saving=saving.then(()=>udoc('marks').set(MARKS));return saving}
+function status(t){$('status').textContent=t;$('status').hidden=!t}
+
+// --- AI fit (asks Claude from the page) ---
+async function analyze(id,btn){
+  const j=JOBS.find(x=>x.id===id);if(!j||!sample)return;btn.disabled=true;btn.textContent='מנתח…';
+  try{
+    const r=await sample.json('You assess a candidate against a job in the Israeli tech industry, like an experienced recruiter. Only the job title, company, location and a few detected skills are known (no full description) — say so if it limits the judgement. Return JSON only: {"score":0-100,"why":"one short Hebrew sentence on what matches","cons":["up to 2 short Hebrew gaps"]}.\n\nJOB: '+j.t+' at '+j.c+' ('+(j.l||'Israel')+'). Detected skills: '+((j.k||[]).join(', ')||'none')+(j.y?'. Years required: '+j.y:'')+'\n\nCANDIDATE CV:\n'+CV.slice(0,9000),{modelTier:'quick'});
+    const s=Math.max(0,Math.min(100,Math.round(+r.score||0)));
+    AI={...AI,[id]:{score:s,why:String(r.why||'').slice(0,200),cons:(Array.isArray(r.cons)?r.cons:[]).map(x=>String(x).slice(0,80)).slice(0,2)}};
+    render(); if(db) udoc('ai').set({scores:AI}).catch(()=>{});
+  }catch(e){btn.disabled=false;btn.textContent='🤖 ניתוח';status(e&&e.code==='rate_limited'?'יותר מדי ניתוחים ברצף — נסי שוב בעוד דקה.':'הניתוח לא הצליח כרגע.')}
+}
+
+// --- data ---
+let mcpState='loading';
+(async()=>{
+  const timer=setTimeout(()=>{if(!JOBS.length)status('הנתונים עדיין לא זמינים — אם זה נמשך, ייתכן שהסריקה הראשונה עוד לא נטענה לדף.')},10000);
+  db=await jrUse('db');
+  const usr=await jrUse('user');
+  OWNER=usr?!!(await Promise.resolve(usr.isOwner()).catch(()=>false)):false;UID=usr&&!OWNER?await Promise.resolve(usr.id()).catch(()=>''):'';
+  if(db&&!OWNER&&!UID){clearTimeout(timer);status('לא הצלחתי לזהות את המשתמש — צריך להיות מחוברים ל-claude.ai.');return}
+  if(!OWNER){PROF={titles:[],years:0};if(tab==='sheet')tab='top'}
+  if(!db){clearTimeout(timer);status('צריך להיות מחוברת ל-claude.ai כדי לראות את המשרות.');return}
+  // jobs arrive as one document per scan run (days/<run>: the jobs that run added) minus feed/gone (jobs that closed)
+  let DAYS=[],GONE={},gotDays=false;
+  const assemble=()=>{LMd=true;if(ALL){WAS={};JOBS=ALL;clearTimeout(timer);status('');render();return}const m=new Map();for(const d of DAYS)for(const j of (d.jobs||[]))m.set(j.id,{...j,_r:d.run});
+    WAS={};for(const j of m.values())if(j.was)WAS[j.id]=j.was;JOBS=[...m.values()].filter(j=>!(GONE[j.id]&&String(GONE[j.id])>=String(j._r))).sort((a,b)=>b.f-a.f);
+    if(gotDays){clearTimeout(timer);status(JOBS.length||META?'':'עוד אין משרות בדף. הן ייטענו אחרי הסריקה הראשונה והסיכום של הבוקר.')}render()};
+  if(OWNER)db.collection('days').onSnapshot(q=>{DAYS=q.docs.map(d=>d.data());if(!q.metadata.fromCache)gotDays=true;assemble()},e=>{clearTimeout(timer);status('לא ניתן לטעון את המשרות ('+(e&&e.code||'')+').')});
+  if(OWNER)db.doc('feed/gone').onSnapshot(s=>{GONE=s.exists?(s.data().ids||{}):{};assemble()},()=>{});
+  db.doc('feed/meta').onSnapshot(s=>{if(!s.exists)return;META=s.data();
+    // the full list of Israeli jobs (every title) is a file uploaded with each scan; the page filters it by the viewer's titles
+    if(META.all&&META.all.id&&META.all.id!==allId){allId=META.all.id;fetch('all.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{ALL=(d.jobs||[]).slice().sort((a,b)=>b.f-a.f);assemble()}).catch(()=>status('לא ניתן לטעון את רשימת המשרות המלאה.'))}
+    $('sub').textContent='עודכן: '+new Date(META.at).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'})+(META.note?' · '+META.note:'');render()},()=>{});
+  if(OWNER)db.doc('feed/digest').onSnapshot(s=>{DIGEST=s.exists?s.data():null;render()},()=>{});
+  udoc('marks').onSnapshot(s=>{if(s.metadata&&s.metadata.hasPendingWrites)return;const d=s.exists?s.data():{};MARKS={...d,hidden:d.hidden||{},applied:d.applied||{}};LMd=true;
+    // once: copy her 👎 votes from the Cloudflare site into the learning (only from the server copy, never a stale cache)
+    if(OWNER&&!MARKS.seeded&&!(s.metadata&&s.metadata.fromCache)){const fb={...(MARKS.fb||{})};CF_FB.forEach((x,i)=>{if(!fb['cf'+i])fb['cf'+i]={t:x[0],c:x[1],l:x[2],v:x[3],why:x[4],at:0}});MARKS={...MARKS,fb,seeded:1};saveMarks().catch(()=>{})}
+    render()},()=>{});
+  udoc('ai').onSnapshot(s=>{if(s.exists){AI=s.data().scores||{};render()}},()=>{});
+  udoc('cv').get().then(s=>{const d=s.exists?s.data():{};CV=String(d.text||'');CVK=CV?cvSkills(CV):null;CVMETA=d.source?String(d.source)+(d.at?' · '+new Date(d.at).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'}):''):'';if(tab==='profile'&&!pfDirty)$('list').innerHTML='';render()}).catch(()=>{});
+  udoc('profile').get().then(s=>{if(s.exists){const d=s.data();PROF={titles:Array.isArray(d.titles)&&d.titles.length?d.titles.map(String):SCAN_T.slice(),years:+d.years||0}}else if(!OWNER)tab='profile';if(tab==='profile'&&!pfDirty)$('list').innerHTML='';render()}).catch(()=>{});
+  db.doc('feed/community').get().then(s=>{const d=s.exists?s.data():{};if(!COMM_LIVE)COMM=commFrom(Array.isArray(d.members)?d.members:[]);render()}).catch(()=>{});
+  sample=await jrUse('sample');render();
+})();
+(async()=>{
+  const u0=await jrUse('user');if(!u0||!(await Promise.resolve(u0.isOwner()).catch(()=>false))){mcpState='off';render();return}
+  const mcp=await jrUse('mcp');
+  if(!mcp){mcpState='off';render();return}
+  // "scan now": starts the on-demand scheduled task (GitHub scan + site update + scores); the page updates itself when it ends
+  const sb=$('scanBtn'),SCAN_TASK='trig_01AKHYgasKBgdTsxyvkkBHtU';sb.style.display='';
+  const scanUpd=()=>{let t=0;try{t=+localStorage.getItem('jr_scan')||0}catch(e){}const run=t&&Date.now()-t<45*60e3&&!(META&&META.at>t);sb.disabled=!!run;sb.textContent=run?'⏳ הסריקה רצה… (10–15 דק׳)':'🔄 סריקה עכשיו'};
+  scanUpd();setInterval(scanUpd,20000);
+  sb.addEventListener('click',async()=>{if(sb.disabled)return;sb.disabled=true;sb.textContent='מתחיל סריקה…';
+    try{const inp={trigger_id:SCAN_TASK};if(typeof mcp.callTool==='function')await mcp.callTool('Claude Code Remote','fire_trigger',inp);else await (await mcp.server('Claude Code Remote')).fire_trigger(inp);
+      try{localStorage.setItem('jr_scan',String(Date.now()))}catch(e){}scanUpd();status('הסריקה התחילה. תוך 10–15 דקות הדף יתעדכן לבד ותקבלי הודעה עם המשרות החדשות.')}
+    catch(e){sb.disabled=false;sb.textContent='🔄 סריקה עכשיו';status('לא הצלחתי להפעיל את הסריקה מהדף ('+String(e&&(e.code||e.message)||'שגיאה').slice(0,60)+'). אפשר לכתוב ל-Claude "סריקה" והיא תופעל משם.')}});
+  // the community list is alive: re-read from the Google Sheet on every page load (the copy in feed/community — refreshed by the daily summary — is what other viewers see)
+  mcp.watchTool('Google Sheets','get_values',{spreadsheetId:COMM_SHEET,range:COMM_RANGE},ev=>{
+    if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];if(v.length>1){COMM=commFrom(v.slice(1));COMM_LIVE=true;render()}}
+  });
+  mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
+    if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];const h=(v[0]||[]).map(String);
+      const ix=(re,d)=>{const i=h.findIndex(x=>re.test(x));return i>=0?i:d};const C={c:ix(/חברה/,0),t:ix(/תפקיד/,1),d:ix(/תאריך הגשה/,2),s:ix(/סטטוס/,3),u:ix(/עדכון/,4),v:ix(/דרך/,5),i:ix(/ראיונות/,6),n:ix(/הערות/,7)};
+      const g=(r,k)=>String(r[C[k]]||'').trim();
+      ROWS=v.slice(1).filter(r=>r[C.c]).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n')}));mcpState='ok';render()}
+    else if(ev.type==='error'){mcpState='off';render()}
+  },{refetchInterval:600000});
+})();
+render();
+}
+</script>
+</body>
+</html>
