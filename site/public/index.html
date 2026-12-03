@@ -178,7 +178,7 @@ let CVMETA='',FNAME='',pfDirty=false;
 const P=n=>OWNER?'me/'+n:'data/users/'+UID+'/'+n;
 // viewers (view-only role) cannot write shared data, so their profile, CV and marks live in this browser; the owner keeps them in me/*
 const lsGet=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
-function udoc(n){if(OWNER)return db.doc('me/'+n);const k='jr_u_'+UID+'_'+n,rd=()=>{const v=lsGet(k);try{return v?JSON.parse(v):null}catch(e){return null}},snap=()=>{const v=rd();return {exists:!!v,data:()=>v||{},metadata:{fromCache:false,hasPendingWrites:false}}};
+function udoc(n){if(OWNER)return db.doc('me/'+n);if(window.jrStore)return window.jrStore(n);const k='jr_u_'+UID+'_'+n,rd=()=>{const v=lsGet(k);try{return v?JSON.parse(v):null}catch(e){return null}},snap=()=>{const v=rd();return {exists:!!v,data:()=>v||{},metadata:{fromCache:false,hasPendingWrites:false}}};
   return {set:async d=>{try{localStorage.setItem(k,JSON.stringify(d))}catch(e){throw {code:'storage'}}},get:async()=>snap(),onSnapshot:cb=>{setTimeout(()=>cb(snap()),0);return()=>{}}}}
 
 // a title in another field than the CV shows (e.g. Marketing Operations for a TPM) scores lower
