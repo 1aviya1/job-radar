@@ -1,5 +1,24 @@
 {
-  "titles": ["Technical Program Manager", "Program Manager", "Technical Project Manager", "Project Manager", "Delivery Manager", "Release Manager", "Operations Manager", "PMO"],
-  "queries": ["program manager", "project manager", "delivery manager", "release manager", "operations manager"],
+  "titles": [
+    "Technical Program Manager",
+    "Program Manager",
+    "Technical Project Manager",
+    "Project Manager",
+    "Delivery Manager",
+    "Release Manager",
+    "Operations Manager",
+    "PMO",
+    "R&D Operations",
+    "Product Operations",
+    "Engineering Operations",
+    "Business Operations"
+  ],
+  "queries": [
+    "program manager",
+    "project manager",
+    "delivery manager",
+    "release manager",
+    "operations manager"
+  ],
   "region": "center+"
 }
