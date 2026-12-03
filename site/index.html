@@ -183,6 +183,7 @@ function profView(){
   '<div class="sk" id="pfSk">'+skHtml(cvSkills(CV))+'</div>'+
   '<h2>התפקידים שמעניינים אותך</h2><p class="hint">משרה מוצגת כשהכותרת שלה כוללת את כל המילים של אחד מהם (למשל "Project Manager" תופס גם "Senior Project Manager" ו-"Project Management Team Lead"). שורה לכל תפקיד.</p>'+
   '<textarea id="pfT" rows="7" aria-label="תפקידים" placeholder="למשל:\nData Analyst\nBI Analyst">'+esc(PROF.titles.join('\n'))+'</textarea>'+
+  '<p class="hint" style="margin-top:10px">הצעות לפי הקורות חיים (לחיצה מוסיפה לרשימה; בסוגריים כמה משרות פתוחות יש):</p><div class="sk" id="pfSug"></div>'+
   '<label class="yr">שנות ניסיון <input type="number" id="pfY" min="0" max="40" inputmode="numeric" value="'+esc(PROF.years||cvYears(CV)||'')+'"></label>'+
   '<div class="pfa"><button type="submit" class="save">שמירה ועדכון הציונים</button><span id="pfMsg" role="status"></span></div>'+
   '<h2>🧠 מה למדתי מהסימונים שלך</h2><p class="hint">👍/👎, "הגשתי" ו"הסתרה" מעלים או מורידים את הציון המהיר של משרות דומות. לחיצה על פריט שוכחת אותו.</p><div class="sk lrn" id="learn"></div><button type="button" class="more" id="lreset">איפוס הלמידה</button>'+
@@ -210,6 +211,20 @@ async function saveProfile(){
   }catch(err){pfMsg('השמירה לא הצליחה ('+(err&&err.code||'שגיאה')+'). נסי שוב.')}
 }
 
+// --- title suggestions from the CV: roles named in it + role families its keywords point to, each checked against the open jobs ---
+const FAMS=[['Technical Program Manager',/technical program manag|\btpm\b|program manag|scrum@scale|scaled agile|multiple (engineering )?teams|\d+ engineering teams/gi],['Program Manager',/program manag|programme manag|portfolio|multiple (engineering )?teams/gi],['Technical Project Manager',/technical project manag|project manag|\bsdlc\b|r&d project/gi],['Project Manager',/project manag|project lead|managed projects|end-to-end projects/gi],['Delivery Manager',/delivery manag|delivery predictab|end-to-end delivery|project delivery/gi],['Release Manager',/release manag|release (process|cycle|train)|\bci\/cd\b/gi],['PMO',/\bpmo\b|budget control|governance|budget/gi],['Operations Manager',/operations manag|operations|operational/gi],['Business Operations Manager',/business operations|operations|kpis?|process improvement|continuous improvement/gi],['R&D Operations',/r&d|engineering operations|sdlc|engineering teams/gi],['Engineering Operations',/engineering operations|engineering teams|sdlc|jira|dashboards?/gi],['Product Operations',/product operations|product team|product/gi],['Scrum Master',/scrum master|\bscrum\b|agile/gi],['Agile Coach',/agile coach|coaching|scrum@scale|agile maturity/gi],['Implementation Manager',/implementation|onboarding|rollout|portal implementation/gi],['Product Manager',/product manag|product strategy|roadmap/gi],['Business Analyst',/business analy|requirements|process (design|redesign)/gi],['Data Analyst',/data analy|\bsql\b|dashboards?|tableau|power ?bi|looker|eazybi/gi],['Chief of Staff',/chief of staff|c-level|executives?/gi]];
+const ROLE_RX=/\b([A-Z][A-Za-z&]*(?: (?:[A-Z][A-Za-z&]*|&)){0,4} (?:Manager|Lead|Analyst|Engineer|Developer|Scrum Master|Coordinator|Specialist|Consultant|Director))\b/g;
+function jobsFor(t){const w=tw(t);return w.length?JOBS.reduce((n,j)=>{const x=new Set(tw(j.t));return n+(w.every(v=>x.has(v))?1:0)},0):0}
+function suggestTitles(cv,have){
+  const text=String(cv||'');if(text.length<80)return[];const low=text.toLowerCase(),H=new Set(have.map(normT)),out=new Map();
+  const add=(t,sc)=>{const k=normT(t);if(!k||H.has(k))return;const o=out.get(k);if(o)o.sc+=sc;else out.set(k,{t,sc})};
+  for(const m of text.matchAll(ROLE_RX)){const t=m[1].replace(/^(Replacement|Temporary|Senior|Junior)\s+/,'').trim();if(t.split(' ').length>=2&&!/maternity|leave|volunteer/i.test(t))add(t,3)}
+  for(const [t,rx] of FAMS){const n=(low.match(rx)||[]).length;if(n)add(t,Math.min(n,4))}
+  return [...out.values()].map(o=>({...o,n:jobsFor(o.t)})).filter(o=>o.n>0).sort((a,b)=>b.sc-a.sc||b.n-a.n).slice(0,10)}
+function drawSug(){const el=$('pfSug');if(!el)return;const ta=$('pfT'),cv=$('pfCv');
+  const have=ta?ta.value.split(/\n|,/).map(x=>x.trim()).filter(Boolean):PROF.titles,sg=suggestTitles(cv?cv.value:CV,have);
+  el.innerHTML=sg.length?sg.map(o=>'<button type="button" class="chip" data-sug="'+esc(o.t)+'" style="border:0;cursor:pointer;min-height:36px;font:500 14px Heebo,sans-serif">+ '+esc(o.t)+' <small>('+o.n+')</small></button>').join(''):'<span class="hint wide">'+((cv?cv.value:CV).length<80?'אחרי שיועלו קורות חיים יופיעו כאן הצעות לתפקידים.':'אין הצעות נוספות — כל התפקידים שזוהו כבר ברשימה.')+'</span>'}
+let sugT=0;const sugSoon=()=>{clearTimeout(sugT);sugT=setTimeout(drawSug,300)};
 // --- rendering ---
 let WAS={};
 const srt=L=>$('sort').value==='fit'?L.map(j=>[j,(fitOf(j)||{}).score||0]).sort((a,b)=>b[1]-a[1]||b[0].f-a[0].f).map(x=>x[0]):L;
@@ -322,7 +337,7 @@ function render(){
   $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
   $('profBtn').setAttribute('aria-pressed',tab==='profile');
   if(tab!=='profile'&&!OWNER&&UID&&!PROF.titles.length){$('list').innerHTML='<div class="empty">ברוכים הבאים! כדי לראות משרות, פתחו את <b>הפרופיל שלי</b>, העלו קורות חיים ובחרו את התפקידים שאתם מחפשים.</div>';return}
-  if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();return}
+  if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();drawSug();return}
   if(tab==='sheet'){$('list').innerHTML=sheetView();return}
   const L=V[tab]||[];
   $('list').innerHTML=L.length?(CV&&!sample?'<button class="more" id="cpAll">🤖 העתקת '+Math.min(15,L.length)+' המשרות הראשונות לניתוח ב-Claude שלי</button>':'')+L.slice(0,shown).map(row).join('')+(L.length>shown?'<button class="more" id="more">עוד '+(L.length-shown)+' משרות</button>':'')
@@ -362,16 +377,17 @@ $('center').addEventListener('change',()=>{try{localStorage.setItem('jr_center',
 $('profBtn').addEventListener('click',()=>{tab='profile';try{history.replaceState(null,'','#profile')}catch(x){location.hash='profile'}render();$('list').scrollIntoView({block:'start'})});
 $('mine').addEventListener('change',()=>{try{localStorage.setItem('jr_mine',$('mine').checked?'1':'0')}catch(e){}shown=40;render()});
 $('list').addEventListener('submit',e=>{if(e.target.id==='pf'){e.preventDefault();saveProfile()}});
-$('list').addEventListener('input',e=>{if(e.target.id==='pfCv'){pfDirty=true;FNAME='';$('pfSk').innerHTML=skHtml(cvSkills(e.target.value));if(!$('pfY').value){const y=cvYears(e.target.value);if(y)$('pfY').value=y}}else if(e.target.closest&&e.target.closest('#pf'))pfDirty=true});
+$('list').addEventListener('input',e=>{if(e.target.id==='pfT')sugSoon();if(e.target.id==='pfCv'){sugSoon();pfDirty=true;FNAME='';$('pfSk').innerHTML=skHtml(cvSkills(e.target.value));if(!$('pfY').value){const y=cvYears(e.target.value);if(y)$('pfY').value=y}}else if(e.target.closest&&e.target.closest('#pf'))pfDirty=true});
 $('list').addEventListener('change',async e=>{
   if(e.target.id!=='pfFile')return;const f=e.target.files[0];if(!f)return;pfMsg('קורא את הקובץ…');
   try{const t=/pdf/i.test(f.type)||/\.pdf$/i.test(f.name)?await pdfText(await f.arrayBuffer()):await f.text();
     if(!t||t.length<100){pfMsg('לא הצלחתי לחלץ טקסט מהקובץ (אולי זה PDF סרוק) — אפשר להדביק את הטקסט בתיבה.');return}
-    $('pfCv').value=t;FNAME=f.name;pfDirty=true;$('pfSk').innerHTML=skHtml(cvSkills(t));const y=cvYears(t);if(y)$('pfY').value=y;
+    $('pfCv').value=t;FNAME=f.name;pfDirty=true;drawSug();$('pfSk').innerHTML=skHtml(cvSkills(t));const y=cvYears(t);if(y)$('pfY').value=y;
     pfMsg('הקובץ נקרא ✓ בדקי את הטקסט ולחצי "שמירה".')}
   catch(err){pfMsg('לא הצלחתי לקרוא את הקובץ — אפשר להדביק את הטקסט בתיבה.')}
 });
 $('list').addEventListener('click',async e=>{
+  const sb=e.target.closest('button[data-sug]');if(sb){const ta=$('pfT');ta.value=(ta.value.trim()?ta.value.replace(/\s+$/,'')+'\n':'')+sb.dataset.sug;pfDirty=true;drawSug();return}
   if(e.target.id==='more'){shown+=40;render();return}
   if(e.target.id==='cpAll'){copyPrompt((view()[tab]||[]).slice(0,15));return}
   const fb=e.target.closest('button[data-sf]');if(fb){sf=fb.dataset.sf;try{localStorage.setItem('jr_sf',sf)}catch(x){}render();return}
