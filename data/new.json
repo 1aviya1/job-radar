@@ -1,6 +1,6 @@
 {
- "at": "2026-12-03T13:15:44.083Z",
- "count": 9,
+ "at": "2026-12-03T13:39:31.212Z",
+ "count": 11,
  "jobs": [
   {
    "id": "91.672",
@@ -8,8 +8,8 @@
    "c": "Claroty",
    "l": "Israel | Tel Aviv | Israel",
    "w": "center",
-   "u": "https://claroty.com/open-positions/91.672",
-   "p": "2026-12-03T13:13:23Z",
+   "u": "https://claroty.com/open-positions/91.672?-updates",
+   "p": "2026-12-03T13:39:23Z",
    "f": 1796303744083,
    "k": [
     "Agile / Scrum",
@@ -149,6 +149,17 @@
    "src": "techmap"
   },
   {
+   "id": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+   "t": "Senior Technical Operations Engineer",
+   "c": "Oracle",
+   "l": "פתח תקווה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+   "p": "2026-11-29",
+   "f": 1796266327063,
+   "src": "techmap"
+  },
+  {
    "id": "/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
    "t": "Non-Technical Project / Program Manager IV",
    "c": "Applied Materials",
@@ -212,6 +223,38 @@
    ],
    "y": 0,
    "src": "pg"
+  },
+  {
+   "id": "EF.57A",
+   "t": "Product & R&D Operations",
+   "c": "WSC Sports Technologies",
+   "l": "Israel | Ramat-Gan | Israel",
+   "w": "center",
+   "u": "https://wsc-sports.com/career/product-rd-operations/?t=1796304298532",
+   "p": "2026-12-03T13:32:34Z",
+   "f": 1796179182881,
+   "k": [
+    "Agile / Scrum",
+    "Scaled agile",
+    "Cross-functional",
+    "Planning",
+    "KPIs / metrics",
+    "Executive communication",
+    "Program management",
+    "Project management",
+    "Coaching / mentoring",
+    "People management",
+    "Jira",
+    "Dashboards / reporting",
+    "AI / GenAI",
+    "Automation",
+    "Backend",
+    "QA / testing",
+    "Operations",
+    "English"
+   ],
+   "y": 5,
+   "src": "cma"
   }
  ]
 }
