@@ -11,14 +11,20 @@
     "R&D Operations",
     "Product Operations",
     "Engineering Operations",
-    "Business Operations"
+    "Business Operations",
+    "Digital Project Manager",
+    "מנהל פרויקט",
+    "מנהלת פרויקט",
+    "מנהל פרוייקט",
+    "מנהל פרויקטים דיגיטליים"
   ],
   "queries": [
     "program manager",
     "project manager",
     "delivery manager",
     "release manager",
-    "operations manager"
+    "operations manager",
+    "digital project manager"
   ],
   "region": "center+"
 }
