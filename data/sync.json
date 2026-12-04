@@ -1,8 +1,8 @@
 {
- "at": "2026-12-03T17:43:58.052Z",
+ "at": "2026-12-04T02:43:49.764Z",
  "count": 143,
  "status": {
-  "ok": 634,
+  "ok": 652,
   "total": 772
  },
  "runs": [
@@ -3493,6 +3493,25 @@
      "q": 74
     }
    ]
+  },
+  {
+   "run": "20261204024349",
+   "add": [
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "f": 1796131876857,
+     "was": "563431015246211"
+    }
+   ],
+   "gone": [
+    "563431015246211"
+   ],
+   "best": []
   }
  ]
 }
