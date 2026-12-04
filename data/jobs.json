@@ -1,5 +1,5 @@
 {
- "at": "2026-12-03T17:43:58.052Z",
+ "at": "2026-12-04T02:43:49.764Z",
  "count": 143,
  "jobs": [
   {
@@ -40,7 +40,7 @@
    "l": "Israel | Tel Aviv | Israel",
    "w": "center",
    "u": "https://claroty.com/open-positions/91.672",
-   "p": "2026-12-03T16:00:45Z",
+   "p": "2026-12-03T19:46:41Z",
    "f": 1796303744083,
    "k": [
     "Agile / Scrum",
@@ -297,17 +297,6 @@
    "p": "2026-01-08T11:31:47.000Z",
    "f": 1796133442845,
    "src": "getro"
-  },
-  {
-   "id": "563431015246211",
-   "t": "Cybersecurity Program Manager",
-   "c": "Amdocs",
-   "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
-   "w": "center",
-   "u": "https://jobs.amdocs.com/careers/job/563431015246211",
-   "p": "2026-11-23T12:34:08.000Z",
-   "f": 1796131876857,
-   "src": "ef"
   },
   {
    "id": "3F.578",
@@ -1728,6 +1717,17 @@
    "l": "פתח תקווה",
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/principal-product-strategy-operations-manager-at-payoneer-4493683612",
+   "p": "2026-11-23",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+   "t": "Cybersecurity Program Manager",
+   "c": "Amdocs",
+   "l": "רעננה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
    "p": "2026-11-23",
    "f": 1795507081242,
    "src": "techmap"

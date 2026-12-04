@@ -4900,6 +4900,27 @@
     "B1.473",
     "recruiting.paylocity.com/Recruiting/Jobs/Details/4664848#release-manager-interactive"
    ]
+  },
+  {
+   "run": "20261204024349",
+   "at": "2026-12-04T02:43:49.764Z",
+   "added": [
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "p": "2026-11-23",
+     "f": 1796131876857,
+     "src": "techmap",
+     "was": "563431015246211"
+    }
+   ],
+   "removed": [
+    "563431015246211"
+   ]
   }
  ]
 }
