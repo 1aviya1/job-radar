@@ -1,7 +1,36 @@
 {
- "at": "2026-12-04T02:43:49.764Z",
- "count": 143,
+ "at": "2026-12-05T01:50:53.267Z",
+ "count": 144,
  "jobs": [
+  {
+   "id": "563431015246211",
+   "t": "Cybersecurity Program Manager",
+   "c": "Amdocs",
+   "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
+   "w": "center",
+   "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+   "p": "2026-11-23T12:34:08.000Z",
+   "f": 1796435453267,
+   "src": "ef"
+  },
+  {
+   "id": "search-careers.gm.com/en/jobs/jr-202625218/ssm-global-operations-coe-senior-application-support-engineer/#ssm-global-operations-coe-senior-application-support-e",
+   "t": "SSM Global Operations COE – Senior Application Support Engineer",
+   "c": "General Motors",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://search-careers.gm.com/en/jobs/jr-202625218/ssm-global-operations-coe-senior-application-support-engineer/",
+   "p": "",
+   "f": 1796435453267,
+   "k": [
+    "Marketing",
+    "Sales",
+    "Operations",
+    "Global environment"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
   {
    "id": "10.67F",
    "t": "Operations Project Manager",
@@ -40,7 +69,7 @@
    "l": "Israel | Tel Aviv | Israel",
    "w": "center",
    "u": "https://claroty.com/open-positions/91.672",
-   "p": "2026-12-03T19:46:41Z",
+   "p": "2026-12-04T13:59:49Z",
    "f": 1796303744083,
    "k": [
     "Agile / Scrum",
@@ -262,7 +291,7 @@
    "l": "Israel | Ramat-Gan | Israel",
    "w": "center",
    "u": "https://wsc-sports.com/career/product-rd-operations/",
-   "p": "2026-12-03T14:01:41Z",
+   "p": "2026-12-04T12:26:10Z",
    "f": 1796179182881,
    "k": [
     "Agile / Scrum",
@@ -304,8 +333,8 @@
    "c": "VC: Team8 (portfolio + stealth)",
    "l": "Tel Aviv, Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://team8.vc/career/team8/team8-stealth-cyber-startup-operations-employee-experience-manager/",
-   "p": "2026-12-03T11:18:48Z",
+   "u": "https://team8.vc/career/company/team8-stealth-cyber-startup-operations-employee-experience-manager/",
+   "p": "2026-12-04T19:10:43Z",
    "f": 1796131333000,
    "k": [
     "Planning",
@@ -394,8 +423,8 @@
    "c": "DealHub",
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
-   "u": "https://dealhub.io/careers/7a.47c/pmo/",
-   "p": "2026-12-03T05:38:33Z",
+   "u": "https://dealhub.io/careers/7A.47C/pmo/",
+   "p": "2026-12-04T18:57:56Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -420,7 +449,7 @@
    "l": "Israel, Petah Tikva | Petah-Tikva | Israel",
    "w": "center",
    "u": "https://www.global-e.com/careers/0b-279/",
-   "p": "2026-12-03T09:43:05Z",
+   "p": "2026-12-04T05:28:23Z",
    "f": 1796108869000,
    "k": [
     "Cross-functional",
@@ -450,8 +479,8 @@
    "c": "Sidelines",
    "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/83.E6E/seo-project-manager/all/",
-   "p": "2026-12-01T13:17:41Z",
+   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/83.E6E/seo-project-manager/all/?+VC+Forum+job+board&gh_src=Israel+VC+Forum+job+board",
+   "p": "2026-12-04T22:39:22Z",
    "f": 1796106072000,
    "k": [
     "Marketing",
@@ -529,7 +558,7 @@
    "l": "Tel Aviv | Ramat Gan | Israel",
    "w": "center",
    "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all",
-   "p": "2026-12-03T13:36:20Z",
+   "p": "2026-12-04T17:09:47Z",
    "f": 1796079369000,
    "k": [
     "Risk management",
@@ -563,7 +592,7 @@
    "l": "Modiin, Israel | Modiin | Israel",
    "w": "center",
    "u": "https://bagirasys.com/careers/co/modiin-israel/23.F61/construction-project-manager/",
-   "p": "2026-12-03T14:03:39Z",
+   "p": "2026-12-04T18:57:22Z",
    "f": 1796076734000,
    "k": [
     "Planning",
@@ -1717,17 +1746,6 @@
    "l": "פתח תקווה",
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/principal-product-strategy-operations-manager-at-payoneer-4493683612",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
-   "t": "Cybersecurity Program Manager",
-   "c": "Amdocs",
-   "l": "רעננה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
    "p": "2026-11-23",
    "f": 1795507081242,
    "src": "techmap"

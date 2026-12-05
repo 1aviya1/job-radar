@@ -4921,6 +4921,45 @@
    "removed": [
     "563431015246211"
    ]
+  },
+  {
+   "run": "20261205015053",
+   "at": "2026-12-05T01:50:53.267Z",
+   "added": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "p": "2026-11-23T12:34:08.000Z",
+     "f": 1795507081242,
+     "src": "ef",
+     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+    },
+    {
+     "id": "search-careers.gm.com/en/jobs/jr-202625218/ssm-global-operations-coe-senior-application-support-engineer/#ssm-global-operations-coe-senior-application-support-e",
+     "t": "SSM Global Operations COE – Senior Application Support Engineer",
+     "c": "General Motors",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://search-careers.gm.com/en/jobs/jr-202625218/ssm-global-operations-coe-senior-application-support-engineer/",
+     "p": "",
+     "f": 1796435453267,
+     "k": [
+      "Marketing",
+      "Sales",
+      "Operations",
+      "Global environment"
+     ],
+     "y": 0,
+     "src": "pg"
+    }
+   ],
+   "removed": [
+    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+   ]
   }
  ]
 }
