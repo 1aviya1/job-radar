@@ -1,7 +1,37 @@
 {
- "at": "2026-12-05T01:50:53.267Z",
+ "at": "2026-12-06T01:38:01.311Z",
  "count": 3,
  "jobs": [
+  {
+   "id": "/job/RehovotISR/R-D-Project-Manager_R2634004",
+   "t": "R&D Project Manager",
+   "c": "Applied Materials",
+   "l": "Rehovot,ISR",
+   "w": "center",
+   "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/R-D-Project-Manager_R2634004",
+   "p": "",
+   "f": 1796521081311,
+   "k": [
+    "Roadmap",
+    "Planning",
+    "Risk management",
+    "Budget",
+    "Resource management",
+    "Customer facing",
+    "Monday / Asana",
+    "AI / GenAI",
+    "Embedded / hardware",
+    "Semiconductors",
+    "Networking",
+    "Finance",
+    "Operations",
+    "Defense",
+    "Engineering degree",
+    "Global environment"
+   ],
+   "y": 5,
+   "src": "wd"
+  },
   {
    "id": "563431015246211",
    "t": "Cybersecurity Program Manager",
@@ -30,37 +60,6 @@
    ],
    "y": 0,
    "src": "pg"
-  },
-  {
-   "id": "10.67F",
-   "t": "Operations Project Manager",
-   "c": "Orbit",
-   "l": "Israel | Netanya | Israel",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operations-project-manager/10.67F",
-   "p": "2026-12-03T16:04:13Z",
-   "f": 1796319838052,
-   "k": [
-    "Cross-functional",
-    "Dependencies",
-    "Risk management",
-    "Project management",
-    "PMP / PMO",
-    "Customer facing",
-    "Requirements",
-    "SAP / ERP",
-    "AI / GenAI",
-    "QA / testing",
-    "Sales",
-    "Operations",
-    "Defense",
-    "Engineering degree",
-    "Industrial engineering",
-    "Global environment",
-    "English"
-   ],
-   "y": 3,
-   "src": "cma"
   }
  ]
 }

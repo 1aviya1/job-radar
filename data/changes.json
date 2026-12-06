@@ -4960,6 +4960,45 @@
    "removed": [
     "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
    ]
+  },
+  {
+   "run": "20261206013801",
+   "at": "2026-12-06T01:38:01.311Z",
+   "added": [
+    {
+     "id": "/job/RehovotISR/R-D-Project-Manager_R2634004",
+     "t": "R&D Project Manager",
+     "c": "Applied Materials",
+     "l": "Rehovot,ISR",
+     "w": "center",
+     "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/R-D-Project-Manager_R2634004",
+     "p": "",
+     "f": 1796521081311,
+     "k": [
+      "Roadmap",
+      "Planning",
+      "Risk management",
+      "Budget",
+      "Resource management",
+      "Customer facing",
+      "Monday / Asana",
+      "AI / GenAI",
+      "Embedded / hardware",
+      "Semiconductors",
+      "Networking",
+      "Finance",
+      "Operations",
+      "Defense",
+      "Engineering degree",
+      "Global environment"
+     ],
+     "y": 5,
+     "src": "wd"
+    }
+   ],
+   "removed": [
+    "/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252"
+   ]
   }
  ]
 }
