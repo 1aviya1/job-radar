@@ -1,7 +1,37 @@
 {
- "at": "2026-12-05T01:50:53.267Z",
+ "at": "2026-12-06T01:38:01.311Z",
  "count": 144,
  "jobs": [
+  {
+   "id": "/job/RehovotISR/R-D-Project-Manager_R2634004",
+   "t": "R&D Project Manager",
+   "c": "Applied Materials",
+   "l": "Rehovot,ISR",
+   "w": "center",
+   "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/R-D-Project-Manager_R2634004",
+   "p": "",
+   "f": 1796521081311,
+   "k": [
+    "Roadmap",
+    "Planning",
+    "Risk management",
+    "Budget",
+    "Resource management",
+    "Customer facing",
+    "Monday / Asana",
+    "AI / GenAI",
+    "Embedded / hardware",
+    "Semiconductors",
+    "Networking",
+    "Finance",
+    "Operations",
+    "Defense",
+    "Engineering degree",
+    "Global environment"
+   ],
+   "y": 5,
+   "src": "wd"
+  },
   {
    "id": "563431015246211",
    "t": "Cybersecurity Program Manager",
@@ -291,7 +321,7 @@
    "l": "Israel | Ramat-Gan | Israel",
    "w": "center",
    "u": "https://wsc-sports.com/career/product-rd-operations/",
-   "p": "2026-12-04T12:26:10Z",
+   "p": "2026-12-05T19:08:50Z",
    "f": 1796179182881,
    "k": [
     "Agile / Scrum",
@@ -334,7 +364,7 @@
    "l": "Tel Aviv, Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://team8.vc/career/company/team8-stealth-cyber-startup-operations-employee-experience-manager/",
-   "p": "2026-12-04T19:10:43Z",
+   "p": "2026-12-05T22:17:09Z",
    "f": 1796131333000,
    "k": [
     "Planning",
@@ -424,7 +454,7 @@
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
    "u": "https://dealhub.io/careers/7A.47C/pmo/",
-   "p": "2026-12-04T18:57:56Z",
+   "p": "2026-12-05T20:45:55Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -448,8 +478,8 @@
    "c": "Global-e",
    "l": "Israel, Petah Tikva | Petah-Tikva | Israel",
    "w": "center",
-   "u": "https://www.global-e.com/careers/0b-279/",
-   "p": "2026-12-04T05:28:23Z",
+   "u": "https://www.global-e.com/en/careers/0b-279/",
+   "p": "2026-12-05T23:29:00Z",
    "f": 1796108869000,
    "k": [
     "Cross-functional",
@@ -479,8 +509,8 @@
    "c": "Sidelines",
    "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/83.E6E/seo-project-manager/all/?+VC+Forum+job+board&gh_src=Israel+VC+Forum+job+board",
-   "p": "2026-12-04T22:39:22Z",
+   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/83.E6E/seo-project-manager/all/",
+   "p": "2026-12-05T16:21:32Z",
    "f": 1796106072000,
    "k": [
     "Marketing",
@@ -520,7 +550,7 @@
    "l": "Tel Aviv - Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://www.comeet.com/jobs/port/59.004/program-manager-marketing/FF.476",
-   "p": "2026-12-03T14:35:15Z",
+   "p": "2026-12-05T19:41:53Z",
    "f": 1796105077000,
    "k": [
     "SDLC",
@@ -558,7 +588,7 @@
    "l": "Tel Aviv | Ramat Gan | Israel",
    "w": "center",
    "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all",
-   "p": "2026-12-04T17:09:47Z",
+   "p": "2026-12-05T19:25:02Z",
    "f": 1796079369000,
    "k": [
     "Risk management",
@@ -2118,38 +2148,6 @@
    ],
    "y": 5,
    "src": "amz"
-  },
-  {
-   "id": "/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
-   "t": "Director, Software Technical Program Management",
-   "c": "NVIDIA",
-   "l": "Israel, Yokneam | Israel, Raanana | Israel, Tel Aviv | Israel",
-   "w": "center",
-   "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
-   "p": "",
-   "f": 1795392000000,
-   "k": [
-    "Cross-functional",
-    "Dependencies",
-    "Planning",
-    "Risk management",
-    "Stakeholders",
-    "Executive communication",
-    "Program management",
-    "Requirements",
-    "People management",
-    "AI / GenAI",
-    "Architecture",
-    "Embedded / hardware",
-    "Networking",
-    "Automotive",
-    "Engineering degree",
-    "Computer science",
-    "Global environment",
-    "English"
-   ],
-   "y": 5,
-   "src": "wd"
   },
   {
    "id": "5D.475",
