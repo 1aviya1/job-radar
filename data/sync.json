@@ -1,8 +1,8 @@
 {
- "at": "2026-12-06T01:38:01.311Z",
- "count": 144,
+ "at": "2026-12-07T01:44:08.325Z",
+ "count": 151,
  "status": {
-  "ok": 649,
+  "ok": 654,
   "total": 772
  },
  "runs": [
@@ -3578,6 +3578,362 @@
     {
      "id": "/job/RehovotISR/R-D-Project-Manager_R2634004",
      "q": 84
+    }
+   ]
+  },
+  {
+   "run": "20261207014408",
+   "add": [
+    {
+     "id": "4782958101",
+     "t": "Product Operations",
+     "c": "Wilco / Unframe",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://job-boards.eu.greenhouse.io/unframe/jobs/4782958101",
+     "f": 1796607848325,
+     "k": [
+      "Cross-functional",
+      "Planning",
+      "KPIs / metrics",
+      "Process improvement",
+      "Program management",
+      "Customer facing",
+      "Implementation",
+      "AI / GenAI"
+     ],
+     "y": 3
+    },
+    {
+     "id": "25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "Netanya",
+     "w": "center",
+     "u": "https://www.fetcherr.io/careers/position-25_57a",
+     "f": 1795507081242,
+     "k": [
+      "Agile / Scrum",
+      "SDLC",
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "KPIs / metrics",
+      "Process improvement",
+      "Delivery management"
+     ],
+     "y": 4,
+     "was": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A"
+    },
+    {
+     "id": "4782958101",
+     "t": "Product Operations",
+     "c": "Swish AI",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://job-boards.eu.greenhouse.io/unframe/jobs/4782958101",
+     "f": 1796607848325,
+     "k": [
+      "Cross-functional",
+      "Planning",
+      "KPIs / metrics",
+      "Process improvement",
+      "Program management",
+      "Customer facing",
+      "Implementation",
+      "AI / GenAI"
+     ],
+     "y": 3
+    },
+    {
+     "id": "sqlink.com/career/electronics-engineering/electronics-engineer/defense-project-manager/#defense-project-manager",
+     "t": "Defense Project Manager",
+     "c": "SQLink",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.sqlink.com/career/electronics-engineering/electronics-engineer/defense-project-manager/",
+     "f": 1796607848325,
+     "k": [
+      "Defense"
+     ]
+    },
+    {
+     "id": "sqlink.com/career/information-systems/project-manager/project-manager-9/#project-manager",
+     "t": "Project Manager",
+     "c": "SQLink",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.sqlink.com/career/information-systems/project-manager/project-manager-9/",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/operational-systems-engineer-fighter-pilot-navigator-at-iai-israel-aerospace-industries-4493427363",
+     "t": "Operational Systems Engineer | Fighter Pilot / Navigator",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/operational-systems-engineer-fighter-pilot-navigator-at-iai-israel-aerospace-industries-4493427363",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-infrastructure-operations-manager-at-iai-israel-aerospace-industries-4492383719",
+     "t": "Project Infrastructure & Operations Manager",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-infrastructure-operations-manager-at-iai-israel-aerospace-industries-4492383719",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/risk-compliance-operations-manager-at-nayax-4497607563",
+     "t": "Risk & Compliance Operations Manager",
+     "c": "Nayax",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/risk-compliance-operations-manager-at-nayax-4497607563",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-at-iai-israel-aerospace-industries-44",
+     "t": "מנהל/ת פרויקט תפעול",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-at-iai-israel-aerospace-industries-4495619067",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/excellent-new-product-introduction-project-manager-%D7%9E%D7%A0%D7%94%D7%9C-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%94%D7%A2%D7%91%D7%A8",
+     "t": "Excellent New Product Introduction Project Manager - מנהל פרויקט העברה מפיתוח לייצור NPI",
+     "c": "Dali Medical Devices",
+     "l": "יבנה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/excellent-new-product-introduction-project-manager-%D7%9E%D7%A0%D7%94%D7%9C-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%94%D7%A2%D7%91%D7%A8%D7%94-%D7%9E%D7%A4%D7%99%D7%AA%D7%95%D7%97-%D7%9C%D7%99%D7%99%D7%A6%D7%95%D7%A8-npi-at-dali-medical-devices-4495477477",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/data-security-product-operation-lead-at-thales-4449648769",
+     "t": "Data Security Product Operation Lead",
+     "c": "Thales",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/data-security-product-operation-lead-at-thales-4449648769",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4496404247",
+     "t": "Senior Project Manager",
+     "c": "Comda",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-project-manager-at-comda-4496404247",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4493499425"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-systems-manager-at-abra-4497163031",
+     "t": "Project & Systems Manager",
+     "c": "abra",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-systems-manager-at-abra-4497163031",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
+     "t": "Engineering Project Manager",
+     "c": "DRS RADA Technologies",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-pmo-at-biolojic-design-ltd-4497636982",
+     "t": "Project Manager / PMO",
+     "c": "Biolojic Design",
+     "l": "רחובות",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-manager-pmo-at-biolojic-design-ltd-4497636982",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-at-iai-israel-aerospace-industries-4492679984",
+     "t": "Project Manager",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-manager-at-iai-israel-aerospace-industries-4492679984",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/antenna-project-manager-at-iai-israel-aerospace-industries-4492602138",
+     "t": "Antenna Project Manager",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/antenna-project-manager-at-iai-israel-aerospace-industries-4492602138",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/airborne-weapons-project-manager-at-iai-israel-aerospace-industries-4492382833",
+     "t": "Airborne Weapons Project Manager",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/airborne-weapons-project-manager-at-iai-israel-aerospace-industries-4492382833",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
+     "t": "Project Manager",
+     "c": "IMCO Industries",
+     "l": "נשר",
+     "w": "il",
+     "u": "https://il.linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/airborne-systems-development-project-manager-at-iai-israel-aerospace-industries-4492378992",
+     "t": "Airborne Systems Development Project Manager",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/airborne-systems-development-project-manager-at-iai-israel-aerospace-industries-4492378992",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-management-team-leader-at-drs-rada-technologies-4491715845",
+     "t": "Project Management Team Leader",
+     "c": "DRS RADA Technologies",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-management-team-leader-at-drs-rada-technologies-4491715845",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/commercial-project-manager-cdmo-at-padagis-llc-4497312433",
+     "t": "Commercial Project Manager -- CDMO",
+     "c": "Padagis",
+     "l": "שוהם",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/commercial-project-manager-cdmo-at-padagis-llc-4497312433",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technology-project-manager-at-netline-communications-technologies-nct-4482114094",
+     "t": "Technology Project Manager",
+     "c": "Netline",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/technology-project-manager-at-netline-communications-technologies-nct-4482114094",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4492600137",
+     "t": "Project Quality Manager",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4492600137",
+     "f": 1796607848325
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4444277385",
+     "t": "Senior Technical Operations Engineer",
+     "c": "Oracle",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4444277385",
+     "f": 1796266327063,
+     "was": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858"
+    },
+    {
+     "id": "tm:comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B",
+     "t": "Customer Project Manager",
+     "c": "LiveU",
+     "l": "כפר סבא",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B",
+     "f": 1796266327063,
+     "was": "7E.57B"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "f": 1794326942000,
+     "was": "1970393557054001"
+    },
+    {
+     "id": "tm:comeet.com/jobs/ai21/E6.001/technical-project-manager---post-training/95.47D",
+     "t": "Technical Project Manager - Post training",
+     "c": "AI21 Labs",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/ai21/E6.001/technical-project-manager---post-training/95.47D",
+     "f": 1796065550000,
+     "was": "95.47D"
+    }
+   ],
+   "gone": [
+    "search-careers.gm.com/en/jobs/jr-202625218/ssm-global-operations-coe-senior-application-support-engineer/#ssm-global-operations-coe-senior-application-support-e",
+    "7E.57B",
+    "tm:linkedin.com/jobs/view/risk-and-compliance-operations-manager-at-nayax-4497607563",
+    "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+    "95.47D",
+    "tm:linkedin.com/jobs/view/product-operation-lead-at-thales-4449648769",
+    "tm:linkedin.com/jobs/view/executive-assistant-project-management-at-hp-4487561762",
+    "tm:linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
+    "tm:comeet.com/jobs/drivenets/72.006/hardware-project-manager--ai-data-center/B1.473",
+    "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+    "tm:linkedin.com/jobs/view/staff-product-operations-manager-fintech-at-deel-4473184878",
+    "tm:linkedin.com/jobs/view/technical-program-manager-at-pango-4485455716",
+    "tm:linkedin.com/jobs/view/implementation-project-manager-at-priority-software-4485860078",
+    "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4493499425",
+    "tm:linkedin.com/jobs/view/r-d-and-npi-project-manager-medical-devices-%D7%9E%D7%A0%D7%94%D7%9C-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%A4%D7%99%D7%AA%D7%95%D7%97-",
+    "tm:linkedin.com/jobs/view/senior-project-manager-pmo-at-biolojic-design-ltd-4486395231",
+    "tm:linkedin.com/jobs/view/technical-salesforce-project-manager-at-payoneer-4487515430",
+    "tm:linkedin.com/jobs/view/sales-operations-manager-at-coolautomation-4476732777",
+    "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+    "1970393557054001",
+    "c1b1b08c-eb05-46d1-bc85-a1d6098e8599"
+   ],
+   "best": [
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-pmo-at-biolojic-design-ltd-4497636982",
+     "q": 72
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
+     "q": 66
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-at-iai-israel-aerospace-industries-4492679984",
+     "q": 66
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-management-team-leader-at-drs-rada-technologies-4491715845",
+     "q": 66
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/commercial-project-manager-cdmo-at-padagis-llc-4497312433",
+     "q": 66
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technology-project-manager-at-netline-communications-technologies-nct-4482114094",
+     "q": 66
+    },
+    {
+     "id": "4782958101",
+     "q": 63
+    },
+    {
+     "id": "4782958101",
+     "q": 63
     }
    ]
   }
