@@ -1,17 +1,11 @@
 {
- "at": "2026-12-08T01:43:21.615Z",
- "count": 150,
+ "at": "2026-12-08T14:43:15.536Z",
+ "count": 155,
  "status": {
-  "ok": 648,
+  "ok": 654,
   "total": 772
  },
  "runs": [
-  {
-   "run": "20261201080247",
-   "add": [],
-   "gone": [],
-   "best": []
-  },
   {
    "run": "20261201080709",
    "add": [
@@ -2267,6 +2261,146 @@
     {
      "id": "33.67C",
      "q": 80
+    }
+   ]
+  },
+  {
+   "run": "20261208144315",
+   "add": [
+    {
+     "id": "04.677",
+     "t": "Operations Project Manager",
+     "c": "Cognyte",
+     "l": "Israel, Herzliya",
+     "w": "center",
+     "u": "https://www.cognyte.com/careers/04.677/operations-project-manager/",
+     "f": 1796740995536,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Executive communication",
+      "Process improvement"
+     ],
+     "y": 3
+    },
+    {
+     "id": "9E.667",
+     "t": "QA & Operations Manager",
+     "c": "SuperPlay",
+     "l": "Tel-Aviv, Israel",
+     "w": "center",
+     "u": "https://www.superplay.co/careers-position/9E.667/",
+     "f": 1796740995536,
+     "k": [
+      "Multiple teams",
+      "KPIs / metrics",
+      "Process improvement",
+      "Implementation",
+      "Jira",
+      "Confluence",
+      "Excel",
+      "Salesforce / CRM"
+     ]
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+     "t": "Senior Software Technical Program Manager",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+     "f": 1796740995536,
+     "k": [
+      "Agile / Scrum",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Program management",
+      "Project management",
+      "Requirements",
+      "AI / GenAI"
+     ]
+    },
+    {
+     "id": "4734664006",
+     "t": "Sales Operations Manager ",
+     "c": "Perion",
+     "l": "Tel Aviv, Israel",
+     "w": "center",
+     "u": "https://job-boards.greenhouse.io/perionnetworkltd/jobs/4734664006",
+     "f": 1796740995536,
+     "k": [
+      "Cross-functional",
+      "Stakeholders",
+      "Executive communication",
+      "Dashboards / reporting",
+      "Power BI / Tableau",
+      "Excel",
+      "Salesforce / CRM",
+      "AI / GenAI"
+     ]
+    },
+    {
+     "id": "dc67c44e-423c-4d47-9405-e8ec95ac4868",
+     "t": "AI Marketing Operations Manager",
+     "c": "CYE",
+     "l": "Herzliya, Israel",
+     "w": "center",
+     "u": "https://jobs.lever.co/CYE/dc67c44e-423c-4d47-9405-e8ec95ac4868",
+     "f": 1796740995536,
+     "k": [
+      "Roadmap",
+      "Risk management",
+      "Stakeholders",
+      "Vendor management",
+      "Requirements",
+      "Dashboards / reporting",
+      "Salesforce / CRM",
+      "AI / GenAI"
+     ],
+     "y": 2
+    },
+    {
+     "id": "way.security/careers/marketing-operations-data-analytics-manager#marketing-operations-data-analytics-manager",
+     "t": "Marketing Operations & Data Analytics Manager",
+     "c": "Way Security",
+     "l": "Marketing Operations & Data Analytics Manager Marketing Tel Aviv, Israel Hybrid",
+     "w": "center",
+     "u": "https://www.way.security/careers/marketing-operations-data-analytics-manager",
+     "f": 1796136195536,
+     "k": [
+      "Data analysis",
+      "Marketing",
+      "Operations"
+     ]
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-management-team-lead-at-buildots-4490422508",
+     "t": "Project Management Team Lead",
+     "c": "Buildots",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-management-team-lead-at-buildots-4490422508",
+     "f": 1796053614000,
+     "was": "0A.27C"
+    }
+   ],
+   "gone": [
+    "10.67F",
+    "0A.27C"
+   ],
+   "best": [
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+     "q": 94
+    },
+    {
+     "id": "04.677",
+     "q": 74
     }
    ]
   }
