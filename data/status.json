@@ -1,8 +1,8 @@
 {
- "at": "2026-12-08T15:23:44.522Z",
- "ok": 653,
+ "at": "2026-12-08T15:37:43.457Z",
+ "ok": 661,
  "total": 772,
- "seconds": 687,
+ "seconds": 709,
  "companies": [
   {
    "n": "Wix",
@@ -838,11 +838,11 @@
   },
   {
    "n": "Unity (ironSource)",
-   "src": "gh:unity3d",
+   "src": "pg:https://unity.com/careers",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "HTTP 404"
+   "err": "careers page found (https://unity.com/careers) — checked in the browser from the next run"
   },
   {
    "n": "Moon Active",
@@ -928,7 +928,7 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 361,
+   "total": 360,
    "il": 3,
    "err": ""
   },
@@ -950,11 +950,11 @@
   },
   {
    "n": "Akamai",
-   "src": "oc:jobs.akamai.com/CX_1",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "HTTP 403"
+   "src": "oc:fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
+   "ok": true,
+   "total": 11,
+   "il": 11,
+   "err": ""
   },
   {
    "n": "NVIDIA",
@@ -1136,7 +1136,7 @@
    "n": "Checkmarx",
    "src": "cm:checkmarx/C0.008",
    "ok": true,
-   "total": 17,
+   "total": 16,
    "il": 1,
    "err": ""
   },
@@ -1560,8 +1560,8 @@
    "n": "Nucleai",
    "src": "pg:https://nucleai.ai/careers/",
    "ok": true,
-   "total": 1,
-   "il": 1,
+   "total": 0,
+   "il": 0,
    "err": ""
   },
   {
@@ -1575,10 +1575,10 @@
   {
    "n": "Factify",
    "src": "pg:https://www.factify.com/careers",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "Cyberbit",
@@ -1591,10 +1591,10 @@
   {
    "n": "Silentium",
    "src": "pg:https://www.silentium.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Jifiti",
@@ -1943,10 +1943,10 @@
   {
    "n": "Toga Networks",
    "src": "pg:http://toga-jobs.hunterhrms.com/",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "ok": true,
+   "total": 20,
+   "il": 20,
+   "err": ""
   },
   {
    "n": "DoiT",
@@ -2296,7 +2296,7 @@
    "n": "Chargeflow",
    "src": "cm:chargeflow/29.001",
    "ok": true,
-   "total": 5,
+   "total": 6,
    "il": 1,
    "err": ""
   },
@@ -2688,7 +2688,7 @@
    "n": "Elastic Technologies Israel",
    "src": "gh:elastic",
    "ok": true,
-   "total": 363,
+   "total": 362,
    "il": 4,
    "err": ""
   },
@@ -3399,10 +3399,10 @@
   {
    "n": "EverC",
    "src": "pg:https://www.everc.com/careers",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "Eltek",
@@ -3415,10 +3415,10 @@
   {
    "n": "Diagnostic Robotics",
    "src": "pg:https://diagnosticrobotics.com/careers",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "hiSky SCS",
@@ -3951,10 +3951,10 @@
   {
    "n": "ART Medical",
    "src": "pg:https://artmedical.com/usa/careers/",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "Tribu",
@@ -4031,10 +4031,10 @@
   {
    "n": "Espro Acoustiguide",
    "src": "pg:https://acoustiguide.com/careers/",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "CommScope",
@@ -4288,7 +4288,7 @@
    "n": "Magic Software Enterprises",
    "src": "cma:19.00F/91F36BA52172D9B0247C247C5217247C2D9B",
    "ok": true,
-   "total": 35,
+   "total": 36,
    "il": 0,
    "err": ""
   },
@@ -4369,7 +4369,7 @@
    "src": "pg:https://www.ibm.com/careers/search",
    "ok": true,
    "total": 1,
-   "il": 0,
+   "il": 1,
    "err": ""
   },
   {
@@ -4839,10 +4839,10 @@
   {
    "n": "AstraZeneca",
    "src": "pg:https://fusionpharma.com/careers/",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "Shinez",
@@ -4951,10 +4951,10 @@
   {
    "n": "Medcase",
    "src": "pg:https://www.medcase.health/jobs",
-   "ok": false,
-   "total": 0,
+   "ok": true,
+   "total": 12,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "Shopic",
@@ -5119,10 +5119,10 @@
   {
    "n": "VC: TLV Partners",
    "src": "getro:jobs.tlv.partners",
-   "ok": true,
+   "ok": false,
    "total": 63,
    "il": 63,
-   "err": ""
+   "err": "timeout"
   },
   {
    "n": "VC: IBEX Investors",
@@ -5200,8 +5200,8 @@
    "n": "VC: JVP",
    "src": "pg:https://jobs.jvpvc.com/jobs",
    "ok": true,
-   "total": 38,
-   "il": 13,
+   "total": 36,
+   "il": 12,
    "err": ""
   },
   {
@@ -6111,10 +6111,10 @@
   {
    "n": "Zengo",
    "src": "pg:https://zengo.com/careers/",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": ""
   },
   {
    "n": "Aryon Security",

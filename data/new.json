@@ -1,6 +1,6 @@
 {
- "at": "2026-12-08T15:23:44.522Z",
- "count": 9,
+ "at": "2026-12-08T15:37:43.457Z",
+ "count": 10,
  "jobs": [
   {
    "id": "04.677",
@@ -272,6 +272,41 @@
    "k": [],
    "y": 0,
    "src": "pg"
+  },
+  {
+   "id": "4168",
+   "t": "Senior Technical Program Manager - API Security - TLV",
+   "c": "Akamai",
+   "l": "Israel | Israel",
+   "w": "il",
+   "u": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4168",
+   "p": "2026-12-08",
+   "f": 1796688000000,
+   "k": [
+    "Agile / Scrum",
+    "SDLC",
+    "Cross-functional",
+    "Planning",
+    "Risk management",
+    "KPIs / metrics",
+    "Resource management",
+    "Process improvement",
+    "Customer facing",
+    "Jira",
+    "Confluence",
+    "AI / GenAI",
+    "Data analysis",
+    "Backend",
+    "Cloud (AWS/GCP/Azure)",
+    "Cybersecurity",
+    "Sales",
+    "Finance",
+    "Operations",
+    "Engineering degree",
+    "Computer science"
+   ],
+   "y": 5,
+   "src": "oc"
   }
  ]
 }
