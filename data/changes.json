@@ -1,12 +1,6 @@
 {
  "runs": [
   {
-   "run": "20261201080247",
-   "at": "2026-12-01T08:02:47.989Z",
-   "added": [],
-   "removed": []
-  },
-  {
    "run": "20261201080709",
    "at": "2026-12-01T08:07:09.031Z",
    "added": [
@@ -2954,6 +2948,208 @@
     "C8.37D",
     "7a18d063-b888-40cd-accb-a144017115f8",
     "99370133"
+   ]
+  },
+  {
+   "run": "20261208144315",
+   "at": "2026-12-08T14:43:15.536Z",
+   "added": [
+    {
+     "id": "04.677",
+     "t": "Operations Project Manager",
+     "c": "Cognyte",
+     "l": "Israel, Herzliya | Herzliya | Israel",
+     "w": "center",
+     "u": "https://www.cognyte.com/careers/04.677/operations-project-manager/",
+     "p": "2026-12-08T13:06:56Z",
+     "f": 1796740995536,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Executive communication",
+      "Process improvement",
+      "Program management",
+      "Customer facing",
+      "Dashboards / reporting",
+      "Data analysis",
+      "Cybersecurity",
+      "Finance",
+      "Operations",
+      "Defense",
+      "Global environment",
+      "English"
+     ],
+     "y": 3,
+     "src": "cm"
+    },
+    {
+     "id": "9E.667",
+     "t": "QA & Operations Manager",
+     "c": "SuperPlay",
+     "l": "Tel-Aviv, Israel | Tel Aviv-Yafo | Israel",
+     "w": "center",
+     "u": "https://www.superplay.co/careers-position/9E.667/",
+     "p": "2026-12-08T14:18:08Z",
+     "f": 1796740995536,
+     "k": [
+      "Multiple teams",
+      "KPIs / metrics",
+      "Process improvement",
+      "Implementation",
+      "Jira",
+      "Confluence",
+      "Excel",
+      "Salesforce / CRM",
+      "Monday / Asana",
+      "Data analysis",
+      "SQL",
+      "Statistics",
+      "Backend",
+      "Mobile",
+      "QA / testing",
+      "Operations",
+      "Gaming",
+      "Engineering degree",
+      "Industrial engineering",
+      "Computer science",
+      "Global environment",
+      "English"
+     ],
+     "y": 0,
+     "src": "cma"
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+     "t": "Senior Software Technical Program Manager",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam | Israel, Raanana | Israel",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+     "p": "2026-12-08",
+     "f": 1796740995536,
+     "k": [
+      "Agile / Scrum",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Program management",
+      "Project management",
+      "Requirements",
+      "AI / GenAI",
+      "Cloud (AWS/GCP/Azure)",
+      "Embedded / hardware",
+      "Semiconductors",
+      "Networking",
+      "Marketing",
+      "Operations",
+      "Automotive",
+      "Engineering degree",
+      "Computer science",
+      "English"
+     ],
+     "y": 0,
+     "src": "wd"
+    },
+    {
+     "id": "4734664006",
+     "t": "Sales Operations Manager ",
+     "c": "Perion",
+     "l": "Tel Aviv, Israel",
+     "w": "center",
+     "u": "https://job-boards.greenhouse.io/perionnetworkltd/jobs/4734664006",
+     "p": "2026-12-08T06:46:16-05:00",
+     "f": 1796740995536,
+     "k": [
+      "Cross-functional",
+      "Stakeholders",
+      "Executive communication",
+      "Dashboards / reporting",
+      "Power BI / Tableau",
+      "Excel",
+      "Salesforce / CRM",
+      "AI / GenAI",
+      "Machine learning",
+      "Data analysis",
+      "SQL",
+      "Mobile",
+      "Marketing",
+      "Sales",
+      "Finance",
+      "Operations",
+      "Ad-tech",
+      "Global environment",
+      "English"
+     ],
+     "y": 0,
+     "src": "gh"
+    },
+    {
+     "id": "dc67c44e-423c-4d47-9405-e8ec95ac4868",
+     "t": "AI Marketing Operations Manager",
+     "c": "CYE",
+     "l": "Herzliya, Israel | Herzliya, Israel | IL",
+     "w": "center",
+     "u": "https://jobs.lever.co/CYE/dc67c44e-423c-4d47-9405-e8ec95ac4868",
+     "p": "2026-12-08T12:11:19.478Z",
+     "f": 1796740995536,
+     "k": [
+      "Roadmap",
+      "Risk management",
+      "Stakeholders",
+      "Vendor management",
+      "Requirements",
+      "Dashboards / reporting",
+      "Salesforce / CRM",
+      "AI / GenAI",
+      "Automation",
+      "SaaS",
+      "Cybersecurity",
+      "Marketing",
+      "Sales",
+      "Finance",
+      "Operations",
+      "Global environment"
+     ],
+     "y": 2,
+     "src": "lv"
+    },
+    {
+     "id": "way.security/careers/marketing-operations-data-analytics-manager#marketing-operations-data-analytics-manager",
+     "t": "Marketing Operations & Data Analytics Manager",
+     "c": "Way Security",
+     "l": "Marketing Operations & Data Analytics Manager Marketing Tel Aviv, Israel Hybrid",
+     "w": "center",
+     "u": "https://www.way.security/careers/marketing-operations-data-analytics-manager",
+     "p": "",
+     "f": 1796136195536,
+     "k": [
+      "Data analysis",
+      "Marketing",
+      "Operations"
+     ],
+     "y": 0,
+     "src": "pg"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-management-team-lead-at-buildots-4490422508",
+     "t": "Project Management Team Lead",
+     "c": "Buildots",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-management-team-lead-at-buildots-4490422508",
+     "p": "2026-11-17",
+     "f": 1796053614000,
+     "src": "techmap",
+     "was": "0A.27C"
+    }
+   ],
+   "removed": [
+    "10.67F",
+    "0A.27C"
    ]
   }
  ]
