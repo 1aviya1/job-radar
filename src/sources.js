@@ -388,6 +388,39 @@ const SOURCES = {
       return [...out.values()];
     },
   },
+  oc: { // Oracle HCM Recruiting (Candidate Experience): oc:<host>/<site> — e.g. oc:jobs.akamai.com/CX_1 or oc:xxxx.fa.us2.oraclecloud.com/CX_1
+    name: 'Oracle HCM',
+    async list(arg, B, ctx) {
+      const [host, site = 'CX_1'] = arg.split('/');
+      const api = `https://${host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions`;
+      const q = f => `${api}?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber=${site},${f}`;
+      // 1) the location facet gives Israel's id, so the search returns only Israeli jobs
+      const f0 = await B.json(q('facetsList=LOCATIONS,limit=1'));
+      const it0 = (f0.items || [])[0];
+      if (!it0) throw new Error('Oracle HCM: no search results');
+      const il = (it0.locationsFacet || []).find(l => /^israel\b/i.test(l.Name || '')) || (it0.locationsFacet || []).find(l => /israel/i.test(l.Name || ''));
+      if (!il) return []; // no jobs in Israel right now
+      const out = new Map();
+      for (let offset = 0; offset < 500; offset += 25) {
+        if (B.left < 3) break;
+        const j = await B.json(q(`limit=25,offset=${offset},locationId=${il.Id},sortBy=POSTING_DATES_DESC`));
+        const it = (j.items || [])[0] || {}, P = it.requisitionList || [];
+        for (const x of P) out.set(String(x.Id), {
+          id: String(x.Id), title: x.Title, date: x.PostedDate || '',
+          loc: [x.PrimaryLocation, x.PrimaryLocationCountry === 'IL' ? 'Israel' : '', ...(x.secondaryLocations || []).map(s => s.Name)].filter(Boolean).join(' | '),
+          url: /oraclecloud\.com$/.test(host) ? `https://${host}/hcmUI/CandidateExperience/en/sites/${site}/job/${x.Id}` : `https://${host}/en/sites/${site}/job/${x.Id}`,
+        });
+        if (P.length < 25 || out.size >= (it.TotalJobsCount || 0)) break;
+      }
+      return [...out.values()];
+    },
+    async detail(arg, job, B) {
+      const [host, site = 'CX_1'] = arg.split('/');
+      const j = await B.json(`https://${host}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22${job.id}%22,siteNumber=${site}`);
+      const d = (j.items || [])[0] || {};
+      return stripHtml([d.ExternalDescriptionStr, d.ExternalResponsibilitiesStr, d.ExternalQualificationsStr].filter(Boolean).join('\n'));
+    },
+  },
 };
 // Getro search API — the same call the board page makes. One request per title query.
 async function getroApi(host, cid, B, ctx) {
@@ -473,6 +506,7 @@ const DETECT = [
   ['rc', /([a-z0-9-]+)\.recruitee\.com/i],
   ['tt', /\/\/(?!www\.|app\.|tt\.|assets|images|scripts|api\.|career\.)([a-z0-9-]+)\.teamtailor\.com/i],
   ['ps', /([a-z0-9-]+)\.jobs\.personio\.(?:de|com)/i],
+  ['oc', /([a-z0-9-]+\.fa\.(?:[a-z0-9-]+\.)*oraclecloud\.com)\/hcmUI\/CandidateExperience\/[a-z]{2}(?:-[A-Z]{2})?\/sites\/([A-Za-z0-9_]+)/],
 ];
 function detectSources(text) {
   const found = [];
@@ -480,6 +514,7 @@ function detectSources(text) {
     const m = text.match(re);
     if (!m) continue;
     if (t === 'gheu') found.push({ t: 'gh', a: m[1] });
+    else if (t === 'oc') found.push({ t, a: `${m[1]}/${m[2]}` });
     else if (t === 'wd') found.push({ t, a: `${m[1]}.${m[2]}.myworkdayjobs.com/${m[1]}/${m[3]}` });
     else if (t === 'gh' && /^(embed|v1|jobs)$/i.test(m[1])) continue;
     else found.push({ t, a: m[1] });
