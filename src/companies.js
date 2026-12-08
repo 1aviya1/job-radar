@@ -4,6 +4,7 @@
 // Users can add more from the page (stored in KV). Format: "Name|careers URL|optional source hint"
 // Hints: gh:<slug> Greenhouse · lv:/lveu:<slug> Lever · ab:<slug> Ashby · sr:<id> SmartRecruiters · cm:<slug>/<UID> Comeet
 //        cma:<uid>/<token> Comeet API · bz:<slug> Breezy · wd:<host>/<tenant>/<site> Workday · amz Amazon · ef:<host>/<domain> Eightfold
+//        oc:<host>/<site> Oracle HCM (e.g. oc:jobs.akamai.com/CX_1)
 const COMPANIES_TXT = `
 Wix|https://careers.wix.com|sr:Wix2
 monday.com|https://monday.com/careers|cm:monday/41.00B
@@ -123,7 +124,7 @@ Verbit|https://verbit.ai/careers/|jz:verbitsoftwareltd
 Zscaler|https://www.zscaler.com/careers|
 CrowdStrike|https://www.crowdstrike.com/careers/|wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers
 Palo Alto Networks|https://jobs.paloaltonetworks.com|
-Akamai|https://www.akamai.com/careers|wd:akamai.wd1.myworkdayjobs.com/akamai/akamaicareers
+Akamai|https://jobs.akamai.com/en/sites/CX_1|oc:jobs.akamai.com/CX_1
 NVIDIA|https://www.nvidia.com/en-us/about-nvidia/careers/|wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite
 Intel|https://jobs.intel.com|wd:intel.wd1.myworkdayjobs.com/intel/External
 Salesforce|https://careers.salesforce.com|wd:salesforce.wd12.myworkdayjobs.com/salesforce/External_Career_Site

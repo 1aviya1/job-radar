@@ -41,6 +41,7 @@ const PAGE_HOME = {
   wd: a => { const [host, , site] = a.split('/'); return `https://${host}/${site}`; },
   hb: a => `https://${a}.careers.hibob.com/`,
   ef: a => `https://${a.split('/')[0]}/careers`,
+  oc: a => { const [host, site = 'CX_1'] = a.split('/'); return /oraclecloud\.com$/.test(host) ? `https://${host}/hcmUI/CandidateExperience/en/sites/${site}` : `https://${host}/en/sites/${site}`; },
 };
 const PAGE_ONLY = new Set(['wd', 'hb']); // always read in the browser; other PAGE_HOME sources only when plain requests are refused
 function pageModeSrc(t, cs) { return PAGE_ONLY.has(t) || (PAGE_HOME[t] && cs.pm); }
@@ -76,9 +77,9 @@ class PageBudget {
 
 // a Workday/HiBob source that answered 429/401/403 to a plain request is real — keep it; the browser pass reads it
 function rescue(cs, text) {
-  const m = String(text || '').match(/\b(wd|hb|ef):(\S+) → HTTP (?:429|401|403)/);
+  const m = String(text || '').match(/\b(wd|hb|ef|oc):(\S+) → HTTP (?:429|401|403)/);
   if (!m) return false;
-  cs.src = { t: m[1], a: m[2] }; delete cs.tried; cs.fails = 0; if (m[1] === 'ef') cs.pm = 1;
+  cs.src = { t: m[1], a: m[2] }; delete cs.tried; cs.fails = 0; if (m[1] === 'ef' || m[1] === 'oc') cs.pm = 1;
   return true;
 }
 for (const [n, cs] of Object.entries(state.companies)) if (!cs.src && rescue(cs, cs.err)) { cs.h = (LIST_ALL.find(c => c.n === n) || {}).h || ''; }
