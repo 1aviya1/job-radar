@@ -1,8 +1,8 @@
 {
- "at": "2026-12-08T15:37:43.457Z",
- "ok": 661,
+ "at": "2026-12-08T15:52:57.706Z",
+ "ok": 662,
  "total": 772,
- "seconds": 709,
+ "seconds": 668,
  "companies": [
   {
    "n": "Wix",
@@ -128,7 +128,7 @@
    "n": "HiBob",
    "src": "hb:hibob-fa0ad69d0cb34a",
    "ok": true,
-   "total": 102,
+   "total": 103,
    "il": 24,
    "err": ""
   },
@@ -256,7 +256,7 @@
    "n": "Navan",
    "src": "gh:TripActions",
    "ok": true,
-   "total": 235,
+   "total": 234,
    "il": 11,
    "err": ""
   },
@@ -838,11 +838,11 @@
   },
   {
    "n": "Unity (ironSource)",
-   "src": "pg:https://unity.com/careers",
+   "src": "gh:unity3d",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://unity.com/careers) — checked in the browser from the next run"
+   "err": "HTTP 404"
   },
   {
    "n": "Moon Active",
@@ -928,7 +928,7 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 360,
+   "total": 359,
    "il": 3,
    "err": ""
   },
@@ -1560,8 +1560,8 @@
    "n": "Nucleai",
    "src": "pg:https://nucleai.ai/careers/",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -1591,10 +1591,10 @@
   {
    "n": "Silentium",
    "src": "pg:https://www.silentium.com/careers/",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "Jifiti",
@@ -1983,10 +1983,10 @@
   {
    "n": "Manpowergroup Israel Holdings",
    "src": "pg:https://www.manpowergroup.com/en/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Fabric",
@@ -2312,8 +2312,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 9,
-   "il": 9,
+   "total": 5,
+   "il": 5,
    "err": ""
   },
   {
@@ -2536,7 +2536,7 @@
    "n": "Vishay",
    "src": "pg:https://jobs.vishay.com/",
    "ok": true,
-   "total": 6,
+   "total": 4,
    "il": 0,
    "err": ""
   },
@@ -2984,7 +2984,7 @@
    "n": "TSG",
    "src": "gh:tsg",
    "ok": true,
-   "total": 106,
+   "total": 103,
    "il": 3,
    "err": ""
   },
@@ -3200,7 +3200,7 @@
    "n": "Snap",
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
-   "total": 196,
+   "total": 197,
    "il": 0,
    "err": ""
   },
@@ -4358,18 +4358,18 @@
   },
   {
    "n": "REE Automotive",
-   "src": "cm:ree/D3.00B",
+   "src": "pg:https://ree.auto/about/career",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Comeet: no token — account deactivated or moved to another ATS"
+   "err": "careers page found (https://ree.auto/about/career) — checked in the browser from the next run"
   },
   {
    "n": "IBM",
    "src": "pg:https://www.ibm.com/careers/search",
    "ok": true,
-   "total": 1,
-   "il": 1,
+   "total": 0,
+   "il": 0,
    "err": ""
   },
   {
@@ -4482,7 +4482,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "FTS",
@@ -4656,8 +4656,8 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 202,
-   "il": 12,
+   "total": 201,
+   "il": 11,
    "err": ""
   },
   {
@@ -5054,11 +5054,11 @@
   },
   {
    "n": "Thrive DX",
-   "src": "cm:thrivedx/A7.009",
+   "src": "pg:https://thrivedx.com/careers",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Comeet: no token — account deactivated or moved to another ATS"
+   "err": "careers page found (https://thrivedx.com/careers) — checked in the browser from the next run"
   },
   {
    "n": "Sensi.ai",
@@ -5119,10 +5119,10 @@
   {
    "n": "VC: TLV Partners",
    "src": "getro:jobs.tlv.partners",
-   "ok": false,
+   "ok": true,
    "total": 63,
    "il": 63,
-   "err": "timeout"
+   "err": ""
   },
   {
    "n": "VC: IBEX Investors",

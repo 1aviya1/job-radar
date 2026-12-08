@@ -1,5 +1,5 @@
 {
- "at": "2026-12-08T15:37:43.457Z",
+ "at": "2026-12-08T15:52:57.706Z",
  "count": 157,
  "jobs": [
   {
@@ -201,17 +201,6 @@
    ],
    "y": 5,
    "src": "cm"
-  },
-  {
-   "id": "1970393557054001",
-   "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-   "c": "Microsoft",
-   "l": "Israel, Multiple Locations, Multiple Locations | Israel, Tel Aviv, Herzliya | Israel, Tel Aviv, Tel Aviv | IL | Herzliya",
-   "w": "center",
-   "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
-   "p": "2026-11-10T16:09:02.000Z",
-   "f": 1796694201615,
-   "src": "ef"
   },
   {
    "id": "33.67C",
@@ -969,8 +958,8 @@
    "c": "DealHub",
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
-   "u": "https://dealhub.io/careers/7a.47c/pmo/",
-   "p": "2026-12-08T15:26:27Z",
+   "u": "https://dealhub.io/careers/7A.47C/pmo/",
+   "p": "2026-12-08T15:52:13Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -2165,6 +2154,17 @@
    "l": "הרצליה",
    "w": "center",
    "u": "https://www.comeet.com/jobs/final/C0.009/technical-program-manager/FB.379",
+   "p": "2026-12-02",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+   "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+   "c": "Microsoft",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
    "p": "2026-12-02",
    "f": 1795507081242,
    "src": "techmap"
