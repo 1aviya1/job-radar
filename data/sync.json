@@ -1,116 +1,11 @@
 {
- "at": "2026-12-08T14:43:15.536Z",
+ "at": "2026-12-08T15:10:28.449Z",
  "count": 155,
  "status": {
-  "ok": 654,
+  "ok": 658,
   "total": 772
  },
  "runs": [
-  {
-   "run": "20261201080709",
-   "add": [
-    {
-     "id": "0B.279",
-     "t": "Technical Project Manager",
-     "c": "Global-e",
-     "l": "Israel, Petah Tikva",
-     "w": "center",
-     "u": "https://www.global-e.com/careers/0b-279/",
-     "f": 1796108869000,
-     "k": [
-      "Cross-functional",
-      "Roadmap",
-      "Stakeholders",
-      "Project management",
-      "Customer facing",
-      "AI / GenAI",
-      "Data analysis",
-      "Backend"
-     ],
-     "y": 6
-    },
-    {
-     "id": "EE.474",
-     "t": "GTM Operations Manager",
-     "c": "Kaltura",
-     "l": "Israel",
-     "w": "center",
-     "u": "https://corp.kaltura.com/careers/gtm-operations-manager/EE.474/",
-     "f": 1796053647000,
-     "k": [
-      "Customer facing",
-      "Requirements",
-      "Dashboards / reporting",
-      "Salesforce / CRM",
-      "AI / GenAI",
-      "Automation",
-      "Networking",
-      "Go-to-market"
-     ],
-     "y": 3
-    },
-    {
-     "id": "C8.E6A",
-     "t": "Senior R&D Program Manager",
-     "c": "Gett",
-     "l": "Tel Aviv, Israel",
-     "w": "center",
-     "u": "https://www.gett.com/careers/C8.E6A/",
-     "f": 1795779498000,
-     "k": [
-      "Agile / Scrum",
-      "Cross-functional",
-      "Multiple teams",
-      "Stakeholders",
-      "Process improvement",
-      "Program management",
-      "Project management",
-      "PMP / PMO"
-     ],
-     "y": 5
-    },
-    {
-     "id": "64.F6F",
-     "t": "Technical Delivery Project Manager",
-     "c": "Jifiti",
-     "l": "Israel, Modiin",
-     "w": "center",
-     "u": "https://www.jifiti.com/jobs/co/israel-modiin/64.F6F/technical-delivery-project-manager/all/",
-     "f": 1794915816000,
-     "k": [
-      "Agile / Scrum",
-      "Kanban",
-      "SDLC",
-      "Cross-functional",
-      "Roadmap",
-      "Planning",
-      "Risk management",
-      "Stakeholders"
-     ],
-     "y": 8
-    }
-   ],
-   "gone": [
-    "tm:comeet.com/jobs/gett/A0.002/senior-rd-program-manager/C8.E6A",
-    "tm:comeet.com/jobs/global-e/62.002/technical-project-manager/0B.279",
-    "tm:comeet.com/jobs/jifiti/47.005/technical-delivery-project-manager/64.F6F",
-    "tm:comeet.com/jobs/kaltura/E2.00D/gtm-operations-manager/EE.474"
-   ],
-   "best": [
-    {
-     "id": "C8.E6A",
-     "q": 90
-    },
-    {
-     "id": "0B.279",
-     "q": 88
-    },
-    {
-     "id": "64.F6F",
-     "q": 83
-    }
-   ]
-  },
   {
    "run": "20261201081640",
    "add": [],
@@ -2403,6 +2298,12 @@
      "q": 74
     }
    ]
+  },
+  {
+   "run": "20261208151028",
+   "add": [],
+   "gone": [],
+   "best": []
   }
  ]
 }
