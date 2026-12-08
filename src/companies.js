@@ -124,7 +124,7 @@ Verbit|https://verbit.ai/careers/|jz:verbitsoftwareltd
 Zscaler|https://www.zscaler.com/careers|
 CrowdStrike|https://www.crowdstrike.com/careers/|wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers
 Palo Alto Networks|https://jobs.paloaltonetworks.com|
-Akamai|https://jobs.akamai.com/en/sites/CX_1|oc:jobs.akamai.com/CX_1
+Akamai|https://jobs.akamai.com/en/sites/CX_1|oc:fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/CX_1
 NVIDIA|https://www.nvidia.com/en-us/about-nvidia/careers/|wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite
 Intel|https://jobs.intel.com|wd:intel.wd1.myworkdayjobs.com/intel/External
 Salesforce|https://careers.salesforce.com|wd:salesforce.wd12.myworkdayjobs.com/salesforce/External_Career_Site
