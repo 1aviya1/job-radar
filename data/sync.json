@@ -1,21 +1,11 @@
 {
- "at": "2026-12-08T15:52:57.706Z",
+ "at": "2026-12-09T01:43:54.257Z",
  "count": 157,
  "status": {
-  "ok": 662,
+  "ok": 660,
   "total": 772
  },
  "runs": [
-  {
-   "run": "20261201090309",
-   "add": [],
-   "gone": [
-    "infineon.com/product-table/optiga-trusted-platform-module-tpm#optiga-trusted-platform-module-tpm-",
-    "infineon.com/careers#get-started-with-optiga-tpm",
-    "infineon.com/careers#optiga-tpm-optiga-trust-certificates"
-   ],
-   "best": []
-  },
   {
    "run": "20261201090915",
    "add": [
@@ -2002,6 +1992,47 @@
    ],
    "gone": [
     "1970393557054001"
+   ],
+   "best": []
+  },
+  {
+   "run": "20261209014354",
+   "add": [
+    {
+     "id": "1970393557054001",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations",
+     "w": "center",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/product-operations-at-quantum-machines-4491158563",
+     "t": "Product Operations",
+     "c": "Quantum Machines",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/product-operations-at-quantum-machines-4491158563",
+     "f": 1796133442845,
+     "was": "96049141"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "f": 1796435453267,
+     "was": "563431015246211"
+    }
+   ],
+   "gone": [
+    "563431015246211",
+    "96049141",
+    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
    ],
    "best": []
   }

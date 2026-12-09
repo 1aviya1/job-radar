@@ -1,16 +1,6 @@
 {
  "runs": [
   {
-   "run": "20261201090309",
-   "at": "2026-12-01T09:03:09.811Z",
-   "added": [],
-   "removed": [
-    "infineon.com/product-table/optiga-trusted-platform-module-tpm#optiga-trusted-platform-module-tpm-",
-    "infineon.com/careers#get-started-with-optiga-tpm",
-    "infineon.com/careers#optiga-tpm-optiga-trust-certificates"
-   ]
-  },
-  {
    "run": "20261201090915",
    "at": "2026-12-01T09:09:15.244Z",
    "added": [
@@ -2623,6 +2613,53 @@
    ],
    "removed": [
     "1970393557054001"
+   ]
+  },
+  {
+   "run": "20261209014354",
+   "at": "2026-12-09T01:43:54.257Z",
+   "added": [
+    {
+     "id": "1970393557054001",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations | Israel, Tel Aviv, Herzliya | Israel, Tel Aviv, Tel Aviv | IL | Herzliya",
+     "w": "center",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+     "p": "2026-11-10T16:09:02.000Z",
+     "f": 1795507081242,
+     "src": "ef",
+     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/product-operations-at-quantum-machines-4491158563",
+     "t": "Product Operations",
+     "c": "Quantum Machines",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/product-operations-at-quantum-machines-4491158563",
+     "p": "2026-11-17",
+     "f": 1796133442845,
+     "src": "techmap",
+     "was": "96049141"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "p": "2026-11-23",
+     "f": 1796435453267,
+     "src": "techmap",
+     "was": "563431015246211"
+    }
+   ],
+   "removed": [
+    "563431015246211",
+    "96049141",
+    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
    ]
   }
  ]
