@@ -1,38 +1,11 @@
 {
- "at": "2026-12-09T01:43:54.257Z",
- "count": 157,
+ "at": "2026-12-09T16:50:30.911Z",
+ "count": 156,
  "status": {
-  "ok": 660,
+  "ok": 654,
   "total": 772
  },
  "runs": [
-  {
-   "run": "20261201090915",
-   "add": [
-    {
-     "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
-     "t": "Engineering Project Manager",
-     "c": "DRS RADA Technologies",
-     "l": "נתניה",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
-     "f": 1795509978957,
-     "was": "drsrada.com/careers#engineering-project-manager"
-    }
-   ],
-   "gone": [
-    "careers.snap.com/jobs#technical-program-manager",
-    "careers.snap.com/job#principal-technical-program-manager",
-    "careers.snap.com/job#security-technical-program-manager-threat-informed-defense",
-    "careers.snap.com/job#security-technical-program-manager-risk-compliance-level-5",
-    "careers.snap.com/job#technical-program-manager-level-4",
-    "careers.snap.com/job#technical-program-manager-level-5",
-    "drsrada.com/careers#engineering-project-manager",
-    "drsrada.com/careers#planning-project-manager",
-    "careersatagoda.com/job/8255564-project-management-associate-rocket-travel-by-agoda-10-months-contract-bangkok-#project-management-associate-rocket-travel-by-ago"
-   ],
-   "best": []
-  },
   {
    "run": "20261201091652",
    "add": [
@@ -2035,6 +2008,84 @@
     "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
    ],
    "best": []
+  },
+  {
+   "run": "20261209165030",
+   "add": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site)",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+    },
+    {
+     "id": "10.67F",
+     "t": "Order Management & Operations Specialist",
+     "c": "Orbit",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/order-management--operations-specialist/10.67F",
+     "f": 1796835030911,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Project management",
+      "PMP / PMO",
+      "Customer facing",
+      "Requirements",
+      "SAP / ERP"
+     ],
+     "y": 3
+    },
+    {
+     "id": "sqlink.com/career/information-systems/project-manager/project-manager-11/#project-manager",
+     "t": "Project Manager",
+     "c": "SQLink",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.sqlink.com/career/information-systems/project-manager/project-manager-11/",
+     "f": 1796694201615,
+     "was": "sqlink.com/career/information-systems/project-manager/project-manager-10/#project-manager"
+    },
+    {
+     "id": "sqlink.com/career/information-systems/project-manager/npi-project-manager/#npi-project-manager",
+     "t": "NPI Project Manager",
+     "c": "SQLink",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.sqlink.com/career/information-systems/project-manager/npi-project-manager/",
+     "f": 1796835030911
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "f": 1796780634257,
+     "was": "1970393557054001"
+    }
+   ],
+   "gone": [
+    "1970393557054001",
+    "sqlink.com/career/information-systems/project-manager/project-manager-10/#project-manager",
+    "sqlink.com/career/electronics-engineering/electronics-engineer/defense-project-manager/#defense-project-manager",
+    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+    "A6.47C",
+    "8156115"
+   ],
+   "best": [
+    {
+     "id": "10.67F",
+     "q": 63
+    }
+   ]
   }
  ]
 }

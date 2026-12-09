@@ -1,15 +1,15 @@
 {
- "at": "2026-12-09T01:43:54.257Z",
- "ok": 660,
+ "at": "2026-12-09T16:50:30.911Z",
+ "ok": 654,
  "total": 772,
- "seconds": 712,
+ "seconds": 705,
  "companies": [
   {
    "n": "Wix",
    "src": "sr:Wix2",
    "ok": true,
-   "total": 40,
-   "il": 40,
+   "total": 39,
+   "il": 39,
    "err": ""
   },
   {
@@ -24,8 +24,8 @@
    "n": "Check Point",
    "src": "sr:CheckPointSoftwareTechnologies2",
    "ok": true,
-   "total": 44,
-   "il": 44,
+   "total": 40,
+   "il": 40,
    "err": ""
   },
   {
@@ -48,16 +48,16 @@
    "n": "Payoneer",
    "src": "gh:payoneer",
    "ok": true,
-   "total": 97,
-   "il": 22,
+   "total": 94,
+   "il": 19,
    "err": ""
   },
   {
    "n": "Taboola",
    "src": "gh:taboola",
    "ok": true,
-   "total": 25,
-   "il": 6,
+   "total": 23,
+   "il": 5,
    "err": ""
   },
   {
@@ -80,15 +80,15 @@
    "n": "JFrog",
    "src": "gh:jfrog",
    "ok": true,
-   "total": 86,
-   "il": 24,
+   "total": 87,
+   "il": 25,
    "err": ""
   },
   {
    "n": "Riskified",
    "src": "gh:riskified",
    "ok": true,
-   "total": 45,
+   "total": 44,
    "il": 21,
    "err": ""
   },
@@ -120,7 +120,7 @@
    "n": "Lemonade",
    "src": "ab:lemonade",
    "ok": true,
-   "total": 44,
+   "total": 45,
    "il": 19,
    "err": ""
   },
@@ -128,8 +128,8 @@
    "n": "HiBob",
    "src": "hb:hibob-fa0ad69d0cb34a",
    "ok": true,
-   "total": 102,
-   "il": 24,
+   "total": 106,
+   "il": 26,
    "err": ""
   },
   {
@@ -144,7 +144,7 @@
    "n": "Wiz",
    "src": "gh:wizinc",
    "ok": true,
-   "total": 91,
+   "total": 86,
    "il": 28,
    "err": ""
   },
@@ -152,8 +152,8 @@
    "n": "Cato Networks",
    "src": "gh:catonetworks",
    "ok": true,
-   "total": 119,
-   "il": 43,
+   "total": 118,
+   "il": 42,
    "err": ""
   },
   {
@@ -176,15 +176,15 @@
    "n": "Island",
    "src": "cm:island/09.00A",
    "ok": true,
-   "total": 19,
-   "il": 13,
+   "total": 18,
+   "il": 12,
    "err": ""
   },
   {
    "n": "Cyera",
    "src": "cm:cyera/17.008",
    "ok": true,
-   "total": 215,
+   "total": 216,
    "il": 25,
    "err": ""
   },
@@ -208,15 +208,15 @@
    "n": "Lusha",
    "src": "cm:lusha/73.00B",
    "ok": true,
-   "total": 12,
-   "il": 10,
+   "total": 11,
+   "il": 9,
    "err": ""
   },
   {
    "n": "Gong",
    "src": "gh:gongio",
    "ok": true,
-   "total": 77,
+   "total": 76,
    "il": 6,
    "err": ""
   },
@@ -224,8 +224,8 @@
    "n": "AppsFlyer",
    "src": "gh:appsflyer",
    "ok": true,
-   "total": 49,
-   "il": 23,
+   "total": 46,
+   "il": 22,
    "err": ""
   },
   {
@@ -240,7 +240,7 @@
    "n": "SentinelOne",
    "src": "gh:sentinellabs",
    "ok": true,
-   "total": 203,
+   "total": 198,
    "il": 16,
    "err": ""
   },
@@ -256,8 +256,8 @@
    "n": "Navan",
    "src": "gh:TripActions",
    "ok": true,
-   "total": 234,
-   "il": 11,
+   "total": 230,
+   "il": 10,
    "err": ""
   },
   {
@@ -265,7 +265,7 @@
    "src": "gh:nice",
    "ok": true,
    "total": 152,
-   "il": 13,
+   "il": 14,
    "err": ""
   },
   {
@@ -280,7 +280,7 @@
    "n": "Sapiens",
    "src": "hb:sapiens",
    "ok": true,
-   "total": 118,
+   "total": 116,
    "il": 2,
    "err": ""
   },
@@ -328,8 +328,8 @@
    "n": "Gett",
    "src": "cm:gett/A0.002",
    "ok": true,
-   "total": 9,
-   "il": 8,
+   "total": 10,
+   "il": 9,
    "err": ""
   },
   {
@@ -352,8 +352,8 @@
    "n": "Kaltura",
    "src": "cm:kaltura/E2.00D",
    "ok": true,
-   "total": 38,
-   "il": 20,
+   "total": 35,
+   "il": 18,
    "err": ""
   },
   {
@@ -376,7 +376,7 @@
    "n": "WalkMe",
    "src": "lv:walkme",
    "ok": true,
-   "total": 29,
+   "total": 36,
    "il": 8,
    "err": ""
   },
@@ -449,7 +449,7 @@
    "src": "cm:cognyte/F2.009",
    "ok": true,
    "total": 41,
-   "il": 11,
+   "il": 10,
    "err": ""
   },
   {
@@ -504,7 +504,7 @@
    "n": "Pentera",
    "src": "cm:pentera/C5.00D",
    "ok": true,
-   "total": 30,
+   "total": 31,
    "il": 17,
    "err": ""
   },
@@ -512,8 +512,8 @@
    "n": "Transmit Security",
    "src": "gh:transmitsecurity",
    "ok": true,
-   "total": 12,
-   "il": 6,
+   "total": 11,
+   "il": 5,
    "err": ""
   },
   {
@@ -528,7 +528,7 @@
    "n": "Claroty",
    "src": "cm:Claroty/F2.004",
    "ok": true,
-   "total": 38,
+   "total": 40,
    "il": 12,
    "err": ""
   },
@@ -537,7 +537,7 @@
    "src": "cma:49.004/94440DC0944094401BCC12882510",
    "ok": true,
    "total": 91,
-   "il": 26,
+   "il": 25,
    "err": ""
   },
   {
@@ -560,7 +560,7 @@
    "n": "Silverfort",
    "src": "cm:silverfort/54.007",
    "ok": true,
-   "total": 29,
+   "total": 28,
    "il": 8,
    "err": ""
   },
@@ -664,7 +664,7 @@
    "n": "Cymulate",
    "src": "gh:cymulate",
    "ok": true,
-   "total": 8,
+   "total": 7,
    "il": 2,
    "err": ""
   },
@@ -719,10 +719,10 @@
   {
    "n": "StarkWare",
    "src": "pg:https://starkware.co/careers/",
-   "ok": true,
-   "total": 2,
-   "il": 2,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "eToro",
@@ -736,8 +736,8 @@
    "n": "Next Insurance",
    "src": "gh:nextinsurance66",
    "ok": true,
-   "total": 27,
-   "il": 4,
+   "total": 28,
+   "il": 5,
    "err": ""
   },
   {
@@ -752,7 +752,7 @@
    "n": "Earnix",
    "src": "cma:93.00B/39B1207AD1AD1736736120739B193D736",
    "ok": true,
-   "total": 27,
+   "total": 28,
    "il": 11,
    "err": ""
   },
@@ -792,8 +792,8 @@
    "n": "Arbe Robotics",
    "src": "cma:C6.001/6C12886D821B0414432886144328862F472F47",
    "ok": true,
-   "total": 9,
-   "il": 8,
+   "total": 8,
+   "il": 7,
    "err": ""
   },
   {
@@ -848,8 +848,8 @@
    "n": "Moon Active",
    "src": "ab:moonactive",
    "ok": true,
-   "total": 13,
-   "il": 11,
+   "total": 0,
+   "il": 0,
    "err": ""
   },
   {
@@ -864,15 +864,15 @@
    "n": "SuperPlay",
    "src": "cma:28.003/82330D228AF208C208C493B30D2208C38F538F5",
    "ok": true,
-   "total": 17,
-   "il": 12,
+   "total": 18,
+   "il": 13,
    "err": ""
   },
   {
    "n": "Glassbox",
    "src": "gh:glassboxltd",
    "ok": true,
-   "total": 5,
+   "total": 6,
    "il": 2,
    "err": ""
   },
@@ -896,7 +896,7 @@
    "n": "Okta",
    "src": "gh:okta",
    "ok": true,
-   "total": 344,
+   "total": 346,
    "il": 2,
    "err": ""
   },
@@ -904,7 +904,7 @@
    "n": "ZoomInfo",
    "src": "gh:zoominfo",
    "ok": true,
-   "total": 88,
+   "total": 85,
    "il": 0,
    "err": ""
   },
@@ -928,32 +928,32 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 359,
-   "il": 3,
+   "total": 360,
+   "il": 2,
    "err": ""
   },
   {
    "n": "CrowdStrike",
    "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
    "ok": true,
-   "total": 10,
-   "il": 9,
+   "total": 9,
+   "il": 8,
    "err": ""
   },
   {
    "n": "Palo Alto Networks",
    "src": "wd:paloaltonetworks.wd5.myworkdayjobs.com/paloaltonetworks/panwexternalcareers",
    "ok": true,
-   "total": 103,
-   "il": 100,
+   "total": 105,
+   "il": 102,
    "err": ""
   },
   {
    "n": "Akamai",
    "src": "oc:fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/CX_1",
    "ok": true,
-   "total": 11,
-   "il": 11,
+   "total": 10,
+   "il": 10,
    "err": ""
   },
   {
@@ -968,16 +968,16 @@
    "n": "Intel",
    "src": "wd:intel.wd1.myworkdayjobs.com/intel/External",
    "ok": true,
-   "total": 26,
-   "il": 24,
+   "total": 23,
+   "il": 21,
    "err": ""
   },
   {
    "n": "Salesforce",
    "src": "wd:salesforce.wd12.myworkdayjobs.com/salesforce/External_Career_Site",
    "ok": true,
-   "total": 18,
-   "il": 16,
+   "total": 17,
+   "il": 15,
    "err": ""
   },
   {
@@ -1015,10 +1015,10 @@
   {
    "n": "Autodesk",
    "src": "wd:autodesk.wd1.myworkdayjobs.com/autodesk/Ext",
-   "ok": true,
+   "ok": false,
    "total": 2,
    "il": 2,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Marvell",
@@ -1040,25 +1040,25 @@
    "n": "Applied Materials",
    "src": "wd:amat.wd1.myworkdayjobs.com/amat/External",
    "ok": true,
-   "total": 86,
-   "il": 82,
+   "total": 87,
+   "il": 83,
    "err": ""
   },
   {
    "n": "Motorola Solutions",
    "src": "wd:motorolasolutions.wd5.myworkdayjobs.com/motorolasolutions/Careers",
    "ok": true,
-   "total": 12,
-   "il": 11,
+   "total": 10,
+   "il": 9,
    "err": ""
   },
   {
    "n": "Citi Israel",
    "src": "wd:citi.wd5.myworkdayjobs.com/citi/2",
-   "ok": true,
+   "ok": false,
    "total": 2,
    "il": 1,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Microsoft",
@@ -1088,7 +1088,7 @@
    "n": "Booking.com",
    "src": "pg:https://careers.booking.com/",
    "ok": true,
-   "total": 3,
+   "total": 2,
    "il": 0,
    "err": ""
   },
@@ -1112,7 +1112,7 @@
    "n": "Hippo",
    "src": "gh:hippo70",
    "ok": true,
-   "total": 17,
+   "total": 18,
    "il": 0,
    "err": ""
   },
@@ -1152,8 +1152,8 @@
    "n": "Tremor / Nexxen",
    "src": "ab:nexxen",
    "ok": true,
-   "total": 33,
-   "il": 7,
+   "total": 32,
+   "il": 6,
    "err": ""
   },
   {
@@ -1184,8 +1184,8 @@
    "n": "Buildots",
    "src": "cma:36.004/6342538634037D42B6C129C18D0129CC68",
    "ok": true,
-   "total": 25,
-   "il": 12,
+   "total": 24,
+   "il": 11,
    "err": ""
   },
   {
@@ -1264,8 +1264,8 @@
    "n": "Datarails",
    "src": "gh:datarails",
    "ok": true,
-   "total": 9,
-   "il": 3,
+   "total": 10,
+   "il": 4,
    "err": ""
   },
   {
@@ -1312,7 +1312,7 @@
    "n": "Wilco / Unframe",
    "src": "gh:unframe",
    "ok": true,
-   "total": 29,
+   "total": 30,
    "il": 8,
    "err": ""
   },
@@ -1352,8 +1352,8 @@
    "n": "Mobileye Petah Tikva",
    "src": "lveu:mobileye",
    "ok": true,
-   "total": 158,
-   "il": 135,
+   "total": 163,
+   "il": 141,
    "err": ""
   },
   {
@@ -1392,8 +1392,8 @@
    "n": "CYE",
    "src": "lv:CYE",
    "ok": true,
-   "total": 10,
-   "il": 10,
+   "total": 9,
+   "il": 9,
    "err": ""
   },
   {
@@ -1520,7 +1520,7 @@
    "n": "Viber",
    "src": "cm:viber/04.002",
    "ok": true,
-   "total": 19,
+   "total": 18,
    "il": 5,
    "err": ""
   },
@@ -1528,7 +1528,7 @@
    "n": "ZipRecruiter",
    "src": "gh:ziprecruiter",
    "ok": true,
-   "total": 45,
+   "total": 47,
    "il": 0,
    "err": ""
   },
@@ -1591,10 +1591,10 @@
   {
    "n": "Silentium",
    "src": "pg:https://www.silentium.com/careers/",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": ""
   },
   {
    "n": "Jifiti",
@@ -1655,18 +1655,18 @@
   {
    "n": "Abbott",
    "src": "wd:abbott.wd5.myworkdayjobs.com/abbott/abbottcareers",
-   "ok": true,
+   "ok": false,
    "total": 9,
    "il": 8,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "MASSIVit 3D Printing Technologies",
-   "src": "pg:https://www.massivit3d.com/career/",
+   "src": "cm:massivit/39.007",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://www.massivit3d.com/career/) — checked in the browser from the next run"
+   "err": "Comeet: no token — account deactivated or moved to another ATS"
   },
   {
    "n": "Bio-Rad Laboratories",
@@ -1680,7 +1680,7 @@
    "n": "Placer.ai",
    "src": "gh:placerlabs",
    "ok": true,
-   "total": 18,
+   "total": 15,
    "il": 3,
    "err": ""
   },
@@ -1688,8 +1688,8 @@
    "n": "Natural Intelligence",
    "src": "cma:71.001/1715C47357355C45C4A17CF9CF9735",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 6,
+   "il": 6,
    "err": ""
   },
   {
@@ -1728,7 +1728,7 @@
    "n": "Vonage",
    "src": "gh:vonage",
    "ok": true,
-   "total": 32,
+   "total": 30,
    "il": 0,
    "err": ""
   },
@@ -1760,7 +1760,7 @@
    "n": "WorldQuant",
    "src": "gh:worldquant",
    "ok": true,
-   "total": 80,
+   "total": 81,
    "il": 4,
    "err": ""
   },
@@ -1943,10 +1943,10 @@
   {
    "n": "Toga Networks",
    "src": "pg:http://toga-jobs.hunterhrms.com/",
-   "ok": true,
-   "total": 20,
-   "il": 20,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "DoiT",
@@ -1983,10 +1983,10 @@
   {
    "n": "Manpowergroup Israel Holdings",
    "src": "pg:https://www.manpowergroup.com/en/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Fabric",
@@ -2144,8 +2144,8 @@
    "n": "Exodigo",
    "src": "cm:exodigo/89.005",
    "ok": true,
-   "total": 26,
-   "il": 8,
+   "total": 21,
+   "il": 7,
    "err": ""
   },
   {
@@ -2200,8 +2200,8 @@
    "n": "CYMOTIVE Technologies",
    "src": "cm:cymotive/F1.008",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -2224,8 +2224,8 @@
    "n": "Cynet",
    "src": "cm:cynet/33.00D",
    "ok": true,
-   "total": 6,
-   "il": 1,
+   "total": 10,
+   "il": 3,
    "err": ""
   },
   {
@@ -2248,8 +2248,8 @@
    "n": "888",
    "src": "pg:https://careers.evokeplc.com/en/",
    "ok": true,
-   "total": 5,
-   "il": 4,
+   "total": 4,
+   "il": 2,
    "err": ""
   },
   {
@@ -2328,7 +2328,7 @@
    "n": "Windward",
    "src": "ab:windward",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "il": 2,
    "err": ""
   },
@@ -2360,7 +2360,7 @@
    "n": "Astroscale",
    "src": "bh:astroscale",
    "ok": true,
-   "total": 52,
+   "total": 56,
    "il": 0,
    "err": ""
   },
@@ -2424,7 +2424,7 @@
    "n": "Resident Home",
    "src": "gh:ashleydigital",
    "ok": true,
-   "total": 10,
+   "total": 11,
    "il": 7,
    "err": ""
   },
@@ -2512,8 +2512,8 @@
    "n": "SAP",
    "src": "pg:https://jobs.sap.com/en/",
    "ok": true,
-   "total": 8,
-   "il": 1,
+   "total": 6,
+   "il": 0,
    "err": ""
   },
   {
@@ -2537,15 +2537,15 @@
    "src": "pg:https://jobs.vishay.com/",
    "ok": true,
    "total": 4,
-   "il": 3,
+   "il": 0,
    "err": ""
   },
   {
    "n": "Orbit",
    "src": "cma:2B.008/B284E184E184E1837C82178B2837C821782178",
    "ok": true,
-   "total": 13,
-   "il": 13,
+   "total": 14,
+   "il": 14,
    "err": ""
   },
   {
@@ -2560,8 +2560,8 @@
    "n": "mPrest",
    "src": "cm:mprest/38.005",
    "ok": true,
-   "total": 9,
-   "il": 9,
+   "total": 10,
+   "il": 10,
    "err": ""
   },
   {
@@ -2592,7 +2592,7 @@
    "n": "General Motors",
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
-   "total": 3,
+   "total": 2,
    "il": 0,
    "err": ""
   },
@@ -2688,8 +2688,8 @@
    "n": "Elastic Technologies Israel",
    "src": "gh:elastic",
    "ok": true,
-   "total": 364,
-   "il": 4,
+   "total": 353,
+   "il": 5,
    "err": ""
   },
   {
@@ -2712,7 +2712,7 @@
    "n": "Datadog",
    "src": "gh:datadog",
    "ok": true,
-   "total": 394,
+   "total": 393,
    "il": 3,
    "err": ""
   },
@@ -2736,8 +2736,8 @@
    "n": "IONIX",
    "src": "cm:ionix/08.003",
    "ok": true,
-   "total": 13,
-   "il": 7,
+   "total": 14,
+   "il": 8,
    "err": ""
   },
   {
@@ -2767,10 +2767,10 @@
   {
    "n": "Compugen",
    "src": "pg:https://www.compugen.com/fr-ca/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Shield",
@@ -2832,7 +2832,7 @@
    "n": "Semperis",
    "src": "ab:semperis",
    "ok": true,
-   "total": 33,
+   "total": 34,
    "il": 8,
    "err": ""
   },
@@ -2848,15 +2848,15 @@
    "n": "Medtronic",
    "src": "wd:medtronic.wd1.myworkdayjobs.com/medtronic/MedtronicCareers",
    "ok": true,
-   "total": 15,
-   "il": 15,
+   "total": 14,
+   "il": 14,
    "err": ""
   },
   {
    "n": "Konnecto",
    "src": "gh:partnerize",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "il": 2,
    "err": ""
   },
@@ -2880,8 +2880,8 @@
    "n": "Okoora",
    "src": "cm:okoora/85.00C",
    "ok": true,
-   "total": 9,
-   "il": 9,
+   "total": 10,
+   "il": 10,
    "err": ""
   },
   {
@@ -2976,8 +2976,8 @@
    "n": "Orca AI",
    "src": "cm:Orca-AI/86.003",
    "ok": true,
-   "total": 6,
-   "il": 2,
+   "total": 4,
+   "il": 1,
    "err": ""
   },
   {
@@ -2985,7 +2985,7 @@
    "src": "gh:tsg",
    "ok": true,
    "total": 104,
-   "il": 3,
+   "il": 4,
    "err": ""
   },
   {
@@ -3200,7 +3200,7 @@
    "n": "Snap",
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
-   "total": 196,
+   "total": 195,
    "il": 0,
    "err": ""
   },
@@ -3272,8 +3272,8 @@
    "n": "Rise",
    "src": "cm:risecodes/A9.000",
    "ok": true,
-   "total": 7,
-   "il": 7,
+   "total": 5,
+   "il": 5,
    "err": ""
   },
   {
@@ -3304,7 +3304,7 @@
    "n": "Dazz",
    "src": "gh:wizinc",
    "ok": true,
-   "total": 91,
+   "total": 86,
    "il": 28,
    "err": ""
   },
@@ -3344,7 +3344,7 @@
    "n": "Aerospike",
    "src": "rp:aerospike-inc",
    "ok": true,
-   "total": 65,
+   "total": 67,
    "il": 1,
    "err": ""
   },
@@ -3360,8 +3360,8 @@
    "n": "Aniview",
    "src": "pg:https://aniview.com/careers/",
    "ok": true,
-   "total": 0,
-   "il": 0,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -3472,15 +3472,15 @@
    "n": "Zafran Security",
    "src": "ab:zafran-security",
    "ok": true,
-   "total": 27,
-   "il": 9,
+   "total": 28,
+   "il": 10,
    "err": ""
   },
   {
    "n": "CropX",
    "src": "wk:cropx",
    "ok": true,
-   "total": 9,
+   "total": 8,
    "il": 0,
    "err": ""
   },
@@ -3512,8 +3512,8 @@
    "n": "FullPath",
    "src": "cm:fullpath/54.002",
    "ok": true,
-   "total": 14,
-   "il": 10,
+   "total": 15,
+   "il": 11,
    "err": ""
   },
   {
@@ -3552,7 +3552,7 @@
    "n": "Guardz",
    "src": "gh:guardz",
    "ok": true,
-   "total": 1,
+   "total": 2,
    "il": 0,
    "err": ""
   },
@@ -3656,7 +3656,7 @@
    "n": "SolarWinds",
    "src": "gh:solarwinds",
    "ok": true,
-   "total": 81,
+   "total": 84,
    "il": 0,
    "err": ""
   },
@@ -3688,7 +3688,7 @@
    "n": "Bottomline Technologies",
    "src": "gh:bottomlinetechnologies",
    "ok": true,
-   "total": 39,
+   "total": 37,
    "il": 0,
    "err": ""
   },
@@ -3712,7 +3712,7 @@
    "n": "Sequans Communications",
    "src": "pg:https://sequans.com/careers/",
    "ok": true,
-   "total": 11,
+   "total": 10,
    "il": 1,
    "err": ""
   },
@@ -3856,8 +3856,8 @@
    "n": "Aidoc",
    "src": "gh:aidocmedical",
    "ok": true,
-   "total": 36,
-   "il": 28,
+   "total": 35,
+   "il": 27,
    "err": ""
   },
   {
@@ -3984,7 +3984,7 @@
    "n": "Hexa",
    "src": "ab:hexa",
    "ok": true,
-   "total": 25,
+   "total": 24,
    "il": 0,
    "err": ""
   },
@@ -4016,8 +4016,8 @@
    "n": "Logz.io",
    "src": "lv:logz",
    "ok": true,
-   "total": 4,
-   "il": 2,
+   "total": 3,
+   "il": 1,
    "err": ""
   },
   {
@@ -4104,7 +4104,7 @@
    "n": "Zynga",
    "src": "gh:zyngacareers",
    "ok": true,
-   "total": 38,
+   "total": 37,
    "il": 0,
    "err": ""
   },
@@ -4144,7 +4144,7 @@
    "n": "Vulcan Cyber",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 50,
+   "total": 51,
    "il": 6,
    "err": ""
   },
@@ -4154,7 +4154,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Source not found: careers page: no ATS found (HTTP 200, https://eko.com/meet-eko, 30649b) hosts:  ; gh:eko → empty board (guessed name, not used) ; lv:eko → HTTP 404 ; ab:eko → HTTP 404 ; rc:eko → HTTP 404 ; browser: no ATS and no job list (https://eko.com/meet-eko) hosts: amazonaws.com entail-insights.com claydar.com usemessages.com hsadspixel.net hubapi.com"
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://eko.com/meet-eko, 38449b) hosts:  ; gh:eko → empty board (guessed name, not used) ; lv:eko → HTTP 404 ; ab:eko → HTTP 404 ; rc:eko → HTTP 404 ; browser: no ATS and no job list (https://eko.com/meet-eko) hosts: amazonaws.com entail-insights.com claydar.com hsadspixel.net usemessages.com hubapi.com"
   },
   {
    "n": "YOOBIC",
@@ -4190,11 +4190,11 @@
   },
   {
    "n": "Lynx.MD",
-   "src": "pg:http://careers.lynx.md/",
+   "src": "bz:lynx-md",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (http://careers.lynx.md/) — checked in the browser from the next run"
+   "err": "HTTP 404"
   },
   {
    "n": "NOVELSAT",
@@ -4224,7 +4224,7 @@
    "n": "Coinbase Israel",
    "src": "gh:Coinbase",
    "ok": true,
-   "total": 256,
+   "total": 255,
    "il": 1,
    "err": ""
   },
@@ -4280,8 +4280,8 @@
    "n": "CyberInt",
    "src": "sr:CheckPointSoftwareTechnologies2",
    "ok": true,
-   "total": 44,
-   "il": 44,
+   "total": 40,
+   "il": 40,
    "err": ""
   },
   {
@@ -4296,8 +4296,8 @@
    "n": "CEVA",
    "src": "cm:ceva/76.005",
    "ok": true,
-   "total": 30,
-   "il": 17,
+   "total": 31,
+   "il": 18,
    "err": ""
   },
   {
@@ -4519,10 +4519,10 @@
   {
    "n": "Cymbio",
    "src": "pg:https://paypal.eightfold.ai/careers?query=cymbio&start=0&location=Ashburn%2C+Virginia%2C+US&sort_by=relevance&filter_distance=80&filter_include_remote=1&filter_include_relocation=0",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": ""
   },
   {
    "n": "Locusview",
@@ -4560,8 +4560,8 @@
    "n": "Sentrycs",
    "src": "cma:88.002/882330C3B8E11043B8E1986330C19864C922A8A",
    "ok": true,
-   "total": 19,
-   "il": 12,
+   "total": 18,
+   "il": 11,
    "err": ""
   },
   {
@@ -4576,7 +4576,7 @@
    "n": "Tenable",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 50,
+   "total": 51,
    "il": 6,
    "err": ""
   },
@@ -4640,8 +4640,8 @@
    "n": "Imagen",
    "src": "cm:imagen-ai/78.00F",
    "ok": true,
-   "total": 3,
-   "il": 3,
+   "total": 2,
+   "il": 2,
    "err": ""
   },
   {
@@ -4656,7 +4656,7 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 201,
+   "total": 203,
    "il": 10,
    "err": ""
   },
@@ -4728,8 +4728,8 @@
    "n": "Flytrex Aviation",
    "src": "pg:https://www.flytrex.com/careers",
    "ok": true,
-   "total": 8,
-   "il": 8,
+   "total": 7,
+   "il": 7,
    "err": ""
   },
   {
@@ -4920,8 +4920,8 @@
    "n": "Bright Data",
    "src": "pg:https://brightdata.com/careers?department=all&pos_l=all_loc",
    "ok": true,
-   "total": 15,
-   "il": 5,
+   "total": 14,
+   "il": 4,
    "err": ""
   },
   {
@@ -4951,10 +4951,10 @@
   {
    "n": "Medcase",
    "src": "pg:https://www.medcase.health/jobs",
-   "ok": true,
-   "total": 12,
+   "ok": false,
+   "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Shopic",
@@ -4968,8 +4968,8 @@
    "n": "Media Force",
    "src": "gh:mediaforceltd",
    "ok": true,
-   "total": 6,
-   "il": 5,
+   "total": 5,
+   "il": 4,
    "err": ""
   },
   {
@@ -5039,10 +5039,10 @@
   {
    "n": "Juganu",
    "src": "pg:https://www.juganu.com/careers",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Nuvei",
@@ -5104,24 +5104,24 @@
    "n": "VC: Viola",
    "src": "getro:careers.viola-group.com#6263",
    "ok": true,
-   "total": 53,
-   "il": 38,
+   "total": 52,
+   "il": 37,
    "err": ""
   },
   {
    "n": "VC: Grove Ventures",
    "src": "getro:careers.grovevc.com#9398",
    "ok": true,
-   "total": 38,
-   "il": 18,
+   "total": 39,
+   "il": 19,
    "err": ""
   },
   {
    "n": "VC: TLV Partners",
    "src": "getro:jobs.tlv.partners",
    "ok": true,
-   "total": 60,
-   "il": 60,
+   "total": 57,
+   "il": 57,
    "err": ""
   },
   {
@@ -5136,8 +5136,8 @@
    "n": "VC: Insight Partners",
    "src": "getro:jobs.insightpartners.com",
    "ok": true,
-   "total": 181,
-   "il": 123,
+   "total": 174,
+   "il": 120,
    "err": ""
   },
   {
@@ -5152,8 +5152,8 @@
    "n": "VC: Lux Capital",
    "src": "getro:jobs.luxcapital.com",
    "ok": true,
-   "total": 21,
-   "il": 16,
+   "total": 23,
+   "il": 17,
    "err": ""
   },
   {
@@ -5176,7 +5176,7 @@
    "n": "VC: Group 11",
    "src": "getro:jobs.group11.vc",
    "ok": true,
-   "total": 9,
+   "total": 11,
    "il": 8,
    "err": ""
   },
@@ -5192,7 +5192,7 @@
    "n": "VC: Alumni Ventures",
    "src": "getro:jobs.av.vc",
    "ok": true,
-   "total": 29,
+   "total": 31,
    "il": 23,
    "err": ""
   },
@@ -5200,8 +5200,8 @@
    "n": "VC: JVP",
    "src": "pg:https://jobs.jvpvc.com/jobs",
    "ok": true,
-   "total": 38,
-   "il": 14,
+   "total": 39,
+   "il": 13,
    "err": ""
   },
   {
@@ -5424,7 +5424,7 @@
    "n": "Trustmi",
    "src": "wk:trustmi",
    "ok": true,
-   "total": 1,
+   "total": 0,
    "il": 0,
    "err": ""
   },
@@ -5432,8 +5432,8 @@
    "n": "Lema",
    "src": "pg:https://www.lema.ai/careers",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 4,
+   "il": 4,
    "err": ""
   },
   {
@@ -5456,7 +5456,7 @@
    "n": "At-Bay",
    "src": "gh:atbayjobs",
    "ok": true,
-   "total": 21,
+   "total": 22,
    "il": 1,
    "err": ""
   },
@@ -5488,7 +5488,7 @@
    "n": "DeVOcean Security",
    "src": "cma:C5.00D/5CD1D013435289B343501D012E682E68289B",
    "ok": true,
-   "total": 30,
+   "total": 31,
    "il": 17,
    "err": ""
   },
@@ -5512,7 +5512,7 @@
    "n": "Mitiga",
    "src": "cm:mitiga/26.00B",
    "ok": true,
-   "total": 2,
+   "total": 4,
    "il": 2,
    "err": ""
   },
@@ -5664,7 +5664,7 @@
    "n": "Eureka Security",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 50,
+   "total": 51,
    "il": 6,
    "err": ""
   },
@@ -5688,7 +5688,7 @@
    "n": "Apono",
    "src": "ab:1password",
    "ok": true,
-   "total": 71,
+   "total": 69,
    "il": 7,
    "err": ""
   },
@@ -5712,8 +5712,8 @@
    "n": "Adaptive Shield",
    "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
    "ok": true,
-   "total": 10,
-   "il": 9,
+   "total": 9,
+   "il": 8,
    "err": ""
   },
   {
@@ -5864,7 +5864,7 @@
    "n": "Connecteam",
    "src": "gh:connecteam",
    "ok": true,
-   "total": 69,
+   "total": 70,
    "il": 12,
    "err": ""
   },
@@ -5936,7 +5936,7 @@
    "n": "Swish AI",
    "src": "gh:unframe",
    "ok": true,
-   "total": 29,
+   "total": 30,
    "il": 8,
    "err": ""
   },
@@ -6008,7 +6008,7 @@
    "n": "Sedric",
    "src": "cm:sedric/0A.00F",
    "ok": true,
-   "total": 4,
+   "total": 5,
    "il": 3,
    "err": ""
   },
@@ -6032,7 +6032,7 @@
    "n": "VC: Vertex Ventures Israel",
    "src": "getro:jobs.vertexventures.co.il#238",
    "ok": true,
-   "total": 41,
+   "total": 40,
    "il": 29,
    "err": ""
   },
@@ -6103,10 +6103,10 @@
   {
    "n": "Wonder Robotics",
    "src": "pg:https://www.wonderbotics.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120626.988",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Zengo",
@@ -6144,24 +6144,24 @@
    "n": "ONE Technologies (staffing)",
    "src": "pg:https://www.alljobs.co.il/Employer/HP/Default.aspx?cid=234465",
    "ok": true,
-   "total": 2,
-   "il": 2,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
    "n": "ONE Technological Solutions (staffing)",
    "src": "pg:https://www.alljobs.co.il/m/p/company?cid=61904",
    "ok": true,
-   "total": 1,
-   "il": 1,
+   "total": 2,
+   "il": 2,
    "err": ""
   },
   {
    "n": "Taldor (staffing)",
    "src": "pg:https://www.alljobs.co.il/Employer/HP/default.aspx?cid=313318",
    "ok": true,
-   "total": 3,
-   "il": 3,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -6176,8 +6176,8 @@
    "n": "SQLink",
    "src": "pg:https://www.sqlink.com/career/",
    "ok": true,
-   "total": 36,
-   "il": 36,
+   "total": 35,
+   "il": 35,
    "err": ""
   }
  ]
