@@ -318,7 +318,7 @@ function row(j){
   else if(ap)banner='<div class="app ok">ℹ️ הגשת בעבר ל-'+esc(ap.any.c)+': '+esc(ap.any.t)+' — '+esc(ap.any.s||'')+'</div>';
   const kn=knowAt(j);
   if(kn.length)banner+='<div class="know">👥 '+(kn.length>1?'בקהילה: '+kn.length+' אנשים שעובדים ב-'+esc(j.c):'בקהילה: מישהו שעובד ב-'+esc(j.c))+' — '+kn.slice(0,3).map(m=>{const u=safeUrl(m.u);return (u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(m.n)+'</a>':esc(m.n))+(m.t?' ('+esc(m.t)+')':'')}).join(' · ')+(kn.length>3?' · ועוד '+(kn.length-3):'')+'</div>';
-  if(ofirAt(j))banner+='<div class="know">🤝 אופיר מקושרת ל-'+esc(j.c)+' ויש שם ממליצים — <a href="'+OFIR_URL+'" target="_blank" rel="noopener">בוט ההפניות</a></div>';
+  if(ofirAt(j))banner+='<div class="know">🤝 <a href="'+OFIR_URL+'" target="_blank" rel="noopener">אופיר בוט</a>: יש ממליצים ב-'+esc(j.c)+'</div>';
   const chips=(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
   const A=MARKS.applied||{},H=MARKS.hidden||{},FB=MARKS.fb||{};
   return '<article class="job" data-id="'+esc(j.id)+'">'+

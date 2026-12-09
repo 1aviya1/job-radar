@@ -181,6 +181,9 @@ const COMM_SHEET='1q8p7dCHNXcuJciRitIqSf6H0_fqTL8fkwZIbJUovSJ0',COMM_RANGE='גי
 const commFrom=rows=>rows.map(r=>({n:String(r[0]||'').trim(),t:String(r[1]||'').trim(),c:String(r[2]||'').trim(),u:String(r[3]||'').trim()})).filter(m=>m.n&&!JUNK_CO.test(m.c));
 const REL_RX=/program|project|pmo|delivery|operations|\bops\b|release|scrum|agile|product|r&d|engineering manager|vp|head|director|manager|מנהל|תפעול|פרויקט|תוכנית/i;
 function knowAt(j){if(!COMM.length)return[];const out=COMM.filter(m=>sameCo(m.c,j.c));return out.sort((a,b)=>(REL_RX.test(b.t)?1:0)-(REL_RX.test(a.t)?1:0))}
+// --- companies where Ofir (ofoodiez referrals bot) has advocates who can refer — from https://ofoodiez.com/hitech/referrals-bot (updated 2026-12-09) ---
+const OFIR_URL='https://ofoodiez.com/hitech/referrals-bot',OFIR_CO=["Adler Chomsky", "Alice", "Amazon", "Anzu", "Appcharge", "AppsFlyer", "Aqua Security", "Armis", "Aryon Security", "AT&T", "Autofleet", "Balance", "BeyondTrust", "BioCatch", "Bitsight", "Blue Water Shield", "Booking.com", "Buildots", "Cato Networks", "Cellebrite", "Check Point", "Connecteam", "Coralogix", "Credito", "CrowdStrike", "Cust2Mate", "Cycode", "Cyera", "Dash0", "Deloitte", "Dream Security", "Entitle", "Fiverr", "Forter", "Frontegg", "Global-e", "Gong", "Google", "Honeycomb Insurance", "HUMAN Security", "Imagen", "Intel", "Intel Corporation", "Istra Research", "JFrog", "Lemonade", "Microsoft", "Mobileye", "Moon Active", "Natural Intelligence", "Next Insurance", "Nexxen", "NICE", "NVIDIA", "Pagaya", "Palo Alto Networks", "Papaya Gaming", "Payoneer", "Perion", "Personetics", "Playtika", "Plus500", "Pontera", "Primis", "Qodo", "Radware", "Rapyd", "Riskified", "Riverside", "Salesforce", "ScaleOps", "SciPlay", "Sela", "Sentra", "ServiceNow", "Shapes", "Similarweb", "Stampli", "Sunflower", "SuperPlay", "Swiftcollect", "Sygnia", "Taboola", "Team8", "Tenable", "Thales", "Unity", "Varonis", "Venice", "Venn", "Via", "Viber", "Walmart", "Webbing", "Weka", "WSC Sports", "Zafran Security"];
+function ofirAt(j){return OFIR_CO.some(c=>{const x=normC(c),y=normC(j.c);return x&&y&&(x===y||(Math.min(x.length,y.length)>=6&&(x.startsWith(y)||y.startsWith(x))))})}
 const bad=s=>/נדח|נסגר|reject|closed/i.test(s||'');
 
 // --- profile: CV + target titles (saved in me/cv and me/profile) ---
@@ -346,6 +349,7 @@ function row(j){
   else if(ap)banner='<div class="app ok">ℹ️ הגשת בעבר ל-'+esc(ap.any.c)+': '+esc(ap.any.t)+' — '+esc(ap.any.s||'')+'</div>';
   const kn=knowAt(j);
   if(kn.length)banner+='<div class="know">👥 '+(kn.length>1?'בקהילה: '+kn.length+' אנשים שעובדים ב-'+esc(j.c):'בקהילה: מישהו שעובד ב-'+esc(j.c))+' — '+kn.slice(0,3).map(m=>{const u=safeUrl(m.u);return (u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(m.n)+'</a>':esc(m.n))+(m.t?' ('+esc(m.t)+')':'')}).join(' · ')+(kn.length>3?' · ועוד '+(kn.length-3):'')+'</div>';
+  if(ofirAt(j))banner+='<div class="know">🤝 <a href="'+OFIR_URL+'" target="_blank" rel="noopener">אופיר בוט</a>: יש ממליצים ב-'+esc(j.c)+'</div>';
   const chips=(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
   const A=MARKS.applied||{},H=MARKS.hidden||{},FB=MARKS.fb||{};
   return '<article class="job" data-id="'+esc(j.id)+'">'+
