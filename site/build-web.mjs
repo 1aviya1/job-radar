@@ -24,7 +24,7 @@ const head = `<script src="config.js"></script>
 rep('</head>', head);
 const shim = `<script>
 // standalone site: jobs, meta and the community list are files next to the page; sign-in (Google, Firebase) is optional and keeps the profile per user
-const jrStatic={'feed/meta':'meta.json','feed/community':'community.json'};
+const jrStatic={'feed/meta':'meta.json','feed/community':'community.json','feed/referrals':'referrals.json'};
 const jrDb={doc:p=>({get:async()=>{const f=jrStatic[p];if(!f)return{exists:false,data:()=>({})};try{const r=await fetch(f);if(!r.ok)throw 0;const d=await r.json();return{exists:true,data:()=>d}}catch(e){return{exists:false,data:()=>({})}}},
   onSnapshot:(cb,err)=>{const f=jrStatic[p];if(!f){setTimeout(()=>cb({exists:false,data:()=>({}),metadata:{}}),0);return()=>{}}
     fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>cb({exists:true,data:()=>d,metadata:{fromCache:false}})).catch(()=>{if(err)err({code:'load'})});return()=>{}},
@@ -64,3 +64,5 @@ window.JR_FIREBASE = null;
 // window.JR_FIREBASE = { apiKey: "...", authDomain: "...firebaseapp.com", projectId: "...", appId: "..." };
 `);
 console.log('built docs/ (', s.length, 'bytes page,', (all.jobs || []).length, 'jobs )');
+// referral networks (Ofir's bot, SeekRefer) — refreshed by every scan
+try { fs.copyFileSync(here('../data/referrals.json'), here('../docs/referrals.json')); } catch (e) { }

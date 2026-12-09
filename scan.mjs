@@ -489,6 +489,41 @@ async function browserPass() {
   console.log(`browser pass: careers pages read ${pgOk}/${pgs.length}; discovery ${found} found of ${tried} tried (${due.length} due) in ${Math.round((Date.now() - tStart) / 1000)}s`);
 }
 await browserPass();
+// ---------- referral networks: companies where someone can refer (shown on the job cards) ----------
+// Ofir's referrals bot (ofoodiez.com) and SeekRefer. A list that fails to load keeps yesterday's copy.
+function refNames(raw) {
+  const out = new Set();
+  for (let n of raw) {
+    n = String(n || '').replace(/\s+/g, ' ').trim(); if (!n) continue;
+    const was = n.match(/\(formerly ([^)]+)\)/i); if (was) out.add(was[1].trim());
+    n = n.replace(/\([^)]*\)/g, ' ');
+    for (const part of n.split(/\s[\/|]\s|\s\|\s|\//)) { const x = part.replace(/\s+/g, ' ').trim(); if (x.length >= 2) out.add(x); }
+  }
+  return [...out].sort((a, b) => a.localeCompare(b));
+}
+async function scanReferrals() {
+  const prev = rd('referrals.json', {});
+  const ref = { at: now, ofir: prev.ofir || [], sr: prev.sr || [], err: [] };
+  const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' };
+  try {
+    const r = await fetch('https://ofoodiez.com/hitech/referrals-bot', { headers: UA, signal: AbortSignal.timeout(30000) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const html = await r.text();
+    const names = [...html.matchAll(/class="ht-advocate-name"[^>]*>([^<]+)</g)].map(m => m[1].replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'"));
+    if (names.length < 20) throw new Error('only ' + names.length + ' companies found');
+    ref.ofir = refNames(names);
+  } catch (e) { ref.err.push('ofir: ' + String(e.message || e).slice(0, 100)); }
+  try {
+    const r = await fetch('https://app.seekrefer.com/api/list/companies', { headers: { ...UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const names = ((await r.json()).companies || []).map(c => c.name);
+    if (names.length < 50) throw new Error('only ' + names.length + ' companies found');
+    ref.sr = refNames(names);
+  } catch (e) { ref.err.push('seekrefer: ' + String(e.message || e).slice(0, 100)); }
+  wr('referrals.json', ref);
+  console.log(`referrals: ofir ${ref.ofir.length}, seekrefer ${ref.sr.length}${ref.err.length ? ' — ' + ref.err.join('; ') : ''}`);
+}
+await scanReferrals();
 for (const f of TM_FILES) { try { await scanTechmap(f); } catch (e) { console.log(String(e.message || e)); } }
 // forget companies that left the list
 for (const n of Object.keys(state.companies)) if (!LIST.some(c => c.n === n)) delete state.companies[n];
