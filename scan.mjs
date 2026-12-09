@@ -490,7 +490,7 @@ async function browserPass() {
 }
 await browserPass();
 // ---------- referral networks: companies where someone can refer (shown on the job cards) ----------
-// Ofir's referrals bot (ofoodiez.com) and SeekRefer. A list that fails to load keeps yesterday's copy.
+// SeekRefer (refreshed weekly). A list that fails to load keeps the previous copy.
 function refNames(raw) {
   const out = new Set();
   for (let n of raw) {
@@ -505,20 +505,14 @@ async function scanReferrals() {
   const prev = rd('referrals.json', {});
   const ref = { at: now, ofir: prev.ofir || [], sr: prev.sr || [], err: [] };
   const UA = { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' };
-  try {
-    const r = await fetch('https://ofoodiez.com/hitech/referrals-bot', { headers: UA, signal: AbortSignal.timeout(30000) });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    const html = await r.text();
-    const names = [...html.matchAll(/class="ht-advocate-name"[^>]*>([^<]+)</g)].map(m => m[1].replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'"));
-    if (names.length < 20) throw new Error('only ' + names.length + ' companies found');
-    ref.ofir = refNames(names);
-  } catch (e) { ref.err.push('ofir: ' + String(e.message || e).slice(0, 100)); }
-  try {
+  // Ofir's list (ofoodiez.com) refuses automated requests, so it isn't read here: the sites use the list written in the page.
+  ref.srAt = prev.srAt || 0;
+  if (now - ref.srAt > 6.5 * DAY) try { // SeekRefer: once a week is enough
     const r = await fetch('https://app.seekrefer.com/api/list/companies', { headers: { ...UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     const names = ((await r.json()).companies || []).map(c => c.name);
     if (names.length < 50) throw new Error('only ' + names.length + ' companies found');
-    ref.sr = refNames(names);
+    ref.sr = refNames(names); ref.srAt = now;
   } catch (e) { ref.err.push('seekrefer: ' + String(e.message || e).slice(0, 100)); }
   wr('referrals.json', ref);
   console.log(`referrals: ofir ${ref.ofir.length}, seekrefer ${ref.sr.length}${ref.err.length ? ' — ' + ref.err.join('; ') : ''}`);
