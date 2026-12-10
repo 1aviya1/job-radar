@@ -1,30 +1,11 @@
 {
- "at": "2026-12-09T16:50:30.911Z",
- "count": 156,
+ "at": "2026-12-10T02:09:09.484Z",
+ "count": 158,
  "status": {
-  "ok": 654,
+  "ok": 650,
   "total": 772
  },
  "runs": [
-  {
-   "run": "20261201091652",
-   "add": [
-    {
-     "id": "tm:linkedin.com/jobs/view/customer-delivery-manager-at-rapyd-4460061823",
-     "t": "Customer Delivery Manager",
-     "c": "Rapyd Financial Network",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/customer-delivery-manager-at-rapyd-4460061823",
-     "f": 1795507081242,
-     "was": "tm:comeet.com/jobs/rapyd/73.00E/customer-delivery-manager/9D.178"
-    }
-   ],
-   "gone": [
-    "tm:comeet.com/jobs/rapyd/73.00E/customer-delivery-manager/9D.178"
-   ],
-   "best": []
-  },
   {
    "run": "20261201094151",
    "add": [
@@ -2084,6 +2065,70 @@
     {
      "id": "10.67F",
      "q": 63
+    }
+   ]
+  },
+  {
+   "run": "20261210020909",
+   "add": [
+    {
+     "id": "4735258006",
+     "t": "People Operations Manager (Fixed-Term Contract, 1 Year)",
+     "c": "Fireblocks",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel; United Kingdom",
+     "w": "center",
+     "u": "https://www.fireblocks.com/careers/position?gh_jid=4735258006",
+     "f": 1796868549484,
+     "k": [
+      "Cross-functional",
+      "Roadmap",
+      "Stakeholders",
+      "Process improvement",
+      "Vendor management",
+      "Implementation",
+      "Requirements",
+      "Dashboards / reporting"
+     ],
+     "y": 5
+    },
+    {
+     "id": "1970393557054001",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations",
+     "w": "center",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
+    },
+    {
+     "id": "A7.677",
+     "t": "Project Delivery Manager - AI Infrastructure Deployments",
+     "c": "DriveNets",
+     "l": "Raanana, Israel",
+     "w": "center",
+     "u": "https://drivenets.com/careers/",
+     "f": 1796868549484,
+     "k": [
+      "Agile / Scrum",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Customer facing",
+      "Excel",
+      "Salesforce / CRM",
+      "AI / GenAI"
+     ],
+     "y": 2
+    }
+   ],
+   "gone": [
+    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
+   ],
+   "best": [
+    {
+     "id": "A7.677",
+     "q": 78
     }
    ]
   }
