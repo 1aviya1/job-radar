@@ -780,6 +780,118 @@ ONE Technological Solutions (staffing)|https://www.alljobs.co.il/m/p/company?cid
 Taldor (staffing)|https://www.alljobs.co.il/Employer/HP/default.aspx?cid=313318|pg:https://www.alljobs.co.il/Employer/HP/default.aspx?cid=313318
 Taldor careers|https://www.taldor.co.il/|
 SQLink|https://www.sqlink.com/career/|pg:https://www.sqlink.com/career/
+10BIS|https://www.10bis.co.il/|
+Activefence|https://www.activefence.com/careers/|
+Aeronautics|https://aeronautics-sys.com/|
+Airwallex|https://www.airwallex.com/careers|
+AllCloud|https://allcloud.io/|
+Asperii|https://asperii.com/|
+Beaconcure|https://beaconcure.com/|
+BeyondTrust|https://www.beyondtrust.com/careers|
+Camunda|https://camunda.com/careers/|
+Candex|https://www.candex.com/|
+Clarivate|https://clarivate.com/careers/|
+Commbox|https://www.commbox.io/|
+Cust2Mate|https://www.cust2mate.com/|
+Decart|https://decart.ai/|
+DoubleVerify|https://doubleverify.com/careers/|
+Duve|https://duve.com/|
+Eleos Health|https://eleos.health/|
+Empathy|https://www.empathy.co/|
+Entitle|https://www.entitle.io/|
+ExpressVPN|https://www.expressvpn.com/|
+Flytrex|https://www.flytrex.com/|
+Flywire|https://www.flywire.com/|
+Fortinet|https://www.fortinet.com/corporate/careers|
+Groundcover|https://www.groundcover.com/|
+HyperGuest|https://hyperguest.com/|
+Immunai|https://www.immunai.com/|
+InspireMD|https://inspiremd.com/|
+Intango|https://intango.com/|
+MDClone|https://www.mdclone.com/|
+MaterialZone|https://www.materialzone.com/|
+Mindspace|https://www.mindspace.me/|
+Mize|https://www.mize.tech/|
+Mobileye|https://www.mobileye.com/careers/|
+MongoDB|https://www.mongodb.com/careers|
+Moovit|https://moovit.com/|
+MyHeritage|https://www.myheritage.com/|
+Nagomi|https://nagomisecurity.com/|
+Nanit|https://www.nanit.com/|
+Nebius|https://nebius.com/|
+Ness|https://www.ness.com/|
+NetApp|https://www.netapp.com/company/careers/|
+Nokod|https://nokodsecurity.com/|
+OX Security|https://www.ox.security/|
+Overwolf|https://www.overwolf.com/|
+Papaya Gaming|https://papayagaming.com/|
+Peerspot|https://www.peerspot.com/|
+Pixellot|https://www.pixellot.tv/|
+Plus500|https://www.plus500.com/|
+PointFive|https://www.pointfive.co/|
+Pontera|https://pontera.com/|
+Powtoon|https://www.powtoon.com/|
+Razor Labs|https://www.razor-labs.com/|
+Reflectiz|https://www.reflectiz.com/|
+Remitly|https://www.remitly.com/|
+Riverside.fm|https://riverside.fm/|
+Shift4|https://www.shift4.com/|
+Spikerz|https://spikerz.com/|
+TechSee|https://techsee.com/|
+Triple Whale|https://www.triplewhale.com/|
+Trullion|https://trullion.com/|
+Twine Security|https://www.twinesecurity.com/|
+Tymely|https://tymely.com/|
+UNIPaaS|https://www.unipaas.com/|
+Ubeya|https://www.ubeya.com/|
+Visitt|https://visitt.io/|
+WeSki|https://www.weski.com/|
+Winn.ai|https://winn.ai/|
+WiseStamp|https://www.wisestamp.com/|
+Wonderful|https://www.wonderful.ai/|
+Workato|https://www.workato.com/|
+Workday|https://www.workday.com/en-us/company/careers/|
+Workiz|https://www.workiz.com/|
+Zutacore|https://www.zutacore.com/|
+vcita|https://www.vcita.com/|
+Appdome|https://www.appdome.com/|
+Astrix Security|https://astrix.security/|
+Bagel AI|https://www.bagel.ai/|
+Ballerine|https://www.ballerine.com/|
+Bolt|https://bolt.com/|
+Brandlight|https://brandlight.ai/|
+BuyMe|https://www.buyme.co.il/|
+Comet|https://www.comet.com/|
+Contentsquare|https://contentsquare.com/|
+CytoReason|https://www.cytoreason.com/|
+Elad Systems|https://www.elad.co.il/|
+Fireblocks|https://www.fireblocks.com/|
+GE HealthCare|https://www.gehealthcare.com/careers|
+Gimmonix|https://www.gimmonix.com/|
+Hello Heart|https://helloheart.com/|
+HoneyBook|https://www.honeybook.com/|
+HPE|https://careers.hpe.com/|
+IAI|https://www.iai.co.il/|
+Imperva|https://www.imperva.com/|
+Intel|https://jobs.intel.com/|
+Lightblocks|https://www.lightblocks.com/|
+LinearB|https://linearb.io/|
+Locwise|https://www.locwise.com/|
+Mastercard|https://careers.mastercard.com/|
+Morphisec|https://www.morphisec.com/|
+Nanolock Security|https://www.nanolocksecurity.com/|
+NCR Voyix|https://www.ncrvoyix.com/|
+NextVision|https://www.nextvision-sys.com/|
+Nexxen|https://www.nexxen.com/|
+PassportCard|https://www.passportcard.co.il/|
+Qualcomm|https://www.qualcomm.com/company/careers|
+Renesas|https://www.renesas.com/|
+Resonai|https://www.resonai.com/|
+Rhino Health|https://www.rhinohealth.com/|
+Unity|https://unity.com/careers|
+Upland Software|https://uplandsoftware.com/|
+Waves Audio|https://www.waves.com/|
+Yad2|https://www.yad2.co.il/|
 `;
 const parseCompanies = txt => txt.trim().split("\n").map(l => l.split("|")).filter(p => p[1] && p[1].startsWith("http")).map(([n, u, h]) => ({ n: n.trim(), u: u.trim(), h: (h || "").trim() }));
 const COMPANIES = parseCompanies(COMPANIES_TXT);
