@@ -1,43 +1,11 @@
 {
- "at": "2026-12-11T02:04:48.492Z",
- "count": 161,
+ "at": "2026-12-11T13:43:23.719Z",
+ "count": 171,
  "status": {
-  "ok": 663,
-  "total": 772
+  "ok": 747,
+  "total": 884
  },
  "runs": [
-  {
-   "run": "20261201095156",
-   "add": [
-    {
-     "id": "10.67F",
-     "t": "Operations Project Manager",
-     "c": "Orbit",
-     "l": "Israel",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operations-project-manager/10.67F",
-     "f": 1796118716013,
-     "k": [
-      "Cross-functional",
-      "Dependencies",
-      "Risk management",
-      "Project management",
-      "PMP / PMO",
-      "Customer facing",
-      "Requirements",
-      "SAP / ERP"
-     ],
-     "y": 3
-    }
-   ],
-   "gone": [],
-   "best": [
-    {
-     "id": "10.67F",
-     "q": 74
-    }
-   ]
-  },
   {
    "run": "20261201100918",
    "add": [
@@ -2164,6 +2132,133 @@
     {
      "id": "28.672",
      "q": 63
+    }
+   ]
+  },
+  {
+   "run": "20261211134323",
+   "add": [
+    {
+     "id": "2A.27B",
+     "t": "Publisher Operations Manager",
+     "c": "Overwolf",
+     "l": "Overwolf's lair",
+     "w": "center",
+     "u": "https://careers.overwolf.com/career/2A.27B?src=LinkedIn",
+     "f": 1796988138000,
+     "k": [
+      "Cross-functional",
+      "Implementation",
+      "Dashboards / reporting",
+      "AI / GenAI",
+      "Data analysis",
+      "Operations",
+      "Gaming",
+      "Ad-tech"
+     ],
+     "y": 1
+    },
+    {
+     "id": "B1.47E",
+     "t": "Director of AI Research & Data Operations",
+     "c": "Activefence",
+     "l": "Ramat Gan, IL",
+     "w": "center",
+     "u": "https://alice.io/positions/position-b1_47e",
+     "f": 1795525279668,
+     "k": [
+      "Cross-functional",
+      "Roadmap",
+      "Risk management",
+      "KPIs / metrics",
+      "Process improvement",
+      "Requirements",
+      "AI / GenAI",
+      "Machine learning"
+     ],
+     "y": 8,
+     "was": "tm:comeet.com/jobs/alice/D5.005/director-of-ai-research--data-operations/B1.47E"
+    },
+    {
+     "id": "5074419101",
+     "t": "Technical Program Manager",
+     "c": "Eleos Health",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://job-boards.eu.greenhouse.io/eleoshealth/jobs/5074419101",
+     "f": 1796909478000,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Roadmap",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Project management"
+     ],
+     "y": 5
+    },
+    {
+     "id": "CD.57E",
+     "t": "Project Management Operations",
+     "c": "AllCloud",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://allcloud.io/careers/co/israel/CD.57E/project-management-operations/all/",
+     "f": 1796895513000,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget",
+      "Resource management",
+      "Process improvement"
+     ],
+     "y": 3
+    },
+    {
+     "id": "5F.27C",
+     "t": "Technical Project Manager",
+     "c": "AllCloud",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://allcloud.io/careers/co/israel/5F.27C/technical-project-manager/all/",
+     "f": 1796872855000,
+     "k": [
+      "Agile / Scrum",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget",
+      "Resource management",
+      "Delivery management",
+      "Project management"
+     ],
+     "y": 3
+    }
+   ],
+   "gone": [
+    "tm:comeet.com/jobs/alice/D5.005/director-of-ai-research--data-operations/B1.47E"
+   ],
+   "best": [
+    {
+     "id": "5074419101",
+     "q": 95
+    },
+    {
+     "id": "5F.27C",
+     "q": 88
+    },
+    {
+     "id": "CD.57E",
+     "q": 74
+    },
+    {
+     "id": "2A.27B",
+     "q": 61
     }
    ]
   }

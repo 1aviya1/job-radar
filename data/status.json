@@ -1,8 +1,8 @@
 {
- "at": "2026-12-11T02:04:48.492Z",
- "ok": 663,
- "total": 772,
- "seconds": 685,
+ "at": "2026-12-11T13:43:23.719Z",
+ "ok": 747,
+ "total": 884,
+ "seconds": 1186,
  "companies": [
   {
    "n": "Wix",
@@ -48,7 +48,7 @@
    "n": "Payoneer",
    "src": "gh:payoneer",
    "ok": true,
-   "total": 95,
+   "total": 94,
    "il": 18,
    "err": ""
   },
@@ -72,7 +72,7 @@
    "n": "Similarweb",
    "src": "gh:similarweb",
    "ok": true,
-   "total": 48,
+   "total": 47,
    "il": 16,
    "err": ""
   },
@@ -80,7 +80,7 @@
    "n": "JFrog",
    "src": "gh:jfrog",
    "ok": true,
-   "total": 89,
+   "total": 82,
    "il": 25,
    "err": ""
   },
@@ -128,7 +128,7 @@
    "n": "HiBob",
    "src": "hb:hibob-fa0ad69d0cb34a",
    "ok": true,
-   "total": 109,
+   "total": 110,
    "il": 26,
    "err": ""
   },
@@ -144,7 +144,7 @@
    "n": "Wiz",
    "src": "gh:wizinc",
    "ok": true,
-   "total": 87,
+   "total": 86,
    "il": 28,
    "err": ""
   },
@@ -152,7 +152,7 @@
    "n": "Cato Networks",
    "src": "gh:catonetworks",
    "ok": true,
-   "total": 119,
+   "total": 118,
    "il": 43,
    "err": ""
   },
@@ -216,7 +216,7 @@
    "n": "Gong",
    "src": "gh:gongio",
    "ok": true,
-   "total": 72,
+   "total": 70,
    "il": 6,
    "err": ""
   },
@@ -224,8 +224,8 @@
    "n": "AppsFlyer",
    "src": "gh:appsflyer",
    "ok": true,
-   "total": 45,
-   "il": 22,
+   "total": 46,
+   "il": 23,
    "err": ""
   },
   {
@@ -240,7 +240,7 @@
    "n": "SentinelOne",
    "src": "gh:sentinellabs",
    "ok": true,
-   "total": 189,
+   "total": 186,
    "il": 16,
    "err": ""
   },
@@ -256,7 +256,7 @@
    "n": "Navan",
    "src": "gh:TripActions",
    "ok": true,
-   "total": 227,
+   "total": 226,
    "il": 10,
    "err": ""
   },
@@ -264,7 +264,7 @@
    "n": "NICE",
    "src": "gh:nice",
    "ok": true,
-   "total": 150,
+   "total": 148,
    "il": 14,
    "err": ""
   },
@@ -576,7 +576,7 @@
    "n": "Coralogix",
    "src": "cm:coralogix/06.004",
    "ok": true,
-   "total": 55,
+   "total": 54,
    "il": 7,
    "err": ""
   },
@@ -776,7 +776,7 @@
    "n": "Optibus",
    "src": "cm:optibus/D1.00C",
    "ok": true,
-   "total": 7,
+   "total": 9,
    "il": 3,
    "err": ""
   },
@@ -832,7 +832,7 @@
    "n": "SolarEdge",
    "src": "cm:SolarEdge/71.00A",
    "ok": true,
-   "total": 92,
+   "total": 93,
    "il": 31,
    "err": ""
   },
@@ -864,7 +864,7 @@
    "n": "SuperPlay",
    "src": "cma:28.003/82330D228AF208C208C493B30D2208C38F538F5",
    "ok": true,
-   "total": 17,
+   "total": 19,
    "il": 12,
    "err": ""
   },
@@ -896,7 +896,7 @@
    "n": "Okta",
    "src": "gh:okta",
    "ok": true,
-   "total": 343,
+   "total": 339,
    "il": 2,
    "err": ""
   },
@@ -904,7 +904,7 @@
    "n": "ZoomInfo",
    "src": "gh:zoominfo",
    "ok": true,
-   "total": 89,
+   "total": 88,
    "il": 0,
    "err": ""
   },
@@ -928,7 +928,7 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 353,
+   "total": 354,
    "il": 2,
    "err": ""
   },
@@ -970,7 +970,7 @@
    "ok": true,
    "total": 25,
    "il": 22,
-   "err": ""
+   "err": "found wd — read in the browser from the next run"
   },
   {
    "n": "Salesforce",
@@ -984,7 +984,7 @@
    "n": "PayPal",
    "src": "wd:paypal.wd1.myworkdayjobs.com/paypal/jobs",
    "ok": true,
-   "total": 3,
+   "total": 4,
    "il": 2,
    "err": ""
   },
@@ -1096,7 +1096,7 @@
    "n": "Riverside",
    "src": "cma:66.009/66926766692CDF00669CD22CDF133B",
    "ok": true,
-   "total": 18,
+   "total": 17,
    "il": 8,
    "err": ""
   },
@@ -1662,11 +1662,11 @@
   },
   {
    "n": "MASSIVit 3D Printing Technologies",
-   "src": "cm:massivit/39.007",
+   "src": "pg:https://www.massivit3d.com/career/",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Comeet: no token — account deactivated or moved to another ATS"
+   "err": "careers page found (https://www.massivit3d.com/career/) — checked in the browser from the next run"
   },
   {
    "n": "Bio-Rad Laboratories",
@@ -1760,7 +1760,7 @@
    "n": "WorldQuant",
    "src": "gh:worldquant",
    "ok": true,
-   "total": 80,
+   "total": 81,
    "il": 4,
    "err": ""
   },
@@ -2249,7 +2249,7 @@
    "src": "pg:https://careers.evokeplc.com/en/",
    "ok": true,
    "total": 5,
-   "il": 3,
+   "il": 4,
    "err": ""
   },
   {
@@ -2312,8 +2312,8 @@
    "n": "Allied Universal Electronic Monitoring International",
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
-   "total": 7,
-   "il": 7,
+   "total": 9,
+   "il": 9,
    "err": ""
   },
   {
@@ -2512,7 +2512,7 @@
    "n": "SAP",
    "src": "pg:https://jobs.sap.com/en/",
    "ok": true,
-   "total": 6,
+   "total": 8,
    "il": 0,
    "err": ""
   },
@@ -2592,8 +2592,8 @@
    "n": "General Motors",
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 4,
+   "il": 4,
    "err": ""
   },
   {
@@ -2712,7 +2712,7 @@
    "n": "Datadog",
    "src": "gh:datadog",
    "ok": true,
-   "total": 386,
+   "total": 396,
    "il": 3,
    "err": ""
   },
@@ -2760,8 +2760,8 @@
    "n": "MKS Instruments",
    "src": "wd:mksinst.wd1.myworkdayjobs.com/mksinst/MKSCareersEMEA",
    "ok": true,
-   "total": 25,
-   "il": 24,
+   "total": 24,
+   "il": 23,
    "err": ""
   },
   {
@@ -3200,7 +3200,7 @@
    "n": "Snap",
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
-   "total": 190,
+   "total": 189,
    "il": 0,
    "err": ""
   },
@@ -3304,7 +3304,7 @@
    "n": "Dazz",
    "src": "gh:wizinc",
    "ok": true,
-   "total": 87,
+   "total": 86,
    "il": 28,
    "err": ""
   },
@@ -3688,7 +3688,7 @@
    "n": "Bottomline Technologies",
    "src": "gh:bottomlinetechnologies",
    "ok": true,
-   "total": 37,
+   "total": 36,
    "il": 0,
    "err": ""
   },
@@ -4104,7 +4104,7 @@
    "n": "Zynga",
    "src": "gh:zyngacareers",
    "ok": true,
-   "total": 36,
+   "total": 35,
    "il": 0,
    "err": ""
   },
@@ -4144,7 +4144,7 @@
    "n": "Vulcan Cyber",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 52,
+   "total": 54,
    "il": 6,
    "err": ""
   },
@@ -4190,11 +4190,11 @@
   },
   {
    "n": "Lynx.MD",
-   "src": "bz:lynx-md",
+   "src": "pg:http://careers.lynx.md/",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "HTTP 404"
+   "err": "careers page found (http://careers.lynx.md/) — checked in the browser from the next run"
   },
   {
    "n": "NOVELSAT",
@@ -4224,7 +4224,7 @@
    "n": "Coinbase Israel",
    "src": "gh:Coinbase",
    "ok": true,
-   "total": 251,
+   "total": 249,
    "il": 1,
    "err": ""
   },
@@ -4304,7 +4304,7 @@
    "n": "Agoda.com",
    "src": "pg:https://careersatagoda.com/",
    "ok": true,
-   "total": 24,
+   "total": 25,
    "il": 1,
    "err": ""
   },
@@ -4358,11 +4358,11 @@
   },
   {
    "n": "REE Automotive",
-   "src": "pg:https://ree.auto/about/career",
+   "src": "cm:ree/D3.00B",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://ree.auto/about/career) — checked in the browser from the next run"
+   "err": "Comeet: no token — account deactivated or moved to another ATS"
   },
   {
    "n": "IBM",
@@ -4576,7 +4576,7 @@
    "n": "Tenable",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 52,
+   "total": 54,
    "il": 6,
    "err": ""
   },
@@ -4632,7 +4632,7 @@
    "n": "Senstar Technologies",
    "src": "bh:senstar",
    "ok": true,
-   "total": 10,
+   "total": 9,
    "il": 0,
    "err": ""
   },
@@ -4656,7 +4656,7 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 208,
+   "total": 202,
    "il": 9,
    "err": ""
   },
@@ -4920,7 +4920,7 @@
    "n": "Bright Data",
    "src": "pg:https://brightdata.com/careers?department=all&pos_l=all_loc",
    "ok": true,
-   "total": 14,
+   "total": 13,
    "il": 4,
    "err": ""
   },
@@ -5054,11 +5054,11 @@
   },
   {
    "n": "Thrive DX",
-   "src": "pg:https://thrivedx.com/careers",
+   "src": "cm:thrivedx/A7.009",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://thrivedx.com/careers) — checked in the browser from the next run"
+   "err": "Comeet: no token — account deactivated or moved to another ATS"
   },
   {
    "n": "Sensi.ai",
@@ -5200,8 +5200,8 @@
    "n": "VC: JVP",
    "src": "pg:https://jobs.jvpvc.com/jobs",
    "ok": true,
-   "total": 39,
-   "il": 14,
+   "total": 37,
+   "il": 12,
    "err": ""
   },
   {
@@ -5664,7 +5664,7 @@
    "n": "Eureka Security",
    "src": "gh:tenableinc",
    "ok": true,
-   "total": 52,
+   "total": 54,
    "il": 6,
    "err": ""
   },
@@ -6016,7 +6016,7 @@
    "n": "Staircase",
    "src": "ab:gainsight",
    "ok": true,
-   "total": 21,
+   "total": 22,
    "il": 0,
    "err": ""
   },
@@ -6103,10 +6103,10 @@
   {
    "n": "Wonder Robotics",
    "src": "pg:https://www.wonderbotics.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120626.988",
-   "ok": true,
-   "total": 1,
-   "il": 1,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Zengo",
@@ -6178,6 +6178,902 @@
    "ok": true,
    "total": 35,
    "il": 35,
+   "err": ""
+  },
+  {
+   "n": "10BIS",
+   "src": "pg:https://careers.justeattakeaway.com/il/he/israel",
+   "ok": true,
+   "total": 6,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Activefence",
+   "src": "cma:D5.005/5D51D29347D2EA828D3347DBAA2EA85D522FE",
+   "ok": true,
+   "total": 37,
+   "il": 17,
+   "err": ""
+  },
+  {
+   "n": "Aeronautics",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 403, https://aeronautics-sys.com/, 6030b) hosts:  ; gh:aeronautics → HTTP 404 ; lv:aeronautics → HTTP 404 ; ab:aeronautics → HTTP 404 ; rc:aeronautics → HTTP 404 ; browser: no ATS and no job list (https://aeronautics-sys.com/careers/?__cf_chl_rt_tk=Ctl1P85ImG7qa6iGA4OM9SJlPpnB) hosts: "
+  },
+  {
+   "n": "Airwallex",
+   "src": "ab:airwallex",
+   "ok": true,
+   "total": 527,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "AllCloud",
+   "src": "cma:71.008/1785E0758A482F01785E01782F05E0",
+   "ok": true,
+   "total": 31,
+   "il": 15,
+   "err": ""
+  },
+  {
+   "n": "Asperii",
+   "src": "pg:https://www.asperii.com/careers/",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Beaconcure",
+   "src": "pg:https://beaconcure-careers-hub.lovable.app/careers",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "BeyondTrust",
+   "src": "gh:beyondtrust",
+   "ok": true,
+   "total": 40,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Camunda",
+   "src": "ab:camunda",
+   "ok": true,
+   "total": 53,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Candex",
+   "src": "ab:candex",
+   "ok": true,
+   "total": 7,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Clarivate",
+   "src": "pg:https://clarivate.com/careers/",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Commbox",
+   "src": "cma:0A.001/A0146071E032804140232054607280414023205",
+   "ok": true,
+   "total": 3,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Cust2Mate",
+   "src": "cma:6A.00D/A6D48FB34210A6D29B414DA5DD53E8E29B4",
+   "ok": true,
+   "total": 9,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Decart",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://decart.ai/, 239585b) hosts: cdn.sanity.io huggingface.co discord.com reddit.com ; gh:decart → HTTP 404 ; lv:decart → HTTP 404 ; ab:decart → HTTP 404 ; rc:decart → HTTP 404 ; browser: no ATS and no job list (https://decart.ai/careers) hosts: sanity.io posthog.com"
+  },
+  {
+   "n": "DoubleVerify",
+   "src": "wd:doubleverify.wd5.myworkdayjobs.com/doubleverify/DV_Careers",
+   "ok": true,
+   "total": 3,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Duve",
+   "src": "pg:https://duve.com/career/",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://duve.com/career/) — checked in the browser from the next run"
+  },
+  {
+   "n": "Eleos Health",
+   "src": "gh:eleoshealth",
+   "ok": true,
+   "total": 14,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "Empathy",
+   "src": "ab:empathy",
+   "ok": true,
+   "total": 12,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Entitle",
+   "src": "gh:beyondtrust",
+   "ok": true,
+   "total": 40,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "ExpressVPN",
+   "src": "pg:https://www.expressvpn.com/jobs",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Flytrex",
+   "src": "pg:https://www.flytrex.com/careers",
+   "ok": true,
+   "total": 6,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Flywire",
+   "src": "wd:flywire.wd108.myworkdayjobs.com/flywire/flywirecareers",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Fortinet",
+   "src": "oc:edel.fa.us2.oraclecloud.com/CX_2001",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Groundcover",
+   "src": "cma:88.008/88833303BB81998222022202220044403330",
+   "ok": true,
+   "total": 22,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "HyperGuest",
+   "src": "cm:hyperguest/09.00B",
+   "ok": true,
+   "total": 10,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Immunai",
+   "src": "cm:immunai/37.009",
+   "ok": true,
+   "total": 9,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "InspireMD",
+   "src": "pg:https://inspiremd.com/careers/",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://inspiremd.com/careers/) — checked in the browser from the next run"
+  },
+  {
+   "n": "Intango",
+   "src": "cma:68.000/860324032403240860324010C043003AA010C0",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "MDClone",
+   "src": "cm:mdclone/66.004",
+   "ok": true,
+   "total": 5,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "MaterialZone",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.materialzone.com/, 114b) hosts:  ; gh:materialzone → HTTP 404 ; lv:materialzone → HTTP 404 ; ab:materialzone → HTTP 404 ; rc:materialzone → HTTP 404 ; browser: no ATS and no job list (https://forsale.godaddy.com/forsale/www.materialzone.com?utm_source=TDFS_DASLNC&) hosts: materialzone.com"
+  },
+  {
+   "n": "Mindspace",
+   "src": "pg:https://www.mindspace.me/careers/",
+   "ok": true,
+   "total": 6,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Mize",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers link https://mize.tech/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://mize.tech/, 149229b) hosts: static.addtoany.com js.hs-scripts.com use.fontawesome.com rightrez.com kbei.org code.createjs.com ; gh:mize → HTTP 404 ; lv:mize → HTTP 404 ; ab:mize → HTTP 404 ; rc:mize → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: mize.tech"
+  },
+  {
+   "n": "Mobileye",
+   "src": "lveu:mobileye",
+   "ok": true,
+   "total": 169,
+   "il": 146,
+   "err": ""
+  },
+  {
+   "n": "MongoDB",
+   "src": "gh:mongodb",
+   "ok": true,
+   "total": 446,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Moovit",
+   "src": "cma:63.007/36711036CE11031E9F146A1B38367A356CE",
+   "ok": true,
+   "total": 2,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "MyHeritage",
+   "src": "gh:myheritage",
+   "ok": true,
+   "total": 8,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Nagomi",
+   "src": "cma:89.00B/98B42CD98B98B4C5855E3262C262C262C3942",
+   "ok": true,
+   "total": 4,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Nanit",
+   "src": "gh:nanit",
+   "ok": true,
+   "total": 5,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Nebius",
+   "src": "cm:tripleten/98.008",
+   "ok": true,
+   "total": 189,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Ness",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.ness.com/, 257778b) hosts: gmpg.org ness-usa.ttcportals.com ; gh:ness → HTTP 404 ; lv:ness → HTTP 404 ; ab:ness → HTTP 404 ; rc:ness → HTTP 404 ; browser: no ATS and no job list (https://www.ness.com/careers/) hosts: "
+  },
+  {
+   "n": "NetApp",
+   "src": "pg:https://www.netapp.com/company/careers/",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://www.netapp.com/company/careers/) — checked in the browser from the next run"
+  },
+  {
+   "n": "Nokod",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://kanopysecurity.com/, 625305b) hosts: gmpg.org ddwl4m2hdecbv.cloudfront.net ; gh:nokod → HTTP 404 ; lv:nokod → HTTP 404 ; ab:nokod → HTTP 404 ; rc:nokod → HTTP 404 ; browser: no ATS and no job list (https://kanopysecurity.com/) hosts: nokodsecurity.com plausible.io lfeeder.com redditstatic.com contentsquare.net reddit.com hscollectedforms.net hsadspixel.net hubapi.com trendemon.com"
+  },
+  {
+   "n": "OX Security",
+   "src": "cma:F8.006/8F635C447B035C42CCE2CCE23D83EBA35C48F6",
+   "ok": true,
+   "total": 27,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Overwolf",
+   "src": "cma:B1.001/1B16C4BD7005131B1A26F391B1",
+   "ok": true,
+   "total": 6,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Papaya Gaming",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://papayagaming.com/, 1013b) hosts:  ; gh:papayagaming → HTTP 404 ; lv:papayagaming → HTTP 404 ; ab:papayagaming → HTTP 404 ; rc:papayagaming → HTTP 404 ; browser: no ATS and no job list (https://papayagaming.com/careers/) hosts: papaya.com acsbapp.com"
+  },
+  {
+   "n": "Peerspot",
+   "src": "pg:https://company.peerspot.com/about-us/careers",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://company.peerspot.com/about-us/careers) — checked in the browser from the next run"
+  },
+  {
+   "n": "Pixellot",
+   "src": "cma:BA.00B/ABB4B1D4062203155D855D8203155D815762031",
+   "ok": true,
+   "total": 5,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Plus500",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 403, https://us.plus500.com/, 2571b) hosts:  ; gh:plus500 → HTTP 404 ; lv:plus500 → HTTP 404 ; ab:plus500 → HTTP 404 ; rc:plus500 → HTTP 404 ; browser: no ATS and no job list (https://lp.plus500.com/futures/?innerTags=_cc_&webvisitid=cec3c27f-e8c2-4862-a0a) hosts: applemediaservices.com amazon-adsystem.com apple.com trkn.us getlimy.ai yahoo.com mgln.ai"
+  },
+  {
+   "n": "PointFive",
+   "src": "ab:pointfive",
+   "ok": true,
+   "total": 9,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Pontera",
+   "src": "gh:pontera",
+   "ok": true,
+   "total": 7,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Powtoon",
+   "src": "wk:powtoon",
+   "ok": true,
+   "total": 2,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Razor Labs",
+   "src": "cma:A5.002/5A21C2A32B25A2B4421CC5A21C2A1C2A21CC",
+   "ok": true,
+   "total": 10,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Reflectiz",
+   "src": "cma:CA.008/AC84B7840B035E82058AC8564035E856402058",
+   "ok": true,
+   "total": 7,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Remitly",
+   "src": "pg:https://careers.remitly.com/",
+   "ok": true,
+   "total": 4,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Riverside.fm",
+   "src": "cma:66.009/66926766692CDF00669CD22CDF133B",
+   "ok": true,
+   "total": 17,
+   "il": 8,
+   "err": ""
+  },
+  {
+   "n": "Shift4",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 429, https://www.shift4.com/, 21237b) hosts: vercel.link ; gh:shift4 → HTTP 404 ; lv:shift4 → HTTP 404 ; ab:shift4 → HTTP 404 ; rc:shift4 → HTTP 404 ; browser: no ATS and no job list (https://www.shift4.com/careers/) hosts: "
+  },
+  {
+   "n": "Spikerz",
+   "src": "pg:https://www.spikerz.com/careers",
+   "ok": true,
+   "total": 12,
+   "il": 12,
+   "err": ""
+  },
+  {
+   "n": "TechSee",
+   "src": "tt:techsee",
+   "ok": true,
+   "total": 3,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Triple Whale",
+   "src": "gh:triplewhale",
+   "ok": true,
+   "total": 16,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Trullion",
+   "src": "cma:07.000/7002A00E003F002A007002A0002A002A00",
+   "ok": true,
+   "total": 3,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Twine Security",
+   "src": "pg:https://www.twinesecurity.com/careers",
+   "ok": true,
+   "total": 4,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Tymely",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://tymely.com/, 114b) hosts:  ; gh:tymely → HTTP 404 ; lv:tymely → HTTP 404 ; ab:tymely → HTTP 404 ; rc:tymely → HTTP 404 ; browser: no ATS and no job list (https://tymely.com/lander) hosts: wsimg.com godaddy.com secureserver.net"
+  },
+  {
+   "n": "UNIPaaS",
+   "src": "pg:https://www.unipaas.com/company/careers",
+   "ok": true,
+   "total": 5,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Ubeya",
+   "src": "cma:6B.002/B624FAE5B105B10444C5B102D8800444C",
+   "ok": true,
+   "total": 7,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Visitt",
+   "src": "pg:https://visitt.io/careers",
+   "ok": true,
+   "total": 5,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "WeSki",
+   "src": "cma:F8.00C/8FC35E847E03EE423F011F811F801AF435E8",
+   "ok": true,
+   "total": 7,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Winn.ai",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://winn.ai/, 70144b) hosts: gmpg.org cdn.segment.com chat.openai.com claude.ai perplexity.ai ; gh:winnai → HTTP 404 ; lv:winnai → HTTP 404 ; ab:winnai → HTTP 404 ; rc:winnai → HTTP 404 ; browser: no ATS and no job list (https://winn.ai/careers/) hosts: hscollectedforms.net hsadspixel.net usemessages.com hubapi.com hsappstatic.net amazonaws.com on.aws ip-api.com"
+  },
+  {
+   "n": "WiseStamp",
+   "src": "pg:https://www.wisestamp.com/careers/",
+   "ok": true,
+   "total": 5,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "Wonderful",
+   "src": "ab:wonderful",
+   "ok": true,
+   "total": 134,
+   "il": 21,
+   "err": ""
+  },
+  {
+   "n": "Workato",
+   "src": "gh:workato",
+   "ok": true,
+   "total": 52,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Workday",
+   "src": "pg:https://www.workday.com/en-us/company/careers/",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://www.workday.com/en-us/company/careers/) — checked in the browser from the next run"
+  },
+  {
+   "n": "Workiz",
+   "src": "pg:https://www.workiz.com/careers/",
+   "ok": true,
+   "total": 9,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "Zutacore",
+   "src": "pg:https://zutacore.com/careers/",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "vcita",
+   "src": "pg:https://www.vcita.com/jobs",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Appdome",
+   "src": "cma:E6.005/6E5295EDCA304314AF03043295E1B942279",
+   "ok": true,
+   "total": 9,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Astrix Security",
+   "src": "pg:https://careers.cisco.com/global/en/home",
+   "ok": true,
+   "total": 7,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Bagel AI",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://bagel.ai/, 330340b) hosts: chatgpt.com claude.ai perplexity.ai grok.com cal.com cdn.visibilitykit.ai ; gh:bagelai → HTTP 404 ; lv:bagelai → HTTP 404 ; ab:bagelai → HTTP 404 ; rc:bagelai → HTTP 404 ; browser: no ATS and no job list (https://bagel.ai/careers/) hosts: visibilitykit.ai apollo.io amazonaws.com t.co aplo-evnt.com"
+  },
+  {
+   "n": "Ballerine",
+   "src": "pg:https://ballerine.com/company/careers",
+   "ok": true,
+   "total": 8,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Bolt",
+   "src": "pg:https://bolt.eu/en/careers/",
+   "ok": true,
+   "total": 17,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Brandlight",
+   "src": "ab:brandlight",
+   "ok": true,
+   "total": 16,
+   "il": 9,
+   "err": ""
+  },
+  {
+   "n": "BuyMe",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 403, https://www.buyme.co.il/, 6022b) hosts:  ; gh:buyme → HTTP 404 ; lv:buyme → HTTP 404 ; ab:buyme → HTTP 404 ; rc:buyme → HTTP 404 ; browser: no ATS and no job list (https://www.buyme.co.il/careers/) hosts: "
+  },
+  {
+   "n": "Comet",
+   "src": "pg:https://www.comet.com/site/about-us/careers/",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://www.comet.com/site/about-us/careers/) — checked in the browser from the next run"
+  },
+  {
+   "n": "Contentsquare",
+   "src": "lv:contentsquare",
+   "ok": true,
+   "total": 25,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "CytoReason",
+   "src": "cm:cytoreason/16.002",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Elad Systems",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 522, https://www.elad.co.il/, 975b) hosts:  ; gh:eladsystems → HTTP 404 ; lv:eladsystems → HTTP 404 ; ab:eladsystems → HTTP 404 ; rc:eladsystems → HTTP 404 ; browser: no ATS and no job list (https://www.elad.co.il/careers/) hosts: "
+  },
+  {
+   "n": "Fireblocks",
+   "src": "gh:fireblocks",
+   "ok": true,
+   "total": 36,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "GE HealthCare",
+   "src": "pg:https://www.gehealthcare.com/en-us/careers",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Gimmonix",
+   "src": "pg:https://gimmonix.com/careers",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://gimmonix.com/careers) — checked in the browser from the next run"
+  },
+  {
+   "n": "Hello Heart",
+   "src": "gh:helloheart",
+   "ok": true,
+   "total": 28,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "HoneyBook",
+   "src": "ab:honeybook",
+   "ok": true,
+   "total": 5,
+   "il": 5,
+   "err": ""
+  },
+  {
+   "n": "HPE",
+   "src": "wd:hpe.wd5.myworkdayjobs.com/hpe/Jobsathpe",
+   "ok": true,
+   "total": 8,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "IAI",
+   "src": "gh:iai",
+   "ok": true,
+   "total": 3,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Imperva",
+   "src": "pg:https://www.imperva.com/company/careers/",
+   "ok": true,
+   "total": 3,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Intel",
+   "src": "wd:intel.wd1.myworkdayjobs.com/intel/External",
+   "ok": true,
+   "total": 25,
+   "il": 22,
+   "err": "found wd — read in the browser from the next run"
+  },
+  {
+   "n": "Lightblocks",
+   "src": "pg:https://www.lightblocks.com/about/careers",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "LinearB",
+   "src": "jz:linearb",
+   "ok": true,
+   "total": 1,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "Locwise",
+   "src": "pg:https://locwise.com/careers",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://locwise.com/careers) — checked in the browser from the next run"
+  },
+  {
+   "n": "Mastercard",
+   "src": "wd:mastercard.wd1.myworkdayjobs.com/mastercard/CorporateCareers",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Morphisec",
+   "src": "cm:morphisec/65.00C",
+   "ok": true,
+   "total": 5,
+   "il": 2,
+   "err": ""
+  },
+  {
+   "n": "Nanolock Security",
+   "src": "pg:https://otopiqsecurity.com/careers/",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://otopiqsecurity.com/careers/) — checked in the browser from the next run"
+  },
+  {
+   "n": "NCR Voyix",
+   "src": "wd:ncr.wd1.myworkdayjobs.com/ncr/ext_apac",
+   "ok": true,
+   "total": 0,
+   "il": 0,
+   "err": ""
+  },
+  {
+   "n": "NextVision",
+   "src": "pg:https://nextvision-sys.com/careers/",
+   "ok": true,
+   "total": 6,
+   "il": 6,
+   "err": ""
+  },
+  {
+   "n": "Nexxen",
+   "src": "ab:nexxen",
+   "ok": true,
+   "total": 34,
+   "il": 7,
+   "err": ""
+  },
+  {
+   "n": "PassportCard",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page: no ATS found (HTTP 200, https://www.passportcard.co.il/, 2164b) hosts:  ; gh:passportcard → HTTP 404 ; lv:passportcard → HTTP 404 ; ab:passportcard → HTTP 404 ; rc:passportcard → HTTP 404 ;  ; cm:92.00A/2D.C53 → Comeet: no token — account deactivated or moved to another A"
+  },
+  {
+   "n": "Qualcomm",
+   "src": "pg:https://www.qualcomm.com/company/careers",
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Renesas",
+   "src": "pg:https://jobs.renesas.com/jobs",
+   "ok": true,
+   "total": 11,
+   "il": 1,
+   "err": ""
+  },
+  {
+   "n": "Resonai",
+   "src": "",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "Source not found: careers page → fetch failed ; gh:resonai → HTTP 404 ; lv:resonai → HTTP 404 ; ab:resonai → HTTP 404 ; rc:resonai → HTTP 404 ; browser: no ATS and no job list (chrome-error://chromewebdata/) hosts: resonai.com"
+  },
+  {
+   "n": "Rhino Health",
+   "src": "rp:rhino-federated-computing-jobs",
+   "ok": true,
+   "total": 4,
+   "il": 3,
+   "err": ""
+  },
+  {
+   "n": "Unity",
+   "src": "pg:https://unity.com/careers",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://unity.com/careers) — checked in the browser from the next run"
+  },
+  {
+   "n": "Upland Software",
+   "src": "pg:https://recruiting.ultipro.com/UPL1000USI/JobBoard/c34cd0cf-aee3-47f1-bc4b-530112a37fed/?q=&o=postedDateDesc",
+   "ok": true,
+   "total": 7,
+   "il": 4,
+   "err": ""
+  },
+  {
+   "n": "Waves Audio",
+   "src": "pg:https://www.waves.com/careers",
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "careers page found (https://www.waves.com/careers) — checked in the browser from the next run"
+  },
+  {
+   "n": "Yad2",
+   "src": "pg:https://www.drushim.co.il/jobs/cat9/?utm_source=yad2top",
+   "ok": true,
+   "total": 2,
+   "il": 2,
    "err": ""
   }
  ]
