@@ -811,7 +811,7 @@ Intango|https://intango.com/|
 MDClone|https://www.mdclone.com/|
 MaterialZone|https://www.materialzone.com/|
 Mindspace|https://www.mindspace.me/|
-Mize|https://www.mize.tech/|
+Mize|https://mize.tech/careers/|pg:https://mize.tech/careers/
 Mobileye|https://www.mobileye.com/careers/|
 MongoDB|https://www.mongodb.com/careers|
 Moovit|https://moovit.com/|
@@ -821,7 +821,7 @@ Nanit|https://www.nanit.com/|
 Nebius|https://nebius.com/|
 Ness|https://www.ness.com/|
 NetApp|https://www.netapp.com/company/careers/|
-Nokod|https://nokodsecurity.com/|
+Nokod (Kanopy)|https://kanopysecurity.com/|
 OX Security|https://www.ox.security/|
 Overwolf|https://www.overwolf.com/|
 Papaya Gaming|https://papayagaming.com/|
@@ -835,7 +835,7 @@ Razor Labs|https://www.razor-labs.com/|
 Reflectiz|https://www.reflectiz.com/|
 Remitly|https://www.remitly.com/|
 Riverside.fm|https://riverside.fm/|
-Shift4|https://www.shift4.com/|
+Shift4|https://shift4.com/careers|pg:https://shift4.com/careers
 Spikerz|https://spikerz.com/|
 TechSee|https://techsee.com/|
 Triple Whale|https://www.triplewhale.com/|
@@ -883,10 +883,10 @@ Nanolock Security|https://www.nanolocksecurity.com/|
 NCR Voyix|https://www.ncrvoyix.com/|
 NextVision|https://www.nextvision-sys.com/|
 Nexxen|https://www.nexxen.com/|
-PassportCard|https://www.passportcard.co.il/|
+PassportCard|https://www.passportcard.co.il/career-labs/|pg:https://www.passportcard.co.il/career-labs/
 Qualcomm|https://www.qualcomm.com/company/careers|
 Renesas|https://www.renesas.com/|
-Resonai|https://www.resonai.com/|
+Resonai|https://www.resonai.com/careers|pg:https://www.resonai.com/careers
 Rhino Health|https://www.rhinohealth.com/|
 Unity|https://unity.com/careers|
 Upland Software|https://uplandsoftware.com/|
