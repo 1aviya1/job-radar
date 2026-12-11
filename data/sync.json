@@ -1,81 +1,11 @@
 {
- "at": "2026-12-11T13:43:23.719Z",
- "count": 171,
+ "at": "2026-12-11T18:11:09.914Z",
+ "count": 170,
  "status": {
-  "ok": 747,
+  "ok": 748,
   "total": 884
  },
  "runs": [
-  {
-   "run": "20261201100918",
-   "add": [
-    {
-     "id": "744000164172179",
-     "t": "Board Design / Hardware Project Manager",
-     "c": "CyberInt",
-     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "w": "center",
-     "u": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000164172179",
-     "f": 1795937434439,
-     "k": [
-      "Planning",
-      "Risk management",
-      "Stakeholders",
-      "Release management",
-      "Project management",
-      "PMP / PMO",
-      "Vendor management",
-      "Customer facing"
-     ],
-     "y": 2
-    },
-    {
-     "id": "744000161313039",
-     "t": "Marketing Operations Manager",
-     "c": "CyberInt",
-     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
-     "w": "center",
-     "u": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000161313039",
-     "f": 1794493509064,
-     "k": [
-      "Stakeholders",
-      "KPIs / metrics",
-      "Customer facing",
-      "Dashboards / reporting",
-      "Excel",
-      "Salesforce / CRM",
-      "AI / GenAI",
-      "Automation"
-     ],
-     "y": 3
-    },
-    {
-     "id": "8687103",
-     "t": "Client program manager",
-     "c": "Sharegain",
-     "l": "Netanya",
-     "w": "center",
-     "u": "https://careers.sharegain.com/jobs/8687103-client-program-manager",
-     "f": 1795507081242,
-     "k": [
-      "Roadmap",
-      "Dependencies",
-      "Risk management",
-      "Stakeholders",
-      "Resource management",
-      "Process improvement",
-      "Project management",
-      "Customer facing"
-     ],
-     "y": 10,
-     "was": "tm:linkedin.com/jobs/view/client-program-manager-at-sharegain-4487151222"
-    }
-   ],
-   "gone": [
-    "tm:linkedin.com/jobs/view/client-program-manager-at-sharegain-4487151222"
-   ],
-   "best": []
-  },
   {
    "run": "20261201102546",
    "add": [],
@@ -2261,6 +2191,14 @@
      "q": 61
     }
    ]
+  },
+  {
+   "run": "20261211181109",
+   "add": [],
+   "gone": [
+    "search-careers.gm.com/en/jobs/jr-202621311/senior-software-engineer-protocol-operations-trust/#senior-software-engineer-protocol-operations-trust"
+   ],
+   "best": []
   }
  ]
 }
