@@ -1,88 +1,11 @@
 {
- "at": "2026-12-10T02:09:09.484Z",
- "count": 158,
+ "at": "2026-12-11T02:04:48.492Z",
+ "count": 161,
  "status": {
-  "ok": 650,
+  "ok": 663,
   "total": 772
  },
  "runs": [
-  {
-   "run": "20261201094151",
-   "add": [
-    {
-     "id": "/job/RehovotISR/Technical-R-D-Program-Manager---Data-Products_R2623989",
-     "t": "Technical R&D Program Manager – Data Products",
-     "c": "Applied Materials",
-     "l": "Rehovot,ISR",
-     "w": "center",
-     "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Technical-R-D-Program-Manager---Data-Products_R2623989",
-     "f": 1795513311462,
-     "k": [
-      "Cross-functional",
-      "Dependencies",
-      "Planning",
-      "Risk management",
-      "KPIs / metrics",
-      "Budget",
-      "Release management",
-      "PMP / PMO"
-     ]
-    },
-    {
-     "id": "/job/RehovotISR/XMLNAME-1708252-Computing-Project-manager_R2628899",
-     "t": "1708252 Computing Project manager",
-     "c": "Applied Materials",
-     "l": "Rehovot,ISR",
-     "w": "center",
-     "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/XMLNAME-1708252-Computing-Project-manager_R2628899",
-     "f": 1795513311462,
-     "k": [
-      "Agile / Scrum",
-      "Cross-functional",
-      "Dependencies",
-      "Risk management",
-      "Stakeholders",
-      "Budget",
-      "Resource management",
-      "Executive communication"
-     ]
-    },
-    {
-     "id": "/job/RehovotISR/Technical-R-D-Project-Manager_R2631873",
-     "t": "Technical R&D Project Manager",
-     "c": "Applied Materials",
-     "l": "Rehovot,ISR",
-     "w": "center",
-     "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/Technical-R-D-Project-Manager_R2631873",
-     "f": 1795513311462,
-     "k": [
-      "Risk management",
-      "Budget",
-      "Project management",
-      "Customer facing",
-      "Requirements",
-      "People management",
-      "AI / GenAI",
-      "Machine learning"
-     ]
-    }
-   ],
-   "gone": [],
-   "best": [
-    {
-     "id": "/job/RehovotISR/Technical-R-D-Program-Manager---Data-Products_R2623989",
-     "q": 84
-    },
-    {
-     "id": "/job/RehovotISR/Technical-R-D-Project-Manager_R2631873",
-     "q": 82
-    },
-    {
-     "id": "/job/RehovotISR/XMLNAME-1708252-Computing-Project-manager_R2628899",
-     "q": 68
-    }
-   ]
-  },
   {
    "run": "20261201095156",
    "add": [
@@ -2129,6 +2052,118 @@
     {
      "id": "A7.677",
      "q": 78
+    }
+   ]
+  },
+  {
+   "run": "20261211020448",
+   "add": [
+    {
+     "id": "B4.A6A",
+     "t": "PMO",
+     "c": "SolarEdge",
+     "l": "Hamada 1, Herzliya",
+     "w": "center",
+     "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-B4A6A&-updates",
+     "f": 1796954688492,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget"
+     ],
+     "y": 3
+    },
+    {
+     "id": "20.D6B",
+     "t": "Technical Hardware Project Manager",
+     "c": "SolarEdge",
+     "l": "Hamada 1, Herzliya",
+     "w": "center",
+     "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-20D6B",
+     "f": 1796954688492,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget",
+      "Resource management"
+     ],
+     "y": 4
+    },
+    {
+     "id": "search-careers.gm.com/en/jobs/jr-202621311/senior-software-engineer-protocol-operations-trust/#senior-software-engineer-protocol-operations-trust",
+     "t": "Senior Software Engineer - Protocol Operations & Trust",
+     "c": "General Motors",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://search-careers.gm.com/en/jobs/jr-202621311/senior-software-engineer-protocol-operations-trust/",
+     "f": 1796954688492,
+     "k": [
+      "Operations"
+     ]
+    },
+    {
+     "id": "28.672",
+     "t": "Product Operations Specialist",
+     "c": "Fetcherr",
+     "l": "Netanya",
+     "w": "center",
+     "u": "https://www.fetcherr.io/careers/position-28_672",
+     "f": 1796954688492,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Roadmap",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Process improvement",
+      "Program management"
+     ],
+     "y": 2
+    },
+    {
+     "id": "25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "Netanya",
+     "w": "center",
+     "u": "https://www.fetcherr.io/careers/position-25_57a",
+     "f": 1795507081242,
+     "k": [
+      "Agile / Scrum",
+      "SDLC",
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "KPIs / metrics",
+      "Process improvement",
+      "Delivery management"
+     ],
+     "y": 4,
+     "was": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A"
+    }
+   ],
+   "gone": [
+    "04.677",
+    "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A"
+   ],
+   "best": [
+    {
+     "id": "B4.A6A",
+     "q": 80
+    },
+    {
+     "id": "28.672",
+     "q": 63
     }
    ]
   }
