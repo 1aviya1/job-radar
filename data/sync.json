@@ -1,17 +1,11 @@
 {
- "at": "2026-12-11T18:11:09.914Z",
- "count": 170,
+ "at": "2026-12-12T02:00:56.380Z",
+ "count": 172,
  "status": {
-  "ok": 748,
+  "ok": 754,
   "total": 884
  },
  "runs": [
-  {
-   "run": "20261201102546",
-   "add": [],
-   "gone": [],
-   "best": []
-  },
   {
    "run": "20261201103820",
    "add": [
@@ -2197,6 +2191,61 @@
    "add": [],
    "gone": [
     "search-careers.gm.com/en/jobs/jr-202621311/senior-software-engineer-protocol-operations-trust/#senior-software-engineer-protocol-operations-trust"
+   ],
+   "best": []
+  },
+  {
+   "run": "20261212020056",
+   "add": [
+    {
+     "id": "jobs.intuit.com/job/san-diego/staff-business-data-analyst-strategy-and-operations-real-time-operations/27595/1#staff-business-data-analyst-strategy-operations-r",
+     "t": "Staff Business Data Analyst - Strategy & Operations (Real Time Operations)",
+     "c": "Intuit Israel",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://jobs.intuit.com/job/san-diego/staff-business-data-analyst-strategy-and-operations-real-time-operations/27595/104056837856?cid=directBookmarked_directBookmarked",
+     "f": 1797040856380,
+     "k": [
+      "Data analysis",
+      "Operations"
+     ]
+    },
+    {
+     "id": "jobs.intuit.com/job/san-diego/consumer-group-principal-business-operations-manager/27595/104494496224#consumer-group-principal-business-operations-manager",
+     "t": "Consumer Group, Principal Business Operations Manager",
+     "c": "Intuit Israel",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://jobs.intuit.com/job/san-diego/consumer-group-principal-business-operations-manager/27595/104494496224?cid=directBookmarked_directBookmarked",
+     "f": 1797040856380,
+     "k": [
+      "Operations"
+     ]
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "f": 1796868549484,
+     "was": "1970393557054001"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "f": 1796835030911,
+     "was": "563431015246211"
+    }
+   ],
+   "gone": [
+    "1970393557054001",
+    "563431015246211"
    ],
    "best": []
   }
