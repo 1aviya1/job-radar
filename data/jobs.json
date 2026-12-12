@@ -1,15 +1,46 @@
 {
- "at": "2026-12-11T18:11:09.914Z",
- "count": 170,
+ "at": "2026-12-12T02:00:56.380Z",
+ "count": 172,
  "jobs": [
+  {
+   "id": "jobs.intuit.com/job/san-diego/staff-business-data-analyst-strategy-and-operations-real-time-operations/27595/1#staff-business-data-analyst-strategy-operations-r",
+   "t": "Staff Business Data Analyst - Strategy & Operations (Real Time Operations)",
+   "c": "Intuit Israel",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://jobs.intuit.com/job/san-diego/staff-business-data-analyst-strategy-and-operations-real-time-operations/27595/104056837856?cid=directBookmarked_directBookmarked",
+   "p": "",
+   "f": 1797040856380,
+   "k": [
+    "Data analysis",
+    "Operations"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "jobs.intuit.com/job/san-diego/consumer-group-principal-business-operations-manager/27595/104494496224#consumer-group-principal-business-operations-manager",
+   "t": "Consumer Group, Principal Business Operations Manager",
+   "c": "Intuit Israel",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://jobs.intuit.com/job/san-diego/consumer-group-principal-business-operations-manager/27595/104494496224?cid=directBookmarked_directBookmarked",
+   "p": "",
+   "f": 1797040856380,
+   "k": [
+    "Operations"
+   ],
+   "y": 0,
+   "src": "pg"
+  },
   {
    "id": "2A.27B",
    "t": "Publisher Operations Manager",
    "c": "Overwolf",
    "l": "Overwolf's lair | Ramat Gan | Israel",
    "w": "center",
-   "u": "https://careers.overwolf.com/career/2A.27B?src=LinkedIn",
-   "p": "2026-12-11T18:02:06Z",
+   "u": "https://careers.overwolf.com/career/2A.27B",
+   "p": "2026-12-11T22:13:30Z",
    "f": 1796988138000,
    "k": [
     "Cross-functional",
@@ -349,17 +380,6 @@
    "src": "gh"
   },
   {
-   "id": "1970393557054001",
-   "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-   "c": "Microsoft",
-   "l": "Israel, Multiple Locations, Multiple Locations | Israel, Tel Aviv, Herzliya | Israel, Tel Aviv, Tel Aviv | IL | Herzliya",
-   "w": "center",
-   "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
-   "p": "2026-11-10T16:09:02.000Z",
-   "f": 1796868549484,
-   "src": "ef"
-  },
-  {
    "id": "A7.677",
    "t": "Project Delivery Manager - AI Infrastructure Deployments",
    "c": "DriveNets",
@@ -398,17 +418,6 @@
    ],
    "y": 2,
    "src": "cm"
-  },
-  {
-   "id": "563431015246211",
-   "t": "Cybersecurity Program Manager",
-   "c": "Amdocs",
-   "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
-   "w": "center",
-   "u": "https://jobs.amdocs.com/careers/job/563431015246211",
-   "p": "2026-11-23T12:34:08.000Z",
-   "f": 1796835030911,
-   "src": "ef"
   },
   {
    "id": "10.67F",
@@ -1282,8 +1291,8 @@
    "c": "Claroty",
    "l": "Israel | Tel Aviv | Israel",
    "w": "center",
-   "u": "https://claroty.com/open-positions/E0.E67",
-   "p": "2026-12-09T18:47:41Z",
+   "u": "https://claroty.com/open-positions/E0.E67?t=1791458913709",
+   "p": "2026-12-12T01:49:33Z",
    "f": 1796122760000,
    "k": [
     "Risk management",
@@ -1342,7 +1351,7 @@
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
    "u": "https://dealhub.io/careers/7a.47c/pmo/",
-   "p": "2026-12-11T13:10:42Z",
+   "p": "2026-12-11T22:49:34Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -1475,8 +1484,8 @@
    "c": "Upwind",
    "l": "Tel Aviv | Ramat Gan | Israel",
    "w": "center",
-   "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all",
-   "p": "2026-12-09T17:16:44Z",
+   "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-lead/all",
+   "p": "2026-12-12T00:59:39Z",
    "f": 1796079369000,
    "k": [
     "Risk management",
@@ -2531,6 +2540,17 @@
    "src": "techmap"
   },
   {
+   "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+   "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+   "c": "Microsoft",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+   "p": "2026-12-02",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
    "id": "tm:linkedin.com/jobs/view/product-operations-manager-at-varonis-4488627578",
    "t": "Product Operations Manager",
    "c": "Varonis Systems",
@@ -2559,6 +2579,17 @@
    "l": "פתח תקווה",
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/principal-product-strategy-operations-manager-at-payoneer-4493683612",
+   "p": "2026-11-23",
+   "f": 1795507081242,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+   "t": "Cybersecurity Program Manager",
+   "c": "Amdocs",
+   "l": "רעננה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
    "p": "2026-11-23",
    "f": 1795507081242,
    "src": "techmap"
