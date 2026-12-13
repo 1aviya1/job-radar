@@ -460,7 +460,7 @@ let mcpState='loading';
   db.doc('feed/meta').onSnapshot(s=>{if(!s.exists)return;META=s.data();
     // the full list of Israeli jobs (every title) is a file uploaded with each scan; the page filters it by the viewer's titles
     if(META.all&&META.all.id&&META.all.id!==allId){allId=META.all.id;fetch('/_blob/'+encodeURIComponent(allId)).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{ALL=(d.jobs||[]).slice().sort((a,b)=>b.f-a.f);assemble()}).catch(()=>status('לא ניתן לטעון את רשימת המשרות המלאה.'))}
-    $('sub').textContent='עודכן: '+new Date(META.at).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'})+(META.note?' · '+META.note:'');render()},()=>{});
+    $('sub').textContent=(/^\d{14}$/.test(META.lastRun||'')?'נסרק: '+new Date(Date.UTC(+META.lastRun.slice(0,4),+META.lastRun.slice(4,6)-1,+META.lastRun.slice(6,8),+META.lastRun.slice(8,10),+META.lastRun.slice(10,12))).toLocaleString('he-IL',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short'}):'עודכן: '+new Date(META.at).toLocaleString('he-IL',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short'}))+(META.note?' · '+META.note:'');render()},()=>{});
   if(OWNER)db.doc('feed/digest').onSnapshot(s=>{DIGEST=s.exists?s.data():null;render()},()=>{});
   udoc('marks').onSnapshot(s=>{if(s.metadata&&s.metadata.hasPendingWrites)return;const d=s.exists?s.data():{};MARKS={...d,hidden:d.hidden||{},applied:d.applied||{}};LMd=true;
     // once: copy her 👎 votes from the Cloudflare site into the learning (only from the server copy, never a stale cache)
