@@ -1,27 +1,6 @@
 {
  "runs": [
   {
-   "run": "20261201103820",
-   "at": "2026-12-01T10:38:20.636Z",
-   "added": [
-    {
-     "id": "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
-     "t": "Project Operations Manager",
-     "c": "BIRD Aerosystems",
-     "l": "הרצליה",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
-     "p": "2026-11-17",
-     "f": 1794925503000,
-     "src": "techmap",
-     "was": "A5.478"
-    }
-   ],
-   "removed": [
-    "A5.478"
-   ]
-  },
-  {
    "run": "20261201121307",
    "at": "2026-12-01T12:13:07.733Z",
    "added": [],
@@ -2943,6 +2922,29 @@
    "removed": [
     "1970393557054001",
     "563431015246211"
+   ]
+  },
+  {
+   "run": "20261213020537",
+   "at": "2026-12-13T02:05:37.508Z",
+   "added": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "p": "2026-11-23T12:34:08.000Z",
+     "f": 1795507081242,
+     "src": "ef",
+     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+    }
+   ],
+   "removed": [
+    "jobs.intuit.com/job/san-diego/staff-business-data-analyst-strategy-and-operations-real-time-operations/27595/1#staff-business-data-analyst-strategy-operations-r",
+    "jobs.intuit.com/job/san-diego/consumer-group-principal-business-operations-manager/27595/104494496224#consumer-group-principal-business-operations-manager",
+    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
    ]
   }
  ]
