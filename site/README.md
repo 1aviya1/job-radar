@@ -26,7 +26,7 @@ Without a Firebase config the page still works; each visitor's profile stays in 
 ## Applications tracking sheet on the public site (added 2026-12-14)
 `site/web-sheet.js` (inlined by build-web.mjs). Tab "מעקב הגשות" for every signed-in user:
 - "יש לי קובץ מעקב": Google Picker → the user's own Google Sheet, read only. Columns are found by header name (Hebrew or English, header row within the first 5 rows) by `parseRows` in index.html.
-- "צרו לי קובץ מעקב": creates "Job Applications – Job Radar" in English in the user's Drive (tab Applications, status dropdown, colours); "הגשתי" on a job then appends a row to it (never to a picked sheet).
+- "צרו לי קובץ מעקב": creates the template sheet in the site language (English "Job Applications – Job Radar" / Hebrew "מעקב הגשות – Job Radar", remembered as S.lang) in the user's Drive (status dropdown, colours); "הגשתי" on a job then appends a row to it (never to a picked sheet).
 - Google scope: drive.file only (no unverified-app warning). Rows cached in Firestore users/<uid>/docs/sheet. Token lasts ~1 h (sessionStorage); "רענון מהגיליון" asks again.
 - One-time Google Cloud setup (project job-radar-5da23): enable Google Sheets API and Google Picker API; if the browser API key has API restrictions, allow both.
 - The private artifact is unaffected (the hooks do nothing without window.jrSheet).
