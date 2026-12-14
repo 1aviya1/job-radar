@@ -1,7 +1,57 @@
 {
- "at": "2026-12-14T02:07:44.124Z",
- "count": 7,
+ "at": "2026-12-14T07:30:21.917Z",
+ "count": 8,
  "jobs": [
+  {
+   "id": "jobs.intuit.com/job/san-diego/senior-staff-technical-program-manager/27595/104440833904#senior-staff-technical-program-manager",
+   "t": "Senior Staff Technical Program Manager",
+   "c": "Intuit Israel",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://jobs.intuit.com/job/san-diego/senior-staff-technical-program-manager/27595/104440833904?cid=directBookmarked_directBookmarked",
+   "p": "",
+   "f": 1797233421917,
+   "k": [],
+   "y": 0,
+   "src": "pg"
+  },
+  {
+   "id": "25.57A",
+   "t": "Program Manager",
+   "c": "Fetcherr",
+   "l": "Netanya | Netanya | Israel",
+   "w": "center",
+   "u": "https://www.fetcherr.io/careers/position-25_57a",
+   "p": "2026-12-14T06:26:22Z",
+   "f": 1797233421917,
+   "k": [
+    "Agile / Scrum",
+    "SDLC",
+    "Cross-functional",
+    "Dependencies",
+    "Risk management",
+    "KPIs / metrics",
+    "Process improvement",
+    "Delivery management",
+    "Customer facing",
+    "Coaching / mentoring",
+    "Jira",
+    "Confluence",
+    "AI / GenAI",
+    "Data analysis",
+    "Architecture",
+    "Sales",
+    "Customer success",
+    "Finance",
+    "Engineering degree",
+    "Computer science",
+    "Global environment",
+    "English",
+    "Hebrew"
+   ],
+   "y": 4,
+   "src": "cm"
+  },
   {
    "id": "71.343",
    "t": "Technical Program Manager",
@@ -23,17 +73,6 @@
    ],
    "y": 5,
    "src": "cm"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
-   "t": "Program Manager",
-   "c": "Fetcherr",
-   "l": "נתניה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
-   "p": "2026-12-06",
-   "f": 1797214064124,
-   "src": "techmap"
   },
   {
    "id": "tm:linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
