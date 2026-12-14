@@ -2,6 +2,7 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
+<script src="i18n.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:image/svg+xml,%3Csvg viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23e6f5c8'/%3E%3Ccircle cx='24' cy='24' r='16' fill='none' stroke='%2300463c' stroke-width='2.5'/%3E%3Ccircle cx='24' cy='24' r='8' fill='none' stroke='%2300463c' stroke-width='2.5' opacity='.6'/%3E%3Cpath d='M24 24V8A16 16 0 0 1 37.9 16Z' fill='%2300463c' opacity='.35'/%3E%3Cpath d='M24 24L37.9 16' stroke='%2300463c' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='33' cy='30' r='3.5' fill='%23ff6f59'/%3E%3C/svg%3E"><link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#00463c"><meta name="apple-mobile-web-app-title" content="Job Radar"><title>Job Radar</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -456,10 +457,10 @@ function sheetView(){
   const day0=new Date();day0.setHours(0,0,0,0);
   const up=live.filter(x=>x.g.next).sort((a,b)=>a.g.next.at-b.g.next.at);
   if(sf==='all'&&up.length)h+='<section class="up"><h3>📅 הקרוב</h3>'+up.map(x=>{const e=x.g.next,d=Math.round((e.at-day0.getTime())/864e5);
-    return '<div class="up-i"><b>'+(d===0?'היום':d===1?'מחר':dayName(e.at))+(e.tm?' '+esc(e.tm):'')+'</b> · '+esc(x.r.c)+' · '+STG[e.ty][0]+' '+esc(e.tx.slice(0,90))+'</div>'}).join('')+'</section>';
+    return '<div class="up-i"><b>'+(d===0?'היום':d===1?'מחר':dayName(e.at))+(e.tm?' '+esc(e.tm):'')+'</b> · '+esc(x.r.c)+' · '+STG[e.ty][0]+' <span data-raw>'+esc(e.tx.slice(0,90))+'</span></div>'}).join('')+'</section>';
   const card=x=>{const r=x.r,k=x.k,g=x.g,st=STG[g.s]||STG.wait,cl=(k==='act'||k==='wait'||k==='unk')?closedFor(r):null;
     return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+(k==='rej'||k==='closed'?esc(r.s):st[0]+' '+st[1])+'</span></div>'+
-      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+
+      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · <span data-raw>'+esc(r.v)+'</span>':'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+
       (g.next&&k!=='rej'&&k!=='closed'?'<div class="ap-n">הבא: '+evLabel(g.next)+'</div>':'')+
       (g.ev.length?'<div class="tl">'+g.ev.map(e=>'<span>'+evLabel(e)+'</span>').join('<i>←</i>')+'</div>':'')+
       (cl?'<div class="ap-x">🔒 המשרה ירדה מאתר החברה ב-'+new Date(cl.at).toLocaleDateString('he-IL')+'. כנראה אוישה או נסגרה.</div>':'')+
