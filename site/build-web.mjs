@@ -19,7 +19,7 @@ const head = `<script src="config.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<style>.authbar{max-width:880px;margin:0 auto;padding:10px max(5vw,16px) 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mute)}.authbar button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 16px;font:500 14px Heebo,sans-serif;cursor:pointer}.authbar .g{background:var(--green);border-color:var(--green);color:#fff}</style>
+<style>.authbar{max-width:880px;margin:0 auto;padding:10px max(5vw,16px) 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mute)}.authbar button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 16px;font:500 14px Heebo,sans-serif;cursor:pointer}.authbar .g{background:var(--green);border-color:var(--green);color:#fff}.jsbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}.jsbox p{margin:8px 0}.jsb{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.jsb button,.jsh button{min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 18px;font:500 15px Heebo,sans-serif;cursor:pointer}.jsb .g{background:var(--green);border-color:var(--green);color:#fff}.jsb button:disabled,.jsh button:disabled{opacity:.6;cursor:default}.jsh{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.jsh span{color:var(--mute);font-size:14px}.jsm{font-weight:500}</style>
 </head>`;
 rep('</head>', head);
 const shim = `<script>
@@ -45,11 +45,13 @@ addEventListener('DOMContentLoaded',async()=>{await authReady;if(!fbOn)return;co
   const draw=()=>{bar.innerHTML=fbUser?'<span>מחוברים כ-'+(fbUser.displayName||fbUser.email||'')+' · הפרופיל והסימונים נשמרים בחשבון</span><button type="button" id="jrOut">התנתקות</button>':'<span>התחברו כדי לשמור את הפרופיל והסימונים בכל מכשיר.</span><button type="button" class="g" id="jrIn">התחברות עם Google</button>';
     const i=document.getElementById('jrIn'),o=document.getElementById('jrOut');
     if(i)i.onclick=async()=>{try{await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider());location.reload()}catch(e){bar.insertAdjacentHTML('beforeend','<span>ההתחברות לא הצליחה. נסו שוב.</span>')}};
-    if(o)o.onclick=async()=>{await firebase.auth().signOut();location.reload()}};
+    if(o)o.onclick=async()=>{try{sessionStorage.removeItem('jr_gtok')}catch(e){}await firebase.auth().signOut();location.reload()}};
   draw()});
 </script>
 `;
-rep('<script>\n{\nconst $=', shim + '<script>\n{\nconst $=');
+// the applications tracking sheet (connect your own Google Sheet or create one from the template): site/web-sheet.js
+const sheetJs = fs.readFileSync(here('./web-sheet.js'), 'utf8');
+rep('<script>\n{\nconst $=', shim + '<script>\n' + sheetJs + '</script>\n<script>\n{\nconst $=');
 rep('כל לילה נסרקות כל המשרות', 'ההתחברות אופציונלית: בלי התחברות הקורות חיים, התפקידים והסימונים נשמרים רק בדפדפן הזה; עם התחברות הם נשמרים בחשבון שלכם בכל מכשיר.</p><p class="hint">כל לילה נסרקות כל המשרות');
 fs.mkdirSync(here('../docs/'), { recursive: true });
 fs.writeFileSync(here('../docs/index.html'), s);

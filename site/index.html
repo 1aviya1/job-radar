@@ -142,6 +142,15 @@ const normC=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,'').replace(/\b(lt
 const grp=s=>GROUPS.findIndex(g=>g.some(m=>s.startsWith(m)));
 function sameCo(a,b){const x=normC(a),y=normC(b);if(!x||!y)return false;if(x===y||(Math.min(x.length,y.length)>=4&&(x.startsWith(y)||y.startsWith(x))))return true;const g=grp(x);return g>=0&&g===grp(y)}
 const normT=s=>String(s||'').toLowerCase().replace(/[^a-z0-9א-ת]+/g,' ').trim();
+// --- reads a tracking sheet's values: finds the header row (first 5 rows) and the columns by name, Hebrew or English ---
+const HCOL={c:/חברה|company|employer|organi[sz]ation/i,u:/עדכון|updated|last update/i,d:/תאריך הגשה|הוגש|date applied|applied (on|date)|application date/i,s:/סטטוס|מצב|status|stage/i,l:/קישור|link|url/i,v:/דרך|מקור|source|via|channel/i,i:/ראיונות|interview/i,n:/הערות|notes?$|comments?/i,t:/תפקיד|משרה|role|position|title|job/i};
+function parseRows(v){v=Array.isArray(v)?v:[];let hr=v.slice(0,5).findIndex(r=>(r||[]).some(x=>HCOL.c.test(String(x))));if(hr<0)hr=0;
+  const h=(v[hr]||[]).map(x=>String(x).trim()),used=new Set(),C={};
+  for(const k of ['c','u','d','s','l','v','i','n','t']){const i=h.findIndex((x,j)=>!used.has(j)&&HCOL[k].test(x));if(i>=0){C[k]=i;used.add(i)}}
+  if(C.d===undefined){const i=h.findIndex((x,j)=>!used.has(j)&&/תאריך|^date$/i.test(x));if(i>=0){C.d=i;used.add(i)}}
+  const D={c:0,t:1,d:2,s:3,u:4,v:5,i:6,n:7};for(const k in D)if(C[k]===undefined&&!used.has(D[k])&&!h[D[k]]){C[k]=D[k];used.add(D[k])}
+  const g=(r,k)=>C[k]===undefined?'':String(r[C[k]]??'').trim();
+  return v.slice(hr+1).filter(r=>r&&g(r,'c')&&!/לדוגמה/.test(g(r,'c'))).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n'),l:g(r,'l')}))}
 function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;const t=normT(j.t);
   const same=rs.find(r=>{const x=normT(r.t);return x&&(x===t||x.includes(t)||t.includes(x))});return {same,count:rs.length,any:rs[0]}}
 // --- community members (feed/community, shared with every viewer): who works at the company of a job ---
@@ -340,11 +349,11 @@ function row(j){
 function render(){
   if(LMd){LMd=false;buildModel()}
   const V=view();
-  $('tabs').innerHTML=TABS.filter(t=>OWNER||t[0]!=='sheet').map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
+  $('tabs').innerHTML=TABS.filter(t=>OWNER||window.jrSheet||t[0]!=='sheet').map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
   $('sTop').textContent=V.top.length;$('sNew').textContent=V.new.length;$('sAll').textContent=V.all.length;
   $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
   $('profBtn').setAttribute('aria-pressed',tab==='profile');
-  if(tab!=='profile'&&!OWNER&&UID&&!PROF.titles.length){$('list').innerHTML='<div class="empty">ברוכים הבאים! כדי לראות משרות, פתחו את <b>הפרופיל שלי</b>, העלו קורות חיים ובחרו את התפקידים שאתם מחפשים.</div>';return}
+  if(tab!=='profile'&&tab!=='sheet'&&!OWNER&&UID&&!PROF.titles.length){$('list').innerHTML='<div class="empty">ברוכים הבאים! כדי לראות משרות, פתחו את <b>הפרופיל שלי</b>, העלו קורות חיים ובחרו את התפקידים שאתם מחפשים.</div>';return}
   if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();drawSug();return}
   if(tab==='sheet'){$('list').innerHTML=sheetView();return}
   const L=V[tab]||[];
@@ -354,12 +363,13 @@ function render(){
 
 // --- applications sheet view ---
 // status groups, in the order the filter shows them
-const ST=[['act','בתהליך',/תהליך|ראיון|מטלה|הצעה/],['wait','ממתינה לתשובה',/אין תשובה|הוגשה|^$/],['rej','נדחתה',/נדח/],['closed','המשרה נסגרה',/נסגר|אויש/],['unk','לא ברור',/./]];
+const ST=[['act','בתהליך',/תהליך|ראיון|מטלה|הצעה|interview|process|assignment|home ?task|offer/i],['wait','ממתינה לתשובה',/אין תשובה|הוגשה|applied|submitted|no (response|answer)|pending|waiting|^$/i],['rej','נדחתה',/נדח|reject|declin/i],['closed','המשרה נסגרה',/נסגר|אויש|closed|filled|withdr/i],['unk','לא ברור',/./]];
 const stOf=r=>(ST.find(x=>x[2].test(r.s))||ST[4])[0];
 let sf=(()=>{try{return localStorage.getItem('jr_sf')||'all'}catch(e){return 'all'}})();
 const pd=x=>{const m=String(x||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);if(!m)return 0;const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()};
 function sheetView(){
-  if(!ROWS.length)return '<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
+  const SH=window.jrSheet?window.jrSheet.head(ROWS.length):'';
+  if(!ROWS.length)return SH||'<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
   const q=normT($('q').value);
   const base=ROWS.filter(r=>!q||normT(r.c+' '+r.t+' '+r.s+' '+r.n).includes(q));
   const cnt={all:base.length};for(const r of base){const k=stOf(r);cnt[k]=(cnt[k]||0)+1}
@@ -368,10 +378,10 @@ function sheetView(){
     '<button data-sf="'+k+'" class="st-'+k+'" aria-pressed="'+(sf===k)+'">'+n+' <i>'+(cnt[k]||0)+'</i></button>').join('')+'</div>';
   const card=r=>{const k=stOf(r),lbl=r.s||'הוגשה';
     return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+esc(lbl)+'</span></div>'+
-      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+'</div>'+
+      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+
       (r.i?'<div class="ap-i">ראיונות: '+esc(r.i)+'</div>':'')+
       (r.n?'<details><summary>הערות</summary><p>'+esc(r.n).replace(/\n/g,'<br>')+'</p></details>':'')+'</article>'};
-  return f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
+  return SH+f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
 }
 // --- events ---
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;shown=40;try{history.replaceState(null,'','#'+tab)}catch(x){location.hash=tab}render()});
@@ -413,9 +423,11 @@ $('list').addEventListener('click',async e=>{
   // "החזר" on a job hidden by a 👎 (also one copied from the Cloudflare site) removes that 👎
   if(a==='hidden'&&!m.hidden[id]){const j=JOBS.find(x=>x.id===id);if(j){const k=fbKey(j.c,j.t),fb={...(m.fb||{})};for(const [x,f] of Object.entries(fb))if(f.v<0&&f.t&&fbKey(f.c,f.t)===k)delete fb[x];m.fb=fb}}
   MARKS=m;LMd=true;render();
+  if(a==='applied'&&m.applied[id]&&window.jrSheet)window.jrSheet.applied(JOBS.find(x=>x.id===id));
   if(!db){status('אין חיבור לשמירה — הסימון יישאר רק עד רענון הדף.');return}
   try{await saveMarks()}catch(err){status('הסימון לא נשמר ('+esc(err&&err.code||'שגיאה')+'). נסי שוב בעוד רגע.')}
 });
+window.jrRows=v=>{ROWS=v?parseRows(v):[];render()};window.jrRender=()=>render();window.jrAppFor=j=>appFor(j);if(window.jrRowsInit)ROWS=parseRows(window.jrRowsInit);
 let saving=Promise.resolve();
 function saveMarks(){saving=saving.then(()=>udoc('marks').set(MARKS));return saving}
 function status(t){$('status').textContent=t;$('status').hidden=!t}
@@ -448,7 +460,7 @@ let mcpState='loading';
   const usr=await claude.use('user');
   OWNER=usr?!!(await Promise.resolve(usr.isOwner()).catch(()=>false)):false;UID=usr&&!OWNER?await Promise.resolve(usr.id()).catch(()=>''):'';
   if(db&&!OWNER&&!UID){clearTimeout(timer);status('לא הצלחתי לזהות את המשתמש — צריך להיות מחוברים ל-claude.ai.');return}
-  if(!OWNER){PROF={titles:[],years:0};if(tab==='sheet')tab='top'}
+  if(!OWNER){PROF={titles:[],years:0};if(tab==='sheet'&&!window.jrSheet)tab='top'}
   if(!db){clearTimeout(timer);status('צריך להיות מחוברת ל-claude.ai כדי לראות את המשרות.');return}
   // jobs arrive as one document per scan run (days/<run>: the jobs that run added) minus feed/gone (jobs that closed)
   let DAYS=[],GONE={},gotDays=false;
@@ -491,10 +503,7 @@ let mcpState='loading';
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];if(v.length>1){COMM=commFrom(v.slice(1));COMM_LIVE=true;render()}}
   });
   mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
-    if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];const h=(v[0]||[]).map(String);
-      const ix=(re,d)=>{const i=h.findIndex(x=>re.test(x));return i>=0?i:d};const C={c:ix(/חברה/,0),t:ix(/תפקיד/,1),d:ix(/תאריך הגשה/,2),s:ix(/סטטוס/,3),u:ix(/עדכון/,4),v:ix(/דרך/,5),i:ix(/ראיונות/,6),n:ix(/הערות/,7)};
-      const g=(r,k)=>String(r[C[k]]||'').trim();
-      ROWS=v.slice(1).filter(r=>r[C.c]).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n')}));mcpState='ok';render()}
+    if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];ROWS=parseRows(v);mcpState='ok';render()}
     else if(ev.type==='error'){mcpState='off';render()}
   },{refetchInterval:600000});
 })();

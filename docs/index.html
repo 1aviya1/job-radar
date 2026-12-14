@@ -105,7 +105,7 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vert
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
-<style>.authbar{max-width:880px;margin:0 auto;padding:10px max(5vw,16px) 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mute)}.authbar button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 16px;font:500 14px Heebo,sans-serif;cursor:pointer}.authbar .g{background:var(--green);border-color:var(--green);color:#fff}</style>
+<style>.authbar{max-width:880px;margin:0 auto;padding:10px max(5vw,16px) 0;display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:14px;color:var(--mute)}.authbar button{min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 16px;font:500 14px Heebo,sans-serif;cursor:pointer}.authbar .g{background:var(--green);border-color:var(--green);color:#fff}.jsbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:10px 0}.jsbox p{margin:8px 0}.jsb{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.jsb button,.jsh button{min-height:44px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 18px;font:500 15px Heebo,sans-serif;cursor:pointer}.jsb .g{background:var(--green);border-color:var(--green);color:#fff}.jsb button:disabled,.jsh button:disabled{opacity:.6;cursor:default}.jsh{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.jsh span{color:var(--mute);font-size:14px}.jsm{font-weight:500}</style>
 </head>
 <body>
 <header class="band"><div class="wrap">
@@ -152,8 +152,202 @@ addEventListener('DOMContentLoaded',async()=>{await authReady;if(!fbOn)return;co
   const draw=()=>{bar.innerHTML=fbUser?'<span>מחוברים כ-'+(fbUser.displayName||fbUser.email||'')+' · הפרופיל והסימונים נשמרים בחשבון</span><button type="button" id="jrOut">התנתקות</button>':'<span>התחברו כדי לשמור את הפרופיל והסימונים בכל מכשיר.</span><button type="button" class="g" id="jrIn">התחברות עם Google</button>';
     const i=document.getElementById('jrIn'),o=document.getElementById('jrOut');
     if(i)i.onclick=async()=>{try{await firebase.auth().signInWithPopup(new firebase.auth.GoogleAuthProvider());location.reload()}catch(e){bar.insertAdjacentHTML('beforeend','<span>ההתחברות לא הצליחה. נסו שוב.</span>')}};
-    if(o)o.onclick=async()=>{await firebase.auth().signOut();location.reload()}};
+    if(o)o.onclick=async()=>{try{sessionStorage.removeItem('jr_gtok')}catch(e){}await firebase.auth().signOut();location.reload()}};
   draw()});
+</script>
+<script>
+// Applications tracking sheet for the public site (GitHub Pages + Firebase), inlined into docs/index.html by build-web.mjs.
+// Each signed-in user either picks their own Google Sheet (Google Picker) or lets the site create one from a template.
+// Google access uses the drive.file scope only: the site can open just the files the user picked or the site created,
+// so Google shows no "unverified app" warning. A sheet the user picked is only read; a sheet the site created also
+// gets a row whenever the user marks a job "הגשתי". The rows are cached in Firestore (users/<uid>/docs/sheet).
+// Google access tokens last an hour: with a fresh token the page re-reads the sheet; otherwise it shows the cached rows
+// and "רענון מהגיליון" asks Google again (a quick popup).
+// One-time setup in the Firebase project's Google Cloud console: enable "Google Sheets API" and "Google Picker API",
+// and allow both on the browser API key if that key has API restrictions.
+window.jrSheet = (() => {
+  const SCOPE = 'https://www.googleapis.com/auth/drive.file', API = 'https://sheets.googleapis.com/v4/spreadsheets';
+  const TAB = 'מעקב הגשות', HEAD = ['חברה', 'תפקיד', 'תאריך הגשה', 'סטטוס', 'עדכון אחרון', 'קישור למשרה', 'הערות'];
+  const STATUSES = ['הוגשה', 'אין תשובה', 'בתהליך', 'ראיון', 'מטלה', 'הצעה', 'נדחתה', 'המשרה נסגרה'];
+  let S = null, loaded = false, busy = '', msg = '', sure = false;
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const draw = () => { if (window.jrRender) window.jrRender(); };
+  const setRows = v => { if (window.jrRows) window.jrRows(v); else window.jrRowsInit = v; };
+  const store = () => window.jrStore('sheet');
+  const save = () => store().set(S || {}).catch(() => { });
+  const fmtD = d => String(d.getDate()).padStart(2, '0') + '/' + String(d.getMonth() + 1).padStart(2, '0') + '/' + d.getFullYear();
+  const norm = s => String(s || '').toLowerCase().replace(/[^a-z0-9א-ת]+/g, ' ').trim();
+  const tokGet = () => { try { const x = JSON.parse(sessionStorage.getItem('jr_gtok') || 'null'); return x && x.exp > Date.now() ? x.t : ''; } catch (e) { return ''; } };
+  const tokDrop = () => { try { sessionStorage.removeItem('jr_gtok'); } catch (e) { } };
+
+  // a Google access token for drive.file; asks Google (popup) only when interactive
+  async function token(interactive) {
+    let t = tokGet(); if (t || !interactive) return t;
+    const p = new firebase.auth.GoogleAuthProvider(); p.addScope(SCOPE);
+    if (fbUser.email) p.setCustomParameters({ login_hint: fbUser.email });
+    const r = await fbUser.reauthenticateWithPopup(p);
+    t = r && r.credential && r.credential.accessToken; if (!t) throw { code: 'no_token' };
+    try { sessionStorage.setItem('jr_gtok', JSON.stringify({ t, exp: Date.now() + 50 * 60e3 })); } catch (e) { }
+    return t;
+  }
+  async function api(t, path, opt) {
+    const r = await fetch(path.startsWith('http') ? path : API + '/' + path, { ...(opt || {}), headers: { Authorization: 'Bearer ' + t, 'Content-Type': 'application/json' } });
+    if (r.status === 401) { tokDrop(); throw { code: 'auth' }; }
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw { code: r.status, msg: (d.error && d.error.message) || '' };
+    return d;
+  }
+  function errText(e) {
+    const m = String(e && (e.msg || e.message) || '');
+    if (/has not been used|is disabled|SERVICE_DISABLED/i.test(m)) return 'השירות של Google Sheets עוד לא הופעל באתר. נסו שוב מאוחר יותר.';
+    if (e && (e.code === 403 || e.code === 404)) return 'אין לאתר גישה לקובץ הזה. חברו אותו מחדש דרך "יש לי קובץ מעקב".';
+    return 'משהו השתבש (' + esc(String(e && e.code || 'שגיאה')).slice(0, 40) + '). נסו שוב.';
+  }
+  const quiet = e => e && /popup-closed|cancelled-popup|user-cancelled/.test(String(e.code || ''));
+
+  // reads every tab (up to 8) once and keeps the one that looks like an applications list
+  async function read(t) {
+    const meta = await api(t, S.id + '?fields=properties.title,sheets.properties.title');
+    const tabs = (meta.sheets || []).map(x => x.properties.title).slice(0, 8);
+    if (!tabs.length) throw { code: 'empty' };
+    const q = tabs.map(x => 'ranges=' + encodeURIComponent("'" + x.replace(/'/g, "''") + "'!A1:L1000")).join('&');
+    const d = await api(t, S.id + '/values:batchGet?' + q);
+    const H = /חברה|company|employer|תפקיד|role|position|title|סטטוס|status|תאריך|date/i;
+    let bi = 0, bs = -1;
+    (d.valueRanges || []).forEach((vr, i) => {
+      const v = vr.values || [];
+      let sc = Math.max(0, ...v.slice(0, 5).map(r => (r || []).filter(x => H.test(String(x))).length)) * 10 + Math.min(v.length, 500) / 100;
+      if (/מעקב|הגשות|applications|tracking|jobs/i.test(tabs[i])) sc += 5;
+      if (tabs[i] === S.tab) sc += 3;
+      if (sc > bs) { bs = sc; bi = i; }
+    });
+    const vals = ((d.valueRanges || [])[bi] || {}).values || [];
+    S = { ...S, name: (meta.properties && meta.properties.title) || S.name, tab: tabs[bi], rows: vals.slice(0, 1000), at: Date.now() };
+  }
+  // rows added with "הגשתי" while there was no Google token wait in S.pending
+  // dedupe: true right after read() (S.rows is then the sheet itself), so rows someone already typed are not added twice
+  async function flush(t, dedupe) {
+    const P = (S.pending || []).filter(r => !dedupe || !(S.rows || []).some(x => norm(x[0]) === norm(r[0]) && norm(x[1]) === norm(r[1])));
+    if (P.length) await api(t, S.id + '/values/' + encodeURIComponent("'" + S.tab.replace(/'/g, "''") + "'!A:G") + ':append?valueInputOption=USER_ENTERED&insertDataOption=INSERT_ROWS', { method: 'POST', body: JSON.stringify({ values: P }) });
+    S = { ...S, pending: [] };
+  }
+  async function refresh(interactive) {
+    if (!S || !S.id) return;
+    const t = await token(interactive); if (!t) return;
+    busy = 'מעדכן מהגיליון…'; draw();
+    try { if (S.mine && (S.pending || []).length) { await read(t); await flush(t, true); } await read(t); msg = ''; await save(); setRows(S.rows); }
+    finally { busy = ''; draw(); }
+  }
+
+  function loadPicker() {
+    return new Promise((res, rej) => {
+      const go = () => window.gapi.load('picker', { callback: res, onerror: rej });
+      if (window.gapi) return go();
+      const s = document.createElement('script'); s.src = 'https://apis.google.com/js/api.js'; s.onload = go; s.onerror = rej; document.head.appendChild(s);
+    });
+  }
+  async function pick() {
+    const t = await token(true); await loadPicker();
+    const c = window.JR_FIREBASE || {};
+    const f = await new Promise(res => {
+      const view = new google.picker.DocsView(google.picker.ViewId.SPREADSHEETS).setMode(google.picker.DocsViewMode.LIST);
+      new google.picker.PickerBuilder().addView(view).setOAuthToken(t).setDeveloperKey(c.apiKey).setAppId(c.messagingSenderId)
+        .setLocale('iw').setTitle('בחרו את קובץ המעקב שלכם')
+        .setCallback(d => { if (d.action === google.picker.Action.PICKED) res(d.docs[0]); else if (d.action === google.picker.Action.CANCEL) res(null); })
+        .build().setVisible(true);
+    });
+    if (!f) return;
+    S = { id: f.id, name: f.name, tab: '', mine: false, rows: [], pending: [], at: 0 };
+    busy = 'קורא את הגיליון…'; draw();
+    try { await read(t); await save(); setRows(S.rows); msg = parseCount() ? '' : 'הגיליון חובר, אבל לא מצאתי בו שורות של הגשות. ודאו שיש בו עמודה בשם "חברה" או "Company".'; }
+    finally { busy = ''; draw(); }
+  }
+  const parseCount = () => (S.rows || []).length > 1;
+
+  async function create() {
+    const t = await token(true);
+    busy = 'יוצר את הגיליון ב-Drive שלכם…'; draw();
+    try {
+      const today = fmtD(new Date());
+      const str = v => ({ userEnteredValue: { stringValue: v } });
+      const head = { values: HEAD.map(h => ({ ...str(h), userEnteredFormat: { textFormat: { bold: true, foregroundColor: { red: 1, green: 1, blue: 1 } }, backgroundColor: { red: 0.13, green: 0.42, blue: 0.34 }, horizontalAlignment: 'CENTER', verticalAlignment: 'MIDDLE' } })) };
+      const ex = ['חברה לדוגמה (אפשר למחוק)', 'Program Manager', today, 'הוגשה', today, 'https://www.linkedin.com/jobs/', 'שורה לדוגמה: ככה ממלאים. אפשר למחוק אותה.'];
+      const sp = await api(t, API, { method: 'POST', body: JSON.stringify({
+        properties: { title: 'מעקב הגשות – Job Radar', locale: 'iw_IL', timeZone: 'Asia/Jerusalem' },
+        sheets: [{ properties: { title: TAB, rightToLeft: true, gridProperties: { frozenRowCount: 1, rowCount: 1000, columnCount: HEAD.length } },
+          data: [{ startRow: 0, startColumn: 0, rowData: [head, { values: ex.map(str) }] }] }],
+      }) });
+      const sid = sp.sheets[0].properties.sheetId;
+      const rng = (c0, c1) => ({ sheetId: sid, startRowIndex: 1, endRowIndex: 1000, startColumnIndex: c0, endColumnIndex: c1 });
+      const width = (c, px) => ({ updateDimensionProperties: { range: { sheetId: sid, dimension: 'COLUMNS', startIndex: c, endIndex: c + 1 }, properties: { pixelSize: px }, fields: 'pixelSize' } });
+      const color = (text, r, g, b) => ({ addConditionalFormatRule: { index: 0, rule: { ranges: [rng(3, 4)], booleanRule: { condition: { type: 'TEXT_EQ', values: [{ userEnteredValue: text }] }, format: { backgroundColor: { red: r, green: g, blue: b } } } } } });
+      await api(t, sp.spreadsheetId + ':batchUpdate', { method: 'POST', body: JSON.stringify({ requests: [
+        { setDataValidation: { range: rng(3, 4), rule: { condition: { type: 'ONE_OF_LIST', values: STATUSES.map(v => ({ userEnteredValue: v })) }, showCustomUi: true, strict: false } } },
+        { repeatCell: { range: rng(2, 3), cell: { userEnteredFormat: { numberFormat: { type: 'DATE', pattern: 'dd/mm/yyyy' } } }, fields: 'userEnteredFormat.numberFormat' } },
+        { repeatCell: { range: rng(4, 5), cell: { userEnteredFormat: { numberFormat: { type: 'DATE', pattern: 'dd/mm/yyyy' } } }, fields: 'userEnteredFormat.numberFormat' } },
+        { updateDimensionProperties: { range: { sheetId: sid, dimension: 'ROWS', startIndex: 0, endIndex: 1 }, properties: { pixelSize: 36 }, fields: 'pixelSize' } },
+        width(0, 170), width(1, 220), width(2, 110), width(3, 130), width(4, 110), width(5, 260), width(6, 300),
+        color('הצעה', 0.72, 0.88, 0.75), color('ראיון', 1, 0.93, 0.7), color('מטלה', 1, 0.93, 0.7), color('בתהליך', 1, 0.93, 0.7),
+        color('נדחתה', 0.96, 0.8, 0.8), color('המשרה נסגרה', 0.9, 0.9, 0.9),
+      ] }) });
+      S = { id: sp.spreadsheetId, name: 'מעקב הגשות – Job Radar', tab: TAB, mine: true, rows: [HEAD, ex], pending: [], at: Date.now() };
+      await save(); setRows(S.rows);
+      msg = 'הגיליון נוצר ב-Drive שלכם ✓ מעכשיו כל לחיצה על "הגשתי" במשרה מוסיפה אליו שורה.';
+    } finally { busy = ''; draw(); }
+  }
+
+  // "הגשתי" on a job: adds a row to a sheet the site created (never to a sheet the user picked)
+  function applied(j) {
+    if (!S || !S.id || !S.mine || !j) return;
+    if (window.jrAppFor && (window.jrAppFor(j) || {}).same) return;
+    const d = fmtD(new Date()), row = [j.c || '', j.t || '', d, 'הוגשה', d, /^https:\/\//.test(j.u || '') ? j.u : '', ''];
+    S = { ...S, rows: [...((S.rows || []).length ? S.rows : [HEAD]), row], pending: [...(S.pending || []), row] };
+    setRows(S.rows); save();
+    const t = tokGet(); if (!t) return;
+    flush(t).then(save).catch(() => { });
+  }
+
+  function head(n) {
+    const box = h => '<div class="jsbox">' + h + (busy ? '<p class="jsm">' + esc(busy) + '</p>' : '') + (msg ? '<p class="jsm">' + msg + '</p>' : '') + '</div>';
+    if (!fbOn) return '<div class="empty">חיבור קובץ מעקב דורש התחברות עם Google, וזה לא זמין כרגע.</div>';
+    if (!fbUser) return box('<b>מעקב הגשות</b><p>התחברו עם Google (בכפתור למעלה) כדי לחבר את קובץ המעקב שלכם או ליצור אחד חדש.</p>');
+    if (!loaded) return '<div class="empty">טוען…</div>';
+    if (!S || !S.id) return box('<b>חיבור קובץ מעקב הגשות</b><p>אחרי החיבור, משרות שכבר הגשתם אליהן יסומנו "הגשתי", וכאן תראו את כל ההגשות לפי סטטוס.</p>' +
+      '<div class="jsb"><button type="button" class="g" id="jsPick"' + (busy ? ' disabled' : '') + '>יש לי קובץ מעקב</button><button type="button" id="jsNew"' + (busy ? ' disabled' : '') + '>צרו לי קובץ מעקב</button></div>' +
+      '<p class="hint"><b>יש לי קובץ מעקב:</b> נפתח חלון של Google Drive ובוחרים את הגיליון (Google Sheets). האתר מקבל גישה רק לקובץ שבחרתם, ורק קורא ממנו.<br>' +
+      '<b>צרו לי קובץ מעקב:</b> נוצר גיליון חדש ב-Drive שלכם עם עמודות מוכנות ורשימת סטטוסים, וכל לחיצה על "הגשתי" במשרה מוסיפה אליו שורה.</p>');
+    const pend = (S.pending || []).length;
+    const when = S.at ? new Date(S.at).toLocaleString('he-IL', { dateStyle: 'short', timeStyle: 'short' }) : '';
+    return box('<div class="jsh">📄 <a href="https://docs.google.com/spreadsheets/d/' + encodeURIComponent(S.id) + '/edit" target="_blank" rel="noopener">' + esc(S.name || 'קובץ המעקב') + '</a>' +
+      (when ? '<span>עודכן ' + esc(when) + '</span>' : '') +
+      '<button type="button" id="jsRef"' + (busy ? ' disabled' : '') + '>🔄 רענון מהגיליון</button><button type="button" id="jsOff">' + (sure ? 'לחיצה נוספת מנתקת' : 'ניתוק') + '</button></div>' +
+      (pend ? '<p class="hint">' + pend + ' שורות ממתינות להוספה לגיליון. לחיצה על "רענון מהגיליון" תוסיף אותן.</p>' : '') +
+      (S.mine ? '<p class="hint">לחיצה על "הגשתי" במשרה מוסיפה שורה לגיליון הזה. שינויי סטטוס עושים בגיליון עצמו.</p>' : '')) +
+      (n ? '' : '<div class="empty">אין עדיין הגשות בגיליון.</div>');
+  }
+
+  document.addEventListener('click', async e => {
+    const b = e.target.closest && e.target.closest('#jsPick,#jsNew,#jsRef,#jsOff'); if (!b || b.disabled) return;
+    if (b.id !== 'jsOff') sure = false;
+    try {
+      msg = '';
+      if (b.id === 'jsPick') await pick();
+      else if (b.id === 'jsNew') await create();
+      else if (b.id === 'jsRef') await refresh(true);
+      else if (b.id === 'jsOff') { if (!sure) { sure = true; draw(); return; } sure = false; S = null; await save(); setRows(null); }
+    } catch (err) { busy = ''; if (!quiet(err)) msg = errText(err); }
+    draw();
+  });
+
+  // start: the cached rows right away, then a quiet re-read if this tab still has a Google token
+  authReady.then(async () => {
+    if (!fbOn || !fbUser) { loaded = true; draw(); return; }
+    try { const s = await store().get(); const d = s.exists ? s.data() : null; S = d && d.id ? d : null; } catch (e) { S = null; }
+    loaded = true; if (S && S.rows) setRows(S.rows); draw();
+    if (S && tokGet()) refresh(false).catch(() => { });
+  });
+  return { head, applied };
+})();
 </script>
 <script>
 {
@@ -173,6 +367,15 @@ const normC=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,'').replace(/\b(lt
 const grp=s=>GROUPS.findIndex(g=>g.some(m=>s.startsWith(m)));
 function sameCo(a,b){const x=normC(a),y=normC(b);if(!x||!y)return false;if(x===y||(Math.min(x.length,y.length)>=4&&(x.startsWith(y)||y.startsWith(x))))return true;const g=grp(x);return g>=0&&g===grp(y)}
 const normT=s=>String(s||'').toLowerCase().replace(/[^a-z0-9א-ת]+/g,' ').trim();
+// --- reads a tracking sheet's values: finds the header row (first 5 rows) and the columns by name, Hebrew or English ---
+const HCOL={c:/חברה|company|employer|organi[sz]ation/i,u:/עדכון|updated|last update/i,d:/תאריך הגשה|הוגש|date applied|applied (on|date)|application date/i,s:/סטטוס|מצב|status|stage/i,l:/קישור|link|url/i,v:/דרך|מקור|source|via|channel/i,i:/ראיונות|interview/i,n:/הערות|notes?$|comments?/i,t:/תפקיד|משרה|role|position|title|job/i};
+function parseRows(v){v=Array.isArray(v)?v:[];let hr=v.slice(0,5).findIndex(r=>(r||[]).some(x=>HCOL.c.test(String(x))));if(hr<0)hr=0;
+  const h=(v[hr]||[]).map(x=>String(x).trim()),used=new Set(),C={};
+  for(const k of ['c','u','d','s','l','v','i','n','t']){const i=h.findIndex((x,j)=>!used.has(j)&&HCOL[k].test(x));if(i>=0){C[k]=i;used.add(i)}}
+  if(C.d===undefined){const i=h.findIndex((x,j)=>!used.has(j)&&/תאריך|^date$/i.test(x));if(i>=0){C.d=i;used.add(i)}}
+  const D={c:0,t:1,d:2,s:3,u:4,v:5,i:6,n:7};for(const k in D)if(C[k]===undefined&&!used.has(D[k])&&!h[D[k]]){C[k]=D[k];used.add(D[k])}
+  const g=(r,k)=>C[k]===undefined?'':String(r[C[k]]??'').trim();
+  return v.slice(hr+1).filter(r=>r&&g(r,'c')&&!/לדוגמה/.test(g(r,'c'))).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n'),l:g(r,'l')}))}
 function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;const t=normT(j.t);
   const same=rs.find(r=>{const x=normT(r.t);return x&&(x===t||x.includes(t)||t.includes(x))});return {same,count:rs.length,any:rs[0]}}
 // --- community members (feed/community, shared with every viewer): who works at the company of a job ---
@@ -371,11 +574,11 @@ function row(j){
 function render(){
   if(LMd){LMd=false;buildModel()}
   const V=view();
-  $('tabs').innerHTML=TABS.filter(t=>OWNER||t[0]!=='sheet').map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
+  $('tabs').innerHTML=TABS.filter(t=>OWNER||window.jrSheet||t[0]!=='sheet').map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
   $('sTop').textContent=V.top.length;$('sNew').textContent=V.new.length;$('sAll').textContent=V.all.length;
   $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
   $('profBtn').setAttribute('aria-pressed',tab==='profile');
-  if(tab!=='profile'&&!OWNER&&UID&&!PROF.titles.length){$('list').innerHTML='<div class="empty">ברוכים הבאים! כדי לראות משרות, פתחו את <b>הפרופיל שלי</b>, העלו קורות חיים ובחרו את התפקידים שאתם מחפשים.</div>';return}
+  if(tab!=='profile'&&tab!=='sheet'&&!OWNER&&UID&&!PROF.titles.length){$('list').innerHTML='<div class="empty">ברוכים הבאים! כדי לראות משרות, פתחו את <b>הפרופיל שלי</b>, העלו קורות חיים ובחרו את התפקידים שאתם מחפשים.</div>';return}
   if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();drawSug();return}
   if(tab==='sheet'){$('list').innerHTML=sheetView();return}
   const L=V[tab]||[];
@@ -385,12 +588,13 @@ function render(){
 
 // --- applications sheet view ---
 // status groups, in the order the filter shows them
-const ST=[['act','בתהליך',/תהליך|ראיון|מטלה|הצעה/],['wait','ממתינה לתשובה',/אין תשובה|הוגשה|^$/],['rej','נדחתה',/נדח/],['closed','המשרה נסגרה',/נסגר|אויש/],['unk','לא ברור',/./]];
+const ST=[['act','בתהליך',/תהליך|ראיון|מטלה|הצעה|interview|process|assignment|home ?task|offer/i],['wait','ממתינה לתשובה',/אין תשובה|הוגשה|applied|submitted|no (response|answer)|pending|waiting|^$/i],['rej','נדחתה',/נדח|reject|declin/i],['closed','המשרה נסגרה',/נסגר|אויש|closed|filled|withdr/i],['unk','לא ברור',/./]];
 const stOf=r=>(ST.find(x=>x[2].test(r.s))||ST[4])[0];
 let sf=(()=>{try{return localStorage.getItem('jr_sf')||'all'}catch(e){return 'all'}})();
 const pd=x=>{const m=String(x||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);if(!m)return 0;const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()};
 function sheetView(){
-  if(!ROWS.length)return '<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
+  const SH=window.jrSheet?window.jrSheet.head(ROWS.length):'';
+  if(!ROWS.length)return SH||'<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
   const q=normT($('q').value);
   const base=ROWS.filter(r=>!q||normT(r.c+' '+r.t+' '+r.s+' '+r.n).includes(q));
   const cnt={all:base.length};for(const r of base){const k=stOf(r);cnt[k]=(cnt[k]||0)+1}
@@ -399,10 +603,10 @@ function sheetView(){
     '<button data-sf="'+k+'" class="st-'+k+'" aria-pressed="'+(sf===k)+'">'+n+' <i>'+(cnt[k]||0)+'</i></button>').join('')+'</div>';
   const card=r=>{const k=stOf(r),lbl=r.s||'הוגשה';
     return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+esc(lbl)+'</span></div>'+
-      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+'</div>'+
+      '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+
       (r.i?'<div class="ap-i">ראיונות: '+esc(r.i)+'</div>':'')+
       (r.n?'<details><summary>הערות</summary><p>'+esc(r.n).replace(/\n/g,'<br>')+'</p></details>':'')+'</article>'};
-  return f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
+  return SH+f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
 }
 // --- events ---
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;shown=40;try{history.replaceState(null,'','#'+tab)}catch(x){location.hash=tab}render()});
@@ -444,9 +648,11 @@ $('list').addEventListener('click',async e=>{
   // "החזר" on a job hidden by a 👎 (also one copied from the Cloudflare site) removes that 👎
   if(a==='hidden'&&!m.hidden[id]){const j=JOBS.find(x=>x.id===id);if(j){const k=fbKey(j.c,j.t),fb={...(m.fb||{})};for(const [x,f] of Object.entries(fb))if(f.v<0&&f.t&&fbKey(f.c,f.t)===k)delete fb[x];m.fb=fb}}
   MARKS=m;LMd=true;render();
+  if(a==='applied'&&m.applied[id]&&window.jrSheet)window.jrSheet.applied(JOBS.find(x=>x.id===id));
   if(!db){status('אין חיבור לשמירה — הסימון יישאר רק עד רענון הדף.');return}
   try{await saveMarks()}catch(err){status('הסימון לא נשמר ('+esc(err&&err.code||'שגיאה')+'). נסי שוב בעוד רגע.')}
 });
+window.jrRows=v=>{ROWS=v?parseRows(v):[];render()};window.jrRender=()=>render();window.jrAppFor=j=>appFor(j);if(window.jrRowsInit)ROWS=parseRows(window.jrRowsInit);
 let saving=Promise.resolve();
 function saveMarks(){saving=saving.then(()=>udoc('marks').set(MARKS));return saving}
 function status(t){$('status').textContent=t;$('status').hidden=!t}
@@ -479,7 +685,7 @@ let mcpState='loading';
   const usr=await jrUse('user');
   OWNER=usr?!!(await Promise.resolve(usr.isOwner()).catch(()=>false)):false;UID=usr&&!OWNER?await Promise.resolve(usr.id()).catch(()=>''):'';
   if(db&&!OWNER&&!UID){clearTimeout(timer);status('לא הצלחתי לזהות את המשתמש — צריך להיות מחוברים ל-claude.ai.');return}
-  if(!OWNER){PROF={titles:[],years:0};if(tab==='sheet')tab='top'}
+  if(!OWNER){PROF={titles:[],years:0};if(tab==='sheet'&&!window.jrSheet)tab='top'}
   if(!db){clearTimeout(timer);status('צריך להיות מחוברת ל-claude.ai כדי לראות את המשרות.');return}
   // jobs arrive as one document per scan run (days/<run>: the jobs that run added) minus feed/gone (jobs that closed)
   let DAYS=[],GONE={},gotDays=false;
@@ -522,10 +728,7 @@ let mcpState='loading';
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];if(v.length>1){COMM=commFrom(v.slice(1));COMM_LIVE=true;render()}}
   });
   mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
-    if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];const h=(v[0]||[]).map(String);
-      const ix=(re,d)=>{const i=h.findIndex(x=>re.test(x));return i>=0?i:d};const C={c:ix(/חברה/,0),t:ix(/תפקיד/,1),d:ix(/תאריך הגשה/,2),s:ix(/סטטוס/,3),u:ix(/עדכון/,4),v:ix(/דרך/,5),i:ix(/ראיונות/,6),n:ix(/הערות/,7)};
-      const g=(r,k)=>String(r[C[k]]||'').trim();
-      ROWS=v.slice(1).filter(r=>r[C.c]).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n')}));mcpState='ok';render()}
+    if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];ROWS=parseRows(v);mcpState='ok';render()}
     else if(ev.type==='error'){mcpState='off';render()}
   },{refetchInterval:600000});
 })();
