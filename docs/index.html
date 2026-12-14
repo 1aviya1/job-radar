@@ -67,6 +67,18 @@ main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 .ap-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .ap-t{font-weight:700;font-size:16px;overflow-wrap:anywhere}
 .badge{flex:none;font-size:13px;font-weight:500;border-radius:999px;padding:3px 10px;background:var(--sbg);color:var(--sink);white-space:nowrap}
+.dash{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:6px 0 14px}
+.dash button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:10px 12px;min-height:64px;font:500 13px Heebo,sans-serif;cursor:pointer;display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:start}
+.dash button b{font-size:22px;font-weight:800;line-height:1}.dash button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.dash button:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.up{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 14px}.up h3,.stg h3{font-size:16px;margin:4px 0 8px}
+.up-i{font-size:14px;padding:6px 0;border-top:1px solid var(--line)}.up-i:first-of-type{border-top:0}
+.stg{margin:16px 0 6px}.stg h3 i{font-style:normal;font-size:12px;border-radius:999px;padding:0 8px;background:var(--line);font-weight:500}
+.stg-done{margin:18px 0;font-size:15px}.stg-done>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500;color:var(--mute)}
+.ap-n{font-size:14px;margin-top:6px;font-weight:700;color:var(--green)}
+.tl{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-top:6px;font-size:13px}.tl span{background:var(--line);border-radius:999px;padding:2px 9px}.tl i{font-style:normal;color:var(--mute)}
+.prep{margin-top:10px;border:1px solid var(--line);border-radius:12px;padding:8px 12px;background:color-mix(in srgb,var(--green) 6%,var(--card));color:var(--ink)!important}
+.prep>summary{font-weight:700;color:var(--green)}.prep h4{margin:12px 0 4px;font-size:14px}.prep p,.prep li{font-size:14px;line-height:1.55;color:var(--ink)}.prep ul{margin:4px 0;padding-inline-start:20px}
 .ap-i{font-size:14px;margin-top:6px}.ap-x{font-size:14px;margin-top:6px;color:var(--coral)}
 .ap details{margin-top:6px;font-size:14px;color:var(--mute)}.ap summary{cursor:pointer;min-height:32px;display:flex;align-items:center}.ap details p{margin:4px 0 0}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}
@@ -669,28 +681,102 @@ function render(){
     :'<div class="empty">'+({top:'אין עדיין המלצות להיום — הן מתעדכנות בסיכום של הבוקר.',new:'אין משרות חדשות מהסריקה האחרונה.',applied:'עוד לא סימנת משרות שהגשת אליהן.',hidden:'אין משרות מוסתרות.'}[tab]||'אין משרות שמתאימות לחיפוש.')+((tab==='new'||tab==='all')&&+$('minS').value?'<br><small>חלק מהמשרות מוסתרות בגלל הציון המינימלי — אפשר להוריד אותו למעלה.</small>':'')+'</div>';
 }
 
-// --- applications sheet view ---
-// status groups, in the order the filter shows them
+// --- applications dashboard (the "מעקב הגשות" tab) ---
+// status groups from the sheet's status column
 const ST=[['act','בתהליך',/תהליך|ראיון|מטלה|הצעה|interview|process|assignment|home ?task|offer/i],['wait','ממתינה לתשובה',/אין תשובה|הוגשה|applied|submitted|no (response|answer)|pending|waiting|^$/i],['rej','נדחתה',/נדח|reject|declin/i],['closed','המשרה נסגרה',/נסגר|אויש|closed|filled|withdr/i],['unk','לא ברור',/./]];
 const stOf=r=>(ST.find(x=>x[2].test(r.s))||ST[4])[0];
 let sf=(()=>{try{return localStorage.getItem('jr_sf')||'all'}catch(e){return 'all'}})();
 const pd=x=>{const m=String(x||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);if(!m)return 0;const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()};
+// stages, from the interviews column (or status / notes when it is empty): the latest event decides the stage
+const STG={offer:['🎉','הצעה'],task:['📝','מטלה / מבחן'],int2:['🤝','ראיון המשך'],int:['🤝','ראיון'],phone:['📞','שיחה עם מגייס/ת'],wait:['⏳','הוגשה, ממתינה לתשובה'],unk:['❔','לא ברור']};
+const STG_ORDER=['offer','task','int2','int','phone','wait','unk'];
+const EV_RX=[['offer',/הצעה|offer/i],['task',/מטלה|מבחן|assignment|home ?task|\btest\b|exam|assessment/i],['int',/ראיון|interview|פרונטלי|זום|zoom|וידאו|video|onsite|on-site/i],['phone',/טלפון|שיחה|סינון|מיון|phone|call|screen/i]];
+const evDate=s=>{const all=[...String(s).matchAll(/(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?/g)];if(!all.length)return 0;const m=all[all.length-1],now=Date.now();
+  if(m[3]){const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()}
+  let best=0;for(const y of [new Date().getFullYear()-1,new Date().getFullYear(),new Date().getFullYear()+1]){const t=new Date(y,m[2]-1,m[1]).getTime();if(t-now<=75*864e5&&t>best)best=t}return best};
+const evTime=s=>{const all=String(s).match(/\b\d{1,2}:\d{2}(?:\s*-\s*\d{1,2}:\d{2})?/g);return all?all[all.length-1]:''};
+function stageOf(r){
+  const k=stOf(r),src=r.i||'';let prev='',ev=[],last=null,cut=false;
+  // events are separated by ";" / new lines, or by "," right before an event word ("..., ראיון פרונטלי 23/08")
+  for(const seg0 of src.split(/;|\n|,\s*(?=(?:ראיון|מטלה|מבחן|שיחת|שיחה|טלפון|הצעה|interview|assignment|phone|call|offer))/i)){const seg=seg0.trim();if(!seg)continue;
+    const own=EV_RX.find(x=>x[1].test(seg));let ty=(own||[prev])[0];if(!ty)continue;prev=ty;
+    if(/בוטל|cancel/i.test(seg)){cut=true;continue}
+    // a phone call with a manager or director is an interview, not the recruiter screen
+    if(ty==='phone'&&/director|manager|\bhead\b|\bvp\b|מנהל|ראש צוות/i.test(seg)&&!/talent|recruit|מגייס|\bhr\b|גיוס/i.test(seg))ty='int';
+    const e={ty,at:evDate(seg),tm:evTime(seg),tx:seg,past:/התקיימ|took place|\bheld\b|הסתיים/i.test(seg)};
+    // "נקבע מחדש / הועבר" with no event word of its own moves the previous event (unless that one was cancelled)
+    if(!own&&last&&!cut&&/מחדש|הועבר|resched|moved/i.test(seg)){Object.assign(last,{at:e.at||last.at,tm:e.tm||last.tm,tx:last.tx+' → '+seg});continue}
+    if(!own&&!e.at){if(last)last.tx+=' · '+seg;continue} // a remark with no date, not a new event
+    ev.push(e);last=e;cut=false}
+  const nInt=ev.filter(e=>e.ty==='int').length;
+  let lst=null;for(const e of ev)if(!lst||(e.at||0)>=(lst.at||0))lst=e;
+  let s=lst?lst.ty:'';if(s==='int'&&nInt>=2)s='int2';
+  if(!s&&k==='act')s=/הצעה|offer/i.test(r.s)?'offer':/מטלה|assignment/i.test(r.s)?'task':/ראיון|interview/i.test(r.s)?'int':'phone';
+  if(!s)s=k==='unk'?'unk':'wait';
+  const day0=new Date();day0.setHours(0,0,0,0);const nowT=Date.now();
+  const endOf=e=>{const m=(e.tm||'').match(/(\d{1,2}):(\d{2})\s*$/);return e.at+(m?(+m[1]*60+ +m[2])*6e4:24*36e5)};
+  const next=ev.filter(e=>!e.past&&e.at>=day0.getTime()&&endOf(e)>nowT).sort((a,b)=>a.at-b.at)[0]||null;
+  return {s,ev,next}}
+const dayName=t=>new Date(t).toLocaleDateString('he-IL',{weekday:'short',day:'numeric',month:'numeric'});
+const evLabel=e=>(STG[e.ty]||STG.int)[0]+' '+(e.at?dayName(e.at):'')+(e.tm?' '+e.tm:'');
+// interview prep for the recruiter call: company, role, pitch, likely questions (AI in the page, cached per company + role)
+let PREP={},prepBusy=new Set(),prepAuto=3;
+const prepKey=r=>normT(r.c+'|'+r.t).slice(0,120);
+function prepPrompt(r){const j=JOBS.find(x=>sameCo(x.c,r.c)&&(()=>{const a=normT(x.t),b=normT(r.t);return a&&b&&(a===b||a.includes(b)||b.includes(a))})());
+  return 'Prepare me for a phone screen with a recruiter in the Israeli tech industry. Answer in Hebrew, practical and concise.\n\nCOMPANY: '+r.c+'\nROLE: '+(r.t||'not stated')+(j&&safeUrl(j.u)?'\nJOB POSTING: '+j.u:'')+(j&&(j.k||[]).length?'\nSKILLS IN THE POSTING: '+j.k.join(', '):'')+
+    (r.i?'\nPROCESS SO FAR: '+r.i:'')+(r.n?'\nNOTES: '+r.n.slice(0,1500):'')+'\n\nMY CV:\n'+(CV||'(not available)').slice(0,8000)}
+const PREP_JSON='\n\nReturn JSON only: {"about":"3-4 Hebrew sentences on the company: what it does, main products and customers, stage/size, where it is based. If you are not sure about a fact, say so","role":"2 Hebrew sentences on what this role most likely involves there","pitch":"a 30-second self-introduction in Hebrew, first person, tailored to this role and based only on the CV","strengths":["3 concrete points from the CV that fit this role"],"questions":[{"q":"a question the recruiter is likely to ask","a":"a short tip on how to answer it from my CV"}],"ask":["3 good questions for me to ask the recruiter"],"tips":["2-3 practical tips for this call, e.g. salary expectations, availability, why I am looking"]} with 5 items in questions.';
+async function genPrep(r){const key=prepKey(r);if(!sample||prepBusy.has(key))return;prepBusy.add(key);render();
+  try{const x=await sample.json(prepPrompt(r)+PREP_JSON);const arr=v=>Array.isArray(v)?v:[];
+    PREP={...PREP,[key]:{at:Date.now(),about:String(x.about||''),role:String(x.role||''),pitch:String(x.pitch||''),strengths:arr(x.strengths).map(String).slice(0,5),
+      questions:arr(x.questions).map(q=>({q:String(q&&q.q||''),a:String(q&&q.a||'')})).filter(q=>q.q).slice(0,7),ask:arr(x.ask).map(String).slice(0,5),tips:arr(x.tips).map(String).slice(0,4)}};
+    udoc('prep').set({items:PREP}).catch(()=>{})}
+  catch(e){status(e&&e.code==='rate_limited'?'יותר מדי בקשות ברצף. ההכנה תיווצר שוב בעוד רגע.':'לא הצלחתי להכין את ההכנה לשיחה כרגע.')}
+  finally{prepBusy.delete(key);render()}}
+function prepView(r){const key=prepKey(r),p=PREP[key],li=a=>'<ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+  let h='<details class="prep"'+(p?'':' open')+'><summary>🎯 הכנה לשיחה עם המגייס/ת</summary>';
+  if(p){h+=(p.about?'<h4>על החברה</h4><p>'+esc(p.about)+'</p>':'')+(p.role?'<h4>התפקיד</h4><p>'+esc(p.role)+'</p>':'')+(p.pitch?'<h4>פתיח של 30 שניות</h4><p>'+esc(p.pitch)+'</p>':'')+
+    (p.strengths.length?'<h4>מה להדגיש מהניסיון</h4>'+li(p.strengths):'')+(p.questions.length?'<h4>שאלות צפויות</h4><ul>'+p.questions.map(q=>'<li><b>'+esc(q.q)+'</b><br>'+esc(q.a)+'</li>').join('')+'</ul>':'')+
+    (p.ask.length?'<h4>שאלות שכדאי לשאול</h4>'+li(p.ask):'')+(p.tips.length?'<h4>טיפים</h4>'+li(p.tips):'')+
+    '<p class="hint">הוכן ב-'+new Date(p.at).toLocaleDateString('he-IL')+' לפי הידע של Claude וקורות החיים שלך. כדאי לוודא פרטים על החברה באתר שלה.</p>'+(sample?'<button type="button" class="more" data-prep="'+esc(key)+'">🔄 הכנה מחדש</button>':'')}
+  else if(prepBusy.has(key))h+='<p>מכין את ההכנה לשיחה… (עד דקה)</p>';
+  else if(sample)h+='<button type="button" class="more" data-prep="'+esc(key)+'">🎯 הכנה לשיחה</button>';
+  else h+='<p>מעתיקים הנחיה עם פרטי המשרה וקורות החיים, ומדביקים ב-Claude:</p><button type="button" class="more" data-prepcp="'+esc(key)+'">📋 העתקת הנחיית הכנה</button>';
+  return h+'</details>'}
 function sheetView(){
   const SH=window.jrSheet?window.jrSheet.head(ROWS.length):'';
   if(!ROWS.length)return SH||'<div class="empty">'+(mcpState==='off'?'אין חיבור ל-Google Sheets בדף הזה, לכן הגיליון לא מוצג.':'טוען את הגיליון…')+'</div>';
   const q=normT($('q').value);
-  const base=ROWS.filter(r=>!q||normT(r.c+' '+r.t+' '+r.s+' '+r.n).includes(q));
-  const cnt={all:base.length};for(const r of base){const k=stOf(r);cnt[k]=(cnt[k]||0)+1}
-  const rows=base.filter(r=>sf==='all'||stOf(r)===sf).sort((a,b)=>(pd(b.u)||pd(b.d))-(pd(a.u)||pd(a.d))||b.k-a.k);
-  const f='<div class="sf" role="group" aria-label="סינון לפי סטטוס">'+[['all','הכל']].concat(ST.map(x=>[x[0],x[1]])).filter(([k])=>k==='all'||cnt[k]).map(([k,n])=>
-    '<button data-sf="'+k+'" class="st-'+k+'" aria-pressed="'+(sf===k)+'">'+n+' <i>'+(cnt[k]||0)+'</i></button>').join('')+'</div>';
-  const card=r=>{const k=stOf(r),lbl=r.s||'הוגשה';
-    return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+esc(lbl)+'</span></div>'+
+  const base=ROWS.filter(r=>!q||normT(r.c+' '+r.t+' '+r.s+' '+r.n+' '+r.i).includes(q)).map(r=>({r,k:stOf(r),g:stageOf(r)}));
+  const live=base.filter(x=>x.k!=='rej'&&x.k!=='closed'),done=base.filter(x=>x.k==='rej'||x.k==='closed');
+  const byS={};for(const x of live)(byS[x.g.s]=byS[x.g.s]||[]).push(x);
+  const recent=(a,b)=>(pd(b.r.u)||pd(b.r.d))-(pd(a.r.u)||pd(a.r.d))||b.r.k-a.r.k;
+  // pipeline counters (tap to filter)
+  const chip=(key,ic,n,c)=>'<button data-sf="'+key+'" aria-pressed="'+(sf===key)+'"><b>'+c+'</b><span>'+ic+' '+n+'</span></button>';
+  let h='<div class="dash">'+chip('all','📋','הכל',base.length)+STG_ORDER.filter(s=>(byS[s]||[]).length).map(s=>chip(s,STG[s][0],STG[s][1],byS[s].length)).join('')+
+    chip('done','🔒','נדחו / נסגרו',done.length)+'</div>';
+  if(sf!=='all'&&sf!=='done'&&!(byS[sf]||[]).length)sf='all';
+  // what's coming up
+  const day0=new Date();day0.setHours(0,0,0,0);
+  const up=live.filter(x=>x.g.next).sort((a,b)=>a.g.next.at-b.g.next.at);
+  if(sf==='all'&&up.length)h+='<section class="up"><h3>📅 הקרוב</h3>'+up.map(x=>{const e=x.g.next,d=Math.round((e.at-day0.getTime())/864e5);
+    return '<div class="up-i"><b>'+(d===0?'היום':d===1?'מחר':dayName(e.at))+(e.tm?' '+esc(e.tm):'')+'</b> · '+esc(x.r.c)+' · '+STG[e.ty][0]+' '+esc(e.tx.slice(0,90))+'</div>'}).join('')+'</section>';
+  const card=x=>{const r=x.r,k=x.k,g=x.g,st=STG[g.s]||STG.wait,cl=(k==='act'||k==='wait'||k==='unk')?closedFor(r):null;
+    return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+(k==='rej'||k==='closed'?esc(r.s):st[0]+' '+st[1])+'</span></div>'+
       '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+
-      (r.i?'<div class="ap-i">ראיונות: '+esc(r.i)+'</div>':'')+
-      ((k==='act'||k==='wait'||k==='unk')&&closedFor(r)?'<div class="ap-x">🔒 המשרה ירדה מאתר החברה ב-'+new Date(closedFor(r).at).toLocaleDateString('he-IL')+'. כנראה אוישה או נסגרה.</div>':'')+
-      (r.n?'<details><summary>הערות</summary><p>'+esc(r.n).replace(/\n/g,'<br>')+'</p></details>':'')+'</article>'};
-  return SH+f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
+      (g.next&&k!=='rej'&&k!=='closed'?'<div class="ap-n">הבא: '+evLabel(g.next)+'</div>':'')+
+      (g.ev.length?'<div class="tl">'+g.ev.map(e=>'<span>'+evLabel(e)+'</span>').join('<i>←</i>')+'</div>':'')+
+      (cl?'<div class="ap-x">🔒 המשרה ירדה מאתר החברה ב-'+new Date(cl.at).toLocaleDateString('he-IL')+'. כנראה אוישה או נסגרה.</div>':'')+
+      (r.i?'<details><summary>פירוט התהליך</summary><p>'+esc(r.i).replace(/\n/g,'<br>')+'</p></details>':'')+
+      (r.n?'<details><summary>הערות</summary><p>'+esc(r.n).replace(/\n/g,'<br>')+'</p></details>':'')+
+      (g.s==='phone'&&k!=='rej'&&k!=='closed'?prepView(r):'')+'</article>'};
+  // recruiter calls get their prep made ahead (a few per page load)
+  if(sample)for(const x of (byS.phone||[])){const key=prepKey(x.r);if(!PREP[key]&&!prepBusy.has(key)&&prepAuto>0&&CV){prepAuto--;setTimeout(()=>genPrep(x.r),0)}}
+  const sec=s=>(byS[s]||[]).length?'<section class="stg"><h3>'+STG[s][0]+' '+STG[s][1]+' <i>'+byS[s].length+'</i></h3>'+byS[s].sort(recent).map(card).join('')+'</section>':'';
+  if(sf==='done')h+=done.sort(recent).map(card).join('')||'<div class="empty">אין.</div>';
+  else if(sf!=='all')h+=sec(sf);
+  else h+=STG_ORDER.map(sec).join('')+(done.length?'<details class="stg-done"><summary>🔒 נדחו או נסגרו ('+done.length+')</summary>'+done.sort(recent).map(card).join('')+'</details>':'');
+  return SH+h;
 }
 // --- events ---
 $('tabs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;tab=b.dataset.t;shown=40;try{history.replaceState(null,'','#'+tab)}catch(x){location.hash=tab}render()});
@@ -717,6 +803,9 @@ $('list').addEventListener('click',async e=>{
   const sb=e.target.closest('button[data-sug]');if(sb){const ta=$('pfT');ta.value=(ta.value.trim()?ta.value.replace(/\s+$/,'')+'\n':'')+sb.dataset.sug;pfDirty=true;drawSug();return}
   if(e.target.id==='more'){shown+=40;render();return}
   if(e.target.id==='cpAll'){copyPrompt((view()[tab]||[]).slice(0,15));return}
+  const pb=e.target.closest('button[data-prep]');if(pb){const r=ROWS.find(x=>prepKey(x)===pb.dataset.prep);if(r)genPrep(r);return}
+  const pc=e.target.closest('button[data-prepcp]');if(pc){const r=ROWS.find(x=>prepKey(x)===pc.dataset.prepcp);if(r){const txt=prepPrompt(r)+'\n\nWrite it as a readable prep sheet with these parts: about the company, the role, a 30-second intro, what to highlight, 5 likely questions with tips, 3 questions to ask, tips for the call.';
+    try{navigator.clipboard.writeText(txt).then(()=>status('ההנחיה הועתקה ✓ הדביקו אותה בשיחה חדשה ב-Claude.'),()=>status('לא הצלחתי להעתיק.'))}catch(x){status('לא הצלחתי להעתיק.')}}return}
   const fb=e.target.closest('button[data-sf]');if(fb){sf=fb.dataset.sf;try{localStorage.setItem('jr_sf',sf)}catch(x){}render();return}
   const wb=e.target.closest('button[data-why]');if(wb){vote(wb.closest('.job').dataset.id,-1,wb.dataset.why);return}
   const ig=e.target.closest('button[data-ign]');if(ig){MARKS={...MARKS,ign:[...new Set([...(MARKS.ign||[]),ig.dataset.ign])]};LMd=true;drawLearn();persistMarks();return}
@@ -788,6 +877,7 @@ let mcpState='loading';
     if(OWNER&&!MARKS.seeded&&!(s.metadata&&s.metadata.fromCache)){const fb={...(MARKS.fb||{})};CF_FB.forEach((x,i)=>{if(!fb['cf'+i])fb['cf'+i]={t:x[0],c:x[1],l:x[2],v:x[3],why:x[4],at:0}});MARKS={...MARKS,fb,seeded:1};saveMarks().catch(()=>{})}
     render()},()=>{});
   udoc('ai').onSnapshot(s=>{if(s.exists){AI=s.data().scores||{};render()}},()=>{});
+  udoc('prep').get().then(s=>{if(s.exists){PREP={...(s.data().items||{}),...PREP};render()}}).catch(()=>{});
   udoc('cv').get().then(s=>{const d=s.exists?s.data():{};CV=String(d.text||'');CVK=CV?cvSkills(CV):null;CVMETA=d.source?String(d.source)+(d.at?' · '+new Date(d.at).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'}):''):'';if(tab==='profile'&&!pfDirty)$('list').innerHTML='';render()}).catch(()=>{});
   udoc('profile').get().then(s=>{if(s.exists){const d=s.data();PROF={titles:Array.isArray(d.titles)&&d.titles.length?d.titles.map(String):SCAN_T.slice(),years:+d.years||0}}else if(!OWNER)tab='profile';if(tab==='profile'&&!pfDirty)$('list').innerHTML='';render()}).catch(()=>{});
   // referral networks: fresh lists from the nightly scan (the lists written in this page are the fallback)
