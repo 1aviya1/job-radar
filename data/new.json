@@ -1,7 +1,84 @@
 {
- "at": "2026-12-13T02:05:37.508Z",
- "count": 1,
+ "at": "2026-12-14T02:07:44.124Z",
+ "count": 7,
  "jobs": [
+  {
+   "id": "71.343",
+   "t": "Technical Program Manager",
+   "c": "Island",
+   "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
+   "w": "center",
+   "u": "https://www.island.io/positions/position-71_343",
+   "p": "2026-12-13T12:26:53Z",
+   "f": 1797214064124,
+   "k": [
+    "Cross-functional",
+    "Process improvement",
+    "Requirements",
+    "AI / GenAI",
+    "Automation",
+    "Cybersecurity",
+    "Product management",
+    "Legal / compliance"
+   ],
+   "y": 5,
+   "src": "cm"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
+   "t": "Program Manager",
+   "c": "Fetcherr",
+   "l": "נתניה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
+   "p": "2026-12-06",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
+   "t": "Program Manager",
+   "c": "Claroty",
+   "l": "תל אביב-יפו",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
+   "p": "2026-12-03",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
+   "t": "PMO",
+   "c": "SolarEdge Technologies",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
+   "p": "2026-12-12",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
+   "t": "Technical Hardware Project Manager",
+   "c": "SolarEdge Technologies",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
+   "p": "2026-12-10",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/customer-project-manager-at-liveu-4497601654",
+   "t": "Customer Project Manager",
+   "c": "LiveU",
+   "l": "כפר סבא",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/customer-project-manager-at-liveu-4497601654",
+   "p": "2026-12-02",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
   {
    "id": "563431015246211",
    "t": "Cybersecurity Program Manager",

@@ -1,19 +1,11 @@
 {
- "at": "2026-12-13T02:05:37.508Z",
- "count": 170,
+ "at": "2026-12-14T02:07:44.124Z",
+ "count": 168,
  "status": {
-  "ok": 753,
+  "ok": 750,
   "total": 884
  },
  "runs": [
-  {
-   "run": "20261201121307",
-   "add": [],
-   "gone": [
-    "97134476"
-   ],
-   "best": []
-  },
   {
    "run": "20261201122929",
    "add": [
@@ -2250,6 +2242,99 @@
     "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
    ],
    "best": []
+  },
+  {
+   "run": "20261214020744",
+   "add": [
+    {
+     "id": "71.343",
+     "t": "Technical Program Manager",
+     "c": "Island",
+     "l": "Tel Aviv",
+     "w": "center",
+     "u": "https://www.island.io/positions/position-71_343",
+     "f": 1797214064124,
+     "k": [
+      "Cross-functional",
+      "Process improvement",
+      "Requirements",
+      "AI / GenAI",
+      "Automation",
+      "Cybersecurity",
+      "Product management",
+      "Legal / compliance"
+     ],
+     "y": 5
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
+     "f": 1796954688492,
+     "was": "25.57A"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
+     "t": "Program Manager",
+     "c": "Claroty",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
+     "f": 1796607848325,
+     "was": "tm:comeet.com/jobs/Claroty/F2.004/program-manager/91.672"
+    },
+    {
+     "id": "tm:comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
+     "t": "PMO",
+     "c": "SolarEdge Technologies",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
+     "f": 1797214064124
+    },
+    {
+     "id": "tm:comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
+     "t": "Technical Hardware Project Manager",
+     "c": "SolarEdge Technologies",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
+     "f": 1797214064124
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/customer-project-manager-at-liveu-4497601654",
+     "t": "Customer Project Manager",
+     "c": "LiveU",
+     "l": "כפר סבא",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/customer-project-manager-at-liveu-4497601654",
+     "f": 1796266327063,
+     "was": "tm:comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B"
+    }
+   ],
+   "gone": [
+    "25.57A",
+    "sqlink.com/career/information-systems/project-manager/npi-project-manager/#npi-project-manager",
+    "4168",
+    "tm:comeet.com/jobs/Claroty/F2.004/program-manager/91.672",
+    "4625",
+    "tm:comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B",
+    "3A.279",
+    "tm:comeet.com/jobs/ai21/E6.001/technical-project-manager---post-training/95.47D"
+   ],
+   "best": [
+    {
+     "id": "71.343",
+     "q": 95
+    },
+    {
+     "id": "tm:comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
+     "q": 72
+    }
+   ]
   }
  ]
 }

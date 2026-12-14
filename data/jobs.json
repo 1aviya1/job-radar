@@ -1,7 +1,84 @@
 {
- "at": "2026-12-13T02:05:37.508Z",
- "count": 170,
+ "at": "2026-12-14T02:07:44.124Z",
+ "count": 168,
  "jobs": [
+  {
+   "id": "71.343",
+   "t": "Technical Program Manager",
+   "c": "Island",
+   "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
+   "w": "center",
+   "u": "https://www.island.io/positions/position-71_343",
+   "p": "2026-12-13T12:26:53Z",
+   "f": 1797214064124,
+   "k": [
+    "Cross-functional",
+    "Process improvement",
+    "Requirements",
+    "AI / GenAI",
+    "Automation",
+    "Cybersecurity",
+    "Product management",
+    "Legal / compliance"
+   ],
+   "y": 5,
+   "src": "cm"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
+   "t": "Program Manager",
+   "c": "Fetcherr",
+   "l": "נתניה",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757",
+   "p": "2026-12-06",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
+   "t": "Program Manager",
+   "c": "Claroty",
+   "l": "תל אביב-יפו",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
+   "p": "2026-12-03",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
+   "t": "PMO",
+   "c": "SolarEdge Technologies",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
+   "p": "2026-12-12",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
+   "t": "Technical Hardware Project Manager",
+   "c": "SolarEdge Technologies",
+   "l": "הרצליה",
+   "w": "center",
+   "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
+   "p": "2026-12-10",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:linkedin.com/jobs/view/customer-project-manager-at-liveu-4497601654",
+   "t": "Customer Project Manager",
+   "c": "LiveU",
+   "l": "כפר סבא",
+   "w": "center",
+   "u": "https://il.linkedin.com/jobs/view/customer-project-manager-at-liveu-4497601654",
+   "p": "2026-12-02",
+   "f": 1797214064124,
+   "src": "techmap"
+  },
   {
    "id": "563431015246211",
    "t": "Cybersecurity Program Manager",
@@ -19,8 +96,8 @@
    "c": "Overwolf",
    "l": "Overwolf's lair | Ramat Gan | Israel",
    "w": "center",
-   "u": "https://careers.overwolf.com/career/2A.27B",
-   "p": "2026-12-12T23:13:40Z",
+   "u": "https://careers.overwolf.com/career/2A.27B?src=LinkedIn",
+   "p": "2026-12-13T21:36:47Z",
    "f": 1796988138000,
    "k": [
     "Cross-functional",
@@ -42,7 +119,7 @@
    "l": "Ramat Gan, IL | Ramat Gan | Israel",
    "w": "center",
    "u": "https://alice.io/positions/position-b1_47e",
-   "p": "2026-12-12T16:06:23Z",
+   "p": "2026-12-13T22:47:36Z",
    "f": 1796984310000,
    "k": [
     "Cross-functional",
@@ -72,7 +149,7 @@
    "l": "Hamada 1, Herzliya | Herzliya | Israel",
    "w": "center",
    "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-B4A6A",
-   "p": "2026-12-12T19:05:24Z",
+   "p": "2026-12-13T15:32:26Z",
    "f": 1796954688492,
    "k": [
     "Agile / Scrum",
@@ -111,7 +188,7 @@
    "l": "Hamada 1, Herzliya | Herzliya | Israel",
    "w": "center",
    "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-20D6B",
-   "p": "2026-12-10T15:03:17Z",
+   "p": "2026-12-13T13:08:11Z",
    "f": 1796954688492,
    "k": [
     "Agile / Scrum",
@@ -147,7 +224,7 @@
    "l": "Netanya | Netanya | Israel",
    "w": "center",
    "u": "https://www.fetcherr.io/careers/position-28_672",
-   "p": "2026-12-12T09:05:54Z",
+   "p": "2026-12-13T23:09:55Z",
    "f": 1796954688492,
    "k": [
     "Agile / Scrum",
@@ -174,43 +251,6 @@
     "English"
    ],
    "y": 2,
-   "src": "cm"
-  },
-  {
-   "id": "25.57A",
-   "t": "Program Manager",
-   "c": "Fetcherr",
-   "l": "Netanya | Netanya | Israel",
-   "w": "center",
-   "u": "https://www.fetcherr.io/careers/position-25_57a",
-   "p": "2026-12-10T11:53:42Z",
-   "f": 1796954688492,
-   "k": [
-    "Agile / Scrum",
-    "SDLC",
-    "Cross-functional",
-    "Dependencies",
-    "Risk management",
-    "KPIs / metrics",
-    "Process improvement",
-    "Delivery management",
-    "Customer facing",
-    "Coaching / mentoring",
-    "Jira",
-    "Confluence",
-    "AI / GenAI",
-    "Data analysis",
-    "Architecture",
-    "Sales",
-    "Customer success",
-    "Finance",
-    "Engineering degree",
-    "Computer science",
-    "Global environment",
-    "English",
-    "Hebrew"
-   ],
-   "y": 4,
    "src": "cm"
   },
   {
@@ -256,7 +296,7 @@
    "l": "Israel | Ra'anana | Israel",
    "w": "center",
    "u": "https://allcloud.io/careers/co/israel/CD.57E/project-management-operations/all/",
-   "p": "2026-12-12T08:25:54Z",
+   "p": "2026-12-13T17:00:33Z",
    "f": 1796895513000,
    "k": [
     "Cross-functional",
@@ -299,7 +339,7 @@
    "l": "Israel | Ra'anana | Israel",
    "w": "center",
    "u": "https://allcloud.io/careers/co/israel/5F.27C/technical-project-manager/all/",
-   "p": "2026-12-12T12:20:14Z",
+   "p": "2026-12-13T18:12:50Z",
    "f": 1796872855000,
    "k": [
     "Agile / Scrum",
@@ -401,12 +441,12 @@
   },
   {
    "id": "10.67F",
-   "t": "Order Management & Operations Specialist",
+   "t": "מנהל/ת פרויקט לקוח והזמנות",
    "c": "Orbit",
    "l": "Israel | Netanya | Israel",
    "w": "center",
-   "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/order-management--operations-specialist/10.67F",
-   "p": "2026-12-10T11:19:30Z",
+   "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/---/10.67F",
+   "p": "2026-12-13T15:14:12Z",
    "f": 1796835030911,
    "k": [
     "Cross-functional",
@@ -444,26 +484,13 @@
    "src": "pg"
   },
   {
-   "id": "sqlink.com/career/information-systems/project-manager/npi-project-manager/#npi-project-manager",
-   "t": "NPI Project Manager",
-   "c": "SQLink",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://www.sqlink.com/career/information-systems/project-manager/npi-project-manager/",
-   "p": "",
-   "f": 1796835030911,
-   "k": [],
-   "y": 0,
-   "src": "pg"
-  },
-  {
    "id": "9E.667",
    "t": "QA & Operations Manager",
    "c": "SuperPlay",
    "l": "Tel-Aviv, Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://www.superplay.co/careers-position/9E.667/",
-   "p": "2026-12-12T23:40:29Z",
+   "p": "2026-12-13T22:17:59Z",
    "f": 1796740995536,
    "k": [
     "Multiple teams",
@@ -594,7 +621,7 @@
    "l": "Ramat Gan, Israel | Ramat Gan | Israel",
    "w": "center",
    "u": "https://coralogix.com/careers/co/ramat-gan-israel/43.67B/senior-pmo/all/",
-   "p": "2026-12-12T15:13:36Z",
+   "p": "2026-12-13T08:54:15Z",
    "f": 1796694201615,
    "k": [
     "Risk management",
@@ -670,41 +697,6 @@
    ],
    "y": 7,
    "src": "cm"
-  },
-  {
-   "id": "4168",
-   "t": "Senior Technical Program Manager - API Security - TLV",
-   "c": "Akamai",
-   "l": "Israel | Israel",
-   "w": "il",
-   "u": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4168",
-   "p": "2026-12-08",
-   "f": 1796688000000,
-   "k": [
-    "Agile / Scrum",
-    "SDLC",
-    "Cross-functional",
-    "Planning",
-    "Risk management",
-    "KPIs / metrics",
-    "Resource management",
-    "Process improvement",
-    "Customer facing",
-    "Jira",
-    "Confluence",
-    "AI / GenAI",
-    "Data analysis",
-    "Backend",
-    "Cloud (AWS/GCP/Azure)",
-    "Cybersecurity",
-    "Sales",
-    "Finance",
-    "Operations",
-    "Engineering degree",
-    "Computer science"
-   ],
-   "y": 5,
-   "src": "oc"
   },
   {
    "id": "4782958101",
@@ -809,17 +801,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-at-iai-israel-aerospace-industries-4495619067",
    "p": "2026-11-29",
-   "f": 1796607848325,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/Claroty/F2.004/program-manager/91.672",
-   "t": "Program Manager",
-   "c": "Claroty",
-   "l": "תל אביב-יפו",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/Claroty/F2.004/program-manager/91.672",
-   "p": "2026-12-06",
    "f": 1796607848325,
    "src": "techmap"
   },
@@ -1000,40 +981,6 @@
    "src": "techmap"
   },
   {
-   "id": "4625",
-   "t": "Technical Program Manager - SASE/SSE",
-   "c": "Akamai",
-   "l": "Israel | Israel",
-   "w": "il",
-   "u": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4625",
-   "p": "2026-12-07",
-   "f": 1796601600000,
-   "k": [
-    "SDLC",
-    "Cross-functional",
-    "Dependencies",
-    "Risk management",
-    "Release management",
-    "Program management",
-    "Customer facing",
-    "Implementation",
-    "Coaching / mentoring",
-    "Jira",
-    "Confluence",
-    "Dashboards / reporting",
-    "AI / GenAI",
-    "Automation",
-    "Backend",
-    "Cloud (AWS/GCP/Azure)",
-    "Cybersecurity",
-    "Support",
-    "Operations",
-    "HR / recruiting"
-   ],
-   "y": 2,
-   "src": "oc"
-  },
-  {
    "id": "/job/RehovotISR/R-D-Project-Manager_R2634004",
    "t": "R&D Project Manager",
    "c": "Applied Materials",
@@ -1110,17 +1057,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B",
-   "t": "Customer Project Manager",
-   "c": "LiveU",
-   "l": "כפר סבא",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B",
-   "p": "2026-12-02",
-   "f": 1796266327063,
-   "src": "techmap"
-  },
-  {
    "id": "/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
    "t": "Non-Technical Project / Program Manager IV",
    "c": "Applied Materials",
@@ -1192,7 +1128,7 @@
    "l": "Israel | Ramat-Gan | Israel",
    "w": "center",
    "u": "https://wsc-sports.com/career/product-rd-operations/",
-   "p": "2026-12-09T19:17:46Z",
+   "p": "2026-12-13T17:02:54Z",
    "f": 1796179182881,
    "k": [
     "Agile / Scrum",
@@ -1240,8 +1176,8 @@
    "c": "VC: Team8 (portfolio + stealth)",
    "l": "Tel Aviv, Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://team8.vc/career/team8/team8-stealth-cyber-startup-operations-employee-experience-manager/",
-   "p": "2026-12-12T20:13:29Z",
+   "u": "https://team8.vc/career/company/team8-stealth-cyber-startup-operations-employee-experience-manager/",
+   "p": "2026-12-13T15:18:33Z",
    "f": 1796131333000,
    "k": [
     "Planning",
@@ -1272,7 +1208,7 @@
    "l": "Israel | Tel Aviv | Israel",
    "w": "center",
    "u": "https://claroty.com/open-positions/E0.E67",
-   "p": "2026-12-12T03:47:26Z",
+   "p": "2026-12-13T06:18:29Z",
    "f": 1796122760000,
    "k": [
     "Risk management",
@@ -1331,7 +1267,7 @@
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
    "u": "https://dealhub.io/careers/7A.47C/pmo/",
-   "p": "2026-12-12T22:44:26Z",
+   "p": "2026-12-13T16:46:26Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -1356,7 +1292,7 @@
    "l": "Israel, Petah Tikva | Petah-Tikva | Israel",
    "w": "center",
    "u": "https://www.global-e.com/careers/0b-279/",
-   "p": "2026-12-12T12:10:08Z",
+   "p": "2026-12-13T20:28:26Z",
    "f": 1796108869000,
    "k": [
     "Cross-functional",
@@ -1405,8 +1341,8 @@
    "c": "Sidelines",
    "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/25.c6b/technical-project-manager/all/",
-   "p": "2026-12-12T16:59:29Z",
+   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/25.C6B/technical-project-manager/all/?+VC+Forum+job+board&gh_src=Israel+VC+Forum+job+board",
+   "p": "2026-12-13T22:47:32Z",
    "f": 1796105958000,
    "k": [
     "Cross-functional",
@@ -1464,8 +1400,8 @@
    "c": "Upwind",
    "l": "Tel Aviv | Ramat Gan | Israel",
    "w": "center",
-   "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all",
-   "p": "2026-12-12T06:04:34Z",
+   "u": "https://www.upwind.io/careers/co/tel-aviv/CA.379/marketing-operations-manager/all#brxe-rkmjgc",
+   "p": "2026-12-14T01:27:44Z",
    "f": 1796079369000,
    "k": [
     "Risk management",
@@ -1498,8 +1434,8 @@
    "c": "Bagira Systems",
    "l": "Modiin, Israel | Modiin | Israel",
    "w": "center",
-   "u": "https://bagirasys.com/careers/co/bagira-systems-ltd/23.F61/construction-project-manager/",
-   "p": "2026-12-12T18:34:25Z",
+   "u": "https://bagirasys.com/careers/co/modiin-israel/23.F61/construction-project-manager/",
+   "p": "2026-12-13T14:17:51Z",
    "f": 1796076734000,
    "k": [
     "Planning",
@@ -1518,36 +1454,6 @@
     "English"
    ],
    "y": 5,
-   "src": "cma"
-  },
-  {
-   "id": "3A.279",
-   "t": "Operations & Procurement Manager",
-   "c": "Sentrycs",
-   "l": "TLV, israel | Tel Aviv-Yafo | Israel",
-   "w": "center",
-   "u": "https://sentrycs.com/careers/co/tlv-israel/3A.279/operations-procurement-manager/all/",
-   "p": "2026-12-08T10:59:04Z",
-   "f": 1796071174000,
-   "k": [
-    "Stakeholders",
-    "Budget",
-    "Project management",
-    "Vendor management",
-    "Requirements",
-    "SAP / ERP",
-    "Embedded / hardware",
-    "Operations",
-    "Procurement / supply chain",
-    "Legal / compliance",
-    "Defense",
-    "Engineering degree",
-    "Industrial engineering",
-    "Global environment",
-    "Startup",
-    "English"
-   ],
-   "y": 10,
    "src": "cma"
   },
   {
@@ -1629,7 +1535,7 @@
    "l": "Israel | Netanya | Israel",
    "w": "center",
    "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/program-manager/58.370",
-   "p": "2026-11-30T11:52:03Z",
+   "p": "2026-12-13T13:55:00Z",
    "f": 1796039523000,
    "k": [
     "Roadmap",
@@ -1761,7 +1667,7 @@
    "l": "Tel Aviv, Israel | Tel Aviv | Israel",
    "w": "center",
    "u": "https://www.gett.com/careers/C8.E6A/",
-   "p": "2026-12-09T14:07:38Z",
+   "p": "2026-12-13T12:30:15Z",
    "f": 1795779498000,
    "k": [
     "Agile / Scrum",
@@ -1868,7 +1774,7 @@
    "l": "Ra'anana, Israel (IL) | Ra'anana | Israel",
    "w": "center",
    "u": "https://www.ceva-ip.com/career/position/90.47E/",
-   "p": "2026-12-02T11:18:09Z",
+   "p": "2026-12-13T16:22:42Z",
    "f": 1795595549000,
    "k": [
     "Cross-functional",
@@ -2641,13 +2547,13 @@
    "src": "techmap"
   },
   {
-   "id": "tm:comeet.com/jobs/ai21/E6.001/technical-project-manager---post-training/95.47D",
-   "t": "Technical Project Manager - Post training",
-   "c": "AI21 Labs",
-   "l": "תל אביב-יפו",
+   "id": "tm:comeet.com/jobs/SolarEdge/71.00A/service-project-manager/55.766",
+   "t": "Service Project Manager",
+   "c": "SolarEdge Technologies",
+   "l": "הרצליה",
    "w": "center",
-   "u": "https://www.comeet.com/jobs/ai21/E6.001/technical-project-manager---post-training/95.47D",
-   "p": "2026-12-01",
+   "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/service-project-manager/55.766",
+   "p": "2026-12-10",
    "f": 1795507081242,
    "src": "techmap"
   },
@@ -2681,17 +2587,6 @@
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/senior-technical-project-manager-at-msd-4479200559",
    "p": "2026-11-26",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:comeet.com/jobs/SolarEdge/71.00A/service-project-manager/55.766",
-   "t": "Service Project Manager",
-   "c": "SolarEdge Technologies",
-   "l": "הרצליה",
-   "w": "center",
-   "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/service-project-manager/55.766",
-   "p": "2026-11-23",
    "f": 1795507081242,
    "src": "techmap"
   },
