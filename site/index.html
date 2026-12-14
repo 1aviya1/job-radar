@@ -150,7 +150,7 @@ function parseRows(v){v=Array.isArray(v)?v:[];let hr=v.slice(0,5).findIndex(r=>(
   if(C.d===undefined){const i=h.findIndex((x,j)=>!used.has(j)&&/תאריך|^date$/i.test(x));if(i>=0){C.d=i;used.add(i)}}
   const D={c:0,t:1,d:2,s:3,u:4,v:5,i:6,n:7};for(const k in D)if(C[k]===undefined&&!used.has(D[k])&&!h[D[k]]){C[k]=D[k];used.add(D[k])}
   const g=(r,k)=>C[k]===undefined?'':String(r[C[k]]??'').trim();
-  return v.slice(hr+1).filter(r=>r&&g(r,'c')&&!/לדוגמה/.test(g(r,'c'))).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n'),l:g(r,'l')}))}
+  return v.slice(hr+1).filter(r=>r&&g(r,'c')&&!/לדוגמה|^example company/i.test(g(r,'c'))).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n'),l:g(r,'l')}))}
 function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;const t=normT(j.t);
   const same=rs.find(r=>{const x=normT(r.t);return x&&(x===t||x.includes(t)||t.includes(x))});return {same,count:rs.length,any:rs[0]}}
 // --- community members (feed/community, shared with every viewer): who works at the company of a job ---

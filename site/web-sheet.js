@@ -9,8 +9,9 @@
 // and allow both on the browser API key if that key has API restrictions.
 window.jrSheet = (() => {
   const SCOPE = 'https://www.googleapis.com/auth/drive.file', API = 'https://sheets.googleapis.com/v4/spreadsheets';
-  const TAB = 'מעקב הגשות', HEAD = ['חברה', 'תפקיד', 'תאריך הגשה', 'סטטוס', 'עדכון אחרון', 'קישור למשרה', 'הערות'];
-  const STATUSES = ['הוגשה', 'אין תשובה', 'בתהליך', 'ראיון', 'מטלה', 'הצעה', 'נדחתה', 'המשרה נסגרה'];
+  // the template sheet is in English
+  const TAB = 'Applications', HEAD = ['Company', 'Role', 'Date applied', 'Status', 'Last update', 'Job link', 'Notes'];
+  const STATUSES = ['Applied', 'No response', 'In process', 'Interview', 'Home assignment', 'Offer', 'Rejected', 'Position closed'];
   let S = null, loaded = false, busy = '', msg = '', sure = false;
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const draw = () => { if (window.jrRender) window.jrRender(); };
@@ -113,10 +114,10 @@ window.jrSheet = (() => {
       const today = fmtD(new Date());
       const str = v => ({ userEnteredValue: { stringValue: v } });
       const head = { values: HEAD.map(h => ({ ...str(h), userEnteredFormat: { textFormat: { bold: true, foregroundColor: { red: 1, green: 1, blue: 1 } }, backgroundColor: { red: 0.13, green: 0.42, blue: 0.34 }, horizontalAlignment: 'CENTER', verticalAlignment: 'MIDDLE' } })) };
-      const ex = ['חברה לדוגמה (אפשר למחוק)', 'Program Manager', today, 'הוגשה', today, 'https://www.linkedin.com/jobs/', 'שורה לדוגמה: ככה ממלאים. אפשר למחוק אותה.'];
+      const ex = ['Example Company (delete me)', 'Program Manager', today, 'Applied', today, 'https://www.linkedin.com/jobs/', 'Example row showing how to fill in the sheet. You can delete it.'];
       const sp = await api(t, API, { method: 'POST', body: JSON.stringify({
-        properties: { title: 'מעקב הגשות – Job Radar', locale: 'iw_IL', timeZone: 'Asia/Jerusalem' },
-        sheets: [{ properties: { title: TAB, rightToLeft: true, gridProperties: { frozenRowCount: 1, rowCount: 1000, columnCount: HEAD.length } },
+        properties: { title: 'Job Applications – Job Radar', locale: 'en_GB', timeZone: 'Asia/Jerusalem' },
+        sheets: [{ properties: { title: TAB, rightToLeft: false, gridProperties: { frozenRowCount: 1, rowCount: 1000, columnCount: HEAD.length } },
           data: [{ startRow: 0, startColumn: 0, rowData: [head, { values: ex.map(str) }] }] }],
       }) });
       const sid = sp.sheets[0].properties.sheetId;
@@ -129,10 +130,10 @@ window.jrSheet = (() => {
         { repeatCell: { range: rng(4, 5), cell: { userEnteredFormat: { numberFormat: { type: 'DATE', pattern: 'dd/mm/yyyy' } } }, fields: 'userEnteredFormat.numberFormat' } },
         { updateDimensionProperties: { range: { sheetId: sid, dimension: 'ROWS', startIndex: 0, endIndex: 1 }, properties: { pixelSize: 36 }, fields: 'pixelSize' } },
         width(0, 170), width(1, 220), width(2, 110), width(3, 130), width(4, 110), width(5, 260), width(6, 300),
-        color('הצעה', 0.72, 0.88, 0.75), color('ראיון', 1, 0.93, 0.7), color('מטלה', 1, 0.93, 0.7), color('בתהליך', 1, 0.93, 0.7),
-        color('נדחתה', 0.96, 0.8, 0.8), color('המשרה נסגרה', 0.9, 0.9, 0.9),
+        color('Offer', 0.72, 0.88, 0.75), color('Interview', 1, 0.93, 0.7), color('Home assignment', 1, 0.93, 0.7), color('In process', 1, 0.93, 0.7),
+        color('Rejected', 0.96, 0.8, 0.8), color('Position closed', 0.9, 0.9, 0.9),
       ] }) });
-      S = { id: sp.spreadsheetId, name: 'מעקב הגשות – Job Radar', tab: TAB, mine: true, rows: [HEAD, ex], pending: [], at: Date.now() };
+      S = { id: sp.spreadsheetId, name: 'Job Applications – Job Radar', tab: TAB, mine: true, rows: [HEAD, ex], pending: [], at: Date.now() };
       await save(); setRows(S.rows);
       msg = 'הגיליון נוצר ב-Drive שלכם ✓ מעכשיו כל לחיצה על "הגשתי" במשרה מוסיפה אליו שורה.';
     } finally { busy = ''; draw(); }
@@ -142,7 +143,7 @@ window.jrSheet = (() => {
   function applied(j) {
     if (!S || !S.id || !S.mine || !j) return;
     if (window.jrAppFor && (window.jrAppFor(j) || {}).same) return;
-    const d = fmtD(new Date()), row = [j.c || '', j.t || '', d, 'הוגשה', d, /^https:\/\//.test(j.u || '') ? j.u : '', ''];
+    const d = fmtD(new Date()), row = [j.c || '', j.t || '', d, 'Applied', d, /^https:\/\//.test(j.u || '') ? j.u : '', ''];
     S = { ...S, rows: [...((S.rows || []).length ? S.rows : [HEAD]), row], pending: [...(S.pending || []), row] };
     setRows(S.rows); save();
     const t = tokGet(); if (!t) return;
@@ -157,7 +158,7 @@ window.jrSheet = (() => {
     if (!S || !S.id) return box('<b>חיבור קובץ מעקב הגשות</b><p>אחרי החיבור, משרות שכבר הגשתם אליהן יסומנו "הגשתי", וכאן תראו את כל ההגשות לפי סטטוס.</p>' +
       '<div class="jsb"><button type="button" class="g" id="jsPick"' + (busy ? ' disabled' : '') + '>יש לי קובץ מעקב</button><button type="button" id="jsNew"' + (busy ? ' disabled' : '') + '>צרו לי קובץ מעקב</button></div>' +
       '<p class="hint"><b>יש לי קובץ מעקב:</b> נפתח חלון של Google Drive ובוחרים את הגיליון (Google Sheets). האתר מקבל גישה רק לקובץ שבחרתם, ורק קורא ממנו.<br>' +
-      '<b>צרו לי קובץ מעקב:</b> נוצר גיליון חדש ב-Drive שלכם עם עמודות מוכנות ורשימת סטטוסים, וכל לחיצה על "הגשתי" במשרה מוסיפה אליו שורה.</p>');
+      '<b>צרו לי קובץ מעקב:</b> נוצר גיליון חדש באנגלית ב-Drive שלכם, עם עמודות מוכנות ורשימת סטטוסים, וכל לחיצה על "הגשתי" במשרה מוסיפה אליו שורה.</p>');
     const pend = (S.pending || []).length;
     const when = S.at ? new Date(S.at).toLocaleString('he-IL', { dateStyle: 'short', timeStyle: 'short' }) : '';
     return box('<div class="jsh">📄 <a href="https://docs.google.com/spreadsheets/d/' + encodeURIComponent(S.id) + '/edit" target="_blank" rel="noopener">' + esc(S.name || 'קובץ המעקב') + '</a>' +
