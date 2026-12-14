@@ -28,6 +28,16 @@ const PROF = { titles: CFG.titles, region: CFG.region || 'center+' };
 const ctx = { profs: [PROF], queries: CFG.queries || CFG.titles.slice(0, 5).map(t => t.toLowerCase()), broad: CFG.broad !== false, cy: { nb: {}, errors: 0 } };
 const now = Date.now(), DAY = 864e5;
 const state = rd('state.json', { companies: {}, tm: {} });
+// jobs that left a careers site (or techmap) that was read successfully: probably filled or closed.
+// Only a successful read replaces a source's job list, so a site that failed to load never closes its jobs.
+// A read that suddenly lists nothing where there were 3+ jobs is treated as a broken read, not as closures.
+// Kept 60 days in state.closed; data/all.json carries them as "closed" for the sites (tracking-tab note).
+state.closed = (state.closed || []).filter(x => now - x.at < 60 * DAY);
+function noteClosed(old, out) {
+  const ids = Object.keys(old).filter(id => !out[id]);
+  if (!ids.length || (!Object.keys(out).length && Object.keys(old).length >= 3)) return;
+  for (const id of ids) { const r = old[id]; state.closed.push({ t: r.t, c: r.c, u: r.u, at: now }); }
+}
 const LIST_ALL = L.COMPANIES;
 // the first broad run: jobs that were already open but not kept before are not "new"
 const broadFirst = ctx.broad && !state.broad;
@@ -157,6 +167,7 @@ async function scanOne(co, pre, B0) {
     }
     out[String(j.id).slice(0, 160)] = rec;
   }
+  if (!firstScan) noteClosed(old, out);
   Object.assign(cs, { jobs: out, ok: true, err: '', fails: 0, h: co.h, total: jobs.length, il, at: now });
   state.companies[co.n] = cs;
 }
@@ -197,6 +208,7 @@ async function scanTechmap(file) {
     const prev = old[id];
     out[id] = { t: x[it], c: x[ic], l: x[iy], w: L.locationMatch(x[iy]) || 'il', u: x[iu].split('?')[0], p: x[iupd] || '', f: prev ? prev.f : first || (broadFirst && !wanted) ? now - 7 * DAY : now, m: wanted ? 1 : 0 };
   }
+  if (!first) noteClosed(old, out);
   state.tm[file] = { jobs: out, at: now };
 }
 
@@ -586,8 +598,11 @@ wr('sync.json', {
 });
 wr('changes.json', changes);
 // data/all.json — every Israeli job for the site, which filters by each user's titles (uploaded to the site by the morning task)
+// closed jobs: drop those found again (same company + title, e.g. moved to another source) and duplicates; newest first
+const curKeys = new Set(all.map(j => (j.c + '|' + j.t).toLowerCase().replace(/[^a-z0-9א-ת|]/g, '')));
+{ const m = new Map(); for (const x of state.closed) { const k = (x.c + '|' + x.t).toLowerCase().replace(/[^a-z0-9א-ת|]/g, ''); if (!curKeys.has(k)) m.set(k, x); } state.closed = [...m.values()].sort((a, b) => b.at - a.at).slice(0, 1500); }
 const tiny = j => { const o = { id: j.id, t: j.t, c: j.c, l: String(j.l || '').split(' | ')[0].slice(0, 70), w: j.w, u: j.u, f: j.f }; if (j.k && j.k.length) o.k = j.k.slice(0, 8); if (j.y) o.y = j.y; return o; };
-fs.writeFileSync(path.join(DATA, 'all.json'), JSON.stringify({ at: new Date(now).toISOString(), count: all.length, status: { ok: status.filter(s => s.ok).length, total: status.length }, jobs: all.map(tiny) }));
+fs.writeFileSync(path.join(DATA, 'all.json'), JSON.stringify({ at: new Date(now).toISOString(), count: all.length, status: { ok: status.filter(s => s.ok).length, total: status.length }, jobs: all.map(tiny), closed: state.closed.map(x => ({ t: x.t, c: x.c, u: x.u, at: x.at })) }));
 if (ctx.broad) state.broad = 1;
 wr('state.json', state);
 wr('jobs.json', { at: new Date(now).toISOString(), count: jobs.length, jobs });

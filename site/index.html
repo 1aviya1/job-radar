@@ -67,7 +67,7 @@ main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 .ap-h{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
 .ap-t{font-weight:700;font-size:16px;overflow-wrap:anywhere}
 .badge{flex:none;font-size:13px;font-weight:500;border-radius:999px;padding:3px 10px;background:var(--sbg);color:var(--sink);white-space:nowrap}
-.ap-i{font-size:14px;margin-top:6px}
+.ap-i{font-size:14px;margin-top:6px}.ap-x{font-size:14px;margin-top:6px;color:var(--coral)}
 .ap details{margin-top:6px;font-size:14px;color:var(--mute)}.ap summary{cursor:pointer;min-height:32px;display:flex;align-items:center}.ap details p{margin:4px 0 0}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}
 th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}th{color:var(--mute);font-weight:500}
@@ -138,7 +138,7 @@ try{$('center').checked=localStorage.getItem('jr_center')==='1';$('mine').checke
 
 // --- already applied? (company + acquisition groups, then role) ---
 const GROUPS=[['workday','hiredscore','paradox'],['outbrain','teads'],['ironsource','unity'],['kenshoo','skai'],['tripactions','navan']];
-const normC=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,'').replace(/\b(ltd|inc|technologies|technology|software|systems|israel|group|labs|security|networks|the)\b/g,'').replace(/[^a-z0-9א-ת]/g,'');
+const normC=s=>String(s||'').toLowerCase().replace(/\(.*?\)/g,'').replace(/\.(com|io|ai|co)\b/g,'').replace(/\b(ltd|inc|technologies|technology|software|systems|israel|group|labs|security|networks|the)\b/g,'').replace(/[^a-z0-9א-ת]/g,'');
 const grp=s=>GROUPS.findIndex(g=>g.some(m=>s.startsWith(m)));
 function sameCo(a,b){const x=normC(a),y=normC(b);if(!x||!y)return false;if(x===y||(Math.min(x.length,y.length)>=4&&(x.startsWith(y)||y.startsWith(x))))return true;const g=grp(x);return g>=0&&g===grp(y)}
 const normT=s=>String(s||'').toLowerCase().replace(/[^a-z0-9א-ת]+/g,' ').trim();
@@ -151,6 +151,10 @@ function parseRows(v){v=Array.isArray(v)?v:[];let hr=v.slice(0,5).findIndex(r=>(
   const D={c:0,t:1,d:2,s:3,u:4,v:5,i:6,n:7};for(const k in D)if(C[k]===undefined&&!used.has(D[k])&&!h[D[k]]){C[k]=D[k];used.add(D[k])}
   const g=(r,k)=>C[k]===undefined?'':String(r[C[k]]??'').trim();
   return v.slice(hr+1).filter(r=>r&&g(r,'c')&&!/לדוגמה|^example company/i.test(g(r,'c'))).map((r,k)=>({k,c:g(r,'c'),t:g(r,'t'),d:g(r,'d'),s:g(r,'s'),u:g(r,'u'),v:g(r,'v'),i:g(r,'i'),n:g(r,'n'),l:g(r,'l')}))}
+// jobs that left the company's careers site in the last 60 days (all.json "closed", from the nightly scan): probably filled or closed
+let CLOSED=[];
+function closedFor(r){if(!CLOSED.length||!r.c)return null;const t=normT(r.t);
+  return CLOSED.find(x=>sameCo(x.c,r.c)&&(()=>{const y=normT(x.t);return t&&y&&(y===t||y.includes(t)||t.includes(y))})())||null}
 function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;const t=normT(j.t);
   const same=rs.find(r=>{const x=normT(r.t);return x&&(x===t||x.includes(t)||t.includes(x))});return {same,count:rs.length,any:rs[0]}}
 // --- community members (feed/community, shared with every viewer): who works at the company of a job ---
@@ -380,6 +384,7 @@ function sheetView(){
     return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+esc(lbl)+'</span></div>'+
       '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · '+esc(r.v):'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+
       (r.i?'<div class="ap-i">ראיונות: '+esc(r.i)+'</div>':'')+
+      ((k==='act'||k==='wait'||k==='unk')&&closedFor(r)?'<div class="ap-x">🔒 המשרה ירדה מאתר החברה ב-'+new Date(closedFor(r).at).toLocaleDateString('he-IL')+'. כנראה אוישה או נסגרה.</div>':'')+
       (r.n?'<details><summary>הערות</summary><p>'+esc(r.n).replace(/\n/g,'<br>')+'</p></details>':'')+'</article>'};
   return SH+f+(rows.length?rows.map(card).join(''):'<div class="empty">אין הגשות בסטטוס הזה.</div>');
 }
@@ -427,7 +432,7 @@ $('list').addEventListener('click',async e=>{
   if(!db){status('אין חיבור לשמירה — הסימון יישאר רק עד רענון הדף.');return}
   try{await saveMarks()}catch(err){status('הסימון לא נשמר ('+esc(err&&err.code||'שגיאה')+'). נסי שוב בעוד רגע.')}
 });
-window.jrRows=v=>{ROWS=v?parseRows(v):[];render()};window.jrRender=()=>render();window.jrAppFor=j=>appFor(j);if(window.jrRowsInit)ROWS=parseRows(window.jrRowsInit);
+window.jrClosedFor=r=>closedFor(r);window.jrHasClosed=()=>CLOSED.length>0;window.jrRows=v=>{ROWS=v?parseRows(v):[];render()};window.jrRender=()=>render();window.jrAppFor=j=>appFor(j);if(window.jrRowsInit)ROWS=parseRows(window.jrRowsInit);
 let saving=Promise.resolve();
 function saveMarks(){saving=saving.then(()=>udoc('marks').set(MARKS));return saving}
 function status(t){$('status').textContent=t;$('status').hidden=!t}
@@ -471,7 +476,7 @@ let mcpState='loading';
   if(OWNER)db.doc('feed/gone').onSnapshot(s=>{GONE=s.exists?(s.data().ids||{}):{};assemble()},()=>{});
   db.doc('feed/meta').onSnapshot(s=>{if(!s.exists)return;META=s.data();
     // the full list of Israeli jobs (every title) is a file uploaded with each scan; the page filters it by the viewer's titles
-    if(META.all&&META.all.id&&META.all.id!==allId){allId=META.all.id;fetch('/_blob/'+encodeURIComponent(allId)).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{ALL=(d.jobs||[]).slice().sort((a,b)=>b.f-a.f);assemble()}).catch(()=>status('לא ניתן לטעון את רשימת המשרות המלאה.'))}
+    if(META.all&&META.all.id&&META.all.id!==allId){allId=META.all.id;fetch('/_blob/'+encodeURIComponent(allId)).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{ALL=(d.jobs||[]).slice().sort((a,b)=>b.f-a.f);CLOSED=Array.isArray(d.closed)?d.closed:[];assemble()}).catch(()=>status('לא ניתן לטעון את רשימת המשרות המלאה.'))}
     $('sub').textContent=(/^\d{14}$/.test(META.lastRun||'')?'נסרק: '+new Date(Date.UTC(+META.lastRun.slice(0,4),+META.lastRun.slice(4,6)-1,+META.lastRun.slice(6,8),+META.lastRun.slice(8,10),+META.lastRun.slice(10,12))).toLocaleString('he-IL',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short'}):'עודכן: '+new Date(META.at).toLocaleString('he-IL',{timeZone:'Asia/Jerusalem',dateStyle:'short',timeStyle:'short'}))+(META.note?' · '+META.note:'');render()},()=>{});
   if(OWNER)db.doc('feed/digest').onSnapshot(s=>{DIGEST=s.exists?s.data():null;render()},()=>{});
   udoc('marks').onSnapshot(s=>{if(s.metadata&&s.metadata.hasPendingWrites)return;const d=s.exists?s.data():{};MARKS={...d,hidden:d.hidden||{},applied:d.applied||{}};LMd=true;

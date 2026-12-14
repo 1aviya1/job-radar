@@ -74,11 +74,25 @@ window.jrSheet = (() => {
     if (P.length) await api(t, S.id + '/values/' + encodeURIComponent("'" + S.tab.replace(/'/g, "''") + "'!A:G") + ':append?valueInputOption=USER_ENTERED&insertDataOption=INSERT_ROWS', { method: 'POST', body: JSON.stringify({ values: P }) });
     S = { ...S, pending: [] };
   }
+  // a sheet the site created: a dated note on open applications whose job left the company's careers site (once per row)
+  async function noteClosed(t) {
+    if (!window.jrClosedFor || !window.jrHasClosed || !window.jrHasClosed()) return;
+    const R = S.rows || [], data = [], MARK = 'no longer on the company';
+    for (let i = 1; i < R.length; i++) {
+      const r = R[i] || [], st = String(r[3] || ''), notes = String(r[6] || '');
+      if (!r[0] || /example company/i.test(r[0]) || !/^(applied|no response|in process|)$/i.test(st.trim()) || notes.includes(MARK)) continue;
+      const x = window.jrClosedFor({ c: r[0], t: r[1] || '' }); if (!x) continue;
+      const note = fmtD(new Date(x.at)) + ': Job ' + MARK + "'s careers site (probably filled or closed)";
+      const v = notes ? notes + '; ' + note : note;
+      data.push({ range: "'" + S.tab.replace(/'/g, "''") + "'!G" + (i + 1), values: [[v]] }); R[i] = [...r]; R[i][6] = v;
+    }
+    if (data.length) await api(t, S.id + '/values:batchUpdate', { method: 'POST', body: JSON.stringify({ valueInputOption: 'RAW', data }) });
+  }
   async function refresh(interactive) {
     if (!S || !S.id) return;
     const t = await token(interactive); if (!t) return;
     busy = 'מעדכן מהגיליון…'; draw();
-    try { if (S.mine && (S.pending || []).length) { await read(t); await flush(t, true); } await read(t); msg = ''; await save(); setRows(S.rows); }
+    try { if (S.mine && (S.pending || []).length) { await read(t); await flush(t, true); } await read(t); if (S.mine) await noteClosed(t); msg = ''; await save(); setRows(S.rows); }
     finally { busy = ''; draw(); }
   }
 
