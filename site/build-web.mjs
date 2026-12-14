@@ -55,6 +55,7 @@ rep('<script>\n{\nconst $=', shim + '<script>\n' + sheetJs + '</script>\n<script
 rep('כל לילה נסרקות כל המשרות', 'ההתחברות אופציונלית: בלי התחברות הקורות חיים, התפקידים והסימונים נשמרים רק בדפדפן הזה; עם התחברות הם נשמרים בחשבון שלכם בכל מכשיר.</p><p class="hint">כל לילה נסרקות כל המשרות');
 fs.mkdirSync(here('../docs/'), { recursive: true });
 fs.writeFileSync(here('../docs/index.html'), s);
+fs.copyFileSync(here('./i18n.js'), here('../docs/i18n.js')); // language switch (English by default, Hebrew on request)
 // data files
 const all = JSON.parse(fs.readFileSync(here('../data/all.json'), 'utf8'));
 fs.copyFileSync(here('../data/all.json'), here('../docs/all.json'));
