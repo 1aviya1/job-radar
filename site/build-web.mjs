@@ -51,7 +51,9 @@ addEventListener('DOMContentLoaded',async()=>{await authReady;if(!fbOn)return;co
 `;
 // the applications tracking sheet (connect your own Google Sheet or create one from the template): site/web-sheet.js
 const sheetJs = fs.readFileSync(here('./web-sheet.js'), 'utf8');
-rep('<script>\n{\nconst $=', shim + '<script>\n' + sheetJs + '</script>\n<script>\n{\nconst $=');
+// LinkedIn jobs (saved to docs/linkedin.json by the "Job Radar – LinkedIn" task on Aviya's computer), merged once the page is ready
+const liJs = `(function(){let n=0;const go=()=>{if(!window.jrSetLI){if(++n<60)setTimeout(go,500);return}fetch('linkedin.json?'+Date.now()).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.jobs)window.jrSetLI(d.jobs)}).catch(()=>{})};go()})();`;
+rep('<script>\n{\nconst $=', shim + '<script>\n' + sheetJs + '\n' + liJs + '</script>\n<script>\n{\nconst $=');
 rep('כל לילה נסרקות כל המשרות', 'ההתחברות אופציונלית: בלי התחברות הקורות חיים, התפקידים והסימונים נשמרים רק בדפדפן הזה; עם התחברות הם נשמרים בחשבון שלכם בכל מכשיר.</p><p class="hint">כל לילה נסרקות כל המשרות');
 fs.mkdirSync(here('../docs/'), { recursive: true });
 fs.writeFileSync(here('../docs/index.html'), s);
@@ -72,3 +74,4 @@ try { fs.copyFileSync(here('../data/referrals.json'), here('../docs/referrals.js
 // scan status page (linked from the "company sites read OK" counter on both sites)
 try { fs.copyFileSync(here('../data/status.json'), here('../docs/status.json')); } catch (e) { }
 fs.copyFileSync(here('./status.html'), here('../docs/status.html'));
+if (!fs.existsSync(here('../docs/linkedin.json'))) fs.writeFileSync(here('../docs/linkedin.json'), JSON.stringify({ at: 0, jobs: [] }));
