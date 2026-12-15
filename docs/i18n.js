@@ -16,7 +16,7 @@
     const b = document.createElement('button'); b.type = 'button'; b.id = 'jrLangBtn'; b.translate = false;
     b.textContent = L === 'he' ? 'English' : 'עברית'; b.setAttribute('lang', L === 'he' ? 'en' : 'he');
     b.setAttribute('aria-label', L === 'he' ? 'Switch to English' : 'החלפה לעברית');
-    b.style.cssText = 'min-height:44px;border-radius:999px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:var(--ink,#111);padding:4px 16px;font:500 14px Heebo,sans-serif;cursor:pointer;margin-inline-start:auto';
+    b.style.cssText = 'min-height:44px;border-radius:999px;border:1px solid var(--line,#ccc);background:var(--card,#fff);color:var(--ink,#111);padding:4px 12px;font:500 14px Heebo,sans-serif;cursor:pointer;margin-inline-start:auto';
     b.onclick = () => { try { localStorage.setItem('jr_lang', L === 'he' ? 'en' : 'he'); } catch (e) { } location.reload(); };
     const row = document.querySelector('.prow');
     if (row) { row.style.gap = '10px'; row.style.alignItems = 'center'; row.appendChild(b); }

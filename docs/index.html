@@ -24,6 +24,8 @@ h1{margin:0;font-size:clamp(30px,6vw,46px);line-height:1.05;font-weight:800;text
 .stats{display:flex;flex-wrap:wrap;gap:10px}
 .stat{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;min-width:96px}
 .stat b{display:block;font-size:28px;line-height:1;font-weight:800}.stat span{font-size:13px;opacity:.85}
+.scanb{align-self:stretch;min-height:44px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;border-radius:12px;padding:10px 16px;font:700 15px Heebo,sans-serif;cursor:pointer}
+.scanb:hover{background:rgba(255,255,255,.2)}.scanb:focus-visible{outline:3px solid var(--coral);outline-offset:2px}.scanb:disabled{opacity:.7;cursor:default}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:14px max(5vw,16px) 0;max-width:880px;margin:0 auto}
 .tabs button{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 16px;font:500 15px Heebo,sans-serif;min-height:44px;cursor:pointer}
 .tabs button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
@@ -85,11 +87,11 @@ main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:14px}
 th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vertical-align:top}th{color:var(--mute);font-weight:500}
 .empty{text-align:center;color:var(--mute);padding:40px 10px}
-.prow{max-width:880px;margin:0 auto;padding:14px max(5vw,16px) 0;display:flex}
+.prow{max-width:880px;margin:0 auto;padding:14px max(5vw,16px) 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .profb{display:flex;align-items:center;gap:8px;border:1px solid var(--green);background:var(--card);color:var(--green);border-radius:999px;padding:8px 18px;min-height:44px;font:700 15px Heebo,sans-serif;cursor:pointer}
 :root[data-theme=dark] .profb{color:#cdeab0;border-color:#cdeab0}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .profb{color:#cdeab0;border-color:#cdeab0}}
 .profb[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
-.profb:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.profb:focus-visible{outline:3px solid var(--coral);outline-offset:2px}.profb[hidden]{display:none}
 .tabs{padding-top:10px!important}
 .pf{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin:10px 0}
 .pf h2{font-size:20px;line-height:1.2;margin:8px 0 2px}
@@ -129,9 +131,10 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vert
     <div class="stat"><b id="sNew">–</b><span>חדשות (36 שעות)</span></div>
     <div class="stat"><b id="sAll">–</b><span>כל המשרות</span></div>
     <div class="stat"><b id="sSrc">–</b><span>אתרי חברות תקינים</span></div>
+    <button type="button" id="scanBtn" class="scanb" style="display:none">🔄 סריקה עכשיו</button>
   </div>
 </div></header>
-<div class="prow"><button type="button" id="profBtn" class="profb" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>הפרופיל שלי</button><button type="button" id="scanBtn" class="profb" style="display:none">🔄 סריקה עכשיו</button></div>
+<div class="prow"><button type="button" id="profBtn" class="profb" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>הפרופיל שלי</button><button type="button" id="sheetBtn" class="profb" aria-pressed="false" hidden>📊 מעקב הגשות</button></div>
 <nav class="tabs" id="tabs" aria-label="תצוגות"></nav>
 <div class="tools">
   <input type="search" id="q" placeholder="חיפוש לפי תפקיד, חברה או עיר" aria-label="חיפוש">
@@ -459,8 +462,9 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
 const SHEET='__TRACKING_SHEET_ID__', RANGE="'מעקב הגשות'!A1:H400";
-const TABS=[['top','מומלצות היום'],['new','חדשות'],['all','כל המשרות'],['applied','הגשתי'],['hidden','מוסתרות'],['sheet','מעקב הגשות']];
-const okTab=t=>t==='profile'||TABS.some(x=>x[0]===t);
+const TABS=[['top','מומלצות היום'],['new','חדשות'],['all','כל המשרות'],['applied','הגשתי'],['hidden','מוסתרות']];
+// "מעקב הגשות" (tab 'sheet') opens from its own button next to "הפרופיל שלי"
+const okTab=t=>t==='profile'||t==='sheet'||TABS.some(x=>x[0]===t);
 let tab=(location.hash||'').slice(1); if(!okTab(tab)) tab='top';
 let OWNER=false,UID='',ALL=null,allId='',PROF={titles:['Technical Program Manager','Program Manager','Technical Project Manager','Project Manager','Delivery Manager','Release Manager','Operations Manager','PMO'],years:0},CVK=null,JOBS=[],META=null,DIGEST=null,MARKS={hidden:{},applied:{}},AI={},CV='',ROWS=[],shown=40,db=null,sample=null;
 try{$('center').checked=localStorage.getItem('jr_center')==='1';$('mine').checked=localStorage.getItem('jr_mine')!=='0'}catch(e){}
@@ -682,7 +686,8 @@ function row(j){
 function render(){
   if(LMd){LMd=false;buildModel()}
   const V=view();
-  $('tabs').innerHTML=TABS.filter(t=>OWNER||window.jrSheet||t[0]!=='sheet').map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
+  {const sb=$('sheetBtn');sb.hidden=!(OWNER||window.jrSheet);sb.setAttribute('aria-pressed',tab==='sheet')}
+  $('tabs').innerHTML=TABS.map(([k,n])=>'<button data-t="'+k+'" aria-pressed="'+(k===tab)+'">'+n+(V[k]?'<i>'+V[k].length+'</i>':'')+'</button>').join('');
   $('sTop').textContent=V.top.length;$('sNew').textContent=V.new.length;$('sAll').textContent=V.all.length;
   $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
   $('profBtn').setAttribute('aria-pressed',tab==='profile');
@@ -800,6 +805,7 @@ $('sort').addEventListener('change',()=>{try{localStorage.setItem('jr_sort',$('s
 try{const v=localStorage.getItem('jr_min');if(v!==null)$('minS').value=v}catch(e){}
 $('minS').addEventListener('change',()=>{try{localStorage.setItem('jr_min',$('minS').value)}catch(e){}shown=40;render()});
 $('center').addEventListener('change',()=>{try{localStorage.setItem('jr_center',$('center').checked?'1':'0')}catch(e){}render()});
+$('sheetBtn').addEventListener('click',()=>{tab='sheet';try{history.replaceState(null,'','#sheet')}catch(x){location.hash='sheet'}render();$('list').scrollIntoView({block:'start'})});
 $('profBtn').addEventListener('click',()=>{tab='profile';try{history.replaceState(null,'','#profile')}catch(x){location.hash='profile'}render();$('list').scrollIntoView({block:'start'})});
 $('mine').addEventListener('change',()=>{try{localStorage.setItem('jr_mine',$('mine').checked?'1':'0')}catch(e){}shown=40;render()});
 $('list').addEventListener('submit',e=>{if(e.target.id==='pf'){e.preventDefault();saveProfile()}});
