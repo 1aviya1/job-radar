@@ -212,6 +212,45 @@ async function scanTechmap(file) {
   state.tm[file] = { jobs: out, at: now };
 }
 
+// ---------- Geektime Insider job board (insider.geektime.co.il/jobs) ----------
+// The board's page loads every open job from one static file, wp-content/uploads/all_jobs.json (~100 jobs, Israeli
+// tech companies). Read plainly first; if the site's protection refuses GitHub's servers, read it in a real browser.
+// Kept with techmap in state.tm under 'geektime', so closed jobs, region filter and titles work the same way.
+const GK_URL = 'https://insider.geektime.co.il/wp-content/uploads/all_jobs.json';
+const gkText = s => String(s || '').replace(/&#8211;|&#8212;/g, '–').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&#8217;/g, "'").replace(/[‎‏]/g, '').replace(/\s+/g, ' ').trim();
+async function gkFetch() {
+  try {
+    const r = await fetch(GK_URL, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+    if (r.ok) { const d = await r.json(); if (Array.isArray(d)) return d; }
+  } catch { }
+  const pw = await import('playwright');
+  const browser = await pw.chromium.launch();
+  try {
+    const page = await browser.newPage();
+    await page.goto('https://insider.geektime.co.il/jobs/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    await page.waitForTimeout(3000);
+    return await page.evaluate(async u => { const r = await fetch(u); return r.ok ? r.json() : null; }, GK_URL);
+  } finally { await browser.close(); }
+}
+async function scanGeektime() {
+  const d = await gkFetch();
+  if (!Array.isArray(d) || !d.length) throw new Error('geektime: no job list');
+  const old = (state.tm.geektime || {}).jobs || {}, first = !Object.keys(old).length, out = {};
+  for (const x of d) {
+    if (!x || !x.title || (x.job_status && x.job_status !== 'open')) continue;
+    const t = gkText(x.title), c = gkText(x.company_name).split(' – ')[0].trim() || gkText(x.company_slug);
+    const wanted = L.titleWants(t, PROF);
+    if (!wanted && !ctx.broad) continue;
+    const id = 'geektime/' + x.id, prev = old[id];
+    const city = gkText(x.city) || 'ישראל';
+    const u = /^https?:\/\//.test(x.link_to_form || '') ? x.link_to_form : 'https://insider.geektime.co.il/jobs/#jid=' + x.id;
+    out[id] = { t, c, l: city, w: L.locationMatch(city) || 'il', u, p: '', f: prev ? prev.f : first || (broadFirst && !wanted) ? now - 7 * DAY : now, m: wanted ? 1 : 0 };
+  }
+  if (!first) noteClosed(old, out);
+  state.tm.geektime = { jobs: out, at: now };
+  console.log(`geektime: ${Object.keys(out).length} jobs (${d.length} on the board)`);
+}
+
 // ---------- run ----------
 const t0 = Date.now();
 const LIST = process.env.LIMIT ? L.COMPANIES.slice(0, +process.env.LIMIT) : L.COMPANIES;
@@ -531,6 +570,7 @@ async function scanReferrals() {
 }
 await scanReferrals();
 for (const f of TM_FILES) { try { await scanTechmap(f); } catch (e) { console.log(String(e.message || e)); } }
+try { await scanGeektime(); } catch (e) { console.log('geektime: ' + String(e.message || e).slice(0, 200)); }
 // forget companies that left the list
 for (const n of Object.keys(state.companies)) if (!LIST.some(c => c.n === n)) delete state.companies[n];
 
@@ -544,7 +584,7 @@ const push = (id, r, src) => {
 };
 function regionOk(w) { return PROF.region === 'all' ? true : PROF.region === 'center+' ? w === 'center' || w === 'il' : w === 'center'; }
 for (const [n, cs] of Object.entries(state.companies)) for (const [id, r] of Object.entries(cs.jobs || {})) push(id, r, cs.src ? cs.src.t : '');
-for (const [f, tm] of Object.entries(state.tm)) for (const [id, r] of Object.entries(tm.jobs || {})) push('tm:' + id, r, 'techmap');
+for (const [f, tm] of Object.entries(state.tm)) for (const [id, r] of Object.entries(tm.jobs || {})) push('tm:' + id, r, f === 'geektime' ? 'geektime' : 'techmap');
 all.sort((a, b) => b.f - a.f);
 // the owner's jobs (titles in config.json): what jobs.json, new.json and sync.json carry, as before
 const jobs = all.filter(j => j.m !== 0).map(({ m, ...j }) => j);
