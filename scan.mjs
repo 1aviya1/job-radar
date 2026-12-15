@@ -382,7 +382,10 @@ async function browserPass() {
   const due = LIST.filter(co => { const cs = state.companies[co.n]; return cs && !cs.ok && !cs.src && cs.tried === now && (!cs.bt || now - cs.bt > 7 * DAY || cs.bv !== DETECT_VER); });
   const pgs = LIST.filter(co => { const cs = state.companies[co.n]; return cs && cs.src && cs.src.t === 'pg' && (cs.h || '') === co.h; });
   const apis = LIST.filter(co => { const cs = state.companies[co.n] = state.companies[co.n] || { jobs: {} }; return pageMode(co, cs) && !(cs.src && cs.src.t === 'pg'); });
-  if (!due.length && !pgs.length && !apis.length) return;
+  // hiring systems that listed no jobs and were searched again this run without a better source: look on the careers
+  // page in the browser for the system the company uses now (switch only to one that lists jobs)
+  const stale = LIST.filter(co => { const cs = state.companies[co.n]; return cs && cs.ok && !cs.total && cs.src && cs.src.t !== 'pg' && cs.zs === now; });
+  if (!due.length && !pgs.length && !apis.length && !stale.length) return;
   let pw;
   try { pw = await import('playwright'); } catch { console.log('browser pass skipped: playwright not installed'); return; }
   const browser = await pw.chromium.launch();
@@ -542,6 +545,26 @@ async function browserPass() {
     else if (careers) { cs.src = { t: 'pg', a: careers }; cs.v = DETECT_VER; delete cs.tried; Object.assign(cs, { ok: false, total: 0, il: 0, err: 'careers page found (' + careers.slice(0, 80) + ') — checked in the browser from the next run' }); }
     else cs.err = (cs.err + ' ; ' + (diag || (cands.length ? 'browser: candidates failed' : 'browser: nothing'))).slice(0, 1200);
   });
+  let swapped = 0;
+  await pool(stale, 5, async co => {
+    if (Date.now() - tStart > CAP) return;
+    const cs = state.companies[co.n], cur = cs.src.t + ':' + cs.src.a;
+    const { bctx, page, reqs } = await open();
+    let cands = [];
+    try {
+      cands = L.detectSources(await readPage(page, co.u, reqs));
+      if (!cands.length) for (const link of await moreLinks(page)) { cands = L.detectSources(await readPage(page, link, reqs)); if (cands.length) break; }
+    } catch { }
+    await bctx.close().catch(() => { });
+    for (const c of cands.slice(0, 4)) {
+      if (PAGE_ONLY.has(c.t) || c.t + ':' + c.a === cur) continue;
+      try {
+        const jj = await L.tryList(c, new L.Budget(40), ctx);
+        if (jj && jj.length) { console.log(`${co.n}: ${cur} listed no jobs → ${c.t}:${c.a} (${jj.length}, found in the browser)`); cs.src = c; cs.v = DETECT_VER; swapped++; try { await scanOne(co, jj); } catch { } break; }
+      } catch { }
+    }
+  });
+  if (stale.length) console.log(`empty hiring systems checked in the browser: ${swapped} switched of ${stale.length}`);
   await browser.close();
   console.log(`AI page reading: ${GEMINI_KEY ? `${aiOk} pages read of ${aiCalls} asked (model ${aiModel || 'none'})` : 'off (no GEMINI_API_KEY secret)'}`);
   console.log(`browser pass: careers pages read ${pgOk}/${pgs.length}; discovery ${found} found of ${tried} tried (${due.length} due) in ${Math.round((Date.now() - tStart) / 1000)}s`);
