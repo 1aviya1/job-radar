@@ -140,7 +140,19 @@ async function scanOne(co, pre, B0) {
         state.companies[co.n] = cs; return;
       }
       cs.src = r.src; jobs = r.jobs; delete cs.tried; cs.v = DETECT_VER;
-    } else jobs = await L.tryList(cs.src, B, ctx);
+    } else {
+      // a hiring system that answers with no jobs at all usually means the company moved to another one (or a stale
+      // token / board name): once a week, search for the source again, ignoring the hint, and switch only if the new
+      // source lists jobs. Careers pages read in the browser ("pg") are left alone: many really list nothing.
+      if (cs.ok && !cs.total && cs.src.t !== 'pg' && (!cs.zs || now - cs.zs > 7 * DAY)) {
+        cs.zs = now;
+        try {
+          const r = await L.discover({ ...co, h: '' }, B, [], ctx);
+          if (r && r.jobs && r.jobs.length && (r.src.t + ':' + r.src.a) !== (cs.src.t + ':' + cs.src.a)) { console.log(`${co.n}: ${cs.src.t}:${cs.src.a} listed no jobs → ${r.src.t}:${r.src.a} (${r.jobs.length})`); cs.src = r.src; jobs = r.jobs; }
+        } catch (e) { if (e.message === 'BUDGET') throw e; }
+      }
+      if (!jobs) jobs = await L.tryList(cs.src, B, ctx);
+    }
   } catch (e) { Object.assign(cs, { ok: false, err: String(e.message || e).slice(0, 200), fails: (cs.fails || 0) + 1 }); if (cs.src && PAGE_HOME[cs.src.t] && /HTTP 40[13]|HTTP 429/.test(cs.err)) { cs.pm = 1; cs.fails = 0; } state.companies[co.n] = cs; return; }
   const S = L.SOURCES[cs.src.t] || {};
   const firstScan = !cs.ok && !Object.keys(cs.jobs || {}).length;

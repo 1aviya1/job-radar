@@ -240,6 +240,7 @@
     'התחברות עם': 'Sign in with',
     'בטל "הגשתי': 'Undo "Applied',
     'מעקב הגשות': 'Applications',
+    'סטטוס סריקה': 'Scan status',
     'הכנה לשיחה': 'Call prep',
     'משהו השתבש': 'Something went wrong',
     'משרה זמנית': 'temporary job',
