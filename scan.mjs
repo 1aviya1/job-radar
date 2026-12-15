@@ -258,6 +258,52 @@ async function scanGeektime() {
   console.log(`geektime: ${Object.keys(out).length} jobs (${d.length} on the board)`);
 }
 
+// ---------- LinkedIn (public job search, no sign-in) ----------
+// LinkedIn's guest job search (the one shown to visitors who are not signed in) for each query in config.json,
+// in Israel, posted in the last day (a week on the first run), up to 3 pages of 25 per query.
+// A job leaves the search after a while even when it is still open, so jobs are kept 30 days and never marked closed.
+// LinkedIn may refuse servers (HTTP 429/999): then the run stops asking and keeps what it already has.
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const LI_GEO = '101620260';
+const liDec = s => String(s || '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+function liParse(html) {
+  const out = [];
+  for (const card of html.split(/<li[\s>]/).slice(1)) {
+    const id = (card.match(/jobPosting:(\d+)/) || card.match(/\/jobs\/view\/[^"?]*?-(\d{6,})/) || [])[1];
+    const t = liDec((card.match(/base-search-card__title[^>]*>([\s\S]*?)<\/h3>/) || [])[1]);
+    if (!id || !t) continue;
+    out.push({ id, t, c: liDec((card.match(/base-search-card__subtitle[^>]*>([\s\S]*?)<\/h4>/) || [])[1]), l: liDec((card.match(/job-search-card__location[^>]*>([\s\S]*?)<\/span>/) || [])[1]), p: (card.match(/datetime="([\d-]+)"/) || [])[1] || '' });
+  }
+  return out;
+}
+async function scanLinkedIn() {
+  const old = (state.tm.linkedin || {}).jobs || {}, first = !Object.keys(old).length, out = {};
+  for (const [id, r] of Object.entries(old)) if (now - (r.seen || r.f) < 30 * DAY) out[id] = r;
+  const qs = [...new Set([...(CFG.queries || []), ...(CFG.liQueries || [])])].slice(0, 12);
+  let asked = 0, got = 0, blocked = '';
+  outer: for (const q of qs) {
+    for (let start = 0; start < 75; start += 25) {
+      const url = `https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=${encodeURIComponent(q)}&location=Israel&geoId=${LI_GEO}&f_TPR=r${first ? 604800 : 86400}&start=${start}`;
+      let r;
+      try { r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', 'Accept-Language': 'en-US,en;q=0.9' }, signal: AbortSignal.timeout(20000) }); }
+      catch (e) { blocked = String(e.message || e); break outer; }
+      asked++;
+      if (r.status === 429 || r.status === 999 || r.status === 403) { blocked = 'HTTP ' + r.status; break outer; }
+      if (!r.ok) break;
+      const cards = liParse(await r.text());
+      for (const x of cards) {
+        const key = 'li/' + x.id, prev = out[key];
+        out[key] = { t: x.t, c: x.c, l: x.l, w: L.locationMatch(x.l) || 'il', u: `https://www.linkedin.com/jobs/view/${x.id}/`, p: x.p, f: prev ? prev.f : first ? now - DAY : now, seen: now, m: L.titleWants(x.t, PROF) ? 1 : 0 };
+        got++;
+      }
+      if (cards.length < 25) break;
+      await sleep(1500 + Math.random() * 1500);
+    }
+  }
+  state.tm.linkedin = { jobs: out, at: now };
+  console.log(`linkedin: ${got} cards from ${asked} searches, ${Object.keys(out).length} kept (30 days)${blocked ? ' — stopped: ' + blocked : ''}`);
+}
+
 // ---------- run ----------
 const t0 = Date.now();
 const LIST = process.env.LIMIT ? L.COMPANIES.slice(0, +process.env.LIMIT) : L.COMPANIES;
@@ -603,6 +649,7 @@ async function scanReferrals() {
 await scanReferrals();
 for (const f of TM_FILES) { try { await scanTechmap(f); } catch (e) { console.log(String(e.message || e)); } }
 try { await scanGeektime(); } catch (e) { console.log('geektime: ' + String(e.message || e).slice(0, 200)); }
+try { await scanLinkedIn(); } catch (e) { console.log('linkedin: ' + String(e.message || e).slice(0, 200)); }
 // forget companies that left the list
 for (const n of Object.keys(state.companies)) if (!LIST.some(c => c.n === n)) delete state.companies[n];
 
@@ -616,7 +663,7 @@ const push = (id, r, src) => {
 };
 function regionOk(w) { return PROF.region === 'all' ? true : PROF.region === 'center+' ? w === 'center' || w === 'il' : w === 'center'; }
 for (const [n, cs] of Object.entries(state.companies)) for (const [id, r] of Object.entries(cs.jobs || {})) push(id, r, cs.src ? cs.src.t : '');
-for (const [f, tm] of Object.entries(state.tm)) for (const [id, r] of Object.entries(tm.jobs || {})) push('tm:' + id, r, f === 'geektime' ? 'geektime' : 'techmap');
+for (const [f, tm] of Object.entries(state.tm)) for (const [id, r] of Object.entries(tm.jobs || {})) push('tm:' + id, (({ seen, ...x }) => x)(r), f === 'geektime' || f === 'linkedin' ? f : 'techmap');
 all.sort((a, b) => b.f - a.f);
 // the owner's jobs (titles in config.json): what jobs.json, new.json and sync.json carry, as before
 const jobs = all.filter(j => j.m !== 0).map(({ m, ...j }) => j);
