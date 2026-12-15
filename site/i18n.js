@@ -240,6 +240,8 @@
     'התחברות עם': 'Sign in with',
     'בטל "הגשתי': 'Undo "Applied',
     'מעקב הגשות': 'Applications',
+    'החיפוש בלינקדאין התחיל במחשב שלך. תוך כמה דקות המשרות יופיעו כאן לבד (צריך שהמחשב יהיה דלוק ואפליקציית Claude פתוחה).': 'The LinkedIn search started on your computer. In a few minutes the jobs appear here by themselves (the computer needs to be on with the Claude app open).',
+    'לא הצלחתי להפעיל את החיפוש בלינקדאין': 'Could not start the LinkedIn search',
     'סטטוס סריקה': 'Scan status',
     'הכנה לשיחה': 'Call prep',
     'משהו השתבש': 'Something went wrong',
