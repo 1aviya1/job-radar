@@ -1,78 +1,56 @@
 {
- "at": "2026-12-14T07:30:21.917Z",
+ "at": "2026-12-15T02:02:38.091Z",
  "count": 8,
  "jobs": [
   {
-   "id": "jobs.intuit.com/job/san-diego/senior-staff-technical-program-manager/27595/104440833904#senior-staff-technical-program-manager",
-   "t": "Senior Staff Technical Program Manager",
-   "c": "Intuit Israel",
+   "id": "sqlink.com/career/electronics-engineering/electronics-engineer/project-manager/#project-manager",
+   "t": "Project Manager",
+   "c": "SQLink",
    "l": "Israel",
    "w": "il",
-   "u": "https://jobs.intuit.com/job/san-diego/senior-staff-technical-program-manager/27595/104440833904?cid=directBookmarked_directBookmarked",
+   "u": "https://www.sqlink.com/career/electronics-engineering/electronics-engineer/project-manager/",
    "p": "",
-   "f": 1797233421917,
+   "f": 1797300158091,
    "k": [],
    "y": 0,
    "src": "pg"
   },
   {
-   "id": "25.57A",
-   "t": "Program Manager",
-   "c": "Fetcherr",
-   "l": "Netanya | Netanya | Israel",
-   "w": "center",
-   "u": "https://www.fetcherr.io/careers/position-25_57a",
-   "p": "2026-12-14T06:26:22Z",
-   "f": 1797233421917,
+   "id": "careers.remitly.com/job/24134382/senior-technical-program-manager-sox-control-seattle-wa/#senior-technical-program-manager-sox-control",
+   "t": "Senior Technical Program Manager, SOX Control",
+   "c": "Remitly",
+   "l": "Israel",
+   "w": "il",
+   "u": "https://careers.remitly.com/job/24134382/senior-technical-program-manager-sox-control-seattle-wa/",
+   "p": "",
+   "f": 1797300158091,
    "k": [
-    "Agile / Scrum",
-    "SDLC",
-    "Cross-functional",
-    "Dependencies",
-    "Risk management",
-    "KPIs / metrics",
-    "Process improvement",
-    "Delivery management",
-    "Customer facing",
-    "Coaching / mentoring",
-    "Jira",
-    "Confluence",
-    "AI / GenAI",
-    "Data analysis",
-    "Architecture",
-    "Sales",
-    "Customer success",
-    "Finance",
-    "Engineering degree",
-    "Computer science",
-    "Global environment",
-    "English",
-    "Hebrew"
+    "Program management"
    ],
-   "y": 4,
-   "src": "cm"
+   "y": 0,
+   "src": "pg"
   },
   {
-   "id": "71.343",
+   "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+   "t": "Program Manager",
+   "c": "Fetcherr",
+   "l": "נתניה",
+   "w": "center",
+   "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+   "p": "2026-12-14",
+   "f": 1797300158091,
+   "src": "techmap"
+  },
+  {
+   "id": "tm:comeet.com/jobs/island/09.00A/technical-program-manager/71.343",
    "t": "Technical Program Manager",
    "c": "Island",
-   "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
+   "l": "תל אביב-יפו",
    "w": "center",
-   "u": "https://www.island.io/positions/position-71_343",
-   "p": "2026-12-13T12:26:53Z",
-   "f": 1797214064124,
-   "k": [
-    "Cross-functional",
-    "Process improvement",
-    "Requirements",
-    "AI / GenAI",
-    "Automation",
-    "Cybersecurity",
-    "Product management",
-    "Legal / compliance"
-   ],
-   "y": 5,
-   "src": "cm"
+   "u": "https://www.comeet.com/jobs/island/09.00A/technical-program-manager/71.343",
+   "p": "2026-12-13",
+   "f": 1797300158091,
+   "src": "techmap"
   },
   {
    "id": "tm:linkedin.com/jobs/view/program-manager-at-claroty-4495470737",
@@ -92,7 +70,7 @@
    "l": "הרצליה",
    "w": "center",
    "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/pmo/B4.A6A",
-   "p": "2026-12-12",
+   "p": "2026-12-13",
    "f": 1797214064124,
    "src": "techmap"
   },
@@ -103,7 +81,7 @@
    "l": "הרצליה",
    "w": "center",
    "u": "https://www.comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
-   "p": "2026-12-10",
+   "p": "2026-12-13",
    "f": 1797214064124,
    "src": "techmap"
   },
@@ -117,17 +95,6 @@
    "p": "2026-12-02",
    "f": 1797214064124,
    "src": "techmap"
-  },
-  {
-   "id": "563431015246211",
-   "t": "Cybersecurity Program Manager",
-   "c": "Amdocs",
-   "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
-   "w": "center",
-   "u": "https://jobs.amdocs.com/careers/job/563431015246211",
-   "p": "2026-11-23T12:34:08.000Z",
-   "f": 1797127537508,
-   "src": "ef"
   }
  ]
 }

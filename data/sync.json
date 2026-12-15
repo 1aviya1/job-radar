@@ -1,57 +1,11 @@
 {
- "at": "2026-12-14T07:30:21.917Z",
- "count": 169,
+ "at": "2026-12-15T02:02:38.091Z",
+ "count": 164,
  "status": {
-  "ok": 733,
+  "ok": 755,
   "total": 884
  },
  "runs": [
-  {
-   "run": "20261201130119",
-   "add": [
-    {
-     "id": "tm:linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
-     "t": "Principal Engineer, Project Management - Chip Design",
-     "c": "Nvidia",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
-     "f": 1795523369976,
-     "was": "/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459"
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
-     "t": "Manager, Project Management - Chip Design",
-     "c": "Nvidia",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/manager-project-management-chip-design-at-nvidia-4466805409",
-     "f": 1795523369976,
-     "was": "/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1"
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
-     "t": "Cybersecurity Program Manager",
-     "c": "Amdocs",
-     "l": "רעננה",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
-     "f": 1795437248000,
-     "was": "563431015246211"
-    }
-   ],
-   "gone": [
-    "100975676",
-    "/job/Israel-Tel-Aviv/Manager--Project-Management---Chip-Design_JR2024833-1",
-    "/job/Israel-Tel-Aviv/Principal-Engineer--Project-Management---Chip-Design_JR2022459",
-    "563431015246211",
-    "97536727",
-    "96087156",
-    "10530892",
-    "69109763"
-   ],
-   "best": []
-  },
   {
    "run": "20261201133116",
    "add": [
@@ -2185,6 +2139,75 @@
    ],
    "gone": [
     "tm:linkedin.com/jobs/view/program-manager-at-fetcherr-4496193757"
+   ],
+   "best": []
+  },
+  {
+   "run": "20261215020238",
+   "add": [
+    {
+     "id": "sqlink.com/career/electronics-engineering/electronics-engineer/project-manager/#project-manager",
+     "t": "Project Manager",
+     "c": "SQLink",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.sqlink.com/career/electronics-engineering/electronics-engineer/project-manager/",
+     "f": 1796835030911,
+     "was": "sqlink.com/career/information-systems/project-manager/project-manager-11/#project-manager"
+    },
+    {
+     "id": "careers.remitly.com/job/24134382/senior-technical-program-manager-sox-control-seattle-wa/#senior-technical-program-manager-sox-control",
+     "t": "Senior Technical Program Manager, SOX Control",
+     "c": "Remitly",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://careers.remitly.com/job/24134382/senior-technical-program-manager-sox-control-seattle-wa/",
+     "f": 1797300158091,
+     "k": [
+      "Program management"
+     ]
+    },
+    {
+     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "f": 1797233421917,
+     "was": "25.57A"
+    },
+    {
+     "id": "tm:comeet.com/jobs/island/09.00A/technical-program-manager/71.343",
+     "t": "Technical Program Manager",
+     "c": "Island",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/island/09.00A/technical-program-manager/71.343",
+     "f": 1797214064124,
+     "was": "71.343"
+    },
+    {
+     "id": "tm:comeet.com/jobs/jifiti/47.005/technical-delivery-project-manager/64.F6F",
+     "t": "Technical Delivery Project Manager",
+     "c": "Jifiti",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/jifiti/47.005/technical-delivery-project-manager/64.F6F",
+     "f": 1794915816000,
+     "was": "64.F6F"
+    }
+   ],
+   "gone": [
+    "jobs.intuit.com/job/san-diego/senior-staff-technical-program-manager/27595/104440833904#senior-staff-technical-program-manager",
+    "25.57A",
+    "71.343",
+    "B4.A6A",
+    "20.D6B",
+    "sqlink.com/career/information-systems/project-manager/project-manager-11/#project-manager",
+    "9E.667",
+    "64.F6F",
+    "a7d5dc9d-6f9f-4572-8932-71f57cc6c7db"
    ],
    "best": []
   }
