@@ -1,39 +1,11 @@
 {
- "at": "2026-12-15T18:33:02.963Z",
+ "at": "2026-12-15T18:55:28.397Z",
  "count": 155,
  "status": {
-  "ok": 751,
+  "ok": 743,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261201135722",
-   "add": [
-    {
-     "id": "64709999",
-     "t": "Ad Operations Manager",
-     "c": "Anzu.io",
-     "l": "Israel",
-     "w": "il",
-     "u": "https://www.anzu.io/-ad-operations-manager",
-     "f": 1796133442845
-    },
-    {
-     "id": "tm:comeet.com/jobs/exodigo/89.005/senior-product-manager---field-operations/4E.F66",
-     "t": "Senior Product Manager - Field Operations",
-     "c": "Exodigo",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/exodigo/89.005/senior-product-manager---field-operations/4E.F66",
-     "f": 1795680317000,
-     "was": "4E.F66"
-    }
-   ],
-   "gone": [
-    "4E.F66"
-   ],
-   "best": []
-  },
   {
    "run": "20261201142023",
    "add": [],
@@ -2521,6 +2493,36 @@
    "run": "20261215183302",
    "add": [],
    "gone": [],
+   "best": []
+  },
+  {
+   "run": "20261215185528",
+   "add": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site)",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "f": 1797357372393,
+     "was": "1970393557054001"
+    }
+   ],
+   "gone": [
+    "1970393557054001",
+    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+   ],
    "best": []
   }
  ]
