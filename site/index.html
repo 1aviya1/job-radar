@@ -128,6 +128,7 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vert
     <div class="stat"><b id="sAll">–</b><span>כל המשרות</span></div>
     <a class="stat statl" href="https://1aviya1.github.io/job-radar/status.html" target="_blank" rel="noopener" title="סטטוס סריקה"><b id="sSrc">–</b><span>אתרי חברות תקינים ↗</span></a>
     <button type="button" id="scanBtn" class="scanb" style="display:none">🔄 סריקה עכשיו</button>
+    <button type="button" id="liBtn" class="scanb" style="display:none">🔗 LinkedIn</button>
   </div>
 </div></header>
 <div class="prow"><button type="button" id="profBtn" class="profb" aria-pressed="false"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>הפרופיל שלי</button><button type="button" id="sheetBtn" class="profb" aria-pressed="false" hidden>📊 מעקב הגשות</button></div>
@@ -566,10 +567,20 @@ let mcpState='loading';
   if(!db){clearTimeout(timer);status('צריך להיות מחוברת ל-claude.ai כדי לראות את המשרות.');return}
   // jobs arrive as one document per scan run (days/<run>: the jobs that run added) minus feed/gone (jobs that closed)
   let DAYS=[],GONE={},gotDays=false;
-  const assemble=()=>{LMd=true;if(ALL){WAS={};JOBS=ALL;clearTimeout(timer);status('');render();return}const m=new Map();for(const d of DAYS)for(const j of (d.jobs||[]))m.set(j.id,{...j,_r:d.run});
+  // LinkedIn jobs: one document per run of the "Job Radar – LinkedIn" task on Aviya's computer (li/<date-time>), last 30 days
+  let LIJ=[];const liKey=j=>(j.c+'|'+j.t).toLowerCase().replace(/[^a-z0-9א-ת|]/g,'');
+  const withLI=a=>{if(!LIJ.length)return a;const s=new Set(a.map(liKey));return a.concat(LIJ.filter(j=>!s.has(liKey(j))))};
+  const assemble=()=>{LMd=true;if(ALL){WAS={};JOBS=withLI(ALL);clearTimeout(timer);status('');render();return}const m=new Map();for(const d of DAYS)for(const j of (d.jobs||[]))m.set(j.id,{...j,_r:d.run});
     WAS={};for(const j of m.values())if(j.was)WAS[j.id]=j.was;JOBS=[...m.values()].filter(j=>!(GONE[j.id]&&String(GONE[j.id])>=String(j._r))).sort((a,b)=>b.f-a.f);
     if(gotDays){clearTimeout(timer);status(JOBS.length||META?'':'עוד אין משרות בדף. הן ייטענו אחרי הסריקה הראשונה והסיכום של הבוקר.')}render()};
   if(OWNER)db.collection('days').onSnapshot(q=>{DAYS=q.docs.map(d=>d.data());if(!q.metadata.fromCache)gotDays=true;assemble()},e=>{clearTimeout(timer);status('לא ניתן לטעון את המשרות ('+(e&&e.code||'')+').')});
+  const LI_CEN=/tel aviv|herzliya|ramat gan|petah|petach|givatayim|bnei brak|holon|bat yam|ra.?anana|kfar saba|hod hasharon|netanya|rosh ha.?ayin|or yehuda|yehud|airport city|kiryat ono|ramat hasharon|rehovot|rishon|ness ziona|lod|modi.?in|shoham|center|central/i;
+  const liAdd=(m,j,f)=>{if(j&&j.id&&j.t&&!m.has(j.id)&&f>Date.now()-30*864e5)m.set(j.id,{...j,f,w:LI_CEN.test(j.l||'')?'center':'il',src:'linkedin'})};
+  // the public site gets the same jobs from linkedin.json (the task also saves them to the GitHub repo)
+  window.jrSetLI=a=>{const m=new Map();for(const j of (a||[]))liAdd(m,j,j.f||0);LIJ=[...m.values()];assemble()};
+  if(OWNER)db.collection('li').onSnapshot(q=>{const m=new Map();
+    for(const d of q.docs.slice().sort((a,b)=>(b.data().at||0)-(a.data().at||0))){const x=d.data();for(const j of (x.jobs||[]))liAdd(m,j,x.at||0)}
+    LIJ=[...m.values()];assemble()},()=>{});
   if(OWNER)db.doc('feed/gone').onSnapshot(s=>{GONE=s.exists?(s.data().ids||{}):{};assemble()},()=>{});
   db.doc('feed/meta').onSnapshot(s=>{if(!s.exists)return;META=s.data();
     // the full list of Israeli jobs (every title) is a file uploaded with each scan; the page filters it by the viewer's titles
@@ -597,6 +608,12 @@ let mcpState='loading';
   const sb=$('scanBtn'),SCAN_TASK='trig_01AKHYgasKBgdTsxyvkkBHtU';sb.style.display='';
   const scanUpd=()=>{let t=0;try{t=+localStorage.getItem('jr_scan')||0}catch(e){}const run=t&&Date.now()-t<45*60e3&&!(META&&META.at>t);sb.disabled=!!run;sb.textContent=run?'⏳ הסריקה רצה… (10–15 דק׳)':'🔄 סריקה עכשיו'};
   scanUpd();setInterval(scanUpd,20000);
+  // "LinkedIn": starts the task that reads LinkedIn's public job search in the browser on Aviya's computer (needs it on, with the Claude app open)
+  const lb=$('liBtn'),LI_TASK='trig_01CSThec7RQctRtaKMveFkTj';lb.style.display='';
+  lb.addEventListener('click',async()=>{if(lb.disabled)return;lb.disabled=true;lb.textContent='⏳ LinkedIn…';
+    try{const inp={trigger_id:LI_TASK};if(typeof mcp.callTool==='function')await mcp.callTool('Claude Code Remote','fire_trigger',inp);else await (await mcp.server('Claude Code Remote')).fire_trigger(inp);
+      status('החיפוש בלינקדאין התחיל במחשב שלך. תוך כמה דקות המשרות יופיעו כאן לבד (צריך שהמחשב יהיה דלוק ואפליקציית Claude פתוחה).');setTimeout(()=>{lb.disabled=false;lb.textContent='🔗 LinkedIn'},5*60e3)}
+    catch(e){lb.disabled=false;lb.textContent='🔗 LinkedIn';status('לא הצלחתי להפעיל את החיפוש בלינקדאין ('+String(e&&(e.code||e.message)||'שגיאה').slice(0,60)+').')}});
   sb.addEventListener('click',async()=>{if(sb.disabled)return;sb.disabled=true;sb.textContent='מתחיל סריקה…';
     try{const inp={trigger_id:SCAN_TASK};if(typeof mcp.callTool==='function')await mcp.callTool('Claude Code Remote','fire_trigger',inp);else await (await mcp.server('Claude Code Remote')).fire_trigger(inp);
       try{localStorage.setItem('jr_scan',String(Date.now()))}catch(e){}scanUpd();status('הסריקה התחילה. תוך 10–15 דקות הדף יתעדכן לבד ותקבלי הודעה עם המשרות החדשות.')}
