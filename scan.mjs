@@ -406,8 +406,10 @@ async function browserPass() {
     const src = (cs.src && (cs.h || '') === co.h) ? cs.src : (() => { const [t, ...r] = co.h.split(':'); return { t, a: r.join(':') }; })();
     const { bctx, page } = await open();
     try {
-      await page.goto(PAGE_HOME[src.t](src.a), { waitUntil: 'domcontentloaded', timeout: 30000 });
+      const resp = await page.goto(PAGE_HOME[src.t](src.a), { waitUntil: 'domcontentloaded', timeout: 30000 });
       await page.waitForTimeout(4000);
+      // a Workday site that no longer exists sends you to community.workday.com — that is a failure, not "0 jobs"
+      if (src.t === 'wd' && (/community\.workday\.com|invalid-url/.test(page.url()) || (resp && resp.status() === 404))) throw new Error('Workday site not found (moved or renamed): ' + src.a);
       Object.assign(cs, { src, h: co.h, fails: 0, v: DETECT_VER }); delete cs.tried;
       await scanOne(co, undefined, new PageBudget(page, 60));
       if (cs.ok) apiOk++;
