@@ -7,7 +7,7 @@
 //        oc:<host>/<site> Oracle HCM (e.g. oc:jobs.akamai.com/CX_1)
 const COMPANIES_TXT = `
 Wix|https://careers.wix.com|sr:Wix2
-monday.com|https://monday.com/careers|cm:monday/41.00B
+monday.com|https://monday.com/careers|ab:monday.com
 Check Point|https://careers.checkpoint.com|
 CyberArk|https://careers.cyberark.com|sr:Cyberark1
 Fiverr|https://www.fiverr.com/jobs|cm:fiverr/60.002
@@ -892,6 +892,9 @@ Unity|https://unity.com/careers|
 Upland Software|https://uplandsoftware.com/|
 Waves Audio|https://www.waves.com/|
 Yad2|https://www.yad2.co.il/|
+Rubrik|https://www.rubrik.com/company/careers|
+ServiceNow|https://careers.servicenow.com/|
+Millennium|https://www.mlp.com/careers/|
 `;
 const parseCompanies = txt => txt.trim().split("\n").map(l => l.split("|")).filter(p => p[1] && p[1].startsWith("http")).map(([n, u, h]) => ({ n: n.trim(), u: u.trim(), h: (h || "").trim() }));
 const COMPANIES = parseCompanies(COMPANIES_TXT);

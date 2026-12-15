@@ -226,7 +226,8 @@ async function scanTechmap(file) {
 
 // ---------- Geektime Insider job board (insider.geektime.co.il/jobs) ----------
 // The board's page loads every open job from one static file, wp-content/uploads/all_jobs.json (~100 jobs, Israeli
-// tech companies). Read plainly first; if the site's protection refuses GitHub's servers, read it in a real browser.
+// tech companies). Its bot protection currently refuses GitHub's servers (HTTP 403), so this usually finds nothing;
+// the board's companies were added to the company list instead (most were there already).
 // Kept with techmap in state.tm under 'geektime', so closed jobs, region filter and titles work the same way.
 const GK_URL = 'https://insider.geektime.co.il/wp-content/uploads/all_jobs.json';
 const gkText = s => String(s || '').replace(/&#8211;|&#8212;/g, '–').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&#8217;/g, "'").replace(/[‎‏]/g, '').replace(/\s+/g, ' ').trim();
@@ -235,20 +236,8 @@ async function gkFetch() {
     const r = await fetch(GK_URL, { headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
     if (r.ok) { const d = await r.json(); if (Array.isArray(d)) return d; }
   } catch { }
-  const pw = await import('playwright');
-  const browser = await pw.chromium.launch();
-  try {
-    const page = await (await browser.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', locale: 'he-IL' })).newPage();
-    let st = 0;
-    page.on('response', r => { if (r.url().includes('all_jobs.json')) st = r.status(); });
-    const res = await page.goto('https://insider.geektime.co.il/jobs/', { waitUntil: 'domcontentloaded', timeout: 60000 });
-    // a bot check ("Just a moment…") usually clears by itself after a few seconds
-    for (let i = 0; i < 4 && BLOCKED_RX.test(await page.title().catch(() => '')); i++) await page.waitForTimeout(8000);
-    await page.waitForTimeout(3000);
-    const d = await page.evaluate(async u => { try { const r = await fetch(u); return r.ok ? r.json() : 'HTTP ' + r.status; } catch (e) { return String(e); } }, GK_URL);
-    if (!Array.isArray(d)) console.log(`geektime in the browser: page HTTP ${res && res.status()}, title "${(await page.title().catch(() => '')).slice(0, 60)}", json ${st || '-'} / ${String(d).slice(0, 60)}`);
-    return Array.isArray(d) ? d : null;
-  } finally { await browser.close(); }
+  // reading it in a browser was tried (Dec 2026): the site's bot check never clears for GitHub's servers
+  return null;
 }
 async function scanGeektime() {
   const d = await gkFetch();
