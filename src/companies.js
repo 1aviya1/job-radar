@@ -402,7 +402,7 @@ Connatix|https://connatix.com/careers|
 CyberProof|https://www.cyberproof.com/career-opportunities/|cm:cyberproof/75.00F
 Corephotonics|https://corephotonics.com/careers/|
 AKA FOODS|https://www.aka-food.com/|cm:aka_food/79.00D
-Novidea Software|https://novidea.com/|cm:novidea/E5.00A
+Novidea Software|https://novidea.com/|ab:novidea
 Moburst|https://www.moburst.com/career/|
 Verix|https://verix.com/careers/|
 Snap|https://careers.snap.com/jobs|
