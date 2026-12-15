@@ -238,10 +238,16 @@ async function gkFetch() {
   const pw = await import('playwright');
   const browser = await pw.chromium.launch();
   try {
-    const page = await browser.newPage();
-    await page.goto('https://insider.geektime.co.il/jobs/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    const page = await (await browser.newContext({ userAgent: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', locale: 'he-IL' })).newPage();
+    let st = 0;
+    page.on('response', r => { if (r.url().includes('all_jobs.json')) st = r.status(); });
+    const res = await page.goto('https://insider.geektime.co.il/jobs/', { waitUntil: 'domcontentloaded', timeout: 60000 });
+    // a bot check ("Just a moment…") usually clears by itself after a few seconds
+    for (let i = 0; i < 4 && BLOCKED_RX.test(await page.title().catch(() => '')); i++) await page.waitForTimeout(8000);
     await page.waitForTimeout(3000);
-    return await page.evaluate(async u => { const r = await fetch(u); return r.ok ? r.json() : null; }, GK_URL);
+    const d = await page.evaluate(async u => { try { const r = await fetch(u); return r.ok ? r.json() : 'HTTP ' + r.status; } catch (e) { return String(e); } }, GK_URL);
+    if (!Array.isArray(d)) console.log(`geektime in the browser: page HTTP ${res && res.status()}, title "${(await page.title().catch(() => '')).slice(0, 60)}", json ${st || '-'} / ${String(d).slice(0, 60)}`);
+    return Array.isArray(d) ? d : null;
   } finally { await browser.close(); }
 }
 async function scanGeektime() {
