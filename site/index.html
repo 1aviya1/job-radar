@@ -24,6 +24,7 @@ h1{margin:0;font-size:clamp(30px,6vw,46px);line-height:1.05;font-weight:800;text
 .stats{display:flex;flex-wrap:wrap;gap:10px}
 .stat{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;min-width:96px}
 .stat b{display:block;font-size:28px;line-height:1;font-weight:800}.stat span{font-size:13px;opacity:.85}
+.statl{color:inherit;text-decoration:none;border:1px solid rgba(255,255,255,.25)}.statl:hover{background:rgba(255,255,255,.2)}.statl:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .scanb{align-self:stretch;min-height:44px;border:1px solid rgba(255,255,255,.45);background:rgba(255,255,255,.1);color:#fff;border-radius:12px;padding:10px 16px;font:700 15px Heebo,sans-serif;cursor:pointer}
 .scanb:hover{background:rgba(255,255,255,.2)}.scanb:focus-visible{outline:3px solid var(--coral);outline-offset:2px}.scanb:disabled{opacity:.7;cursor:default}
 .tabs{display:flex;gap:6px;overflow-x:auto;padding:14px max(5vw,16px) 0;max-width:880px;margin:0 auto}
@@ -125,7 +126,7 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vert
     <div class="stat"><b id="sTop">–</b><span>מומלצות היום</span></div>
     <div class="stat"><b id="sNew">–</b><span>חדשות (36 שעות)</span></div>
     <div class="stat"><b id="sAll">–</b><span>כל המשרות</span></div>
-    <div class="stat"><b id="sSrc">–</b><span>אתרי חברות תקינים</span></div>
+    <a class="stat statl" href="https://1aviya1.github.io/job-radar/status.html" target="_blank" rel="noopener" title="סטטוס סריקה"><b id="sSrc">–</b><span>אתרי חברות תקינים ↗</span></a>
     <button type="button" id="scanBtn" class="scanb" style="display:none">🔄 סריקה עכשיו</button>
   </div>
 </div></header>

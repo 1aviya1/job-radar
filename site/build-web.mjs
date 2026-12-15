@@ -69,3 +69,6 @@ window.JR_FIREBASE = null;
 console.log('built docs/ (', s.length, 'bytes page,', (all.jobs || []).length, 'jobs )');
 // referral networks (Ofir's bot, SeekRefer) — refreshed by every scan
 try { fs.copyFileSync(here('../data/referrals.json'), here('../docs/referrals.json')); } catch (e) { }
+// scan status page (linked from the "company sites read OK" counter on both sites)
+try { fs.copyFileSync(here('../data/status.json'), here('../docs/status.json')); } catch (e) { }
+fs.copyFileSync(here('./status.html'), here('../docs/status.html'));

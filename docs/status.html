@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Job Radar – scan status</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f4ef,#121513);--card:light-dark(#fff,#1c201d);--ink:light-dark(#14211c,#e9efe9);--mute:light-dark(#5e6b64,#9aa69f);--line:light-dark(#e2e4dc,#2c322e);--green:#00463c;--coral:#c8371e;--amber:#a86a00}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Heebo,system-ui,sans-serif}
+header{background:var(--green);color:#fff;padding:22px max(5vw,16px)}header h1{margin:0;font-size:30px;line-height:1.1}header p{margin:6px 0 0;opacity:.85}
+.k{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.k div{background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;min-width:110px}.k b{display:block;font-size:26px;line-height:1}.k span{font-size:13px;opacity:.85}
+main{max-width:980px;margin:0 auto;padding:16px max(5vw,16px) 40px}
+input{width:100%;font:16px Heebo,sans-serif;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);min-height:44px}
+h2{font-size:20px;margin:26px 0 4px}h2 i{font-style:normal;font-size:14px;color:var(--mute);font-weight:500}.why{color:var(--mute);margin:0 0 10px;font-size:15px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:6px 0}summary{cursor:pointer;padding:10px 14px;min-height:44px;display:flex;gap:10px;align-items:center;font-weight:500}
+summary b{margin-inline-start:auto;font-size:13px;color:var(--mute);font-weight:500}details p{margin:0;padding:0 14px 12px;font-size:14px;color:var(--mute);overflow-wrap:anywhere}
+.dot{width:10px;height:10px;border-radius:50%;flex:none;background:var(--coral)}.z .dot{background:var(--amber)}
+a{color:inherit}
+</style>
+</head>
+<body>
+<header><h1>Scan status</h1><p id="at">Loading…</p><div class="k" id="k"></div></header>
+<main>
+<input id="q" placeholder="Search a company" aria-label="Search a company">
+<div id="out"></div>
+<p class="why" style="margin-top:28px"><a href="./">← Back to Job Radar</a></p>
+</main>
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// failure reasons, from the scanner's error text
+const CAT=[
+ ['blocked','Blocks automated access','The careers site refuses requests from GitHub\'s servers or shows a bot check. Their jobs may still arrive through techmap or LinkedIn.',/blocks automated|403|forbidden|blocked|captcha|security rule|just a moment|access denied|429/i],
+ ['nosrc','No careers page or hiring system found','The scanner could not find where the company lists jobs. A careers link added by hand usually fixes it.',/source not found|no ats|not found|404/i],
+ ['nolist','Careers page has no list the scanner can read','A search portal, a page that only collects CVs, or a list behind a different page.',/no job list|cv|portal|no open positions/i],
+ ['moved','Hiring system account closed or moved','The company left the hiring system the scanner knew (for example an old Comeet token).',/no token|deactivated|moved/i],
+ ['down','Site down, timeout or network error','Usually temporary.',/time(d)? ?out|ENOTFOUND|ECONN|fetch failed|certificate|HTTP 5\d\d/i],
+ ['other','Other errors','',/./]];
+let D=null;
+fetch('status.json?'+Date.now()).then(r=>r.json()).then(d=>{D=d;draw()}).catch(()=>{document.getElementById('at').textContent='Could not load status.json.'});
+function draw(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const cs=Object.values(D.companies||{}).filter(c=>!q||c.n.toLowerCase().includes(q));
+  const bad=cs.filter(c=>!c.ok),zero=cs.filter(c=>c.ok&&!c.total);
+  document.getElementById('at').textContent='Last scan: '+new Date(D.at).toLocaleString('en-GB',{dateStyle:'medium',timeStyle:'short'})+' · '+Math.round((D.seconds||0)/60)+' min';
+  const all=Object.values(D.companies||{});
+  document.getElementById('k').innerHTML=[[D.ok+'/'+D.total,'company sites read OK'],[all.filter(c=>!c.ok).length,'failed'],[all.filter(c=>c.ok&&!c.total).length,'read OK, 0 jobs'],[all.reduce((n,c)=>n+(c.il||0),0),'Israeli jobs from company sites']].map(([b,s])=>'<div><b>'+esc(b)+'</b><span>'+esc(s)+'</span></div>').join('');
+  const g={};for(const c of bad){const k=(CAT.find(x=>x[3].test(c.err||''))||CAT[5])[0];(g[k]=g[k]||[]).push(c)}
+  const item=(c,z)=>'<details class="'+(z?'z':'')+'"><summary><span class="dot"></span>'+esc(c.n)+'<b>'+esc(c.src||'no source')+'</b></summary><p>'+esc(z===2?'The careers page showed no openings when read in a browser.':z?'The hiring system answered with no jobs at all. If the company is hiring, it has probably moved to another system: the scanner searches again once a week.':c.err||'')+'</p></details>';
+  let h='';
+  for(const [k,t,w] of CAT)if((g[k]||[]).length)h+='<h2>'+esc(t)+' <i>'+g[k].length+'</i></h2>'+(w?'<p class="why">'+esc(w)+'</p>':'')+g[k].sort((a,b)=>a.n.localeCompare(b.n)).map(c=>item(c)).join('');
+  const zs=zero.filter(c=>!/^pg:/.test(c.src||'')),zp=zero.filter(c=>/^pg:/.test(c.src||''));
+  if(zs.length)h+='<h2>Hiring system lists no jobs <i>'+zs.length+'</i></h2><p class="why">Read without errors, but the system returned nothing. For a company that is hiring this usually means a stale source.</p>'+zs.sort((a,b)=>a.n.localeCompare(b.n)).map(c=>item(c,1)).join('');
+  if(zp.length)h+='<h2>Careers page lists no jobs <i>'+zp.length+'</i></h2><p class="why">The careers page was read in a browser and showed no openings. Often true (CV-only pages), sometimes a page the reader does not understand.</p>'+zp.sort((a,b)=>a.n.localeCompare(b.n)).map(c=>item(c,2)).join('');
+  document.getElementById('out').innerHTML=h||'<p class="why">Nothing to show.</p>';
+}
+document.getElementById('q').addEventListener('input',()=>D&&draw());
+}
+</script>
+</body>
+</html>
