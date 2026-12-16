@@ -674,7 +674,7 @@ function row(j){
   if(kn.length)banner+='<div class="know">👥 '+(kn.length>1?'בקהילה: '+kn.length+' אנשים שעובדים ב-'+esc(j.c):'בקהילה: מישהו שעובד ב-'+esc(j.c))+' — '+kn.slice(0,3).map(m=>{const u=safeUrl(m.u);return (u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(m.n)+'</a>':esc(m.n))+(m.t?' ('+esc(m.t)+')':'')}).join(' · ')+(kn.length>3?' · ועוד '+(kn.length-3):'')+'</div>';
   if(ofirAt(j))banner+='<div class="know">🤝 <a href="'+OFIR_URL+'" target="_blank" rel="noopener">אופיר בוט</a>: יש ממליצים ב-'+esc(j.c)+'</div>';
   if(srAt(j))banner+='<div class="know">🔗 <a href="'+SR_URL+'" target="_blank" rel="noopener">SeekRefer</a>: יש מפנה ב-'+esc(j.c)+'</div>';
-  const chips=(j.src==='linkedin'?'<span class="chip li" title="LinkedIn">LinkedIn</span>':'')+(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
+  const chips=(j.src==='linkedin'||/linkedin\.com\//i.test(j.u||'')?'<span class="chip li" title="LinkedIn">LinkedIn</span>':'')+(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
   const A=MARKS.applied||{},H=MARKS.hidden||{},FB=MARKS.fb||{};
   return '<article class="job" data-id="'+esc(j.id)+'">'+
     '<h3>'+esc(j.t)+'</h3><div class="fit '+cls+'" title="'+(f?esc(f.by):'אין עדיין ציון')+'">'+(f?(f.quick?'<small>≈</small>':'')+esc(f.score):'—')+'</div>'+
