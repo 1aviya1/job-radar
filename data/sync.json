@@ -1,17 +1,11 @@
 {
- "at": "2026-12-15T18:55:28.397Z",
- "count": 155,
+ "at": "2026-12-16T01:30:41.835Z",
+ "count": 176,
  "status": {
-  "ok": 743,
+  "ok": 757,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261201142023",
-   "add": [],
-   "gone": [],
-   "best": []
-  },
   {
    "run": "20261202023942",
    "add": [
@@ -2524,6 +2518,257 @@
     "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
    ],
    "best": []
+  },
+  {
+   "run": "20261216013041",
+   "add": [
+    {
+     "id": "52776098-6c07-4ff5-8d95-dcc5d29f54f2",
+     "t": "Revenue Operations Business Partner, Marketing",
+     "c": "HiBob",
+     "l": "IL",
+     "w": "il",
+     "u": "https://hibob-fa0ad69d0cb34a.careers.hibob.com/jobs/52776098-6c07-4ff5-8d95-dcc5d29f54f2",
+     "f": 1797384641835,
+     "k": [
+      "Cross-functional",
+      "Planning",
+      "Dashboards / reporting",
+      "AI / GenAI",
+      "Automation",
+      "Data analysis",
+      "Go-to-market",
+      "Marketing"
+     ]
+    },
+    {
+     "id": "tm:li/4489452409",
+     "t": "Engineering Program Manager",
+     "c": "Xsight Labs",
+     "l": "Givatayim, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4489452409/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4464367581",
+     "t": "Security Program Manager, DC Security",
+     "c": "Amazon Web Services (AWS)",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4464367581/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4498721703",
+     "t": "Technology Program Manager",
+     "c": "Log-On Software",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4498721703/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4499972029",
+     "t": "מנהל/ת פרויקטי סייבר",
+     "c": "abra",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4499972029/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4492346857",
+     "t": "Project Manager",
+     "c": "LTS Device Technologies",
+     "l": "Netanya, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4492346857/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4500716472",
+     "t": "Healthcare IT & AI Project Manager - 246513",
+     "c": "Experis Israel",
+     "l": "Bnei Brak, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4500716472/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4497950428",
+     "t": "Technical Project Manager (three- five Years Experience) - 241794",
+     "c": "Experis Israel",
+     "l": "Rosh HaAyin, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4497950428/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501771412",
+     "t": "Project Manager – Digital, OTT & CDN",
+     "c": "Reshet 13 Media Group",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501771412/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4499593909",
+     "t": "Project Manager Contact Center (10251)",
+     "c": "Bynet Data Communications",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4499593909/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501760665",
+     "t": "Technical Project Manager",
+     "c": "comblack",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501760665/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501762676",
+     "t": "Finance Project Manager",
+     "c": "Deloitte",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501762676/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501941041",
+     "t": "Delivery Manager",
+     "c": "Ness Technologies | נס טכנולוגיות",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501941041/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4484263888",
+     "t": "Solutions Delivery Manager (ERP)",
+     "c": "Zip",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4484263888/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4500814606",
+     "t": "Infrastructure Project Manager",
+     "c": "Kyndryl",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4500814606/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501960572",
+     "t": "GIS Project Manager (38389)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501960572/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501809124",
+     "t": "Program Manager",
+     "c": "Elsight",
+     "l": "Ramat Gan, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501809124/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4499904214",
+     "t": "Technical Project Manager",
+     "c": "Gotfriends",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4499904214/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4499325518",
+     "t": "Supply Chain Operations Manager",
+     "c": "Jobgether",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4499325518/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501958648",
+     "t": "WEB Project Manager (37773)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501958648/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:li/4501770985",
+     "t": "24630 - Senior Technology Project Manager - AI & Data Solutions (Public Sector)",
+     "c": "QualityAI",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501770985/",
+     "f": 1797298241835
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "f": 1797360928397,
+     "was": "563431015246211"
+    }
+   ],
+   "gone": [
+    "563431015246211"
+   ],
+   "best": [
+    {
+     "id": "tm:li/4489452409",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4464367581",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4498721703",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4501809124",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4497950428",
+     "q": 80
+    },
+    {
+     "id": "tm:li/4501760665",
+     "q": 80
+    },
+    {
+     "id": "tm:li/4499904214",
+     "q": 80
+    },
+    {
+     "id": "tm:li/4501941041",
+     "q": 72
+    }
+   ]
   }
  ]
 }
