@@ -593,7 +593,7 @@ function view(){
   const open=j=>!H[j.id]&&!A[j.id]&&!fbHid(j)&&!(appFor(j)||{}).same;
   const ms=+$('minS').value||0,okS=j=>!ms||(fitOf(j)||{}).score>=ms;
   const topIds=new Map(((DIGEST&&DIGEST.items)||[]).map(x=>[x.id,x]));
-  return {top:!OWNER?base.filter(j=>open(j)&&quickFit(j).score>=72).sort((a,b)=>quickFit(b).score-quickFit(a).score||b.f-a.f).slice(0,15):(()=>{const d=base.filter(j=>topIds.has(j.id)&&!H[j.id]&&!A[j.id]).sort((a,b)=>(topIds.get(b.id).fit||0)-(topIds.get(a.id).fit||0));
+  return {top:!OWNER?base.filter(j=>open(j)&&quickFit(j).score>=72).sort((a,b)=>quickFit(b).score-quickFit(a).score||b.f-a.f).slice(0,15):(()=>{const d=base.filter(j=>topIds.has(j.id)&&!H[j.id]&&!A[j.id]&&!(appFor(j)||{}).same).sort((a,b)=>(topIds.get(b.id).fit||0)-(topIds.get(a.id).fit||0));
       // plus good matches from the last 14 days that the morning summary did not score (it scores at most 8 new jobs a day)
       const q=base.filter(j=>!topIds.has(j.id)&&open(j)&&Date.now()-j.f<14*864e5&&quickFit(j).score>=72).sort((a,b)=>quickFit(b).score-quickFit(a).score||b.f-a.f);return d.concat(q).slice(0,25)})(),
     new:srt(base.filter(j=>isNew(j)&&open(j)&&okS(j))),all:srt(base.filter(j=>open(j)&&okS(j))),applied:base.filter(j=>A[j.id]||(appFor(j)||{}).same),hidden:base.filter(j=>H[j.id]||fbHid(j))};
