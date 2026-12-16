@@ -45,7 +45,7 @@ main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 .fit.mid{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}.fit.low{background:var(--line);color:var(--mute)}.fit.none{font-size:13px;font-weight:500}.fit small{font-size:13px;font-weight:500;opacity:.7}
 .chips{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
 .chip{font-size:13px;border-radius:8px;padding:3px 8px;background:var(--lime);color:var(--lime-ink)}
-.chip.new{background:#1a7f37;color:#fff}.chip.miss{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}
+.chip.new{background:#1a7f37;color:#fff}.chip.li{background:#0a66c2;color:#fff;font-weight:600}.chip.miss{background:light-dark(#fff3cd,#3a3214);color:light-dark(#6b4e00,#f3d98a)}
 .why{grid-column:1/-1;font-size:14px;margin-top:6px;line-height:1.45}
 .app{grid-column:1/-1;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:500;background:var(--coral-bg);color:light-dark(#8a2a1b,#ffb4a6);border-inline-start:4px solid var(--coral)}
 .app.ok{background:var(--lime);color:var(--lime-ink);border-color:#1a7f37}
@@ -674,7 +674,7 @@ function row(j){
   if(kn.length)banner+='<div class="know">👥 '+(kn.length>1?'בקהילה: '+kn.length+' אנשים שעובדים ב-'+esc(j.c):'בקהילה: מישהו שעובד ב-'+esc(j.c))+' — '+kn.slice(0,3).map(m=>{const u=safeUrl(m.u);return (u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(m.n)+'</a>':esc(m.n))+(m.t?' ('+esc(m.t)+')':'')}).join(' · ')+(kn.length>3?' · ועוד '+(kn.length-3):'')+'</div>';
   if(ofirAt(j))banner+='<div class="know">🤝 <a href="'+OFIR_URL+'" target="_blank" rel="noopener">אופיר בוט</a>: יש ממליצים ב-'+esc(j.c)+'</div>';
   if(srAt(j))banner+='<div class="know">🔗 <a href="'+SR_URL+'" target="_blank" rel="noopener">SeekRefer</a>: יש מפנה ב-'+esc(j.c)+'</div>';
-  const chips=(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
+  const chips=(j.src==='linkedin'?'<span class="chip li" title="LinkedIn">LinkedIn</span>':'')+(isNew(j)?'<span class="chip new">חדשה</span>':'')+(j.k||[]).slice(0,6).map(k=>'<span class="chip">'+esc(k)+'</span>').join('')+(j.y?'<span class="chip miss">'+esc(j.y)+'+ שנים</span>':'');
   const A=MARKS.applied||{},H=MARKS.hidden||{},FB=MARKS.fb||{};
   return '<article class="job" data-id="'+esc(j.id)+'">'+
     '<h3>'+esc(j.t)+'</h3><div class="fit '+cls+'" title="'+(f?esc(f.by):'אין עדיין ציון')+'">'+(f?(f.quick?'<small>≈</small>':'')+esc(f.score):'—')+'</div>'+
