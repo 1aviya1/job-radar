@@ -1,105 +1,6 @@
 {
  "runs": [
   {
-   "run": "20261202023942",
-   "at": "2026-12-02T02:39:42.881Z",
-   "added": [
-    {
-     "id": "/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
-     "t": "Non-Technical Project / Program Manager IV",
-     "c": "Applied Materials",
-     "l": "Santa Clara,CA | Hsinchu,TWN | Bundang,KOR | Tokyo,JPN | Chandler,AZ | Austin,TX | Rehovot,ISR | United States of Americ",
-     "w": "center",
-     "u": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Non-Technical-Project---Program-Manager-IV_R2631925-1",
-     "p": "2026-12-01",
-     "f": 1796179182881,
-     "k": [
-      "Planning",
-      "Risk management",
-      "Stakeholders",
-      "Resource management",
-      "Executive communication",
-      "Project management",
-      "Customer facing",
-      "Requirements",
-      "Dashboards / reporting",
-      "Power BI / Tableau",
-      "SAP / ERP",
-      "AI / GenAI",
-      "Data analysis",
-      "Embedded / hardware",
-      "Semiconductors",
-      "Sales",
-      "Operations",
-      "HR / recruiting",
-      "Legal / compliance",
-      "Defense",
-      "Engineering degree",
-      "Global environment"
-     ],
-     "y": 0,
-     "src": "wd"
-    },
-    {
-     "id": "drsrada.com/careers#technical-manager-programs",
-     "t": "Technical Manager Programs",
-     "c": "DRS RADA Technologies",
-     "l": "Technical Manager Programs Netanya",
-     "w": "center",
-     "u": "https://www.drsrada.com/careers",
-     "p": "",
-     "f": 1796179182881,
-     "k": [],
-     "y": 0,
-     "src": "pg"
-    },
-    {
-     "id": "hiskysat.com/about/careers/technical-project-manager/#technical-project-manager",
-     "t": "Technical Project Manager",
-     "c": "hiSky SCS",
-     "l": "01 Sales Director - Military & Defense - Israel ↗ 02 Antenna Designer ↗ 03 Technical Project Manager ↗",
-     "w": "il",
-     "u": "https://hiskysat.com/about/careers/technical-project-manager/",
-     "p": "",
-     "f": 1795509978957,
-     "k": [
-      "Sales",
-      "Defense"
-     ],
-     "y": 0,
-     "src": "pg",
-     "was": "hiskysat.com/about/careers/technical-project-manager#technical-project-manager"
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
-     "t": "Operation Manager, Content Moderation",
-     "c": "Fiverr",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
-     "p": "2026-11-09",
-     "f": 1795507081242,
-     "src": "techmap"
-    },
-    {
-     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "t": "Program Manager",
-     "c": "Fetcherr",
-     "l": "נתניה",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "p": "2026-12-01",
-     "f": 1796106570000,
-     "src": "techmap",
-     "was": "25.57A"
-    }
-   ],
-   "removed": [
-    "25.57A",
-    "hiskysat.com/about/careers/technical-project-manager#technical-project-manager"
-   ]
-  },
-  {
    "run": "20261203025207",
    "at": "2026-12-03T02:52:07.063Z",
    "added": [
@@ -3502,6 +3403,201 @@
    ],
    "removed": [
     "563431015246211"
+   ]
+  },
+  {
+   "run": "20261217012355",
+   "at": "2026-12-17T01:23:55.649Z",
+   "added": [
+    {
+     "id": "1970393557054001",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations | Israel, Tel Aviv, Herzliya | Israel, Tel Aviv, Tel Aviv | IL | Herzliya",
+     "w": "center",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+     "p": "2026-11-10T16:09:02.000Z",
+     "f": 1795507081242,
+     "src": "ef",
+     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Engineer--Tools--Automation-and-AI_JR2026683",
+     "t": "Senior SW Engineer for Tools and AI Automation, Program Management",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam | Israel, Raanana | Israel, Tel Aviv | Israel",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Engineer--Tools--Automation-and-AI_JR2026683",
+     "p": "2026-12-16",
+     "f": 1797470635649,
+     "k": [
+      "SDLC",
+      "Dependencies",
+      "Risk management",
+      "Process improvement",
+      "Release management",
+      "Delivery management",
+      "Program management",
+      "Implementation",
+      "Requirements",
+      "Jira",
+      "Dashboards / reporting",
+      "AI / GenAI",
+      "Automation",
+      "Data analysis",
+      "SQL",
+      "Python",
+      "JavaScript / TypeScript",
+      "Backend",
+      "QA / testing",
+      "Architecture",
+      "Networking",
+      "Operations",
+      "Automotive",
+      "Engineering degree",
+      "Computer science"
+     ],
+     "y": 0,
+     "src": "wd"
+    },
+    {
+     "id": "63.079",
+     "t": "Project Manager",
+     "c": "Buildots",
+     "l": "Tel-Aviv | Tel-Aviv | Israel",
+     "w": "center",
+     "u": "https://buildots.com/careers/63.079/",
+     "p": "2026-12-16T15:37:02Z",
+     "f": 1797470635649,
+     "k": [
+      "Cross-functional",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Resource management",
+      "Process improvement",
+      "Project management",
+      "Customer facing",
+      "Implementation",
+      "Requirements",
+      "Jira",
+      "AI / GenAI",
+      "Machine learning",
+      "Automation",
+      "Data analysis",
+      "Customer success",
+      "Operations",
+      "HR / recruiting",
+      "Engineering degree",
+      "Industrial engineering",
+      "Global environment",
+      "Startup",
+      "English",
+      "Hebrew"
+     ],
+     "y": 5,
+     "src": "cma"
+    },
+    {
+     "id": "25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "Netanya | Netanya | Israel",
+     "w": "center",
+     "u": "https://www.fetcherr.io/careers/position-25_57a",
+     "p": "2026-12-16T09:52:46Z",
+     "f": 1797470635649,
+     "k": [
+      "Agile / Scrum",
+      "SDLC",
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "KPIs / metrics",
+      "Process improvement",
+      "Delivery management",
+      "Customer facing",
+      "Coaching / mentoring",
+      "Jira",
+      "Confluence",
+      "AI / GenAI",
+      "Data analysis",
+      "Architecture",
+      "Sales",
+      "Customer success",
+      "Finance",
+      "Engineering degree",
+      "Computer science",
+      "Global environment",
+      "English",
+      "Hebrew"
+     ],
+     "y": 5,
+     "src": "cm"
+    },
+    {
+     "id": "tm:li/4502305370",
+     "t": "Program Manager, Technical Partner Feeds and Operations, Waze and Geo",
+     "c": "Google",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4502305370/",
+     "p": "2026-12-16",
+     "f": 1797470635649,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4494424311",
+     "t": "Senior Technical Program Manager - API Security - TLV",
+     "c": "Akamai Technologies",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4494424311/",
+     "p": "2026-12-16",
+     "f": 1797470635649,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4503091360",
+     "t": "Program Manager – Integrated Systems",
+     "c": "Plasan",
+     "l": "Sasa, North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4503091360/",
+     "p": "2026-12-16",
+     "f": 1797470635649,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4501106507",
+     "t": "SAP Delivery Manager לארגון גלובלי באזור המרכז",
+     "c": "Jobist",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501106507/",
+     "p": "2026-12-16",
+     "f": 1797470635649,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-program-manager-at-hibob-4491575040",
+     "t": "Technical Program Manager",
+     "c": "HiBob",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/technical-program-manager-at-hibob-4491575040",
+     "p": "2026-11-17",
+     "f": 1794921190834,
+     "src": "techmap",
+     "was": "54598811-7807-4f0e-bfdd-0c0e7ed4d253"
+    }
+   ],
+   "removed": [
+    "5F.27C",
+    "25.C6B",
+    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+    "54598811-7807-4f0e-bfdd-0c0e7ed4d253",
+    "abad479b-d0e5-45b9-b217-ad596fc6aedb"
    ]
   }
  ]
