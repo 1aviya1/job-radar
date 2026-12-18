@@ -1,116 +1,11 @@
 {
- "at": "2026-12-17T01:23:55.649Z",
- "count": 179,
+ "at": "2026-12-18T01:22:18.422Z",
+ "count": 183,
  "status": {
-  "ok": 734,
+  "ok": 755,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261203025207",
-   "add": [
-    {
-     "id": "25.57A",
-     "t": "Program Manager",
-     "c": "Fetcherr",
-     "l": "Netanya",
-     "w": "center",
-     "u": "https://www.fetcherr.io/careers/position-25_57a",
-     "f": 1795507081242,
-     "k": [
-      "Agile / Scrum",
-      "SDLC",
-      "Cross-functional",
-      "Dependencies",
-      "Risk management",
-      "KPIs / metrics",
-      "Process improvement",
-      "Delivery management"
-     ],
-     "y": 4,
-     "was": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A"
-    },
-    {
-     "id": "7E.57B",
-     "t": "Customer Project Manager",
-     "c": "LiveU",
-     "l": "Israel",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/liveu/90.00C/customer-project-manager/7E.57B",
-     "f": 1796266327063,
-     "k": [
-      "Planning",
-      "Risk management",
-      "Budget",
-      "Executive communication",
-      "Project management",
-      "Customer facing",
-      "Implementation",
-      "Jira"
-     ],
-     "y": 3
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/risk-and-compliance-operations-manager-at-nayax-4497607563",
-     "t": "Risk and Compliance Operations Manager",
-     "c": "Nayax",
-     "l": "הרצליה",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/risk-and-compliance-operations-manager-at-nayax-4497607563",
-     "f": 1796266327063
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/engineering-project-manager-at-cisco-4457897595",
-     "t": "Engineering Project Manager",
-     "c": "Cisco Systems",
-     "l": "נתניה",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-at-cisco-4457897595",
-     "f": 1795507081242,
-     "was": "tm:linkedin.com/jobs/view/engineering-project-manager-at-cisco-4458100601"
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/sales-operations-manager-at-elsight-4496645220",
-     "t": "Sales Operations Manager",
-     "c": "ElSight",
-     "l": "גבעתיים",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/sales-operations-manager-at-elsight-4496645220",
-     "f": 1796266327063
-    }
-   ],
-   "gone": [
-    "tm:linkedin.com/jobs/view/customer-delivery-manager-at-rapyd-4460061823",
-    "recruiting.paylocity.com/Recruiting/Jobs/Details/4636478#technical-project-manager",
-    "tm:linkedin.com/jobs/view/project-infrastructure-operations-manager-at-iai-israel-aerospace-industries-4492383719",
-    "tm:linkedin.com/jobs/view/technical-release-manager-cortex-content-at-palo-alto-networks-4472171070",
-    "tm:linkedin.com/jobs/view/operation-manager-content-moderation-at-fiverr-4462678342",
-    "tm:linkedin.com/jobs/view/marketing-operations-manager-at-connecteam-4480976201",
-    "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-    "tm:comeet.com/jobs/exodigo/89.005/senior-product-manager---field-operations/4E.F66",
-    "tm:linkedin.com/jobs/view/senior-program-manager-temporary-at-dream-4484198840",
-    "tm:linkedin.com/jobs/view/director-release-management-technical-programs-at-weka-4481231200",
-    "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4494796462",
-    "tm:linkedin.com/jobs/view/project-manager-at-iai-israel-aerospace-industries-4492679984",
-    "tm:linkedin.com/jobs/view/technical-project-manager-at-linnovate-4493626981",
-    "tm:linkedin.com/jobs/view/antenna-project-manager-at-iai-israel-aerospace-industries-4492602138",
-    "tm:linkedin.com/jobs/view/airborne-weapons-project-manager-at-iai-israel-aerospace-industries-4492382833",
-    "tm:linkedin.com/jobs/view/project-manager-at-imco-industries-ltd-4493737529",
-    "tm:linkedin.com/jobs/view/airborne-systems-development-project-manager-at-iai-israel-aerospace-industries-4492378992",
-    "tm:linkedin.com/jobs/view/engineering-project-manager-at-cisco-4458100601",
-    "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
-    "tm:linkedin.com/jobs/view/project-management-team-leader-at-drs-rada-technologies-4491715845",
-    "tm:linkedin.com/jobs/view/release-manager-at-nvidia-4449798951",
-    "tm:linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4492600137",
-    "tm:linkedin.com/jobs/view/customer-support-operations-manager-at-kendago-4494906664"
-   ],
-   "best": [
-    {
-     "id": "7E.57B",
-     "q": 72
-    }
-   ]
-  },
   {
    "run": "20261203131544",
    "add": [
@@ -2844,6 +2739,240 @@
     {
      "id": "tm:li/4502305370",
      "q": 62
+    }
+   ]
+  },
+  {
+   "run": "20261218012218",
+   "add": [
+    {
+     "id": "8487383",
+     "t": "Technical Salesforce Project Manager, Temporary",
+     "c": "Payoneer",
+     "l": "Herzliya, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.payoneer.com/careers/position/8487383/?gh_jid=8487383",
+     "f": 1797556938422,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Stakeholders",
+      "Vendor management",
+      "Customer facing",
+      "Implementation",
+      "Requirements"
+     ],
+     "y": 4
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Technical-Program-Manager--Tools--Automation-and-AI_JR2031248",
+     "t": "Senior Technical Program Manager, Tools, Automation and AI",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Technical-Program-Manager--Tools--Automation-and-AI_JR2031248",
+     "f": 1797556938422,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Stakeholders",
+      "Executive communication",
+      "Program management",
+      "Customer facing",
+      "Implementation",
+      "Requirements"
+     ]
+    },
+    {
+     "id": "careers.remitly.com/job/24326848/senior-program-manager-ai-operations-mandaluyong-city-ph/#senior-program-manager-ai-operations-",
+     "t": "Senior Program Manager (AI Operations)",
+     "c": "Remitly",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://careers.remitly.com/job/24326848/senior-program-manager-ai-operations-mandaluyong-city-ph/",
+     "f": 1797556938422,
+     "k": [
+      "AI / GenAI",
+      "Finance",
+      "Operations"
+     ]
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/program-manager-%E2%80%93-integrated-systems-at-plasan-4503091360",
+     "t": "Program Manager – Integrated Systems",
+     "c": "Plasan",
+     "l": "סאסא",
+     "w": "il",
+     "u": "https://il.linkedin.com/jobs/view/program-manager-%E2%80%93-integrated-systems-at-plasan-4503091360",
+     "f": 1797470635649,
+     "was": "tm:li/4503091360"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311",
+     "t": "Senior Technical Program Manager - API Security - TLV",
+     "c": "Akamai Technologies",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311",
+     "f": 1797470635649,
+     "was": "tm:li/4494424311"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/pmo-at-drs-rada-technologies-4503095175",
+     "t": "PMO",
+     "c": "DRS RADA Technologies",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/pmo-at-drs-rada-technologies-4503095175",
+     "f": 1797556938422
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441085590",
+     "t": "Senior Technical Operations Engineer",
+     "c": "Oracle",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441085590",
+     "f": 1796607848325,
+     "was": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4444277385"
+    },
+    {
+     "id": "tm:li/4485515259",
+     "t": "Tech Program Manager",
+     "c": "KLA",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4485515259/",
+     "f": 1797556938422
+    },
+    {
+     "id": "tm:li/4503757226",
+     "t": "Program Manager",
+     "c": "SuperCom (NASDAQ: SPCB)",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503757226/",
+     "f": 1797556938422
+    },
+    {
+     "id": "tm:li/4503456358",
+     "t": "Technical Delivery Manager",
+     "c": "Compie Technologies",
+     "l": "Modiin-Maccabim-Reut, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503456358/",
+     "f": 1797556938422
+    },
+    {
+     "id": "tm:li/4501682886",
+     "t": "Project Manager",
+     "c": "iMDsoft",
+     "l": "Raanana, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501682886/",
+     "f": 1797556938422
+    },
+    {
+     "id": "tm:li/4491575040",
+     "t": "Technical Program Manager",
+     "c": "HiBob",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4491575040/",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/technical-program-manager-at-hibob-4491575040"
+    },
+    {
+     "id": "tm:li/4500418938",
+     "t": "Delivery Manager - Swine",
+     "c": "MSD",
+     "l": "Netanya, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4500418938/",
+     "f": 1797357372393,
+     "was": "tm:linkedin.com/jobs/view/delivery-manager-swine-at-msd-4500418938"
+    },
+    {
+     "id": "tm:li/4500423508",
+     "t": "Delivery Manager - Dairy Monitoring",
+     "c": "MSD",
+     "l": "Netanya, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4500423508/",
+     "f": 1797357372393,
+     "was": "tm:linkedin.com/jobs/view/delivery-manager-dairy-monitoring-at-msd-4500423508"
+    },
+    {
+     "id": "tm:li/4483051025",
+     "t": "Senior Field Operations Manager EMEA",
+     "c": "Cato Networks",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4483051025/",
+     "f": 1793265376000,
+     "was": "5015580101"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/strategic-programs-manager-at-cato-networks-4493037574",
+     "t": "Strategic Programs Manager",
+     "c": "Cato Networks",
+     "l": "בני ברק",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/strategic-programs-manager-at-cato-networks-4493037574",
+     "f": 1795525865000,
+     "was": "5042664101"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "f": 1797470635649,
+     "was": "1970393557054001"
+    }
+   ],
+   "gone": [
+    "1970393557054001",
+    "tm:li/4494424311",
+    "tm:li/4503091360",
+    "tm:linkedin.com/jobs/view/office-admin-operations-manager-at-chamelio-4489744233",
+    "tm:linkedin.com/jobs/view/delivery-manager-swine-at-msd-4500418938",
+    "tm:linkedin.com/jobs/view/delivery-manager-dairy-monitoring-at-msd-4500423508",
+    "tm:linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-at-iai-israel-aerospace-industries-44",
+    "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4444277385",
+    "5042664101",
+    "tm:linkedin.com/jobs/view/it-ai-innovation-project-manager-at-teva-pharmaceuticals-4494151661",
+    "tm:linkedin.com/jobs/view/technical-program-manager-at-hibob-4491575040",
+    "tm:linkedin.com/jobs/view/project-manager-at-silicom-ltd-connectivity-solutions-4489382418",
+    "5015580101"
+   ],
+   "best": [
+    {
+     "id": "/job/Israel-Yokneam/Senior-Technical-Program-Manager--Tools--Automation-and-AI_JR2031248",
+     "q": 94
+    },
+    {
+     "id": "tm:li/4485515259",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4503757226",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4503456358",
+     "q": 80
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/pmo-at-drs-rada-technologies-4503095175",
+     "q": 72
+    },
+    {
+     "id": "tm:li/4501682886",
+     "q": 66
     }
    ]
   }
