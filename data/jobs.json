@@ -1,7 +1,40 @@
 {
- "at": "2026-12-18T01:22:18.422Z",
+ "at": "2026-12-19T01:21:52.327Z",
  "count": 183,
  "jobs": [
+  {
+   "id": "563431015246211",
+   "t": "Cybersecurity Program Manager",
+   "c": "Amdocs",
+   "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
+   "w": "center",
+   "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+   "p": "2026-11-23T12:34:08.000Z",
+   "f": 1797643312327,
+   "src": "ef"
+  },
+  {
+   "id": "1970393557054001",
+   "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+   "c": "Microsoft",
+   "l": "Israel, Multiple Locations, Multiple Locations | Israel, Tel Aviv, Herzliya | Israel, Tel Aviv, Tel Aviv | IL | Herzliya",
+   "w": "center",
+   "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+   "p": "2026-11-10T16:09:02.000Z",
+   "f": 1797643312327,
+   "src": "ef"
+  },
+  {
+   "id": "64709999",
+   "t": "Ad Operations Manager",
+   "c": "Anzu.io",
+   "l": "Israel | Asia",
+   "w": "il",
+   "u": "https://www.anzu.io/-ad-operations-manager",
+   "p": "2026-01-08T11:31:47.000Z",
+   "f": 1797643312327,
+   "src": "getro"
+  },
   {
    "id": "8487383",
    "t": "Technical Salesforce Project Manager, Temporary",
@@ -42,7 +75,7 @@
    "l": "Israel, Yokneam | Israel, Raanana | Israel, Tel Aviv | Israel",
    "w": "center",
    "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Technical-Program-Manager--Tools--Automation-and-AI_JR2031248",
-   "p": "2026-12-17",
+   "p": "",
    "f": 1797556938422,
    "k": [
     "Agile / Scrum",
@@ -78,23 +111,6 @@
    ],
    "y": 0,
    "src": "wd"
-  },
-  {
-   "id": "careers.remitly.com/job/24326848/senior-program-manager-ai-operations-mandaluyong-city-ph/#senior-program-manager-ai-operations-",
-   "t": "Senior Program Manager (AI Operations)",
-   "c": "Remitly",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://careers.remitly.com/job/24326848/senior-program-manager-ai-operations-mandaluyong-city-ph/",
-   "p": "",
-   "f": 1797556938422,
-   "k": [
-    "AI / GenAI",
-    "Finance",
-    "Operations"
-   ],
-   "y": 0,
-   "src": "pg"
   },
   {
    "id": "tm:linkedin.com/jobs/view/program-manager-%E2%80%93-integrated-systems-at-plasan-4503091360",
@@ -960,8 +976,8 @@
    "c": "Overwolf",
    "l": "Overwolf's lair | Ramat Gan | Israel",
    "w": "center",
-   "u": "https://careers.overwolf.com/career/2A.27B?t=1789469615383",
-   "p": "2026-12-18T00:03:54Z",
+   "u": "https://careers.overwolf.com/career/2A.27B?src=LinkedIn",
+   "p": "2026-12-18T17:14:03Z",
    "f": 1796988138000,
    "k": [
     "Cross-functional",
@@ -1085,7 +1101,7 @@
    "l": "Israel | Ra'anana | Israel",
    "w": "center",
    "u": "https://allcloud.io/careers/co/israel/CD.57E/project-management-operations/all/",
-   "p": "2026-12-17T21:07:29Z",
+   "p": "2026-12-18T11:19:54Z",
    "f": 1796895513000,
    "k": [
     "Cross-functional",
@@ -1292,8 +1308,8 @@
    "c": "Coralogix",
    "l": "Ramat Gan, Israel | Ramat Gan | Israel",
    "w": "center",
-   "u": "https://coralogix.com/careers/co/ramat-gan-israel/43.67B/senior-pmo/all/",
-   "p": "2026-12-17T18:57:53Z",
+   "u": "https://coralogix.com/careers/co/ramat-gan-israel/43.67B/senior-pmo/all/#apply",
+   "p": "2026-12-18T17:27:08Z",
    "f": 1796694201615,
    "k": [
     "Risk management",
@@ -1666,7 +1682,7 @@
    "l": "Tel Aviv, Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://team8.vc/career/team8/team8-stealth-cyber-startup-operations-employee-experience-manager/",
-   "p": "2026-12-17T16:36:30Z",
+   "p": "2026-12-18T23:02:09Z",
    "f": 1796131333000,
    "k": [
     "Planning",
@@ -1697,7 +1713,7 @@
    "l": "Israel | Tel Aviv | Israel",
    "w": "center",
    "u": "https://claroty.com/open-positions/E0.E67",
-   "p": "2026-12-13T06:18:29Z",
+   "p": "2026-12-18T18:19:44Z",
    "f": 1796122760000,
    "k": [
     "Risk management",
@@ -1756,7 +1772,7 @@
    "l": "Holon, Israel | Holon | Israel",
    "w": "center",
    "u": "https://dealhub.io/careers/7a.47c/pmo/",
-   "p": "2026-12-17T22:08:47Z",
+   "p": "2026-12-18T17:27:30Z",
    "f": 1796108887000,
    "k": [
     "SDLC",
@@ -1780,8 +1796,8 @@
    "c": "Global-e",
    "l": "Israel, Petah Tikva | Petah-Tikva | Israel",
    "w": "center",
-   "u": "https://www.global-e.com/en/careers/0b-279/",
-   "p": "2026-12-17T18:02:39Z",
+   "u": "https://www.global-e.com/careers/0b-279/",
+   "p": "2026-12-18T15:15:24Z",
    "f": 1796108869000,
    "k": [
     "Cross-functional",
@@ -1831,7 +1847,7 @@
    "l": "Tel Aviv - Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://www.comeet.com/jobs/port/59.004/program-manager-marketing/FF.476",
-   "p": "2026-12-17T14:22:21Z",
+   "p": "2026-12-18T14:45:58Z",
    "f": 1796105077000,
    "k": [
     "SDLC",
@@ -1868,8 +1884,8 @@
    "c": "Bagira Systems",
    "l": "Modiin, Israel | Modiin | Israel",
    "w": "center",
-   "u": "https://bagirasys.com/careers/co/modiin-israel/23.F61/construction-project-manager/",
-   "p": "2026-12-17T14:05:39Z",
+   "u": "https://bagirasys.com/careers/co/bagira-systems-ltd/23.F61/construction-project-manager/",
+   "p": "2026-12-18T19:47:37Z",
    "f": 1796076734000,
    "k": [
     "Planning",
@@ -2100,8 +2116,8 @@
    "c": "Gett",
    "l": "Tel Aviv, Israel | Tel Aviv | Israel",
    "w": "center",
-   "u": "https://www.gett.com/careers/C8.E6A/?t=1797507012547",
-   "p": "2026-12-17T21:12:20Z",
+   "u": "https://www.gett.com/careers/C8.E6A/",
+   "p": "2026-12-18T09:02:51Z",
    "f": 1795779498000,
    "k": [
     "Agile / Scrum",
@@ -2765,17 +2781,6 @@
    "src": "techmap"
   },
   {
-   "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-   "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-   "c": "Microsoft",
-   "l": "הרצליה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-   "p": "2026-12-02",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
    "id": "tm:linkedin.com/jobs/view/product-operations-manager-at-varonis-4488627578",
    "t": "Product Operations Manager",
    "c": "Varonis Systems",
@@ -2804,17 +2809,6 @@
    "l": "פתח תקווה",
    "w": "center",
    "u": "https://il.linkedin.com/jobs/view/principal-product-strategy-operations-manager-at-payoneer-4493683612",
-   "p": "2026-11-23",
-   "f": 1795507081242,
-   "src": "techmap"
-  },
-  {
-   "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
-   "t": "Cybersecurity Program Manager",
-   "c": "Amdocs",
-   "l": "רעננה",
-   "w": "center",
-   "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
    "p": "2026-11-23",
    "f": 1795507081242,
    "src": "techmap"
@@ -2914,8 +2908,8 @@
    "c": "SolarEdge",
    "l": "Maskit D - Herzliya | Herzliya | Israel",
    "w": "center",
-   "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-55766&t=1796579088209",
-   "p": "2026-12-18T01:07:32Z",
+   "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-55766",
+   "p": "2026-12-18T04:55:56Z",
    "f": 1795436164000,
    "k": [
     "Planning",
