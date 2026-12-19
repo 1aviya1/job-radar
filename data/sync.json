@@ -1,77 +1,11 @@
 {
- "at": "2026-12-18T01:22:18.422Z",
+ "at": "2026-12-19T01:21:52.327Z",
  "count": 183,
  "status": {
-  "ok": 755,
+  "ok": 756,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261203131544",
-   "add": [
-    {
-     "id": "91.672",
-     "t": "Program Manager",
-     "c": "Claroty",
-     "l": "Israel",
-     "w": "center",
-     "u": "https://claroty.com/open-positions/91.672",
-     "f": 1796303744083,
-     "k": [
-      "Agile / Scrum",
-      "Scaled agile",
-      "Kanban",
-      "Cross-functional",
-      "Roadmap",
-      "Dependencies",
-      "Planning",
-      "Risk management"
-     ],
-     "y": 5
-    },
-    {
-     "id": "/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
-     "t": "Construction Project Manager",
-     "c": "Intel",
-     "l": "Israel, Kiryat-Gat",
-     "w": "il",
-     "u": "https://intel.wd1.myworkdayjobs.com/External/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
-     "f": 1796303744083,
-     "k": [
-      "Stakeholders",
-      "Budget",
-      "Project management",
-      "PMP / PMO",
-      "Semiconductors",
-      "Legal / compliance",
-      "Healthcare / medical",
-      "Defense"
-     ],
-     "y": 4
-    },
-    {
-     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "t": "Program Manager",
-     "c": "Fetcherr",
-     "l": "נתניה",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "f": 1796266327063,
-     "was": "25.57A"
-    }
-   ],
-   "gone": [
-    "25.57A",
-    "10.67F",
-    "83.270"
-   ],
-   "best": [
-    {
-     "id": "91.672",
-     "q": 90
-    }
-   ]
-  },
   {
    "run": "20261203133931",
    "add": [
@@ -2975,6 +2909,46 @@
      "q": 66
     }
    ]
+  },
+  {
+   "run": "20261219012152",
+   "add": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site)",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+    },
+    {
+     "id": "1970393557054001",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations",
+     "w": "center",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
+    },
+    {
+     "id": "64709999",
+     "t": "Ad Operations Manager",
+     "c": "Anzu.io",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.anzu.io/-ad-operations-manager",
+     "f": 1797643312327
+    }
+   ],
+   "gone": [
+    "careers.remitly.com/job/24326848/senior-program-manager-ai-operations-mandaluyong-city-ph/#senior-program-manager-ai-operations-",
+    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+   ],
+   "best": []
   }
  ]
 }
