@@ -1,59 +1,6 @@
 {
  "runs": [
   {
-   "run": "20261203174358",
-   "at": "2026-12-03T17:43:58.052Z",
-   "added": [
-    {
-     "id": "10.67F",
-     "t": "Operations Project Manager",
-     "c": "Orbit",
-     "l": "Israel | Netanya | Israel",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/operations-project-manager/10.67F",
-     "p": "2026-12-03T16:04:13Z",
-     "f": 1796319838052,
-     "k": [
-      "Cross-functional",
-      "Dependencies",
-      "Risk management",
-      "Project management",
-      "PMP / PMO",
-      "Customer facing",
-      "Requirements",
-      "SAP / ERP",
-      "AI / GenAI",
-      "QA / testing",
-      "Sales",
-      "Operations",
-      "Defense",
-      "Engineering degree",
-      "Industrial engineering",
-      "Global environment",
-      "English"
-     ],
-     "y": 3,
-     "src": "cma"
-    },
-    {
-     "id": "tm:comeet.com/jobs/drivenets/72.006/hardware-project-manager--ai-data-center/B1.473",
-     "t": "Hardware Project Manager – AI Data Center",
-     "c": "DriveNets",
-     "l": "רעננה",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/drivenets/72.006/hardware-project-manager--ai-data-center/B1.473",
-     "p": "2026-11-24",
-     "f": 1795524600000,
-     "src": "techmap",
-     "was": "B1.473"
-    }
-   ],
-   "removed": [
-    "B1.473",
-    "recruiting.paylocity.com/Recruiting/Jobs/Details/4664848#release-manager-interactive"
-   ]
-  },
-  {
    "run": "20261204024349",
    "at": "2026-12-04T02:43:49.764Z",
    "added": [
@@ -3254,6 +3201,374 @@
    ],
    "removed": [
     "563431015246211"
+   ]
+  },
+  {
+   "run": "20261221014814",
+   "at": "2026-12-21T01:48:14.579Z",
+   "added": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site) | Ra'anana, Center District, IL",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "p": "2026-11-23T12:34:08.000Z",
+     "f": 1795507081242,
+     "src": "ef",
+     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
+    },
+    {
+     "id": "1970393557131491",
+     "t": "Principal Technical Program Manager - Microsoft Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations | IL",
+     "w": "il",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557131491",
+     "p": "2026-12-20T11:33:07.000Z",
+     "f": 1797817694579,
+     "src": "ef"
+    },
+    {
+     "id": "/job/Dimona-IL/Director-Operations-and-Site-Management_JR-21837",
+     "t": "Director Operations and Site Management",
+     "c": "Vishay",
+     "l": "Dimona, IL",
+     "w": "il",
+     "u": "https://vishay.wd3.myworkdayjobs.com/VishayCareers/job/Dimona-IL/Director-Operations-and-Site-Management_JR-21837",
+     "p": "",
+     "f": 1797817694579,
+     "k": [
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Budget",
+      "Resource management",
+      "Executive communication",
+      "Process improvement",
+      "Requirements",
+      "Embedded / hardware",
+      "Finance",
+      "Operations",
+      "Procurement / supply chain",
+      "HR / recruiting",
+      "Legal / compliance",
+      "Engineering degree",
+      "MBA",
+      "Global environment",
+      "English"
+     ],
+     "y": 7,
+     "src": "wd"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/program-manager-at-supercom-nasdaq-spcb-4503757226",
+     "t": "Program Manager",
+     "c": "SuperCom",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/program-manager-at-supercom-nasdaq-spcb-4503757226",
+     "p": "2026-12-17",
+     "f": 1797817694579,
+     "src": "techmap"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-project-manager-%E2%80%93-electrical-battery-systems-at-air-4503395679",
+     "t": "Technical Project Manager – Electrical & Battery Systems",
+     "c": "AIR",
+     "l": "פרדס חנה כרכור",
+     "w": "il",
+     "u": "https://il.linkedin.com/jobs/view/technical-project-manager-%E2%80%93-electrical-battery-systems-at-air-4503395679",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "techmap"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4502808860",
+     "t": "Senior Project Manager",
+     "c": "Comda",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-project-manager-at-comda-4502808860",
+     "p": "2026-12-20",
+     "f": 1796607848325,
+     "src": "techmap",
+     "was": "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4496404247"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-operations-at-stratasys-4502368463",
+     "t": "Project Manager - Operations",
+     "c": "Stratasys",
+     "l": "רחובות",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-manager-operations-at-stratasys-4502368463",
+     "p": "2026-12-17",
+     "f": 1797817694579,
+     "src": "techmap"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-systems-analyst-%E2%80%93-mortgage-domain-at-abra-4499963406",
+     "t": "Project Manager & Systems Analyst – Mortgage Domain",
+     "c": "abra",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-manager-systems-analyst-%E2%80%93-mortgage-domain-at-abra-4499963406",
+     "p": "2026-12-14",
+     "f": 1797357372393,
+     "src": "techmap",
+     "was": "tm:linkedin.com/jobs/view/project-manager-systems-analyst-%E2%80%93-mortgage-domain-at-abra-4499005045"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/automation-engineer-manufacturing-operations-at-stratasys-4502353854",
+     "t": "Automation Engineer - Manufacturing Operations",
+     "c": "Stratasys",
+     "l": "רחובות",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/automation-engineer-manufacturing-operations-at-stratasys-4502353854",
+     "p": "2026-12-17",
+     "f": 1797817694579,
+     "src": "techmap"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-salesforce-project-manager-temporary-at-payoneer-4503744532",
+     "t": "Technical Salesforce Project Manager, Temporary",
+     "c": "Payoneer Global",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/technical-salesforce-project-manager-temporary-at-payoneer-4503744532",
+     "p": "2026-12-17",
+     "f": 1797817694579,
+     "src": "techmap"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+     "t": "Senior Technical Operations Engineer",
+     "c": "Oracle",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+     "p": "2026-11-29",
+     "f": 1797556938422,
+     "src": "techmap",
+     "was": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441085590"
+    },
+    {
+     "id": "tm:li/4494330256",
+     "t": "Technical Program Manager",
+     "c": "Nova Ltd.",
+     "l": "Rehovot, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4494330256/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4503393955",
+     "t": "Senior Business Operations, Business Strategy",
+     "c": "Unity",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503393955/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4502805954",
+     "t": "Senior Business Operations Lead",
+     "c": "Sett",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4502805954/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4503600576",
+     "t": "מנהל/ת פרויקט להקמת מפעל כימי חדש – Greenfield Project Manager",
+     "c": "Expert Executive Recruiters (EER Global)",
+     "l": "Netanya, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503600576/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4502830161",
+     "t": "Project Manager (26272)",
+     "c": "Yael Group",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4502830161/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4501117994",
+     "t": "Salesforce Project Manager",
+     "c": "Asperii",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501117994/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4501477744",
+     "t": "Priority ERP Project Manager",
+     "c": "Moveo Source",
+     "l": "Bnei Brak, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501477744/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4502826251",
+     "t": "IT Project Manager 246630",
+     "c": "Experis Israel",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4502826251/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4503615184",
+     "t": "מנהל/ת פרויקט לתחום האנרגיה Project Manager",
+     "c": "Omterra",
+     "l": "Rosh HaAyin, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503615184/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4494484985",
+     "t": "Project Manager",
+     "c": "Discount Bank בנק דיסקונט",
+     "l": "Rishon LeZion, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4494484985/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:li/4502830421",
+     "t": "Project Manager & System Analyst",
+     "c": "Matrix",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4502830421/",
+     "p": "2026-12-20",
+     "f": 1797817694579,
+     "src": "linkedin"
+    },
+    {
+     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+     "p": "2026-12-16",
+     "f": 1797470635649,
+     "src": "techmap",
+     "was": "25.57A"
+    },
+    {
+     "id": "tm:li/4493037574",
+     "t": "Strategic Programs Manager",
+     "c": "Cato Networks",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4493037574/",
+     "p": "2026-12-16",
+     "f": 1795507081242,
+     "src": "linkedin",
+     "was": "tm:linkedin.com/jobs/view/strategic-programs-manager-at-cato-networks-4493037574"
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+     "t": "Senior Software Technical Program Manager",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam | Israel, Raanana | Israel",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+     "p": "",
+     "f": 1797214064124,
+     "k": [
+      "Agile / Scrum",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Program management",
+      "Project management",
+      "Requirements",
+      "AI / GenAI",
+      "Cloud (AWS/GCP/Azure)",
+      "Embedded / hardware",
+      "Semiconductors",
+      "Networking",
+      "Marketing",
+      "Operations",
+      "Automotive",
+      "Engineering degree",
+      "Computer science",
+      "English"
+     ],
+     "y": 0,
+     "src": "wd",
+     "was": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898"
+    },
+    {
+     "id": "100682773",
+     "t": "Global HR Operations Manager (C&B, HRIS, Analytics)",
+     "c": "Bringg",
+     "l": "Tel Aviv-Yafo, Israel | Tel Aviv District, Israel | Israel | Asia",
+     "w": "center",
+     "u": "https://boards.greenhouse.io/bringg/jobs/8960030002",
+     "p": "2026-11-25T09:48:47.000Z",
+     "f": 1795530873000,
+     "src": "getro",
+     "was": "8960030002"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/program-manager-engineering-operations-at-similarweb-4490331376",
+     "t": "Program Manager, Engineering Operations",
+     "c": "SimilarWeb",
+     "l": "גבעתיים",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/program-manager-engineering-operations-at-similarweb-4490331376",
+     "p": "2026-12-09",
+     "f": 1794476414000,
+     "src": "techmap",
+     "was": "8382497"
+    }
+   ],
+   "removed": [
+    "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441085590",
+    "25.57A",
+    "tm:linkedin.com/jobs/view/project-manager-systems-analyst-%E2%80%93-mortgage-domain-at-abra-4499005045",
+    "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+    "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4496404247",
+    "8960030002",
+    "tm:linkedin.com/jobs/view/principal-engineer-project-management-chip-design-at-nvidia-4451473908",
+    "tm:linkedin.com/jobs/view/strategic-programs-manager-at-cato-networks-4493037574",
+    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+    "8382497",
+    "2e02efbc-b0c5-49f3-8a76-9fa56ffe7242",
+    "8188579"
    ]
   }
  ]
