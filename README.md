@@ -1,4 +1,10 @@
-# Job Radar (GitHub edition)
+# Job Radar Israel
+
+**Live site: https://1aviya1.github.io/job-radar/** — every Israeli tech job for program, project, delivery, release and operations roles in one place, refreshed nightly. Upload your CV and target titles to get a fit score per job (sign-in optional).
+
+Built by Aviya, without a software-development background, together with Claude.
+
+## How it works (GitHub edition)
 
 Every night GitHub Actions scans the careers sites of ~770 Israeli tech companies (Greenhouse, Lever, Ashby,
 Comeet, Workday, SmartRecruiters, Eightfold, Jobvite, JazzHR, HiBob, Getro VC boards…) plus the techmap feed,
