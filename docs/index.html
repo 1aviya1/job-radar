@@ -938,7 +938,7 @@ let mcpState='loading';
       try{localStorage.setItem('jr_scan',String(Date.now()))}catch(e){}scanUpd();status('הסריקה התחילה. תוך 10–15 דקות הדף יתעדכן לבד ותקבלי הודעה עם המשרות החדשות.')}
     catch(e){sb.disabled=false;sb.textContent='🔄 סריקה עכשיו';status('לא הצלחתי להפעיל את הסריקה מהדף ('+String(e&&(e.code||e.message)||'שגיאה').slice(0,60)+'). אפשר לכתוב ל-Claude "סריקה" והיא תופעל משם.')}});
   // the community list is alive: re-read from the Google Sheet on every page load (the copy in feed/community — refreshed by the daily summary — is what other viewers see)
-  mcp.watchTool('Google Sheets','get_values',{spreadsheetId:COMM_SHEET,range:COMM_RANGE},ev=>{
+  if(COMM_SHEET)mcp.watchTool('Google Sheets','get_values',{spreadsheetId:COMM_SHEET,range:COMM_RANGE},ev=>{
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];if(v.length>1){COMM=commFrom(v.slice(1));COMM_LIVE=true;render()}}
   });
   mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
