@@ -8,6 +8,7 @@ Two sites, one source:
 | Public (anyone with the link) | https://1aviya1.github.io/job-radar/ (`/docs`) | all.json, meta.json | per-user Firebase login |
 
 - **`site/index.html` is the master.** Change the site here only.
+- **No personal sheet IDs in this repo (it is public).** `site/index.html` holds the placeholder `__TRACKING_SHEET_ID__`. When publishing it to Aviya's private artifact, put her applications-sheet ID in place of the placeholder in the published copy only (the ID is in her scheduled tasks' prompts); never commit the real ID. The community sheet is not read live (the list comes from the artifact's db, refreshed by the scheduled tasks).
 - `node site/build-web.mjs` generates `docs/` (the public site); the scan workflow runs it after every scan.
 - Community list: refreshed by the scheduled tasks ("סיכום משרות מ-Job Radar" daily, "Job Radar – סריקה עכשיו" on demand), which write the private artifact's db only. The list is private: it is never published to `docs/` (the public site).
 - To ship a code change: edit `site/index.html` → publish it to the private artifact (keep its capabilities) → push (the workflow/`build-web.mjs` rebuilds `docs/`).

@@ -624,7 +624,7 @@ let mcpState='loading';
   if(COMM_SHEET)mcp.watchTool('Google Sheets','get_values',{spreadsheetId:COMM_SHEET,range:COMM_RANGE},ev=>{
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];if(v.length>1){COMM=commFrom(v.slice(1));COMM_LIVE=true;render()}}
   });
-  mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
+  if(SHEET&&SHEET[0]!=='_')mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];ROWS=parseRows(v);mcpState='ok';render()}
     else if(ev.type==='error'){mcpState='off';render()}
   },{refetchInterval:600000});

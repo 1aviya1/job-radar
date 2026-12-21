@@ -464,7 +464,7 @@ The status always follows the latest actual event. A generic automated email (ne
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl=u=>/^https:\/\//.test(String(u||''))?String(u):'';
-const SHEET='__TRACKING_SHEET_ID__', RANGE="'מעקב הגשות'!A1:H400";
+const SHEET='', RANGE="'מעקב הגשות'!A1:H400";
 const TABS=[['top','מומלצות היום'],['new','חדשות'],['all','כל המשרות'],['applied','הגשתי'],['hidden','מוסתרות']];
 // "מעקב הגשות" (tab 'sheet') opens from its own button next to "הפרופיל שלי"
 const okTab=t=>t==='profile'||t==='sheet'||TABS.some(x=>x[0]===t);
@@ -941,7 +941,7 @@ let mcpState='loading';
   if(COMM_SHEET)mcp.watchTool('Google Sheets','get_values',{spreadsheetId:COMM_SHEET,range:COMM_RANGE},ev=>{
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];if(v.length>1){COMM=commFrom(v.slice(1));COMM_LIVE=true;render()}}
   });
-  mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
+  if(SHEET&&SHEET[0]!=='_')mcp.watchTool('Google Sheets','get_values',{spreadsheetId:SHEET,range:RANGE},ev=>{
     if(ev.type==='data'){const p=ev.result&&ev.result.payload;const v=(p&&p.values)||[];ROWS=parseRows(v);mcpState='ok';render()}
     else if(ev.type==='error'){mcpState='off';render()}
   },{refetchInterval:600000});
