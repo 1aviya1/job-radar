@@ -1,6 +1,6 @@
 // Builds the standalone website (GitHub Pages, folder /docs) from the master page.
 //   node site/build-web.mjs
-// Output: docs/index.html (page), docs/all.json + docs/meta.json (from data/all.json), docs/community.json (kept; refreshed by the daily task),
+// Output: docs/index.html (page), docs/all.json + docs/meta.json (from data/all.json), (no community list: it stays on the private site),
 //         docs/config.js (created once: paste the Firebase web config there).
 // Sign-in is Google through Firebase Auth; each user's profile, CV and marks are stored in Firestore under users/<uid>/docs/<name>.
 // Without a Firebase config the page still works and keeps everything in the visitor's browser.
@@ -23,8 +23,8 @@ const head = `<script src="config.js"></script>
 </head>`;
 rep('</head>', head);
 const shim = `<script>
-// standalone site: jobs, meta and the community list are files next to the page; sign-in (Google, Firebase) is optional and keeps the profile per user
-const jrStatic={'feed/meta':'meta.json','feed/community':'community.json','feed/referrals':'referrals.json'};
+// standalone site: jobs and meta are files next to the page (the community list stays on Aviya's private site only); sign-in (Google, Firebase) is optional and keeps the profile per user
+const jrStatic={'feed/meta':'meta.json','feed/referrals':'referrals.json'};
 const jrDb={doc:p=>({get:async()=>{const f=jrStatic[p];if(!f)return{exists:false,data:()=>({})};try{const r=await fetch(f);if(!r.ok)throw 0;const d=await r.json();return{exists:true,data:()=>d}}catch(e){return{exists:false,data:()=>({})}}},
   onSnapshot:(cb,err)=>{const f=jrStatic[p];if(!f){setTimeout(()=>cb({exists:false,data:()=>({}),metadata:{}}),0);return()=>{}}
     fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>cb({exists:true,data:()=>d,metadata:{fromCache:false}})).catch(()=>{if(err)err({code:'load'})});return()=>{}},
@@ -63,7 +63,8 @@ const all = JSON.parse(fs.readFileSync(here('../data/all.json'), 'utf8'));
 fs.copyFileSync(here('../data/all.json'), here('../docs/all.json'));
 const st = all.status || {};
 fs.writeFileSync(here('../docs/meta.json'), JSON.stringify({ at: Date.parse(all.at) || Date.now(), count: (all.jobs || []).length, status: st, note: st.ok ? `${st.ok}/${st.total} מקורות` : '', all: { id: 'all' } }));
-if (!fs.existsSync(here('../docs/community.json'))) fs.writeFileSync(here('../docs/community.json'), JSON.stringify({ at: Date.now(), members: [] }));
+// the community list is private (Aviya's artifact only): never publish it on the public site
+try { fs.unlinkSync(here('../docs/community.json')); } catch (e) { }
 if (!fs.existsSync(here('../docs/config.js'))) fs.writeFileSync(here('../docs/config.js'), `// Paste the Firebase web app config here (Firebase console > Project settings > Your apps). Empty = no sign-in, data stays in the browser.
 window.JR_FIREBASE = null;
 // window.JR_FIREBASE = { apiKey: "...", authDomain: "...firebaseapp.com", projectId: "...", appId: "..." };

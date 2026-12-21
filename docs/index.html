@@ -148,8 +148,8 @@ th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:start;vert
 <main id="main"><div class="note" id="status">מתחבר לנתונים…</div><div id="list"></div></main>
 
 <script>
-// standalone site: jobs, meta and the community list are files next to the page; sign-in (Google, Firebase) is optional and keeps the profile per user
-const jrStatic={'feed/meta':'meta.json','feed/community':'community.json','feed/referrals':'referrals.json'};
+// standalone site: jobs and meta are files next to the page (the community list stays on Aviya's private site only); sign-in (Google, Firebase) is optional and keeps the profile per user
+const jrStatic={'feed/meta':'meta.json','feed/referrals':'referrals.json'};
 const jrDb={doc:p=>({get:async()=>{const f=jrStatic[p];if(!f)return{exists:false,data:()=>({})};try{const r=await fetch(f);if(!r.ok)throw 0;const d=await r.json();return{exists:true,data:()=>d}}catch(e){return{exists:false,data:()=>({})}}},
   onSnapshot:(cb,err)=>{const f=jrStatic[p];if(!f){setTimeout(()=>cb({exists:false,data:()=>({}),metadata:{}}),0);return()=>{}}
     fetch(f).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>cb({exists:true,data:()=>d,metadata:{fromCache:false}})).catch(()=>{if(err)err({code:'load'})});return()=>{}},
