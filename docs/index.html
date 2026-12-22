@@ -713,26 +713,37 @@ const pd=x=>{const m=String(x||'').match(/(\d{1,2})\/(\d{1,2})\/(\d{2,4})/);if(!
 // stages, from the interviews column (or status / notes when it is empty): the latest event decides the stage
 const STG={offer:['🎉','הצעה'],task:['📝','מטלה / מבחן'],int2:['🤝','ראיון המשך'],int:['🤝','ראיון'],phone:['📞','שיחה עם מגייס/ת'],wait:['⏳','הוגשה, ממתינה לתשובה'],unk:['❔','לא ברור']};
 const STG_ORDER=['offer','task','int2','int','phone','wait','unk'];
-const EV_RX=[['offer',/הצעה|offer/i],['task',/מטלה|מבחן|assignment|home ?task|\btest\b|exam|assessment/i],['int',/ראיון|interview|פרונטלי|זום|zoom|וידאו|video|onsite|on-site/i],['phone',/טלפון|שיחה|סינון|מיון|phone|call|screen/i]];
+const VIRT=/זום|zoom|וידאו|video|teams|google meet|גוגל מיט|\bgvc\b|אונליין|online|מקוון/i;
+const EV_RX=[['offer',/הצעה|offer/i],['task',/מטלה|מטלת|מבחן|assignment|home ?task|\btest\b|exam|assessment/i],['int',/ראיון|interview|פרונטלי|זום|zoom|וידאו|video|onsite|on-site/i],['phone',/טלפון|שיחה|סינון|מיון|phone|call|screen/i]];
 const evDate=s=>{const all=[...String(s).matchAll(/(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?/g)];if(!all.length)return 0;const m=all[all.length-1],now=Date.now();
   if(m[3]){const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()}
   let best=0;for(const y of [new Date().getFullYear()-1,new Date().getFullYear(),new Date().getFullYear()+1]){const t=new Date(y,m[2]-1,m[1]).getTime();if(t-now<=75*864e5&&t>best)best=t}return best};
 const evTime=s=>{const all=String(s).match(/\b\d{1,2}:\d{2}(?:\s*[-–—]\s*\d{1,2}:\d{2})?/g);return all?all[all.length-1]:''};
 function stageOf(r){
-  const k=stOf(r),src=r.i||'';let prev='',ev=[],last=null,cut=false;
+  const k=stOf(r),src=r.i||'';let prev='',ev=[],last=null,cut=false,cutV=false;
   // events are separated by ";" / new lines, or by "," right before an event word ("..., ראיון פרונטלי 23/08")
   for(const seg0 of src.split(/;|\n|,\s*(?=(?:ראיון|מטלה|מבחן|שיחת|שיחה|טלפון|הצעה|interview|assignment|phone|call|offer))/i)){const seg=seg0.trim();if(!seg)continue;
     const own=EV_RX.find(x=>x[1].test(seg));let ty=(own||[prev])[0];if(!ty)continue;prev=ty;
-    if(/בוטל|cancel/i.test(seg)){cut=true;continue}
+    if(/בוטל|cancel/i.test(seg)){cut=true;cutV=VIRT.test(seg);continue}
     // a phone call with a manager or director is an interview, not the recruiter screen
+    const ph=ty==='phone'; // keeps the 📞 icon even when the call counts as an interview
     if(ty==='phone'&&/director|manager|\bhead\b|\bvp\b|מנהל|ראש צוות/i.test(seg)&&!/talent|recruit|מגייס|\bhr\b|גיוס/i.test(seg))ty='int';
-    const e={ty,at:evDate(seg),tm:evTime(seg),tx:seg,past:/התקיימ|took place|\bheld\b|הסתיים/i.test(seg)};
+    const e={ty,at:evDate(seg),tm:evTime(seg),tx:seg,past:/התקיימ|התקיים|took place|\bheld\b|הסתיים/i.test(seg),v:VIRT.test(seg),ph};
+    // "ראיון הזום התקיים" on the same day is the same meeting, not a new one
+    if(last&&own&&own[0]===last.ty&&e.past&&e.at&&e.at===last.at){last.past=true;last.v=last.v||e.v;last.ph=last.ph||e.ph;last.tx+=' · '+seg;continue}
+    // something only expected, with no date yet ("מטלת בית צפויה") is a remark, not an event
+    if((!e.at||!own)&&/צפוי|צפויה|expected|יתואם|טרם נקבע/i.test(seg)){if(last)last.tx+=' · '+seg;continue}
+    // a meeting set again after a cancellation keeps the cancelled one's format (Zoom or in person)
+    if(cut&&!own&&/מחדש|הועבר|resched/i.test(seg))e.v=e.v||cutV;
     // "נקבע מחדש / הועבר / הוקדם / נדחה" moves the previous event (unless that one was cancelled), also when it names the same kind of event again
-    if(last&&!cut&&(!own||own[0]===last.ty)&&/מחדש|הועבר|הוקדם|נדחה|resched|moved|postpon/i.test(seg)){Object.assign(last,{at:e.at||last.at,tm:e.tm||last.tm,tx:last.tx+' → '+seg});continue}
+    if(last&&!cut&&(!own||own[0]===last.ty)&&/מחדש|הועבר|הוקדם|נדחה|resched|moved|postpon/i.test(seg)){Object.assign(last,{at:e.at||last.at,tm:e.tm||last.tm,v:last.v||e.v,tx:last.tx+' → '+seg});continue}
     if(!own&&!e.at){if(last)last.tx+=' · '+seg;continue} // a remark with no date, not a new event
     ev.push(e);last=e;cut=false}
+  // an assignment deadline after the assignment was already submitted is done
+  const sub=ev.find(e=>e.ty==='task'&&/הוגש|submitted/i.test(e.tx));
+  if(sub)for(const e of ev)if(e.ty==='task'&&e!==sub&&e.at>sub.at){e.past=true;e.done=true}
   const nInt=ev.filter(e=>e.ty==='int').length;
-  let lst=null;for(const e of ev)if(!lst||(e.at||0)>=(lst.at||0))lst=e;
+  let lst=null;for(const e of ev)if(!e.done&&(!lst||(e.at||0)>=(lst.at||0)))lst=e;
   let s=lst?lst.ty:'';if(s==='int'&&nInt>=2)s='int2';
   if(!s&&k==='act')s=/הצעה|offer/i.test(r.s)?'offer':/מטלה|assignment/i.test(r.s)?'task':/ראיון|interview/i.test(r.s)?'int':'phone';
   if(!s)s=k==='unk'?'unk':'wait';
@@ -741,7 +752,8 @@ function stageOf(r){
   const next=ev.filter(e=>!e.past&&e.at>=day0.getTime()&&endOf(e)>nowT).sort((a,b)=>a.at-b.at)[0]||null;
   return {s,ev,next}}
 const dayName=t=>new Date(t).toLocaleDateString('he-IL',{weekday:'short',day:'numeric',month:'numeric'});
-const evLabel=e=>(STG[e.ty]||STG.int)[0]+' '+(e.at?dayName(e.at):'')+(e.tm?' '+e.tm:'');
+const evIcon=e=>e.ty==='int'&&e.ph?'📞':e.ty==='int'&&e.v?'💻':(STG[e.ty]||STG.int)[0];
+const evLabel=e=>evIcon(e)+' '+(e.at?dayName(e.at):'')+(e.tm?' '+e.tm:'');
 // interview prep for the recruiter call: company, role, pitch, likely questions (AI in the page, cached per company + role)
 let PREP={},prepBusy=new Set(),prepAuto=3;
 const prepKey=r=>normT(r.c+'|'+r.t).slice(0,120);
@@ -783,7 +795,7 @@ function sheetView(){
   const day0=new Date();day0.setHours(0,0,0,0);
   const up=live.filter(x=>x.g.next).sort((a,b)=>a.g.next.at-b.g.next.at);
   if(sf==='all'&&up.length)h+='<section class="up"><h3>📅 הקרוב</h3>'+up.map(x=>{const e=x.g.next,d=Math.round((e.at-day0.getTime())/864e5);
-    return '<div class="up-i"><b>'+(d===0?'היום':d===1?'מחר':dayName(e.at))+(e.tm?' '+esc(e.tm):'')+'</b> · '+esc(x.r.c)+' · '+STG[e.ty][0]+' <span data-raw>'+esc(e.tx.slice(0,90))+'</span></div>'}).join('')+'</section>';
+    return '<div class="up-i"><b>'+(d===0?'היום':d===1?'מחר':dayName(e.at))+(e.tm?' '+esc(e.tm):'')+'</b> · '+esc(x.r.c)+' · '+evIcon(e)+' <span data-raw>'+esc(e.tx.slice(0,90))+'</span></div>'}).join('')+'</section>';
   const card=x=>{const r=x.r,k=x.k,g=x.g,st=STG[g.s]||STG.wait,cl=(k==='act'||k==='wait'||k==='unk')?closedFor(r):null;
     return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+(k==='rej'||k==='closed'?esc(r.s):st[0]+' '+st[1])+'</span></div>'+
       '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · <span data-raw>'+esc(r.v)+'</span>':'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+
