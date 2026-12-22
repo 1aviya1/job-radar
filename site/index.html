@@ -400,7 +400,7 @@ const EV_RX=[['offer',/הצעה|offer/i],['task',/מטלה|מבחן|assignment|h
 const evDate=s=>{const all=[...String(s).matchAll(/(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?/g)];if(!all.length)return 0;const m=all[all.length-1],now=Date.now();
   if(m[3]){const y=+m[3]<100?2000+ +m[3]:+m[3];return new Date(y,m[2]-1,m[1]).getTime()}
   let best=0;for(const y of [new Date().getFullYear()-1,new Date().getFullYear(),new Date().getFullYear()+1]){const t=new Date(y,m[2]-1,m[1]).getTime();if(t-now<=75*864e5&&t>best)best=t}return best};
-const evTime=s=>{const all=String(s).match(/\b\d{1,2}:\d{2}(?:\s*-\s*\d{1,2}:\d{2})?/g);return all?all[all.length-1]:''};
+const evTime=s=>{const all=String(s).match(/\b\d{1,2}:\d{2}(?:\s*[-–—]\s*\d{1,2}:\d{2})?/g);return all?all[all.length-1]:''};
 function stageOf(r){
   const k=stOf(r),src=r.i||'';let prev='',ev=[],last=null,cut=false;
   // events are separated by ";" / new lines, or by "," right before an event word ("..., ראיון פרונטלי 23/08")
