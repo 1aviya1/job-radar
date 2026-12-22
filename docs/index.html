@@ -727,8 +727,8 @@ function stageOf(r){
     // a phone call with a manager or director is an interview, not the recruiter screen
     if(ty==='phone'&&/director|manager|\bhead\b|\bvp\b|מנהל|ראש צוות/i.test(seg)&&!/talent|recruit|מגייס|\bhr\b|גיוס/i.test(seg))ty='int';
     const e={ty,at:evDate(seg),tm:evTime(seg),tx:seg,past:/התקיימ|took place|\bheld\b|הסתיים/i.test(seg)};
-    // "נקבע מחדש / הועבר" with no event word of its own moves the previous event (unless that one was cancelled)
-    if(!own&&last&&!cut&&/מחדש|הועבר|resched|moved/i.test(seg)){Object.assign(last,{at:e.at||last.at,tm:e.tm||last.tm,tx:last.tx+' → '+seg});continue}
+    // "נקבע מחדש / הועבר / הוקדם / נדחה" moves the previous event (unless that one was cancelled), also when it names the same kind of event again
+    if(last&&!cut&&(!own||own[0]===last.ty)&&/מחדש|הועבר|הוקדם|נדחה|resched|moved|postpon/i.test(seg)){Object.assign(last,{at:e.at||last.at,tm:e.tm||last.tm,tx:last.tx+' → '+seg});continue}
     if(!own&&!e.at){if(last)last.tx+=' · '+seg;continue} // a remark with no date, not a new event
     ev.push(e);last=e;cut=false}
   const nInt=ev.filter(e=>e.ty==='int').length;
