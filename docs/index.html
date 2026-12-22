@@ -49,6 +49,9 @@ main{max-width:880px;margin:0 auto;padding:0 max(5vw,16px) 60px}
 .why{grid-column:1/-1;font-size:14px;margin-top:6px;line-height:1.45}
 .app{grid-column:1/-1;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:14px;font-weight:500;background:var(--coral-bg);color:light-dark(#8a2a1b,#ffb4a6);border-inline-start:4px solid var(--coral)}
 .app.ok{background:var(--lime);color:var(--lime-ink);border-color:#1a7f37}
+.jrm{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center;padding:16px}@media(min-width:640px){.jrm{align-items:center}}
+.jrm>div{background:var(--card);color:var(--ink);border-radius:18px;max-width:460px;width:100%;padding:20px 20px 16px;box-shadow:0 10px 40px rgba(0,0,0,.25);line-height:1.6}.jrm h2{margin:0 0 8px;font-size:19px}.jrm p{margin:8px 0}.jrm .jsb{margin-top:16px}
+.conn ol{padding-inline-start:20px;margin:6px 0}.conn li{margin:3px 0}.conn .cst{font-weight:500;margin:8px 0}
 .know{grid-column:1/-1;margin-top:8px;border-radius:10px;padding:8px 12px;font-size:14px;background:light-dark(#e8f0fe,#1c2740);color:light-dark(#174ea6,#aecbfa);border-inline-start:4px solid #4285f4;line-height:1.6}.know a{color:inherit;font-weight:700}
 .acts{grid-column:1/-1;display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .acts a,.acts button{flex:1 1 90px;min-height:44px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:500 15px Heebo,sans-serif;display:grid;place-items:center;text-decoration:none;cursor:pointer}
@@ -498,6 +501,51 @@ let COMM=[],COMM_LIVE=false;
 const COMM_SHEET='',COMM_RANGE='גיליון1!A1:D3000',JUNK_CO=/^(-|none|n\/a|freelance|self[- ]employed|)$/i;
 const commFrom=rows=>rows.map(r=>({n:String(r[0]||'').trim(),t:String(r[1]||'').trim(),c:String(r[2]||'').trim(),u:String(r[3]||'').trim()})).filter(m=>m.n&&!JUNK_CO.test(m.c));
 const REL_RX=/program|project|pmo|delivery|operations|\bops\b|release|scrum|agile|product|r&d|engineering manager|vp|head|director|manager|מנהל|תפעול|פרויקט|תוכנית/i;
+// --- the viewer's own LinkedIn connections (from LinkedIn's Connections.csv export; kept in their own profile only, never shared) ---
+let CONN=[],CONNAT=0,CONNOK=false;
+const connFrom=a=>(Array.isArray(a)?a:[]).map(r=>({n:String(r[0]||''),t:String(r[1]||''),c:String(r[2]||''),u:r[3]?'https://www.linkedin.com/in/'+String(r[3]):''})).filter(m=>m.n&&m.c);
+function connAt(j){if(!CONN.length)return[];return CONN.filter(m=>sameCo(m.c,j.c)).sort((a,b)=>(REL_RX.test(b.t)?1:0)-(REL_RX.test(a.t)?1:0))}
+function csvRows(s){const rows=[];let row=[],f='',q=false;for(let i=0;i<s.length;i++){const c=s[i];
+  if(q){if(c==='"'){if(s[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&s[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}else f+=c}
+  if(f||row.length){row.push(f);rows.push(row)}return rows}
+// LinkedIn's file starts with a few "Notes" lines; the header row has First Name … Company … Position
+function parseConn(text){const rows=csvRows(String(text).replace(/^\uFEFF/,''));const h=rows.findIndex(r=>r.some(x=>/first name/i.test(x))&&r.some(x=>/company/i.test(x)));if(h<0)return null;
+  const H=rows[h].map(x=>x.trim().toLowerCase()),ix=k=>H.findIndex(x=>x===k),fn=ix('first name'),ln=ix('last name'),co=ix('company'),po=ix('position'),ur=ix('url');
+  const out=[];for(const r of rows.slice(h+1)){const n=((r[fn]||'')+' '+(r[ln]||'')).trim(),c=(r[co]||'').trim();if(!n||!c||JUNK_CO.test(c))continue;
+    const m=String(r[ur]||'').match(/linkedin\.com\/in\/([^/?#\s]+)/i);out.push([n.slice(0,80),(r[po]||'').trim().slice(0,100),c.slice(0,80),m?m[1].slice(0,100):''])}
+  return out}
+async function connText(f){if(/\.zip$/i.test(f.name)||/zip/i.test(f.type)){if(!window.JSZip)await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js');
+    const z=await JSZip.loadAsync(await f.arrayBuffer());const e=Object.values(z.files).find(x=>/(^|\/)connections\.csv$/i.test(x.name));return e?await e.async('string'):''}
+  return await f.text()}
+const connStatus=()=>CONN.length?'נטענו '+CONN.length+' קשרים ב-'+new Set(CONN.map(m=>normC(m.c))).size+' חברות'+(CONNAT?' · עודכן '+new Date(CONNAT).toLocaleDateString('he-IL'):'')+'.':'עוד לא הועלתה רשימת קשרים.';
+function connView(){return '<div class="conn" id="conn"><h2>🔗 הקשרים שלך מלינקדאין</h2>'+
+  '<p class="hint">ליד כל משרה בחברה שעובד בה מישהו מהקשרים שלך תופיע שורה עם השם והתפקיד שלו, כדי שתוכלו לבקש המלצה. הקובץ נקרא בדפדפן, והרשימה נשמרת רק בפרופיל שלכם. אף אחד אחר לא רואה אותה.</p>'+
+  '<p class="cst" id="connSt" role="status">'+esc(connStatus())+'</p>'+
+  '<details'+(CONN.length?'':' open')+'><summary>איך מורידים את הקובץ מלינקדאין</summary><ol>'+
+  '<li>בלינקדאין: Settings ← Data privacy ← Get a copy of your data.</li>'+
+  '<li>מסמנים רק את Connections ולוחצים Request archive.</li>'+
+  '<li>תוך כמה דקות מגיע מייל עם קישור. מורידים את הקובץ (Connections.csv, או קובץ zip).</li>'+
+  '<li>מעלים אותו כאן. כדאי לחזור על זה פעם בחודש בערך, כדי שהרשימה תתעדכן.</li></ol></details>'+
+  '<label class="up">העלאת הקובץ מלינקדאין (CSV או ZIP)<input type="file" id="pfConn" accept=".csv,.zip,text/csv,application/zip"></label>'+
+  (CONN.length?' <button type="button" class="more" id="connDel">מחיקת רשימת הקשרים</button>':'')+'</div>'}
+async function saveConn(list){await udoc('conn').set({at:Date.now(),list});CONN=connFrom(list);CONNAT=Date.now();CONNOK=true}
+// the offer, once, when someone opens their profile and has no connections yet
+function connOffer(){if(CONN.length||!CONNOK||document.getElementById('jrConnM'))return;let st=null;try{st=localStorage.getItem('jr_conn_offer')}catch(e){}
+  if(st==='no'||(st&&Date.now()-(+st||0)<14*864e5))return;
+  const w=document.createElement('div');w.className='jrm';w.id='jrConnM';
+  w.innerHTML='<div role="dialog" aria-modal="true" aria-labelledby="jrConnH"><h2 id="jrConnH">🔗 לראות מי מהקשרים שלך עובד בחברות שמגייסות?</h2>'+
+  '<p>אם תעלו את רשימת הקשרים שלכם מלינקדאין, ליד כל משרה רלוונטית יופיע מי מהם עובד באותה חברה, כדי שתוכלו לבקש המלצה.</p>'+
+  '<p class="hint">לוקח בערך 5 דקות. הרשימה נשמרת רק בפרופיל שלכם, ואף אחד אחר לא רואה אותה.</p>'+
+  '<div class="jsb"><button type="button" class="g" id="jrConnY">כן, בואו נעשה את זה</button><button type="button" id="jrConnL">אולי אחר כך</button><button type="button" id="jrConnN">לא, תודה</button></div></div>';
+  const close=v=>{try{localStorage.setItem('jr_conn_offer',v)}catch(e){}w.remove();document.removeEventListener('keydown',esck)};
+  const esck=e=>{if(e.key==='Escape')close(String(Date.now()))};document.addEventListener('keydown',esck);
+  w.addEventListener('click',e=>{if(e.target===w)close(String(Date.now()))});
+  document.body.appendChild(w);
+  w.querySelector('#jrConnY').onclick=()=>{close(String(Date.now()));const c=$('conn');if(c){const d=c.querySelector('details');if(d)d.open=true;c.scrollIntoView({behavior:'smooth',block:'start'})}};
+  w.querySelector('#jrConnL').onclick=()=>close(String(Date.now()));
+  w.querySelector('#jrConnN').onclick=()=>close('no');
+  setTimeout(()=>w.querySelector('#jrConnY').focus(),50)}
 function knowAt(j){if(!COMM.length)return[];const out=COMM.filter(m=>sameCo(m.c,j.c));return out.sort((a,b)=>(REL_RX.test(b.t)?1:0)-(REL_RX.test(a.t)?1:0))}
 // --- companies where Ofir (ofoodiez referrals bot) has advocates who can refer — from https://ofoodiez.com/hitech/referrals-bot (updated 2026-12-09) ---
 const OFIR_URL='https://api.whatsapp.com/send?phone=972559218943';let OFIR_CO=["Adler Chomsky", "Alice", "Amazon", "Anzu", "Appcharge", "AppsFlyer", "Aqua Security", "Armis", "Aryon Security", "AT&T", "Autofleet", "Balance", "BeyondTrust", "BioCatch", "Bitsight", "Blue Water Shield", "Booking.com", "Buildots", "Cato Networks", "Cellebrite", "Check Point", "Connecteam", "Coralogix", "Credito", "CrowdStrike", "Cust2Mate", "Cycode", "Cyera", "Dash0", "Deloitte", "Dream Security", "Entitle", "Fiverr", "Forter", "Frontegg", "Global-e", "Gong", "Google", "Honeycomb Insurance", "HUMAN Security", "Imagen", "Intel", "Intel Corporation", "Istra Research", "JFrog", "Lemonade", "Microsoft", "Mobileye", "Moon Active", "Natural Intelligence", "Next Insurance", "Nexxen", "NICE", "NVIDIA", "Pagaya", "Palo Alto Networks", "Papaya Gaming", "Payoneer", "Perion", "Personetics", "Playtika", "Plus500", "Pontera", "Primis", "Qodo", "Radware", "Rapyd", "Riskified", "Riverside", "Salesforce", "ScaleOps", "SciPlay", "Sela", "Sentra", "ServiceNow", "Shapes", "Similarweb", "Stampli", "Sunflower", "SuperPlay", "Swiftcollect", "Sygnia", "Taboola", "Team8", "Tenable", "Thales", "Unity", "Varonis", "Venice", "Venn", "Via", "Viber", "Walmart", "Webbing", "Weka", "WSC Sports", "Zafran Security"];
@@ -541,6 +589,7 @@ function profView(){
   '<p class="hint" style="margin-top:10px">הצעות לפי הקורות חיים (לחיצה מוסיפה לרשימה; בסוגריים כמה משרות פתוחות יש):</p><div class="sk" id="pfSug"></div>'+
   '<label class="yr">שנות ניסיון <input type="number" id="pfY" min="0" max="40" inputmode="numeric" value="'+esc(PROF.years||cvYears(CV)||'')+'"></label>'+
   '<div class="pfa"><button type="submit" class="save">שמירה ועדכון הציונים</button><span id="pfMsg" role="status"></span></div>'+
+  connView()+
   '<h2>🧠 מה למדתי מהסימונים שלך</h2><p class="hint">👍/👎, "הגשתי" ו"הסתרה" מעלים או מורידים את הציון המהיר של משרות דומות. לחיצה על פריט שוכחת אותו.</p><div class="sk lrn" id="learn"></div><button type="button" class="more" id="lreset">איפוס הלמידה</button>'+
   '<p class="hint">ההתחברות אופציונלית: בלי התחברות הקורות חיים, התפקידים והסימונים נשמרים רק בדפדפן הזה; עם התחברות הם נשמרים בחשבון שלכם בכל מכשיר.</p><p class="hint">כל לילה נסרקות כל המשרות בישראל בכ-760 חברות הייטק במרכז ובשרון ובמאגר techmap, בכל התחומים — והרשימות כאן מסוננות לפי התפקידים שלך.</p></form>';
 }
@@ -670,6 +719,8 @@ function row(j){
   let banner='';
   if(ap&&ap.same)banner='<div class="app'+(bad(ap.same.s)?'':' ok')+'">'+(bad(ap.same.s)?'⛔ ':'📨 ')+'כבר הגשת למשרה הזו — '+esc(ap.same.s||'')+(ap.same.d?' · '+esc(ap.same.d):'')+'</div>';
   else if(ap)banner='<div class="app ok">ℹ️ הגשת בעבר ל-'+esc(ap.any.c)+': '+esc(ap.any.t)+' — '+esc(ap.any.s||'')+'</div>';
+  const cn=connAt(j);
+  if(cn.length)banner+='<div class="know">👥 '+(cn.length>1?'הקשרים שלך: '+cn.length+' אנשים שעובדים ב-'+esc(j.c):'הקשרים שלך: מישהו שעובד ב-'+esc(j.c))+' — '+cn.slice(0,3).map(m=>{const u=safeUrl(m.u);return (u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(m.n)+'</a>':esc(m.n))+(m.t?' ('+esc(m.t)+')':'')}).join(' · ')+(cn.length>3?' · ועוד '+(cn.length-3):'')+'</div>';
   const kn=knowAt(j);
   if(kn.length)banner+='<div class="know">👥 '+(kn.length>1?'בקהילה: '+kn.length+' אנשים שעובדים ב-'+esc(j.c):'בקהילה: מישהו שעובד ב-'+esc(j.c))+' — '+kn.slice(0,3).map(m=>{const u=safeUrl(m.u);return (u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(m.n)+'</a>':esc(m.n))+(m.t?' ('+esc(m.t)+')':'')}).join(' · ')+(kn.length>3?' · ועוד '+(kn.length-3):'')+'</div>';
   if(ofirAt(j))banner+='<div class="know">🤝 <a href="'+OFIR_URL+'" target="_blank" rel="noopener">אופיר בוט</a>: יש ממליצים ב-'+esc(j.c)+'</div>';
@@ -697,7 +748,7 @@ function render(){
   $('sSrc').textContent=META&&META.status?META.status.ok+'/'+META.status.total:'–';
   $('profBtn').setAttribute('aria-pressed',tab==='profile');
   if(tab!=='profile'&&tab!=='sheet'&&!OWNER&&UID&&!PROF.titles.length){$('list').innerHTML='<div class="empty">ברוכים הבאים! כדי לראות משרות, פתחו את <b>הפרופיל שלי</b>, העלו קורות חיים ובחרו את התפקידים שאתם מחפשים.</div>';return}
-  if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();drawSug();return}
+  if(tab==='profile'){if(!$('pf'))$('list').innerHTML=profView();drawLearn();drawSug();setTimeout(connOffer,700);return}
   if(tab==='sheet'){$('list').innerHTML=sheetView();return}
   const L=V[tab]||[];
   $('list').innerHTML=L.length?(CV&&!sample?'<button class="more" id="cpAll">🤖 העתקת '+Math.min(15,L.length)+' המשרות הראשונות לניתוח ב-Claude שלי</button>':'')+L.slice(0,shown).map(row).join('')+(L.length>shown?'<button class="more" id="more">עוד '+(L.length-shown)+' משרות</button>':'')
@@ -828,6 +879,14 @@ $('mine').addEventListener('change',()=>{try{localStorage.setItem('jr_mine',$('m
 $('list').addEventListener('submit',e=>{if(e.target.id==='pf'){e.preventDefault();saveProfile()}});
 $('list').addEventListener('input',e=>{if(e.target.id==='pfT')sugSoon();if(e.target.id==='pfCv'){sugSoon();pfDirty=true;FNAME='';$('pfSk').innerHTML=skHtml(cvSkills(e.target.value));if(!$('pfY').value){const y=cvYears(e.target.value);if(y)$('pfY').value=y}}else if(e.target.closest&&e.target.closest('#pf'))pfDirty=true});
 $('list').addEventListener('change',async e=>{
+  if(e.target.id==='pfConn'){const f=e.target.files[0];if(!f)return;const st=$('connSt'),say=x=>{if(st)st.textContent=x};say('קורא את הקובץ…');
+    try{const list=parseConn(await connText(f));
+      if(!list){say('זה לא נראה כמו קובץ הקשרים של לינקדאין. צריך את Connections.csv (או את קובץ ה-zip שהגיע מלינקדאין).');return}
+      if(!list.length){say('לא נמצאו בקובץ קשרים עם שם חברה.');return}
+      if(!db&&!window.jrStore){say('אין חיבור לשמירה כרגע. נסו שוב מאוחר יותר.');return}
+      await saveConn(list);render();const c=$('conn');if(c)c.outerHTML=connView();const s2=$('connSt');if(s2)s2.textContent=connStatus()+' ✓'}
+    catch(err){say('לא הצלחתי לקרוא או לשמור את הקובץ ('+String(err&&(err.code||err.message)||'שגיאה').slice(0,60)+').')}
+    e.target.value='';return}
   if(e.target.id!=='pfFile')return;const f=e.target.files[0];if(!f)return;pfMsg('קורא את הקובץ…');
   try{const t=/pdf/i.test(f.type)||/\.pdf$/i.test(f.name)?await pdfText(await f.arrayBuffer()):await f.text();
     if(!t||t.length<100){pfMsg('לא הצלחתי לחלץ טקסט מהקובץ (אולי זה PDF סרוק) — אפשר להדביק את הטקסט בתיבה.');return}
@@ -836,6 +895,7 @@ $('list').addEventListener('change',async e=>{
   catch(err){pfMsg('לא הצלחתי לקרוא את הקובץ — אפשר להדביק את הטקסט בתיבה.')}
 });
 $('list').addEventListener('click',async e=>{
+  if(e.target.id==='connDel'){try{await udoc('conn').set({at:Date.now(),list:[]});CONN=[];CONNAT=0;render();const c=$('conn');if(c)c.outerHTML=connView()}catch(err){const s=$('connSt');if(s)s.textContent='המחיקה לא הצליחה. נסו שוב.'}return}
   const sb=e.target.closest('button[data-sug]');if(sb){const ta=$('pfT');ta.value=(ta.value.trim()?ta.value.replace(/\s+$/,'')+'\n':'')+sb.dataset.sug;pfDirty=true;drawSug();return}
   if(e.target.id==='more'){shown+=40;render();return}
   if(e.target.id==='cpAll'){copyPrompt((view()[tab]||[]).slice(0,15));return}
@@ -924,6 +984,7 @@ let mcpState='loading';
     render()},()=>{});
   udoc('ai').onSnapshot(s=>{if(s.exists){AI=s.data().scores||{};render()}},()=>{});
   udoc('prep').get().then(s=>{if(s.exists){PREP={...(s.data().items||{}),...PREP};render()}}).catch(()=>{});
+  udoc('conn').get().then(s=>{const d=s.exists?s.data():{};CONN=connFrom(d.list);CONNAT=+d.at||0;CONNOK=true;if(tab==='profile'){const c=$('conn');if(c)c.outerHTML=connView();connOffer()}render()}).catch(()=>{CONNOK=true});
   udoc('cv').get().then(s=>{const d=s.exists?s.data():{};CV=String(d.text||'');CVK=CV?cvSkills(CV):null;CVMETA=d.source?String(d.source)+(d.at?' · '+new Date(d.at).toLocaleString('he-IL',{dateStyle:'short',timeStyle:'short'}):''):'';if(tab==='profile'&&!pfDirty)$('list').innerHTML='';render()}).catch(()=>{});
   udoc('profile').get().then(s=>{if(s.exists){const d=s.data();PROF={titles:Array.isArray(d.titles)&&d.titles.length?d.titles.map(String):SCAN_T.slice(),years:+d.years||0}}else if(!OWNER)tab='profile';if(tab==='profile'&&!pfDirty)$('list').innerHTML='';render()}).catch(()=>{});
   // referral networks: fresh lists from the nightly scan (the lists written in this page are the fallback)
