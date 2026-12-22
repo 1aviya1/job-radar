@@ -1,30 +1,11 @@
 {
- "at": "2026-12-21T01:48:14.579Z",
- "count": 198,
+ "at": "2026-12-22T01:27:41.229Z",
+ "count": 215,
  "status": {
-  "ok": 752,
+  "ok": 751,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261204024349",
-   "add": [
-    {
-     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
-     "t": "Cybersecurity Program Manager",
-     "c": "Amdocs",
-     "l": "רעננה",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
-     "f": 1796131876857,
-     "was": "563431015246211"
-    }
-   ],
-   "gone": [
-    "563431015246211"
-   ],
-   "best": []
-  },
   {
    "run": "20261205015053",
    "add": [
@@ -2931,6 +2912,344 @@
     },
     {
      "id": "tm:li/4502830421",
+     "q": 66
+    }
+   ]
+  },
+  {
+   "run": "20261222012741",
+   "add": [
+    {
+     "id": "8239837003",
+     "t": "Senior NPI Project Manager (Product)",
+     "c": "Axonius",
+     "l": "Tel Aviv, Israel",
+     "w": "center",
+     "u": "https://www.axonius.com/company/careers/open-jobs?gh_jid=8239837003",
+     "f": 1797902861229,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Roadmap",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Budget",
+      "Executive communication"
+     ],
+     "y": 5
+    },
+    {
+     "id": "0A.672",
+     "t": "IT Operations & Finance Manager",
+     "c": "Ceragon",
+     "l": "Israel Rosh Ha'ayin",
+     "w": "center",
+     "u": "https://www.ceragon.com/about-ceragon/careers/it-operations-finance-manager-0a-672",
+     "f": 1797902861229,
+     "k": [
+      "Roadmap",
+      "Dependencies",
+      "Stakeholders",
+      "Budget",
+      "Resource management",
+      "Executive communication",
+      "Vendor management",
+      "Implementation"
+     ],
+     "y": 5
+    },
+    {
+     "id": "valens.com/position/pmo-manager-2/#pmo-manager",
+     "t": "PMO Manager",
+     "c": "Valens",
+     "l": "Product, Application and Customer Success (PACS) PMO Manager Israel Product, App",
+     "w": "center",
+     "u": "https://www.valens.com/position/pmo-manager-2/",
+     "f": 1795509978957,
+     "k": [
+      "PMP / PMO",
+      "Customer facing",
+      "Backend",
+      "Customer success"
+     ],
+     "was": "valens.com/position/pmo-manager/#pmo-manager"
+    },
+    {
+     "id": "/job/Israel---Tel-Aviv/Sr-Program-Manager--Engineering---Supporting-Data-Security--Hybrid--ISR-_R31268",
+     "t": "Sr. Program Manager, Engineering - Supporting Data Security (Hybrid, ISR)",
+     "c": "CrowdStrike",
+     "l": "Israel - Tel Aviv",
+     "w": "center",
+     "u": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Israel---Tel-Aviv/Sr-Program-Manager--Engineering---Supporting-Data-Security--Hybrid--ISR-_R31268",
+     "f": 1797902861229,
+     "k": [
+      "Agile / Scrum",
+      "Scaled agile",
+      "SDLC",
+      "Cross-functional",
+      "Multiple teams",
+      "Roadmap",
+      "Dependencies",
+      "Planning"
+     ]
+    },
+    {
+     "id": "/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
+     "t": "Director, Software Technical Program Management",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
+     "f": 1797902861229,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Executive communication",
+      "Program management",
+      "Requirements"
+     ],
+     "y": 5
+    },
+    {
+     "id": "8507445",
+     "t": "Senior Product Manager (Product Operations and Analytics) - Security Solutions",
+     "c": "Elastic Technologies Israel",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://jobs.elastic.co/jobs?gh_jid=8507445&gh_jid=8507445",
+     "f": 1797902861229,
+     "k": [
+      "Roadmap",
+      "KPIs / metrics",
+      "Executive communication",
+      "Customer facing",
+      "Requirements",
+      "Dashboards / reporting",
+      "Power BI / Tableau",
+      "Salesforce / CRM"
+     ],
+     "y": 5
+    },
+    {
+     "id": "/job/Israel---Tel-Aviv/Sr-Program-Manager--Engineering---Supporting-Data-Security--Hybrid--ISR-_R31268",
+     "t": "Sr. Program Manager, Engineering - Supporting Data Security (Hybrid, ISR)",
+     "c": "Adaptive Shield",
+     "l": "Israel - Tel Aviv",
+     "w": "center",
+     "u": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/Israel---Tel-Aviv/Sr-Program-Manager--Engineering---Supporting-Data-Security--Hybrid--ISR-_R31268",
+     "f": 1797902861229,
+     "k": [
+      "Agile / Scrum",
+      "Scaled agile",
+      "SDLC",
+      "Cross-functional",
+      "Multiple teams",
+      "Roadmap",
+      "Dependencies",
+      "Planning"
+     ]
+    },
+    {
+     "id": "tm:comeet.com/jobs/Ceragon/D3.003/it-operations--finance-manager/0A.672",
+     "t": "IT Operations & Finance Manager",
+     "c": "Ceragon Networks",
+     "l": "ראש העין",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/Ceragon/D3.003/it-operations--finance-manager/0A.672",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/program-manager-at-fetcherr-4501152011",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/program-manager-at-fetcherr-4501152011",
+     "f": 1797470635649,
+     "was": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A"
+    },
+    {
+     "id": "tm:li/4502880140",
+     "t": "Program Manager 21417",
+     "c": "Logica-IT",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4502880140/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4504563610",
+     "t": "מנהל.ת פרויקט שימור לקוחות",
+     "c": "Rafael Advanced Defense Systems",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4504563610/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4502852761",
+     "t": "Project Manager",
+     "c": "Dialog",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4502852761/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4504800782",
+     "t": "Cybersecurity Project Manager (37620)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504800782/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4504586894",
+     "t": "EMD Project Manager",
+     "c": "DRS RADA Technologies",
+     "l": "Beit Shean, North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4504586894/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4494636537",
+     "t": "מנהל.ת פרויקט מערכות תקיפה ארוכות טווח",
+     "c": "Rafael Advanced Defense Systems",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4494636537/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4495292118",
+     "t": "Naval Laser Project Manager",
+     "c": "Rafael Advanced Defense Systems",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4495292118/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4504017788",
+     "t": "Project Manager — Product Development & Process Engineering",
+     "c": "Brinks Israel - ברינקס ישראל",
+     "l": "Bnei Brak, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504017788/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4503107212",
+     "t": "Project Manager",
+     "c": "Getruck",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503107212/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4494289519",
+     "t": "Consumables Engineering Project Manager",
+     "c": "KLA",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4494289519/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4504809246",
+     "t": "SAP Project Manager (38501)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4504809246/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4504595900",
+     "t": "AI Project Manager and Systems Analyst (38472)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504595900/",
+     "f": 1797902861229
+    },
+    {
+     "id": "tm:li/4480455932",
+     "t": "Execution Program Manager",
+     "c": "Mobileye",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4480455932/",
+     "f": 1788861263055,
+     "was": "461ba53a-1ea9-4dac-a213-0a34c3b77d6e"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/global-hr-operations-manager-c-b-hris-analytics-at-bringg-4493026227",
+     "t": "Global HR Operations Manager (C&B, HRIS, Analytics)",
+     "c": "Bringg",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/global-hr-operations-manager-c-b-hris-analytics-at-bringg-4493026227",
+     "f": 1795600127000,
+     "was": "100682773"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
+     "f": 1797817694579,
+     "was": "563431015246211"
+    }
+   ],
+   "gone": [
+    "563431015246211",
+    "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
+    "3F.578",
+    "100682773",
+    "valens.com/position/pmo-manager/#pmo-manager",
+    "461ba53a-1ea9-4dac-a213-0a34c3b77d6e"
+   ],
+   "best": [
+    {
+     "id": "tm:li/4502880140",
+     "q": 82
+    },
+    {
+     "id": "/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252",
+     "q": 81
+    },
+    {
+     "id": "/job/Israel---Tel-Aviv/Sr-Program-Manager--Engineering---Supporting-Data-Security--Hybrid--ISR-_R31268",
+     "q": 70
+    },
+    {
+     "id": "/job/Israel---Tel-Aviv/Sr-Program-Manager--Engineering---Supporting-Data-Security--Hybrid--ISR-_R31268",
+     "q": 70
+    },
+    {
+     "id": "tm:li/4504800782",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4504017788",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4503107212",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4494289519",
      "q": 66
     }
    ]
