@@ -1,45 +1,11 @@
 {
- "at": "2026-12-23T01:28:55.713Z",
- "count": 218,
+ "at": "2026-12-24T01:27:23.412Z",
+ "count": 238,
  "status": {
-  "ok": 729,
+  "ok": 753,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261206013801",
-   "add": [
-    {
-     "id": "/job/RehovotISR/R-D-Project-Manager_R2634004",
-     "t": "R&D Project Manager",
-     "c": "Applied Materials",
-     "l": "Rehovot,ISR",
-     "w": "center",
-     "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/R-D-Project-Manager_R2634004",
-     "f": 1796521081311,
-     "k": [
-      "Roadmap",
-      "Planning",
-      "Risk management",
-      "Budget",
-      "Resource management",
-      "Customer facing",
-      "Monday / Asana",
-      "AI / GenAI"
-     ],
-     "y": 5
-    }
-   ],
-   "gone": [
-    "/job/Israel-Yokneam/Director--Software-Technical-Program-Management_JR2029252"
-   ],
-   "best": [
-    {
-     "id": "/job/RehovotISR/R-D-Project-Manager_R2634004",
-     "q": 84
-    }
-   ]
-  },
   {
    "run": "20261207014408",
    "add": [
@@ -3538,6 +3504,398 @@
     {
      "id": "3F.578",
      "q": 63
+    }
+   ]
+  },
+  {
+   "run": "20261224012723",
+   "add": [
+    {
+     "id": "04.677",
+     "t": "Operations Planning and Project Manager",
+     "c": "Cognyte",
+     "l": "Israel, Herzliya",
+     "w": "center",
+     "u": "https://www.cognyte.com/careers/04.677/operations-planning-and-project-manager/",
+     "f": 1798075643412,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Executive communication",
+      "Process improvement"
+     ],
+     "y": 3
+    },
+    {
+     "id": "4733022006",
+     "t": "Product Operations Manager - Wallet (Maternity Leave Replacement - One year)",
+     "c": "Fireblocks",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.fireblocks.com/careers/position?gh_jid=4733022006",
+     "f": 1798075643412,
+     "k": [
+      "Agile / Scrum",
+      "Kanban",
+      "Cross-functional",
+      "Roadmap",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders"
+     ],
+     "y": 4
+    },
+    {
+     "id": "20.D6B",
+     "t": "Technical Hardware Project Manager",
+     "c": "SolarEdge",
+     "l": "Hamada 1, Herzliya",
+     "w": "center",
+     "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-20D6B",
+     "f": 1798075643412,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget",
+      "Resource management"
+     ],
+     "y": 4
+    },
+    {
+     "id": "96.77A",
+     "t": "Billing Operations Manager",
+     "c": "Riverside",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://careers.riverside.com/careers/billing-operations-manager",
+     "f": 1798075643412,
+     "k": [
+      "Cross-functional",
+      "Risk management",
+      "KPIs / metrics",
+      "Customer facing",
+      "Salesforce / CRM",
+      "SAP / ERP",
+      "AI / GenAI",
+      "Automation"
+     ],
+     "y": 5
+    },
+    {
+     "id": "4625",
+     "t": "Technical Program Manager - Hybrid",
+     "c": "Akamai",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4625",
+     "f": 1798075643412,
+     "k": [
+      "SDLC",
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Release management",
+      "Program management",
+      "Customer facing",
+      "Implementation"
+     ],
+     "y": 2
+    },
+    {
+     "id": "abra-it.com/career/p-m-system-analyst/technical-project-manager-systems-analyst/#technical-project-manager-systems-analyst",
+     "t": "Technical Project Manager & Systems Analyst",
+     "c": "abra",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.abra-it.com/career/p-m-system-analyst/technical-project-manager-systems-analyst/",
+     "f": 1798075643412
+    },
+    {
+     "id": "drsrada.com/careers#program-manager",
+     "t": "Program Manager",
+     "c": "DRS RADA Technologies",
+     "l": "Program Manager Netanya",
+     "w": "center",
+     "u": "https://www.drsrada.com/careers",
+     "f": 1798075643412
+    },
+    {
+     "id": "d712bc16-5e8e-479d-ac01-342edd0b0c96",
+     "t": "Delivery Projects Manager",
+     "c": "D-Fend Solutions",
+     "l": "Raanana, Center District",
+     "w": "center",
+     "u": "https://jobs.lever.co/d-fendsolutions/d712bc16-5e8e-479d-ac01-342edd0b0c96",
+     "f": 1798075643412,
+     "k": [
+      "Scaled agile",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget",
+      "Delivery management",
+      "Customer facing",
+      "Requirements"
+     ],
+     "y": 5
+    },
+    {
+     "id": "96.771",
+     "t": "Technical Project Manager",
+     "c": "AllCloud",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://allcloud.io/careers/co/israel/96.771/technical-project-manager/all/",
+     "f": 1798075643412,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Multiple teams",
+      "Planning",
+      "Budget",
+      "Project management",
+      "PMP / PMO",
+      "Vendor management"
+     ],
+     "y": 2
+    },
+    {
+     "id": "96.77A",
+     "t": "Billing Operations Manager",
+     "c": "Riverside.fm",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://careers.riverside.com/careers/billing-operations-manager",
+     "f": 1798075643412,
+     "k": [
+      "Cross-functional",
+      "Risk management",
+      "KPIs / metrics",
+      "Customer facing",
+      "Salesforce / CRM",
+      "SAP / ERP",
+      "AI / GenAI",
+      "Automation"
+     ],
+     "y": 5
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-program-manager-at-cisco-4505479927",
+     "t": "Engineering Program Manager",
+     "c": "Cisco Systems",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/engineering-program-manager-at-cisco-4505479927",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4504909188",
+     "t": "Technical Program Manager Fintech)",
+     "c": "Sunbit",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504909188/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4503812900",
+     "t": "Technical PMO",
+     "c": "RADCOM",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4503812900/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4503832198",
+     "t": "Delivery Manager(26307)",
+     "c": "Yael Group",
+     "l": "Modiin-Maccabim-Reut, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503832198/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4505938517",
+     "t": "Cloud Project Manager",
+     "c": "Commit",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505938517/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4494859251",
+     "t": "Senior Project Manager (m/f/d)",
+     "c": "Dematic",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4494859251/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4505936642",
+     "t": "Technical Hardware Project Manager",
+     "c": "SolarEdge Technologies",
+     "l": "Herzliya, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505936642/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4503829977",
+     "t": "Priority ERP Implementation Project Manager",
+     "c": "PRT Technologies",
+     "l": "Raanana, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4503829977/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4505941258",
+     "t": "POSM Project Manager",
+     "c": "Altavia Israel",
+     "l": "Netanya, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505941258/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4503596807",
+     "t": "Project Manager",
+     "c": "Bruker Technologies Ltd",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4503596807/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4501493304",
+     "t": "Technical Project Manager & System Analyst",
+     "c": "Moveo Source",
+     "l": "Modiin-Maccabim-Reut, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501493304/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4503583918",
+     "t": "Project Manager & Business Systems Analyst",
+     "c": "abra",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4503583918/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:li/4505927097",
+     "t": "Project Manager & Business Systems Analyst",
+     "c": "Extreme",
+     "l": "North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4505927097/",
+     "f": 1798075643412
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-program-manager-microsoft-security-at-microsoft-4504823265",
+     "t": "Principal Technical Program Manager - Microsoft Security",
+     "c": "Microsoft",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-program-manager-microsoft-security-at-microsoft-4504823265",
+     "f": 1797817694579,
+     "was": "1970393557131491"
+    },
+    {
+     "id": "tm:li/4475430863",
+     "t": "Technical Project Manager - EPGSW",
+     "c": "Mobileye",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4475430863/",
+     "f": 1797298241835
+    },
+    {
+     "id": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+     "t": "Senior Software Technical Program Manager",
+     "c": "NVIDIA",
+     "l": "Israel, Yokneam",
+     "w": "center",
+     "u": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2026898",
+     "f": 1796740995536,
+     "k": [
+      "Agile / Scrum",
+      "Cross-functional",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Executive communication",
+      "Project management",
+      "Requirements"
+     ],
+     "was": "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-project-manager-at-via-4487315523",
+     "t": "Technical Project Manager",
+     "c": "Via",
+     "l": "רמת גן",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/technical-project-manager-at-via-4487315523",
+     "f": 1793972871000,
+     "was": "8931528002"
+    }
+   ],
+   "gone": [
+    "careers.remitly.com/job/24329415/sales-specialist-business-operations-managua-ni/#sales-specialist-business-operations",
+    "tm:linkedin.com/jobs/view/it-operations-finance-manager-at-ceragon-networks-4504591035",
+    "valens.com/position/pmo-manager-2/#pmo-manager",
+    "1970393557131491",
+    "2A.27B",
+    "/job/Israel-Yokneam/Senior-Software-Technical-Program-Manager_JR2005814-1",
+    "8931528002"
+   ],
+   "best": [
+    {
+     "id": "tm:li/4504909188",
+     "q": 90
+    },
+    {
+     "id": "96.771",
+     "q": 88
+    },
+    {
+     "id": "drsrada.com/careers#program-manager",
+     "q": 82
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-program-manager-at-cisco-4505479927",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4501493304",
+     "q": 80
+    },
+    {
+     "id": "tm:li/4475430863",
+     "q": 80
+    },
+    {
+     "id": "04.677",
+     "q": 74
+    },
+    {
+     "id": "tm:li/4503832198",
+     "q": 72
     }
    ]
   }
