@@ -177,8 +177,17 @@ function parseRows(v){v=Array.isArray(v)?v:[];let hr=v.slice(0,5).findIndex(r=>(
 let CLOSED=[];
 function closedFor(r){if(!CLOSED.length||!r.c)return null;const t=normT(r.t);
   return CLOSED.find(x=>sameCo(x.c,r.c)&&(()=>{const y=normT(x.t);return t&&y&&(y===t||y.includes(t)||t.includes(y))})())||null}
-function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;const t=normT(j.t);
-  const same=rs.find(r=>{const x=normT(r.t);return x&&(x===t||x.includes(t)||t.includes(x))});return {same,count:rs.length,any:rs[0]}}
+// a title without its work-mode/place tail and brackets: "Technical Program Manager - Hybrid" → "technical program manager"
+const coreT=s=>normT(String(s||'').replace(/\([^)]*\)|\[[^\]]*\]/g,' ').replace(/\s[-–—|,]\s*(hybrid|remote|on-?site|onsite|tlv|tel[- ]aviv|israel|herzliya|ramat gan|petah tikva|haifa|jerusalem|netanya|ra'?anana|הייבריד|היברידי|תל אביב|ישראל)\b.*$/i,' '));
+// job numbers in the sheet row's title or link ("משרה 4625", "#4625") that the job's id or link also carries
+const jobNums=s=>(String(s||'').match(/\d{4,}/g)||[]);
+function sameJob(r,j){const jid=String(j.id||'')+' '+String(j.u||'');
+  if(r.u&&j.u&&String(r.u).split(/[?#]/)[0].replace(/\/$/,'')===String(j.u).split(/[?#]/)[0].replace(/\/$/,''))return true;
+  if(jobNums(r.t+' '+r.u).some(n=>new RegExp('(^|\\D)'+n+'(\\D|$)').test(jid)))return true;
+  const t=normT(j.t),x=normT(r.t);if(x&&(x===t||x.includes(t)||t.includes(x)))return true;
+  const ct=coreT(j.t),cx=coreT(r.t);return !!(ct&&cx&&ct.split(' ').length>=2&&(cx===ct||cx.startsWith(ct+' ')||ct.startsWith(cx+' ')))}
+function appFor(j){const rs=ROWS.filter(r=>sameCo(r.c,j.c));if(!rs.length)return null;
+  const same=rs.find(r=>sameJob(r,j));return {same,count:rs.length,any:rs[0]}}
 // --- community members (feed/community, shared with every viewer): who works at the company of a job ---
 let COMM=[],COMM_LIVE=false;
 const COMM_SHEET='',COMM_RANGE='גיליון1!A1:D3000',JUNK_CO=/^(-|none|n\/a|freelance|self[- ]employed|)$/i;
