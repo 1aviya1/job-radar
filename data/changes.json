@@ -1,181 +1,6 @@
 {
  "runs": [
   {
-   "run": "20261208014321",
-   "at": "2026-12-08T01:43:21.615Z",
-   "added": [
-    {
-     "id": "43.67B",
-     "t": "Senior PMO",
-     "c": "Coralogix",
-     "l": "Ramat Gan, Israel | Ramat Gan | Israel",
-     "w": "center",
-     "u": "https://coralogix.com/careers/co/ramat-gan-israel/43.67B/senior-pmo/all/",
-     "p": "2026-12-07T20:23:16Z",
-     "f": 1796694201615,
-     "k": [
-      "Risk management",
-      "Stakeholders",
-      "KPIs / metrics",
-      "Project management",
-      "PMP / PMO",
-      "Vendor management",
-      "Customer facing",
-      "Implementation",
-      "Jira",
-      "Dashboards / reporting",
-      "Salesforce / CRM",
-      "Monday / Asana",
-      "AI / GenAI",
-      "Automation",
-      "Data analysis",
-      "Kubernetes / Docker",
-      "DevOps / CI-CD",
-      "Architecture",
-      "SaaS",
-      "Cybersecurity",
-      "Operations",
-      "Global environment",
-      "English"
-     ],
-     "y": 5,
-     "src": "cm"
-    },
-    {
-     "id": "1970393557054001",
-     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-     "c": "Microsoft",
-     "l": "Israel, Multiple Locations, Multiple Locations | Israel, Tel Aviv, Herzliya | Israel, Tel Aviv, Tel Aviv | IL | Herzliya",
-     "w": "center",
-     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
-     "p": "2026-11-10T16:09:02.000Z",
-     "f": 1795507081242,
-     "src": "ef",
-     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
-    },
-    {
-     "id": "33.67C",
-     "t": "Program & Release Manager",
-     "c": "DriveNets",
-     "l": "Raanana, Israel | Raanana | Israel",
-     "w": "center",
-     "u": "https://drivenets.com/careers/",
-     "p": "2026-12-07T18:15:37Z",
-     "f": 1796694201615,
-     "k": [
-      "Agile / Scrum",
-      "Scaled agile",
-      "SDLC",
-      "Cross-functional",
-      "Dependencies",
-      "Planning",
-      "Risk management",
-      "Stakeholders",
-      "KPIs / metrics",
-      "Process improvement",
-      "Release management",
-      "Project management",
-      "PMP / PMO",
-      "Customer facing",
-      "Requirements",
-      "Jira",
-      "Confluence",
-      "Dashboards / reporting",
-      "AI / GenAI",
-      "Automation",
-      "Data analysis",
-      "Cloud (AWS/GCP/Azure)",
-      "DevOps / CI-CD",
-      "QA / testing",
-      "Architecture",
-      "Cybersecurity",
-      "Networking",
-      "Sales",
-      "Operations",
-      "Legal / compliance",
-      "Telecom",
-      "Global environment",
-      "Startup"
-     ],
-     "y": 7,
-     "src": "cm"
-    },
-    {
-     "id": "sqlink.com/career/information-systems/project-manager/project-manager-10/#project-manager",
-     "t": "Project Manager",
-     "c": "SQLink",
-     "l": "Israel",
-     "w": "il",
-     "u": "https://www.sqlink.com/career/information-systems/project-manager/project-manager-10/",
-     "p": "",
-     "f": 1796607848325,
-     "k": [],
-     "y": 0,
-     "src": "pg",
-     "was": "sqlink.com/career/information-systems/project-manager/project-manager-9/#project-manager"
-    },
-    {
-     "id": "tm:comeet.com/jobs/Claroty/F2.004/program-manager/91.672",
-     "t": "Program Manager",
-     "c": "Claroty",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/Claroty/F2.004/program-manager/91.672",
-     "p": "2026-12-06",
-     "f": 1796303744083,
-     "src": "techmap",
-     "was": "91.672"
-    },
-    {
-     "id": "96049141",
-     "t": "Product Operations",
-     "c": "Quantum Machines",
-     "l": "Tel Aviv-Yafo, Israel | Tel Aviv District, Israel | Israel | Asia",
-     "w": "center",
-     "u": "https://qm.teamme.link/jobs/C8.37D",
-     "p": "2026-10-07T10:01:23.000Z",
-     "f": 1794991403000,
-     "src": "getro",
-     "was": "C8.37D"
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/business-operations-manager-at-zafran-security-4490293147",
-     "t": "Business Operations Manager",
-     "c": "Zafran Security",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/business-operations-manager-at-zafran-security-4490293147",
-     "p": "2026-11-19",
-     "f": 1794817053116,
-     "src": "techmap",
-     "was": "7a18d063-b888-40cd-accb-a144017115f8"
-    },
-    {
-     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "t": "Program Manager",
-     "c": "Fetcherr",
-     "l": "נתניה",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "p": "2026-12-06",
-     "f": 1796607848325,
-     "src": "techmap",
-     "was": "25.57A"
-    }
-   ],
-   "removed": [
-    "25.57A",
-    "sqlink.com/career/information-systems/project-manager/project-manager-9/#project-manager",
-    "91.672",
-    "64709999",
-    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-    "10611277",
-    "C8.37D",
-    "7a18d063-b888-40cd-accb-a144017115f8",
-    "99370133"
-   ]
-  },
-  {
    "run": "20261208144315",
    "at": "2026-12-08T14:43:15.536Z",
    "added": [
@@ -4943,6 +4768,14 @@
     "8395540",
     "75.274",
     "72b82d00-3d08-499b-84ca-c90b12db479d"
+   ]
+  },
+  {
+   "run": "20261226012521",
+   "at": "2026-12-26T01:25:21.318Z",
+   "added": [],
+   "removed": [
+    "jobs.intuit.com/job/mountain-view/staff-gtm-planning-and-operations-manager/27595/104987740960#staff-gtm-planning-and-operations-manager"
    ]
   }
  ]

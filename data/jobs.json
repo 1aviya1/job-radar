@@ -1,6 +1,6 @@
 {
- "at": "2026-12-25T01:27:31.115Z",
- "count": 254,
+ "at": "2026-12-26T01:25:21.318Z",
+ "count": 253,
  "jobs": [
   {
    "id": "8508795",
@@ -93,25 +93,6 @@
    ],
    "y": 5,
    "src": "cm"
-  },
-  {
-   "id": "jobs.intuit.com/job/mountain-view/staff-gtm-planning-and-operations-manager/27595/104987740960#staff-gtm-planning-and-operations-manager",
-   "t": "Staff GTM Planning and Operations Manager",
-   "c": "Intuit Israel",
-   "l": "Israel",
-   "w": "il",
-   "u": "https://jobs.intuit.com/job/mountain-view/staff-gtm-planning-and-operations-manager/27595/104987740960?cid=directBookmarked_directBookmarked",
-   "p": "",
-   "f": 1798162051115,
-   "k": [
-    "Planning",
-    "AI / GenAI",
-    "Go-to-market",
-    "Sales",
-    "Operations"
-   ],
-   "y": 0,
-   "src": "pg"
   },
   {
    "id": "magentamed.com/job/89-67a/#qa-operations-manager",
@@ -479,7 +460,7 @@
    "l": "Hamada 1, Herzliya | Herzliya | Israel",
    "w": "center",
    "u": "https://corporate.solaredge.com/en/careers/open-positions?position=comeet-20D6B",
-   "p": "2026-12-23T13:35:30Z",
+   "p": "2026-12-25T10:22:50Z",
    "f": 1798075643412,
    "k": [
     "Agile / Scrum",
@@ -515,7 +496,7 @@
    "l": "Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://careers.riverside.com/careers/billing-operations-manager",
-   "p": "2026-12-24T14:18:36Z",
+   "p": "2026-12-25T09:54:44Z",
    "f": 1798075643412,
    "k": [
     "Cross-functional",
@@ -607,7 +588,7 @@
    "l": "Israel | Ra'anana | Israel",
    "w": "center",
    "u": "https://allcloud.io/careers/co/israel/96.771/technical-project-manager/all/",
-   "p": "2026-12-24T15:11:04Z",
+   "p": "2026-12-25T18:42:37Z",
    "f": 1798075643412,
    "k": [
     "Agile / Scrum",
@@ -641,7 +622,7 @@
    "l": "Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://careers.riverside.com/careers/billing-operations-manager",
-   "p": "2026-12-24T14:18:36Z",
+   "p": "2026-12-25T09:54:44Z",
    "f": 1798075643412,
    "k": [
     "Cross-functional",
@@ -857,8 +838,8 @@
    "c": "Sidelines",
    "l": "Tel Aviv | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/25.C6B/technical-project-manager/all/",
-   "p": "2026-12-24T16:45:11Z",
+   "u": "https://sidelinesgroup.com/jobs/co/tel-aviv/25.C6B/technical-project-manager/all/?+VC+Forum+job+board&gh_src=Israel+VC+Forum+job+board",
+   "p": "2026-12-25T23:46:15Z",
    "f": 1797989335713,
    "k": [
     "Cross-functional",
@@ -879,7 +860,7 @@
    "l": "Tel Aviv, Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
    "u": "https://team8.vc/career/team8/team8-stealth-cyber-startup-operations-employee-experience-manager/?-updates",
-   "p": "2026-12-24T16:29:03Z",
+   "p": "2026-12-25T10:57:21Z",
    "f": 1797989335713,
    "k": [
     "Planning",
@@ -1738,7 +1719,7 @@
    "l": "Tel-Aviv | Tel-Aviv | Israel",
    "w": "center",
    "u": "https://buildots.com/careers/63.079/",
-   "p": "2026-12-24T11:46:34Z",
+   "p": "2026-12-25T11:03:04Z",
    "f": 1797470635649,
    "k": [
     "Cross-functional",
@@ -2443,7 +2424,7 @@
    "l": "Netanya | Netanya | Israel",
    "w": "center",
    "u": "https://www.fetcherr.io/careers/position-28_672",
-   "p": "2026-12-24T04:51:00Z",
+   "p": "2026-12-25T19:44:29Z",
    "f": 1796954688492,
    "k": [
     "Agile / Scrum",
@@ -2515,7 +2496,7 @@
    "l": "Israel | Ra'anana | Israel",
    "w": "center",
    "u": "https://allcloud.io/careers/co/israel/CD.57E/project-management-operations/all/",
-   "p": "2026-12-24T12:49:19Z",
+   "p": "2026-12-25T21:23:07Z",
    "f": 1796895513000,
    "k": [
     "Cross-functional",
@@ -2692,7 +2673,7 @@
    "l": "Ramat Gan, Israel | Ramat Gan | Israel",
    "w": "center",
    "u": "https://coralogix.com/careers/co/ramat-gan-israel/43.67B/senior-pmo/all/",
-   "p": "2026-12-24T21:18:53Z",
+   "p": "2026-12-25T13:55:20Z",
    "f": 1796694201615,
    "k": [
     "Risk management",
@@ -3057,8 +3038,8 @@
    "c": "Global-e",
    "l": "Israel, Petah Tikva | Petah-Tikva | Israel",
    "w": "center",
-   "u": "https://www.global-e.com/de/careers/0b-279/",
-   "p": "2026-12-24T21:27:35Z",
+   "u": "https://www.global-e.com/careers/0b-279/",
+   "p": "2026-12-25T20:21:41Z",
    "f": 1796108869000,
    "k": [
     "Cross-functional",
@@ -3107,8 +3088,8 @@
    "c": "Port",
    "l": "Tel Aviv - Israel | Tel Aviv-Yafo | Israel",
    "w": "center",
-   "u": "https://www.comeet.com/jobs/port/59.004/program-manager-marketing/FF.476",
-   "p": "2026-12-24T10:44:23Z",
+   "u": "https://www.comeet.com/jobs/port/59.004/program-manager-marketing/FF.476?t=1797794879012",
+   "p": "2026-12-25T16:53:36Z",
    "f": 1796105077000,
    "k": [
     "SDLC",
@@ -3145,8 +3126,8 @@
    "c": "Bagira Systems",
    "l": "Modiin, Israel | Modiin | Israel",
    "w": "center",
-   "u": "https://bagirasys.com/careers/co/bagira-systems-ltd/23.F61/construction-project-manager/",
-   "p": "2026-12-25T00:01:25Z",
+   "u": "https://bagirasys.com/careers/co/modiin-israel/23.F61/construction-project-manager/",
+   "p": "2026-12-25T16:22:26Z",
    "f": 1796076734000,
    "k": [
     "Planning",
@@ -3377,8 +3358,8 @@
    "c": "Gett",
    "l": "Tel Aviv, Israel | Tel Aviv | Israel",
    "w": "center",
-   "u": "https://www.gett.com/careers/C8.E6A/?t=1798019405508",
-   "p": "2026-12-24T22:43:56Z",
+   "u": "https://www.gett.com/careers/C8.E6A/",
+   "p": "2026-12-25T16:01:17Z",
    "f": 1795779498000,
    "k": [
     "Agile / Scrum",

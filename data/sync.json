@@ -1,137 +1,11 @@
 {
- "at": "2026-12-25T01:27:31.115Z",
- "count": 254,
+ "at": "2026-12-26T01:25:21.318Z",
+ "count": 253,
  "status": {
-  "ok": 741,
+  "ok": 729,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261208014321",
-   "add": [
-    {
-     "id": "43.67B",
-     "t": "Senior PMO",
-     "c": "Coralogix",
-     "l": "Ramat Gan, Israel",
-     "w": "center",
-     "u": "https://coralogix.com/careers/co/ramat-gan-israel/43.67B/senior-pmo/all/",
-     "f": 1796694201615,
-     "k": [
-      "Risk management",
-      "Stakeholders",
-      "KPIs / metrics",
-      "Project management",
-      "PMP / PMO",
-      "Vendor management",
-      "Customer facing",
-      "Implementation"
-     ],
-     "y": 5
-    },
-    {
-     "id": "1970393557054001",
-     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-     "c": "Microsoft",
-     "l": "Israel, Multiple Locations, Multiple Locations",
-     "w": "center",
-     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
-     "f": 1795507081242,
-     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
-    },
-    {
-     "id": "33.67C",
-     "t": "Program & Release Manager",
-     "c": "DriveNets",
-     "l": "Raanana, Israel",
-     "w": "center",
-     "u": "https://drivenets.com/careers/",
-     "f": 1796694201615,
-     "k": [
-      "Agile / Scrum",
-      "Scaled agile",
-      "SDLC",
-      "Cross-functional",
-      "Dependencies",
-      "Planning",
-      "Risk management",
-      "Stakeholders"
-     ],
-     "y": 7
-    },
-    {
-     "id": "sqlink.com/career/information-systems/project-manager/project-manager-10/#project-manager",
-     "t": "Project Manager",
-     "c": "SQLink",
-     "l": "Israel",
-     "w": "il",
-     "u": "https://www.sqlink.com/career/information-systems/project-manager/project-manager-10/",
-     "f": 1796607848325,
-     "was": "sqlink.com/career/information-systems/project-manager/project-manager-9/#project-manager"
-    },
-    {
-     "id": "tm:comeet.com/jobs/Claroty/F2.004/program-manager/91.672",
-     "t": "Program Manager",
-     "c": "Claroty",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/Claroty/F2.004/program-manager/91.672",
-     "f": 1796303744083,
-     "was": "91.672"
-    },
-    {
-     "id": "96049141",
-     "t": "Product Operations",
-     "c": "Quantum Machines",
-     "l": "Tel Aviv-Yafo, Israel",
-     "w": "center",
-     "u": "https://qm.teamme.link/jobs/C8.37D",
-     "f": 1794991403000,
-     "was": "C8.37D"
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/business-operations-manager-at-zafran-security-4490293147",
-     "t": "Business Operations Manager",
-     "c": "Zafran Security",
-     "l": "תל אביב-יפו",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/business-operations-manager-at-zafran-security-4490293147",
-     "f": 1794817053116,
-     "was": "7a18d063-b888-40cd-accb-a144017115f8"
-    },
-    {
-     "id": "tm:comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "t": "Program Manager",
-     "c": "Fetcherr",
-     "l": "נתניה",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/fetcherr/68.006/program-manager/25.57A",
-     "f": 1796607848325,
-     "was": "25.57A"
-    }
-   ],
-   "gone": [
-    "25.57A",
-    "sqlink.com/career/information-systems/project-manager/project-manager-9/#project-manager",
-    "91.672",
-    "64709999",
-    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-    "10611277",
-    "C8.37D",
-    "7a18d063-b888-40cd-accb-a144017115f8",
-    "99370133"
-   ],
-   "best": [
-    {
-     "id": "43.67B",
-     "q": 80
-    },
-    {
-     "id": "33.67C",
-     "q": 80
-    }
-   ]
-  },
   {
    "run": "20261208144315",
    "add": [
@@ -4014,6 +3888,14 @@
      "q": 72
     }
    ]
+  },
+  {
+   "run": "20261226012521",
+   "add": [],
+   "gone": [
+    "jobs.intuit.com/job/mountain-view/staff-gtm-planning-and-operations-manager/27595/104987740960#staff-gtm-planning-and-operations-manager"
+   ],
+   "best": []
   }
  ]
 }
