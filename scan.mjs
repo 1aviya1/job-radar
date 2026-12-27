@@ -655,11 +655,16 @@ for (const n of Object.keys(state.companies)) if (!LIST.some(c => c.n === n)) de
 
 // ---------- outputs ----------
 const all = [], seen = new Set();
+// the same job from two sources (careers site, techmap, LinkedIn): same company (ignoring "Ltd", "Technologies", "(NASDAQ: …)", ".io"…)
+// and same title, or the same LinkedIn job number. The first one is kept, and careers sites come first.
+const normCo = s => String(s || '').toLowerCase().replace(/\(.*?\)/g, '').replace(/\.(com|io|ai|co)\b/g, '').replace(/\b(ltd|inc|technologies|technology|software|systems|israel|group|labs|security|networks|the|nasdaq|nyse)\b/g, '').replace(/[^a-z0-9א-ת]/g, '');
+const liNum = (id, u) => { const s = String(id || '') + ' ' + String(u || ''); const m = s.match(/^li:(\d{6,})/) || s.match(/linkedin\.com\/jobs\/view\/(?:[^\s/?#]*?-)?(\d{6,})(?:[/?#\s]|$)/) || s.match(/\btm:li\/(\d{6,})/); return m ? m[1] : ''; };
+const dupKeys = (id, r) => { const k = [normCo(r.c) + '|' + String(r.t || '').toLowerCase().replace(/[^a-z0-9א-ת]/g, '')]; const n = liNum(id, r.u); if (n) k.push('li#' + n); return k; };
 const push = (id, r, src) => {
   if (!regionOk(r.w)) return;
-  const key = (r.c + '|' + r.t).toLowerCase().replace(/[^a-z0-9א-ת|]/g, '');
-  if (seen.has(key)) return; // the same job on a careers site and in techmap — keep the first (careers site)
-  seen.add(key); all.push({ id, ...r, src });
+  const keys = dupKeys(id, r);
+  if (keys.some(k => seen.has(k))) return;
+  for (const k of keys) seen.add(k); all.push({ id, ...r, src });
 };
 function regionOk(w) { return PROF.region === 'all' ? true : PROF.region === 'center+' ? w === 'center' || w === 'il' : w === 'center'; }
 for (const [n, cs] of Object.entries(state.companies)) for (const [id, r] of Object.entries(cs.jobs || {})) push(id, r, cs.src ? cs.src.t : '');
