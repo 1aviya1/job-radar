@@ -474,6 +474,8 @@ function stageOf(r){
     const e={ty,at:evDate(seg),tm:evTime(seg),tx:seg,past:/התקיימ|התקיים|took place|\bheld\b|הסתיים/i.test(seg),v:VIRT.test(seg),ph};
     // "ראיון הזום התקיים" on the same day is the same meeting, not a new one
     if(last&&own&&own[0]===last.ty&&e.past&&e.at&&e.at===last.at){last.past=true;last.v=last.v||e.v;last.ph=last.ph||e.ph;last.tx+=' · '+seg;continue}
+    // "אושרה קביעת הראיון הבא" confirms the meeting already listed; the date at its start is only when it was written
+    if(last&&/אושר|אישר|confirm/i.test(seg)&&!e.tm&&!/התקיימ|התקיים|took place/i.test(seg)){last.tx+=' · '+seg;continue}
     // something only expected, with no date yet ("מטלת בית צפויה") is a remark, not an event
     if((!e.at||!own)&&/צפוי|צפויה|expected|יתואם|טרם נקבע/i.test(seg)){if(last)last.tx+=' · '+seg;continue}
     // a meeting set again after a cancellation keeps the cancelled one's format (Zoom or in person)
