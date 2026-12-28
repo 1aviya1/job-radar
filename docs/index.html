@@ -815,6 +815,11 @@ function stageOf(r){
   return {s,ev,next}}
 const dayName=t=>new Date(t).toLocaleDateString('he-IL',{weekday:'short',day:'numeric',month:'numeric'});
 const evIcon=e=>e.ty==='int'&&e.ph?'📞':e.ty==='int'&&e.v?'💻':(STG[e.ty]||STG.int)[0];
+// what the meeting is, without when it was written down ("27/12: נקבע …") or its date and time, which the label already shows
+const evText=e=>{let s=String(e.tx||'').split(' → ').pop().split(' · ')[0];
+  s=s.replace(/^\s*\d{1,2}\/\d{1,2}(?:\/\d{2,4})?\s*(?:\([^)]*\))?\s*:\s*/,'').replace(/^(?:נקבע(?:ה)?(?: מחדש)?|הוקדם|נדחה|הועבר)\s+/,'');
+  s=s.replace(/\s*(?:(?:נקבע|הוקדם|נדחה|הועבר)\s+)?(?:ל|ב)?-?(?:יום\s+)?(?:(?:א|ב|ג|ד|ה|ו|ש)['׳]|ראשון|שני|שלישי|רביעי|חמישי|שישי|שבת)?\s*,?\s*\d{1,2}\/\d{1,2}(?:\/\d{2,4})?\s*,?\s*(?:(?:בשעה|ב-?)\s*)?(?:\d{1,2}:\d{2}(?:\s*[-–—]\s*\d{1,2}:\d{2})?)?/,' ').replace(/\s+([,.])/g,'$1').replace(/^[\s,.:]+|[\s,]+$/g,'').replace(/\s{2,}/g,' ');
+  return s.replace(/\([^)]*\)|[\s.,]/g,'')?s:(e.ph?'שיחת טלפון':e.ty==='task'?'מטלה':e.ty==='offer'?'הצעה':e.v?'ראיון זום':'ראיון')};
 const evLabel=e=>evIcon(e)+' '+(e.at?dayName(e.at):'')+(e.tm?' '+e.tm:'');
 // interview prep for the recruiter call: company, role, pitch, likely questions (AI in the page, cached per company + role)
 let PREP={},prepBusy=new Set(),prepAuto=3;
@@ -857,7 +862,7 @@ function sheetView(){
   const day0=new Date();day0.setHours(0,0,0,0);
   const up=live.filter(x=>x.g.next).sort((a,b)=>a.g.next.at-b.g.next.at);
   if(sf==='all'&&up.length)h+='<section class="up"><h3>📅 הקרוב</h3>'+up.map(x=>{const e=x.g.next,d=Math.round((e.at-day0.getTime())/864e5);
-    return '<div class="up-i"><b>'+(d===0?'היום':d===1?'מחר':dayName(e.at))+(e.tm?' '+esc(e.tm):'')+'</b> · '+esc(x.r.c)+' · '+evIcon(e)+' <span data-raw>'+esc(e.tx.slice(0,90))+'</span></div>'}).join('')+'</section>';
+    return '<div class="up-i"><b>'+(d===0?'היום':d===1?'מחר':dayName(e.at))+(e.tm?' '+esc(e.tm):'')+'</b> · '+esc(x.r.c)+' · '+evIcon(e)+' <span data-raw>'+esc(evText(e).slice(0,90))+'</span></div>'}).join('')+'</section>';
   const card=x=>{const r=x.r,k=x.k,g=x.g,st=STG[g.s]||STG.wait,cl=(k==='act'||k==='wait'||k==='unk')?closedFor(r):null;
     return '<article class="ap st-'+k+'"><div class="ap-h"><div><div class="ap-t">'+esc(r.t||'תפקיד לא צוין')+'</div><div class="co">'+esc(r.c)+'</div></div><span class="badge">'+(k==='rej'||k==='closed'?esc(r.s):st[0]+' '+st[1])+'</span></div>'+
       '<div class="meta">'+(r.d?'הוגש '+esc(r.d):'תאריך הגשה לא ידוע')+(r.u?' · עדכון '+esc(r.u):'')+(r.v?' · <span data-raw>'+esc(r.v)+'</span>':'')+(safeUrl(r.l)?' · <a href="'+esc(r.l)+'" target="_blank" rel="noopener">למשרה</a>':'')+'</div>'+

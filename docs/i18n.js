@@ -42,6 +42,9 @@
   try { const cb = navigator.clipboard; if (cb && cb.writeText) { const o = cb.writeText.bind(cb); cb.writeText = t => o(fixP(t)); } } catch (e) { }
 
   const D = {
+    "ראיון זום": "Zoom interview",
+    "שיחת טלפון": "Phone call",
+    "מטלה": "Assignment",
     "ליד כל משרה בחברה שעובד בה מישהו מהקשרים שלך תופיע שורה עם השם והתפקיד שלו, כדי שתוכלו לבקש המלצה. הקובץ נקרא בדפדפן, והרשימה נשמרת רק בפרופיל שלכם. אף אחד אחר לא רואה אותה.": "Next to every job at a company where one of your connections works, you will see their name and role, so you can ask for a referral. The file is read in your browser, and the list is saved in your profile only. No one else sees it.",
     "אם תעלו את רשימת הקשרים שלכם מלינקדאין, ליד כל משרה רלוונטית יופיע מי מהם עובד באותה חברה, כדי שתוכלו לבקש המלצה.": "Upload your LinkedIn connections and next to every relevant job you will see which of them work at that company, so you can ask for a referral.",
     "זה לא נראה כמו קובץ הקשרים של לינקדאין. צריך את Connections.csv (או את קובץ ה-zip שהגיע מלינקדאין).": "This doesn't look like LinkedIn's connections file. Upload Connections.csv (or the zip file LinkedIn sent).",
