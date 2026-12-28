@@ -1,17 +1,11 @@
 {
- "at": "2026-12-27T01:24:53.155Z",
- "count": 256,
+ "at": "2026-12-28T01:33:49.649Z",
+ "count": 259,
  "status": {
-  "ok": 754,
+  "ok": 728,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261208151028",
-   "add": [],
-   "gone": [],
-   "best": []
-  },
   {
    "run": "20261208152344",
    "add": [],
@@ -3852,6 +3846,455 @@
     {
      "id": "tm:li/4489260084",
      "q": 62
+    }
+   ]
+  },
+  {
+   "run": "20261228013349",
+   "add": [
+    {
+     "id": "1970393557131491",
+     "t": "Principal Technical Program Manager - Microsoft Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations",
+     "w": "il",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557131491",
+     "f": 1797989335713,
+     "was": "tm:linkedin.com/jobs/view/principal-technical-program-manager-microsoft-security-at-microsoft-4504823265"
+    },
+    {
+     "id": "jobs.aus.com/job/richmond/project-manager/22950/104704443792#project-manager",
+     "t": "Project Manager",
+     "c": "Allied Universal Electronic Monitoring International",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://jobs.aus.com/job/richmond/project-manager/22950/104704443792",
+     "f": 1798421629649,
+     "k": [
+      "Executive communication",
+      "Cybersecurity",
+      "E-commerce"
+     ]
+    },
+    {
+     "id": "A5.478",
+     "t": "Project Operations Manager",
+     "c": "BIRD Aerosystems",
+     "l": "Herzeliya",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+     "f": 1798421629649,
+     "k": [
+      "Planning",
+      "Risk management",
+      "Budget",
+      "Resource management",
+      "Project management",
+      "Customer facing",
+      "Requirements",
+      "QA / testing"
+     ]
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cyber-security-grc-program-manager-at-payoneer-4506189629",
+     "t": "Cyber Security GRC Program Manager",
+     "c": "Payoneer Global",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cyber-security-grc-program-manager-at-payoneer-4506189629",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-at-scanmaster-systems-irt-4499900321",
+     "t": "Project Manager",
+     "c": "ScanMaster Systems",
+     "l": "כפר סבא",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-manager-at-scanmaster-systems-irt-4499900321",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-at-abra-4501769792",
+     "t": "Project Manager",
+     "c": "abra",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-manager-at-abra-4501769792",
+     "f": 1798162051115,
+     "was": "tm:linkedin.com/jobs/view/project-manager-at-abra-4502870404"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4504735136",
+     "t": "Project Quality Manager",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/project-quality-manager-at-iai-israel-aerospace-industries-4504735136",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+     "t": "Senior Technical Operations Engineer",
+     "c": "Oracle",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-technical-operations-engineer-at-oracle-4441077858",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4462290453",
+     "t": "Program Manager",
+     "c": "KLA",
+     "l": "Migdal HaEmeq, North District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4462290453/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4506643591",
+     "t": "Engineering Project Manager – Server BMC SoC",
+     "c": "Nuvoton Technology Israel Ltd",
+     "l": "Herzliya, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506643591/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4504735576",
+     "t": "Technology Delivery PMO",
+     "c": "Logica-IT",
+     "l": "Modiin-Maccabim-Reut, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504735576/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4495607361",
+     "t": "Data infrastructure and Operation Manager",
+     "c": "Gentex Corporation",
+     "l": "Ramat Gan, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4495607361/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4506630859",
+     "t": "Project Manager – Business Credit",
+     "c": "max מקס",
+     "l": "Ramat Gan, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506630859/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4504724822",
+     "t": "Project Management Team Lead",
+     "c": "Logica-IT",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504724822/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4504723752",
+     "t": "Project Manager",
+     "c": "Deutsch & Co.",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504723752/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4506636480",
+     "t": "Electrical Project Manager",
+     "c": "Manpower TBO Israel",
+     "l": "Rehovot, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506636480/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4504740128",
+     "t": "Project Manager 236483",
+     "c": "Experis Israel",
+     "l": "Netanya, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504740128/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4504729660",
+     "t": "Electrical Engineering Project Manager",
+     "c": "Experis Israel",
+     "l": "Ness Ziona, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504729660/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4506634993",
+     "t": "Core Systems Project Manager",
+     "c": "Extreme",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506634993/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4505511666",
+     "t": "PV Asset Project Manager",
+     "c": "EDF power solutions Israel",
+     "l": "Hod HaSharon, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505511666/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4505512465",
+     "t": "Priority Implementation Project Manager",
+     "c": "PRT Technologies",
+     "l": "Raanana, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505512465/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4486694590",
+     "t": "Senior Project Manager (10184)",
+     "c": "Bynet Data Communications",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4486694590/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4504731758",
+     "t": "Data Project Manager",
+     "c": "Confidentiel",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504731758/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4496340805",
+     "t": "Technical Project Manager",
+     "c": "Extreme",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4496340805/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4506636866",
+     "t": "Technical Project Manager & System Analyst",
+     "c": "Shavit Software",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506636866/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4506651260",
+     "t": "Ad Operations Manager - CTV",
+     "c": "Castify.ai",
+     "l": "Herzliya, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506651260/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4504720934",
+     "t": "Client Operations Manager",
+     "c": "Global Dev Experts",
+     "l": "Ramat Gan, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504720934/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:li/4505509824",
+     "t": "Enterprise Resources Planning Project Manager",
+     "c": "Phibro Middle East & Europe",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505509824/",
+     "f": 1798421629649
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-project-manager-systems-analyst-at-abra-4503829277",
+     "t": "Technical Project Manager & Systems Analyst",
+     "c": "abra",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/technical-project-manager-systems-analyst-at-abra-4503829277",
+     "f": 1798075643412,
+     "was": "abra-it.com/career/p-m-system-analyst/technical-project-manager-systems-analyst/#technical-project-manager-systems-analyst"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/sr-staff-engineer-software-cortex-r-d-operation-at-palo-alto-networks-4479444630",
+     "t": "Sr Staff Engineer Software (Cortex R&D Operation)",
+     "c": "Palo Alto Networks",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/sr-staff-engineer-software-cortex-r-d-operation-at-palo-alto-networks-4479444630",
+     "f": 1795525279668,
+     "was": "/job/Office---Israel---Tel-Aviv/Sr-Staff-Engineer-Software--Cortex-R-D-Operation-_JR-023785"
+    },
+    {
+     "id": "tm:li/4505956493",
+     "t": "Operations Planning and Project Manager",
+     "c": "Cognyte",
+     "l": "Herzliya, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505956493/",
+     "f": 1798162051115,
+     "was": "tm:comeet.com/jobs/cognyte/F2.009/operations-planning-and-project-manager/04.677"
+    },
+    {
+     "id": "tm:li/4505993155",
+     "t": "Delivery Projects Manager",
+     "c": "D-Fend Solutions",
+     "l": "Raanana, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505993155/",
+     "f": 1798162051115,
+     "was": "tm:linkedin.com/jobs/view/delivery-projects-manager-at-d-fend-solutions-4505993155"
+    },
+    {
+     "id": "careers.ford.com/en/job/dearborn/senior-manager-ai-program-management/48560/105066421152#senior-manager-ai-program-management",
+     "t": "Senior Manager, AI Program Management",
+     "c": "Ford Motor",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.careers.ford.com/en/job/dearborn/senior-manager-ai-program-management/48560/105066421152",
+     "f": 1797816829649,
+     "k": [
+      "Program management",
+      "AI / GenAI",
+      "Embedded / hardware"
+     ]
+    },
+    {
+     "id": "tm:li/4501152011",
+     "t": "Program Manager",
+     "c": "Fetcherr",
+     "l": "Netanya, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4501152011/",
+     "f": 1798334693155,
+     "was": "25.57A"
+    },
+    {
+     "id": "tm:comeet.com/jobs/coralogix/06.004/senior-pmo/43.67B",
+     "t": "Senior PMO",
+     "c": "Coralogix",
+     "l": "רמת גן",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/coralogix/06.004/senior-pmo/43.67B",
+     "f": 1796694201615,
+     "was": "43.67B"
+    },
+    {
+     "id": "tm:comeet.com/jobs/drivenets/72.006/program-manager/FE.572",
+     "t": "Program Manager",
+     "c": "DriveNets",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/drivenets/72.006/program-manager/FE.572",
+     "f": 1796049723000,
+     "was": "FE.572"
+    },
+    {
+     "id": "tm:comeet.com/jobs/drivenets/72.006/senior-sales--business-operations-lead/3A.578",
+     "t": "Senior Sales & Business Operations Lead",
+     "c": "DriveNets",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/drivenets/72.006/senior-sales--business-operations-lead/3A.578",
+     "f": 1795684897000,
+     "was": "3A.578"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/head-of-project-management-at-sciplay-4465800869",
+     "t": "Head of Project Management",
+     "c": "SciPlay",
+     "l": "רמת גן",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/head-of-project-management-at-sciplay-4465800869",
+     "f": 1795507081242,
+     "was": "/job/ISRAEL-Tel-Aviv-2A-Jabotinsky/Production-Director_R322814"
+    }
+   ],
+   "gone": [
+    "25.57A",
+    "tm:li/4489260084",
+    "tm:li/4489304138",
+    "tm:linkedin.com/jobs/view/technical-program-manager-hybrid-at-akamai-technologies-4499443213",
+    "tm:comeet.com/jobs/checkmarx/C0.008/project-manager--operation--ciso-office/06.774",
+    "tm:comeet.com/jobs/cognyte/F2.009/operations-planning-and-project-manager/04.677",
+    "tm:comeet.com/jobs/SolarEdge/71.00A/technical-hardware-project-manager/20.D6B",
+    "tm:linkedin.com/jobs/view/delivery-projects-manager-at-d-fend-solutions-4505993155",
+    "tm:linkedin.com/jobs/view/project-management-officer-at-abra-4505948228",
+    "tm:linkedin.com/jobs/view/project-manager-at-abra-4502870404",
+    "tm:li/4488627578",
+    "abra-it.com/career/p-m-system-analyst/technical-project-manager-systems-analyst/#technical-project-manager-systems-analyst",
+    "tm:linkedin.com/jobs/view/engineering-program-manager-at-cisco-4505479927",
+    "tm:linkedin.com/jobs/view/principal-technical-program-manager-microsoft-security-at-microsoft-4504823265",
+    "tm:li/4494330256",
+    "tm:linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311",
+    "tm:li/4503757226",
+    "tm:linkedin.com/jobs/view/supply-chain-project-manager-maternity-leave-cover-at-teva-pharmaceuticals-4499850029",
+    "tm:linkedin.com/jobs/view/lease-delivery-program-manager-at-microsoft-4501384072",
+    "43.67B",
+    "tm:linkedin.com/jobs/view/operational-systems-engineer-fighter-pilot-navigator-at-iai-israel-aerospace-industries-4493427363",
+    "tm:linkedin.com/jobs/view/project-manager-at-iai-israel-aerospace-industries-4492679984",
+    "/job/RehovotISR/R-D-Project-Manager_R2634004",
+    "FE.572",
+    "3A.578",
+    "/job/Office---Israel---Tel-Aviv/Sr-Staff-Engineer-Software--Cortex-R-D-Operation-_JR-023785",
+    "tm:comeet.com/jobs/alice/D5.005/director-of-ai-research--data-operations/B1.47E",
+    "/job/ISRAEL-Tel-Aviv-2A-Jabotinsky/Production-Director_R322814",
+    "tm:linkedin.com/jobs/view/board-design-hardware-project-manager-at-check-point-software-4496061819",
+    "tm:linkedin.com/jobs/view/marketing-operations-manager-at-au10tix-4493491842",
+    "tm:linkedin.com/jobs/view/program-manager-officer-chip-leader-experience-at-valens-semiconductor-4485081008",
+    "tm:comeet.com/jobs/dealhub/86.005/pmo/7A.47C",
+    "tm:comeet.com/jobs/mprest/38.005/project-manager/75.274",
+    "tm:comeet.com/jobs/SolarEdge/71.00A/service-project-manager/55.766",
+    "tm:linkedin.com/jobs/view/senior-project-manager-%231365-at-rad-4496069432"
+   ],
+   "best": [
+    {
+     "id": "tm:linkedin.com/jobs/view/cyber-security-grc-program-manager-at-payoneer-4506189629",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4496340805",
+     "q": 80
+    },
+    {
+     "id": "tm:li/4506636866",
+     "q": 80
+    },
+    {
+     "id": "tm:li/4504735576",
+     "q": 72
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/project-manager-at-scanmaster-systems-irt-4499900321",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4506643591",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4506630859",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4504724822",
+     "q": 66
     }
    ]
   }

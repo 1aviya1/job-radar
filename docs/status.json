@@ -1,31 +1,31 @@
 {
- "at": "2026-12-27T01:24:53.155Z",
- "ok": 754,
+ "at": "2026-12-28T01:33:49.649Z",
+ "ok": 728,
  "total": 887,
- "seconds": 672,
+ "seconds": 763,
  "companies": [
   {
    "n": "Wix",
    "src": "sr:Wix2",
    "ok": true,
-   "total": 39,
-   "il": 39,
+   "total": 40,
+   "il": 40,
    "err": ""
   },
   {
    "n": "monday.com",
    "src": "ab:monday.com",
    "ok": true,
-   "total": 159,
-   "il": 54,
+   "total": 157,
+   "il": 53,
    "err": ""
   },
   {
    "n": "Check Point",
    "src": "sr:CheckPointSoftwareTechnologies2",
    "ok": true,
-   "total": 42,
-   "il": 42,
+   "total": 40,
+   "il": 40,
    "err": ""
   },
   {
@@ -49,7 +49,7 @@
    "src": "gh:payoneer",
    "ok": true,
    "total": 107,
-   "il": 24,
+   "il": 25,
    "err": ""
   },
   {
@@ -81,23 +81,23 @@
    "src": "gh:jfrog",
    "ok": true,
    "total": 85,
-   "il": 21,
+   "il": 20,
    "err": ""
   },
   {
    "n": "Riskified",
    "src": "gh:riskified",
    "ok": true,
-   "total": 46,
-   "il": 20,
+   "total": 48,
+   "il": 22,
    "err": ""
   },
   {
    "n": "Melio",
    "src": "ab:melio-payments",
    "ok": true,
-   "total": 18,
-   "il": 7,
+   "total": 19,
+   "il": 8,
    "err": ""
   },
   {
@@ -128,8 +128,8 @@
    "n": "HiBob",
    "src": "hb:hibob-fa0ad69d0cb34a",
    "ok": true,
-   "total": 95,
-   "il": 22,
+   "total": 94,
+   "il": 21,
    "err": ""
   },
   {
@@ -138,14 +138,14 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page moved (404) — searching again from the homepage"
+   "err": "Source not found: careers link https://www.papayaglobal.com/careers/: no ATS found ; careers page: no ATS found (HTTP 200, https://www.papayaglobal.com/careers/, 481053b) hosts: gmpg.org cdn.entail-insights.com widgets.entail.ai dev.visualwebsiteoptimizer.com wa.me js.hs-scripts.com ; gh:papayaglobal → HTTP 404 ; lv:papayaglobal → HTTP 404 ; ab:papayaglobal → HTTP 404 ; rc:papayaglobal → HTTP 404"
   },
   {
    "n": "Wiz",
    "src": "gh:wizinc",
    "ok": true,
-   "total": 80,
-   "il": 28,
+   "total": 79,
+   "il": 27,
    "err": ""
   },
   {
@@ -168,7 +168,7 @@
    "n": "Axonius",
    "src": "gh:axonius",
    "ok": true,
-   "total": 18,
+   "total": 19,
    "il": 8,
    "err": ""
   },
@@ -192,7 +192,7 @@
    "n": "Orca Security",
    "src": "gh:orcasecurity",
    "ok": true,
-   "total": 13,
+   "total": 14,
    "il": 2,
    "err": ""
   },
@@ -224,8 +224,8 @@
    "n": "AppsFlyer",
    "src": "gh:appsflyer",
    "ok": true,
-   "total": 41,
-   "il": 18,
+   "total": 39,
+   "il": 17,
    "err": ""
   },
   {
@@ -240,7 +240,7 @@
    "n": "SentinelOne",
    "src": "gh:sentinellabs",
    "ok": true,
-   "total": 164,
+   "total": 163,
    "il": 16,
    "err": ""
   },
@@ -328,8 +328,8 @@
    "n": "Gett",
    "src": "cm:gett/A0.002",
    "ok": true,
-   "total": 10,
-   "il": 9,
+   "total": 9,
+   "il": 8,
    "err": ""
   },
   {
@@ -344,8 +344,8 @@
    "n": "Global-e",
    "src": "cm:global-e/62.002",
    "ok": true,
-   "total": 31,
-   "il": 8,
+   "total": 35,
+   "il": 11,
    "err": ""
   },
   {
@@ -376,8 +376,8 @@
    "n": "WalkMe",
    "src": "lv:walkme",
    "ok": true,
-   "total": 38,
-   "il": 10,
+   "total": 36,
+   "il": 9,
    "err": ""
   },
   {
@@ -415,10 +415,10 @@
   {
    "n": "Gilat",
    "src": "pg:https://www.gilat.com/careers/",
-   "ok": true,
-   "total": 1,
-   "il": 1,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Allot",
@@ -504,16 +504,16 @@
    "n": "Pentera",
    "src": "cm:pentera/C5.00D",
    "ok": true,
-   "total": 35,
-   "il": 16,
+   "total": 36,
+   "il": 17,
    "err": ""
   },
   {
    "n": "Transmit Security",
    "src": "gh:transmitsecurity",
    "ok": true,
-   "total": 9,
-   "il": 5,
+   "total": 8,
+   "il": 4,
    "err": ""
   },
   {
@@ -528,7 +528,7 @@
    "n": "Claroty",
    "src": "cm:Claroty/F2.004",
    "ok": true,
-   "total": 40,
+   "total": 42,
    "il": 13,
    "err": ""
   },
@@ -536,8 +536,8 @@
    "n": "Upwind",
    "src": "cma:49.004/94440DC0944094401BCC12882510",
    "ok": true,
-   "total": 93,
-   "il": 21,
+   "total": 95,
+   "il": 24,
    "err": ""
   },
   {
@@ -576,8 +576,8 @@
    "n": "Coralogix",
    "src": "cm:coralogix/06.004",
    "ok": true,
-   "total": 56,
-   "il": 6,
+   "total": 54,
+   "il": 4,
    "err": ""
   },
   {
@@ -656,7 +656,7 @@
    "n": "Sygnia",
    "src": "cma:78.00A/87A32DC3B5687A196E2A6210F43B5610F43B56",
    "ok": true,
-   "total": 22,
+   "total": 21,
    "il": 9,
    "err": ""
   },
@@ -672,8 +672,8 @@
    "n": "Guardio",
    "src": "cm:guardio/57.000",
    "ok": true,
-   "total": 12,
-   "il": 12,
+   "total": 13,
+   "il": 13,
    "err": ""
   },
   {
@@ -719,10 +719,10 @@
   {
    "n": "StarkWare",
    "src": "pg:https://starkware.co/careers/",
-   "ok": true,
-   "total": 2,
-   "il": 2,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "eToro",
@@ -784,8 +784,8 @@
    "n": "Tomorrow.io",
    "src": "gh:tomorrow",
    "ok": true,
-   "total": 18,
-   "il": 0,
+   "total": 19,
+   "il": 1,
    "err": ""
   },
   {
@@ -815,10 +815,10 @@
   {
    "n": "Cognata",
    "src": "pg:https://www.cognata.com/hiring/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Vayyar",
@@ -833,16 +833,16 @@
    "src": "cm:SolarEdge/71.00A",
    "ok": true,
    "total": 105,
-   "il": 34,
+   "il": 33,
    "err": ""
   },
   {
    "n": "Unity (ironSource)",
-   "src": "gh:unity3d",
+   "src": "pg:https://unity.com/careers",
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "HTTP 404"
+   "err": "careers page found (https://unity.com/careers) — checked in the browser from the next run"
   },
   {
    "n": "Moon Active",
@@ -864,8 +864,8 @@
    "n": "SuperPlay",
    "src": "cma:28.003/82330D228AF208C208C493B30D2208C38F538F5",
    "ok": true,
-   "total": 11,
-   "il": 9,
+   "total": 13,
+   "il": 11,
    "err": ""
   },
   {
@@ -896,7 +896,7 @@
    "n": "Okta",
    "src": "gh:okta",
    "ok": true,
-   "total": 313,
+   "total": 312,
    "il": 2,
    "err": ""
   },
@@ -928,7 +928,7 @@
    "n": "Zscaler",
    "src": "gh:zscaler",
    "ok": true,
-   "total": 320,
+   "total": 319,
    "il": 1,
    "err": ""
   },
@@ -944,8 +944,8 @@
    "n": "Palo Alto Networks",
    "src": "wd:paloaltonetworks.wd5.myworkdayjobs.com/paloaltonetworks/panwexternalcareers",
    "ok": true,
-   "total": 114,
-   "il": 112,
+   "total": 111,
+   "il": 109,
    "err": ""
   },
   {
@@ -961,15 +961,15 @@
    "src": "wd:nvidia.wd5.myworkdayjobs.com/nvidia/NVIDIAExternalCareerSite",
    "ok": true,
    "total": 300,
-   "il": 298,
+   "il": 299,
    "err": ""
   },
   {
    "n": "Intel",
    "src": "wd:intel.wd1.myworkdayjobs.com/intel/External",
    "ok": true,
-   "total": 23,
-   "il": 22,
+   "total": 21,
+   "il": 20,
    "err": ""
   },
   {
@@ -984,17 +984,17 @@
    "n": "PayPal",
    "src": "wd:paypal.wd1.myworkdayjobs.com/paypal/jobs",
    "ok": true,
-   "total": 3,
-   "il": 2,
+   "total": 2,
+   "il": 1,
    "err": ""
   },
   {
    "n": "eBay",
    "src": "wd:ebay.wd5.myworkdayjobs.com/ebay/apply",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "HTTP 429"
+   "err": ""
   },
   {
    "n": "Dell",
@@ -1015,10 +1015,10 @@
   {
    "n": "Autodesk",
    "src": "wd:autodesk.wd1.myworkdayjobs.com/autodesk/Ext",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Marvell",
@@ -1040,8 +1040,8 @@
    "n": "Applied Materials",
    "src": "wd:amat.wd1.myworkdayjobs.com/amat/External",
    "ok": true,
-   "total": 80,
-   "il": 77,
+   "total": 79,
+   "il": 76,
    "err": ""
   },
   {
@@ -1055,10 +1055,10 @@
   {
    "n": "Citi Israel",
    "src": "wd:citi.wd5.myworkdayjobs.com/citi/2",
-   "ok": true,
+   "ok": false,
    "total": 2,
    "il": 1,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Microsoft",
@@ -1160,8 +1160,8 @@
    "n": "Kenshoo / Skai",
    "src": "cm:skai/22.00A",
    "ok": true,
-   "total": 34,
-   "il": 4,
+   "total": 33,
+   "il": 3,
    "err": ""
   },
   {
@@ -1192,8 +1192,8 @@
    "n": "Cloudinary",
    "src": "lv:cloudinary",
    "ok": true,
-   "total": 17,
-   "il": 6,
+   "total": 16,
+   "il": 7,
    "err": ""
   },
   {
@@ -1242,7 +1242,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page found (https://www.netapp.com/careers/) — checked in the browser from the next run"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Intuit Israel",
@@ -1400,8 +1400,8 @@
    "n": "ONE ZERO Digital Bank",
    "src": "cm:onezerobank/36.00A",
    "ok": true,
-   "total": 20,
-   "il": 19,
+   "total": 18,
+   "il": 17,
    "err": ""
   },
   {
@@ -1623,10 +1623,10 @@
   {
    "n": "Edusoft",
    "src": "pg:https://edusoftlearning.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "NTT",
@@ -1666,7 +1666,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Comeet: no token — account deactivated or moved to another ATS"
+   "err": "HTTP 504"
   },
   {
    "n": "Bio-Rad Laboratories",
@@ -1680,8 +1680,8 @@
    "n": "Placer.ai",
    "src": "gh:placerlabs",
    "ok": true,
-   "total": 18,
-   "il": 6,
+   "total": 17,
+   "il": 5,
    "err": ""
   },
   {
@@ -1720,8 +1720,8 @@
    "n": "Quantum Machines",
    "src": "cm:quantummachines/D6.000",
    "ok": true,
-   "total": 93,
-   "il": 23,
+   "total": 96,
+   "il": 25,
    "err": ""
   },
   {
@@ -1784,8 +1784,8 @@
    "n": "Toka",
    "src": "cm:toka/46.00D",
    "ok": true,
-   "total": 8,
-   "il": 6,
+   "total": 7,
+   "il": 5,
    "err": ""
   },
   {
@@ -1800,8 +1800,8 @@
    "n": "DriveNets",
    "src": "cm:drivenets/72.006",
    "ok": true,
-   "total": 56,
-   "il": 44,
+   "total": 52,
+   "il": 40,
    "err": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "n": "Mixtiles",
    "src": "gh:mixtiles",
    "ok": true,
-   "total": 12,
-   "il": 10,
+   "total": 11,
+   "il": 9,
    "err": ""
   },
   {
@@ -1904,8 +1904,8 @@
    "n": "ScaleOps",
    "src": "gh:scaleops",
    "ok": true,
-   "total": 62,
-   "il": 36,
+   "total": 66,
+   "il": 40,
    "err": ""
   },
   {
@@ -1944,8 +1944,8 @@
    "n": "Toga Networks",
    "src": "pg:http://toga-jobs.hunterhrms.com/",
    "ok": true,
-   "total": 20,
-   "il": 20,
+   "total": 13,
+   "il": 13,
    "err": ""
   },
   {
@@ -2000,17 +2000,17 @@
    "n": "Darrow",
    "src": "pg:https://www.darrow.ai/company/careers",
    "ok": true,
-   "total": 6,
-   "il": 2,
+   "total": 5,
+   "il": 1,
    "err": ""
   },
   {
    "n": "GreenRoad Technologies",
    "src": "pg:https://greenroad.com/careers/",
-   "ok": true,
-   "total": 4,
-   "il": 2,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "AposTherapy",
@@ -2072,17 +2072,17 @@
    "n": "Merck",
    "src": "wd:msd.wd5.myworkdayjobs.com/msd/SearchJobs",
    "ok": true,
-   "total": 3,
-   "il": 3,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
    "n": "Finastra",
    "src": "wd:finastra.wd3.myworkdayjobs.com/finastra/FINC",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Infineon",
@@ -2128,8 +2128,8 @@
    "n": "SciPlay",
    "src": "wd:lnw.wd5.myworkdayjobs.com/lnw/SciPlayExternalCareersSite",
    "ok": true,
-   "total": 10,
-   "il": 5,
+   "total": 9,
+   "il": 4,
    "err": ""
   },
   {
@@ -2271,10 +2271,10 @@
   {
    "n": "Sompo",
    "src": "wd:endurance.wd103.myworkdayjobs.com/endurance/SompoInternational",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Yoom",
@@ -2313,16 +2313,16 @@
    "src": "pg:https://jobs.aus.com/",
    "ok": true,
    "total": 9,
-   "il": 0,
+   "il": 9,
    "err": ""
   },
   {
    "n": "Aspect Imaging",
    "src": "pg:https://aspectimaging.com/about-us/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Windward",
@@ -2407,10 +2407,10 @@
   {
    "n": "TEOCO",
    "src": "pg:https://www.teoco.com/careers/",
-   "ok": true,
-   "total": 10,
+   "ok": false,
+   "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Daisy",
@@ -2424,8 +2424,8 @@
    "n": "Resident Home",
    "src": "gh:ashleydigital",
    "ok": true,
-   "total": 11,
-   "il": 7,
+   "total": 9,
+   "il": 5,
    "err": ""
   },
   {
@@ -2455,10 +2455,10 @@
   {
    "n": "Ford Motor",
    "src": "pg:https://corporate.ford.com/careers.html",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "ok": true,
+   "total": 4,
+   "il": 4,
+   "err": ""
   },
   {
    "n": "ITI",
@@ -2535,10 +2535,10 @@
   {
    "n": "Vishay",
    "src": "wd:vishay.wd3.myworkdayjobs.com/vishay/VishayCareers",
-   "ok": true,
+   "ok": false,
    "total": 25,
    "il": 24,
-   "err": ""
+   "err": "HTTP 429"
   },
   {
    "n": "Orbit",
@@ -2568,8 +2568,8 @@
    "n": "UVeye",
    "src": "cma:92.00F/29FA7C17971797FBA179753E53E0A7C",
    "ok": true,
-   "total": 28,
-   "il": 5,
+   "total": 27,
+   "il": 4,
    "err": ""
   },
   {
@@ -2592,15 +2592,15 @@
    "n": "General Motors",
    "src": "pg:https://search-careers.gm.com/en/",
    "ok": true,
-   "total": 2,
-   "il": 2,
+   "total": 4,
+   "il": 4,
    "err": ""
   },
   {
    "n": "Vectorious Medical Technologies",
    "src": "cm:vectoriousmedtech/68.003",
    "ok": true,
-   "total": 2,
+   "total": 1,
    "il": 1,
    "err": ""
   },
@@ -2649,7 +2649,7 @@
    "src": "cma:C9.004/9C4445C13881D4C1D4C445C57E43A98445C1388",
    "ok": true,
    "total": 4,
-   "il": 2,
+   "il": 3,
    "err": ""
   },
   {
@@ -2688,7 +2688,7 @@
    "n": "Elastic Technologies Israel",
    "src": "gh:elastic",
    "ok": true,
-   "total": 316,
+   "total": 315,
    "il": 3,
    "err": ""
   },
@@ -2727,10 +2727,10 @@
   {
    "n": "Hexagon",
    "src": "pg:https://hexagon.com/company/careers/job-listings#jl_country=United%20States&nearme=1&jl_e=0",
-   "ok": true,
-   "total": 13,
+   "ok": false,
+   "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "IONIX",
@@ -2760,8 +2760,8 @@
    "n": "MKS Instruments",
    "src": "wd:mksinst.wd1.myworkdayjobs.com/mksinst/MKSCareersEMEA",
    "ok": true,
-   "total": 25,
-   "il": 24,
+   "total": 27,
+   "il": 26,
    "err": ""
   },
   {
@@ -2848,8 +2848,8 @@
    "n": "Medtronic",
    "src": "wd:medtronic.wd1.myworkdayjobs.com/medtronic/MedtronicCareers",
    "ok": true,
-   "total": 13,
-   "il": 13,
+   "total": 14,
+   "il": 14,
    "err": ""
   },
   {
@@ -2880,16 +2880,16 @@
    "n": "Okoora",
    "src": "cm:okoora/85.00C",
    "ok": true,
-   "total": 12,
-   "il": 12,
+   "total": 10,
+   "il": 10,
    "err": ""
   },
   {
    "n": "Wenrix",
    "src": "rp:wenrix",
    "ok": true,
-   "total": 2,
-   "il": 2,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -2904,8 +2904,8 @@
    "n": "ThetaRay",
    "src": "cm:thetaray/72.00F",
    "ok": true,
-   "total": 10,
-   "il": 1,
+   "total": 9,
+   "il": 0,
    "err": ""
   },
   {
@@ -2968,8 +2968,8 @@
    "n": "Fetcherr",
    "src": "cm:fetcherr/68.006",
    "ok": true,
-   "total": 43,
-   "il": 19,
+   "total": 42,
+   "il": 18,
    "err": ""
   },
   {
@@ -3002,7 +3002,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "BigPanda",
@@ -3159,10 +3159,10 @@
   {
    "n": "Corephotonics",
    "src": "pg:https://corephotonics.com/careers/",
-   "ok": true,
-   "total": 14,
-   "il": 14,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "AKA FOODS",
@@ -3191,16 +3191,16 @@
   {
    "n": "Verix",
    "src": "pg:https://verix.com/careers/",
-   "ok": true,
-   "total": 1,
-   "il": 1,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Snap",
    "src": "pg:https://careers.snap.com/jobs",
    "ok": true,
-   "total": 183,
+   "total": 182,
    "il": 0,
    "err": ""
   },
@@ -3304,23 +3304,23 @@
    "n": "Dazz",
    "src": "gh:wizinc",
    "ok": true,
-   "total": 80,
-   "il": 28,
+   "total": 79,
+   "il": 27,
    "err": ""
   },
   {
    "n": "AKEYLESS",
    "src": "cm:akeyless/27.006",
    "ok": true,
-   "total": 8,
-   "il": 5,
+   "total": 9,
+   "il": 6,
    "err": ""
   },
   {
    "n": "eTeacher",
    "src": "cma:E2.002/2E2E6A019F2B88E6A2E219F28A61710",
    "ok": true,
-   "total": 19,
+   "total": 20,
    "il": 1,
    "err": ""
   },
@@ -3423,10 +3423,10 @@
   {
    "n": "hiSky SCS",
    "src": "pg:https://hiskysat.com/about/careers/",
-   "ok": true,
-   "total": 3,
-   "il": 3,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Onebeat",
@@ -3472,8 +3472,8 @@
    "n": "Zafran Security",
    "src": "ab:zafran-security",
    "ok": true,
-   "total": 26,
-   "il": 9,
+   "total": 25,
+   "il": 8,
    "err": ""
   },
   {
@@ -3527,10 +3527,10 @@
   {
    "n": "SeeTrue",
    "src": "pg:https://seetrue.ai/careers/",
-   "ok": true,
-   "total": 17,
-   "il": 15,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "deepdub",
@@ -3567,10 +3567,10 @@
   {
    "n": "Teridion Technologies",
    "src": "pg:https://www.teridion.com/careers/",
-   "ok": true,
-   "total": 1,
-   "il": 1,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Gloat",
@@ -3608,8 +3608,8 @@
    "n": "Maxlinear",
    "src": "pg:https://www.maxlinear.com/company/careers",
    "ok": true,
-   "total": 5,
-   "il": 5,
+   "total": 4,
+   "il": 1,
    "err": ""
   },
   {
@@ -3647,10 +3647,10 @@
   {
    "n": "Miraclon",
    "src": "pg:https://www.miraclon.com/about/careers/",
-   "ok": true,
-   "total": 10,
+   "ok": false,
+   "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "SolarWinds",
@@ -3759,33 +3759,33 @@
   {
    "n": "Qwilt",
    "src": "pg:https://www.qwilt.com/careers/",
-   "ok": true,
-   "total": 1,
+   "ok": false,
+   "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "WSC Sports Technologies",
    "src": "cma:93.007/39711F3AC5AC539701CB81CB8204FE5C",
    "ok": true,
-   "total": 4,
-   "il": 3,
+   "total": 3,
+   "il": 2,
    "err": ""
   },
   {
    "n": "Cybellum",
    "src": "pg:https://cybellum.com/careers/",
-   "ok": true,
-   "total": 2,
-   "il": 2,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Guesty",
    "src": "cm:guesty/10.000",
    "ok": true,
-   "total": 44,
-   "il": 11,
+   "total": 46,
+   "il": 13,
    "err": ""
   },
   {
@@ -3824,8 +3824,8 @@
    "n": "DealHub",
    "src": "cm:dealhub/86.005",
    "ok": true,
-   "total": 26,
-   "il": 17,
+   "total": 27,
+   "il": 18,
    "err": ""
   },
   {
@@ -3895,10 +3895,10 @@
   {
    "n": "Variscite",
    "src": "pg:https://variscite.com/careers/",
-   "ok": true,
-   "total": 1,
-   "il": 1,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "BIRD Aerosystems",
@@ -3943,10 +3943,10 @@
   {
    "n": "STMS",
    "src": "pg:https://labos.co/careers/",
-   "ok": true,
-   "total": 6,
-   "il": 6,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "ART Medical",
@@ -3975,10 +3975,10 @@
   {
    "n": "Zoomd",
    "src": "pg:https://zoomd.com/es/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Hexa",
@@ -4112,8 +4112,8 @@
    "n": "Moonshot Marketing",
    "src": "cma:87.005/7852D1E168F43AD2D1E2D1E168F1E1434A32599",
    "ok": true,
-   "total": 2,
-   "il": 2,
+   "total": 1,
+   "il": 1,
    "err": ""
   },
   {
@@ -4217,7 +4217,7 @@
    "src": "pg:https://www.anecdotes.ai/careers",
    "ok": true,
    "total": 6,
-   "il": 1,
+   "il": 3,
    "err": ""
   },
   {
@@ -4280,8 +4280,8 @@
    "n": "CyberInt",
    "src": "sr:CheckPointSoftwareTechnologies2",
    "ok": true,
-   "total": 42,
-   "il": 42,
+   "total": 40,
+   "il": 40,
    "err": ""
   },
   {
@@ -4376,7 +4376,7 @@
    "n": "Holisto",
    "src": "cm:holisto/76.001",
    "ok": true,
-   "total": 6,
+   "total": 4,
    "il": 2,
    "err": ""
   },
@@ -4426,7 +4426,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "careers page moved (404) — searching again from the homepage"
+   "err": "Source not found: careers page: no ATS found (HTTP 404, https://www.cyrebro.io/careers, 4034b) hosts:  ; gh:cyrebro → HTTP 404 ; lv:cyrebro → HTTP 404 ; ab:cyrebro → HTTP 404 ; rc:cyrebro → HTTP 404"
   },
   {
    "n": "Fairmatic",
@@ -4448,7 +4448,7 @@
    "n": "Agora",
    "src": "cm:agora/08.007",
    "ok": true,
-   "total": 6,
+   "total": 7,
    "il": 4,
    "err": ""
   },
@@ -4456,8 +4456,8 @@
    "n": "Upstream Security",
    "src": "cm:upstream/E4.003",
    "ok": true,
-   "total": 7,
-   "il": 5,
+   "total": 6,
+   "il": 4,
    "err": ""
   },
   {
@@ -4482,7 +4482,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "the careers page blocks automated access or did not load"
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "FTS",
@@ -4535,10 +4535,10 @@
   {
    "n": "Cimatron",
    "src": "wd:sandvik.wd3.myworkdayjobs.com/sandvik/cimatron-jobs",
-   "ok": false,
+   "ok": true,
    "total": 0,
    "il": 0,
-   "err": "HTTP 429"
+   "err": ""
   },
   {
    "n": "VITEC",
@@ -4607,10 +4607,10 @@
   {
    "n": "Syte",
    "src": "pg:https://www.syte.ai/careers/",
-   "ok": true,
-   "total": 1,
-   "il": 1,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Tastewise",
@@ -4656,8 +4656,8 @@
    "n": "Wolt",
    "src": "gh:wolt",
    "ok": true,
-   "total": 190,
-   "il": 12,
+   "total": 187,
+   "il": 9,
    "err": ""
   },
   {
@@ -4752,8 +4752,8 @@
    "n": "NoTraffic",
    "src": "cma:1A.00F/A1F46D91E5D46D9329B287C0287CA1FA1F",
    "ok": true,
-   "total": 25,
-   "il": 11,
+   "total": 26,
+   "il": 12,
    "err": ""
   },
   {
@@ -4808,15 +4808,15 @@
    "n": "Arpeely",
    "src": "cm:arpeely/57.001",
    "ok": true,
-   "total": 12,
-   "il": 12,
+   "total": 13,
+   "il": 13,
    "err": ""
   },
   {
    "n": "Cisco Systems",
    "src": "pg:https://careers.cisco.com/global/en/home",
    "ok": true,
-   "total": 7,
+   "total": 6,
    "il": 2,
    "err": ""
   },
@@ -5058,7 +5058,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "Comeet: no token — account deactivated or moved to another ATS"
+   "err": "HTTP 504"
   },
   {
    "n": "Sensi.ai",
@@ -5201,15 +5201,15 @@
    "src": "pg:https://jobs.jvpvc.com/jobs",
    "ok": true,
    "total": 37,
-   "il": 11,
+   "il": 14,
    "err": ""
   },
   {
    "n": "VC: Team8 (portfolio + stealth)",
    "src": "cm:team8/61.003",
    "ok": true,
-   "total": 46,
-   "il": 35,
+   "total": 47,
+   "il": 36,
    "err": ""
   },
   {
@@ -5272,8 +5272,8 @@
    "n": "Tailor Brands",
    "src": "cma:94.009/49916FD16FD24C89320DCB296116FD2961",
    "ok": true,
-   "total": 2,
-   "il": 2,
+   "total": 4,
+   "il": 4,
    "err": ""
   },
   {
@@ -5303,10 +5303,10 @@
   {
    "n": "Tabit",
    "src": "pg:https://www.tabit.cloud/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "OpenEyes",
@@ -5354,7 +5354,7 @@
    "ok": false,
    "total": 0,
    "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Knostic",
@@ -5488,8 +5488,8 @@
    "n": "DeVOcean Security",
    "src": "cma:C5.00D/5CD1D013435289B343501D012E682E68289B",
    "ok": true,
-   "total": 35,
-   "il": 16,
+   "total": 36,
+   "il": 17,
    "err": ""
   },
   {
@@ -5568,7 +5568,7 @@
    "n": "Sweet Security",
    "src": "gh:sweetsecurity",
    "ok": true,
-   "total": 8,
+   "total": 9,
    "il": 3,
    "err": ""
   },
@@ -5583,10 +5583,10 @@
   {
    "n": "Zipher",
    "src": "pg:https://zipher.ai/careers/",
-   "ok": true,
-   "total": 7,
-   "il": 6,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Bay",
@@ -5711,10 +5711,10 @@
   {
    "n": "Adaptive Shield",
    "src": "wd:crowdstrike.wd5.myworkdayjobs.com/crowdstrike/crowdstrikecareers",
-   "ok": false,
+   "ok": true,
    "total": 10,
    "il": 8,
-   "err": "HTTP 429"
+   "err": ""
   },
   {
    "n": "Augury",
@@ -5824,8 +5824,8 @@
    "n": "Seal Security",
    "src": "pg:https://www.seal.security/company/careers",
    "ok": true,
-   "total": 3,
-   "il": 3,
+   "total": 5,
+   "il": 5,
    "err": ""
   },
   {
@@ -5839,10 +5839,10 @@
   {
    "n": "Upright",
    "src": "pg:https://www.uprightpose.com/jobs/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
   },
   {
    "n": "Watchful",
@@ -5872,8 +5872,8 @@
    "n": "SKAI",
    "src": "cm:skai/22.00A",
    "ok": true,
-   "total": 34,
-   "il": 4,
+   "total": 33,
+   "il": 3,
    "err": ""
   },
   {
@@ -6055,10 +6055,10 @@
   {
    "n": "Red Access",
    "src": "pg:https://redaccess.io/career/",
-   "ok": true,
-   "total": 3,
-   "il": 3,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "ZeroPort",
@@ -6103,10 +6103,10 @@
   {
    "n": "Wonder Robotics",
    "src": "pg:https://www.wonderbotics.com/.well-known/sgcaptcha/?r=%2Fcareers&y=ipc:3.41.210.80:1796120626.988",
-   "ok": false,
-   "total": 0,
-   "il": 0,
-   "err": "no job list on the careers page that the scanner can read (search portal or a different page)"
+   "ok": true,
+   "total": 1,
+   "il": 1,
+   "err": ""
   },
   {
    "n": "Zengo",
@@ -6152,8 +6152,8 @@
    "n": "ONE Technological Solutions (staffing)",
    "src": "pg:https://www.alljobs.co.il/m/p/company?cid=61904",
    "ok": true,
-   "total": 1,
-   "il": 1,
+   "total": 2,
+   "il": 2,
    "err": ""
   },
   {
@@ -6184,7 +6184,7 @@
    "n": "10BIS",
    "src": "pg:https://careers.justeattakeaway.com/il/he/israel",
    "ok": true,
-   "total": 8,
+   "total": 10,
    "il": 3,
    "err": ""
   },
@@ -6280,8 +6280,8 @@
    "n": "Cust2Mate",
    "src": "cma:6A.00D/A6D48FB34210A6D29B414DA5DD53E8E29B4",
    "ok": true,
-   "total": 8,
-   "il": 8,
+   "total": 7,
+   "il": 7,
    "err": ""
   },
   {
@@ -6312,8 +6312,8 @@
    "n": "Eleos Health",
    "src": "gh:eleoshealth",
    "ok": true,
-   "total": 16,
-   "il": 8,
+   "total": 14,
+   "il": 6,
    "err": ""
   },
   {
@@ -6592,8 +6592,8 @@
    "n": "Razor Labs",
    "src": "cma:A5.002/5A21C2A32B25A2B4421CC5A21C2A1C2A21CC",
    "ok": true,
-   "total": 7,
-   "il": 2,
+   "total": 8,
+   "il": 3,
    "err": ""
   },
   {
@@ -6648,8 +6648,8 @@
    "n": "Triple Whale",
    "src": "gh:triplewhale",
    "ok": true,
-   "total": 14,
-   "il": 3,
+   "total": 13,
+   "il": 2,
    "err": ""
   },
   {
@@ -6729,7 +6729,7 @@
    "src": "ab:wonderful",
    "ok": true,
    "total": 137,
-   "il": 21,
+   "il": 20,
    "err": ""
   },
   {
@@ -6784,7 +6784,7 @@
    "n": "Astrix Security",
    "src": "pg:https://careers.cisco.com/global/en/home",
    "ok": true,
-   "total": 7,
+   "total": 6,
    "il": 2,
    "err": ""
   },
@@ -6816,8 +6816,8 @@
    "n": "Brandlight",
    "src": "ab:brandlight",
    "ok": true,
-   "total": 17,
-   "il": 10,
+   "total": 13,
+   "il": 7,
    "err": ""
   },
   {
@@ -6896,8 +6896,8 @@
    "n": "HoneyBook",
    "src": "ab:honeybook",
    "ok": true,
-   "total": 8,
-   "il": 8,
+   "total": 9,
+   "il": 9,
    "err": ""
   },
   {
@@ -6928,8 +6928,8 @@
    "n": "Intel",
    "src": "wd:intel.wd1.myworkdayjobs.com/intel/External",
    "ok": true,
-   "total": 23,
-   "il": 22,
+   "total": 21,
+   "il": 20,
    "err": ""
   },
   {
@@ -6975,10 +6975,10 @@
   {
    "n": "Nanolock Security",
    "src": "pg:https://otopiqsecurity.com/careers/",
-   "ok": true,
+   "ok": false,
    "total": 0,
    "il": 0,
-   "err": ""
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "NCR Voyix",
@@ -6991,10 +6991,10 @@
   {
    "n": "NextVision",
    "src": "pg:https://nextvision-sys.com/careers/",
-   "ok": true,
-   "total": 3,
-   "il": 3,
-   "err": ""
+   "ok": false,
+   "total": 0,
+   "il": 0,
+   "err": "the careers page blocks automated access or did not load"
   },
   {
    "n": "Nexxen",
@@ -7025,7 +7025,7 @@
    "src": "pg:https://jobs.renesas.com/jobs",
    "ok": true,
    "total": 10,
-   "il": 0,
+   "il": 1,
    "err": ""
   },
   {
