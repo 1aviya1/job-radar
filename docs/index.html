@@ -795,6 +795,8 @@ function stageOf(r){
     if(last&&/אושר|אישר|confirm/i.test(seg)&&!e.tm&&!/התקיימ|התקיים|took place/i.test(seg)){last.tx+=' · '+seg;continue}
     // something only expected, with no date yet ("מטלת בית צפויה") is a remark, not an event
     if((!e.at||!own)&&/צפוי|צפויה|expected|יתואם|טרם נקבע/i.test(seg)){if(last)last.tx+=' · '+seg;continue}
+    // a line with no date that follows an event ("הראיון יוקלט…") is a detail of that event, not a new one
+    if(!e.at&&last){last.tx+=' · '+seg;continue}
     // a meeting set again after a cancellation keeps the cancelled one's format (Zoom or in person)
     if(cut&&!own&&/מחדש|הועבר|resched/i.test(seg))e.v=e.v||cutV;
     // "נקבע מחדש / הועבר / הוקדם / נדחה" moves the previous event (unless that one was cancelled), also when it names the same kind of event again
