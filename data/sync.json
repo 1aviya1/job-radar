@@ -1,17 +1,11 @@
 {
- "at": "2026-12-28T01:33:49.649Z",
- "count": 259,
+ "at": "2026-12-29T02:07:50.467Z",
+ "count": 267,
  "status": {
-  "ok": 728,
+  "ok": 750,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261208152344",
-   "add": [],
-   "gone": [],
-   "best": []
-  },
   {
    "run": "20261208153743",
    "add": [
@@ -4294,6 +4288,367 @@
     },
     {
      "id": "tm:li/4504724822",
+     "q": 66
+    }
+   ]
+  },
+  {
+   "run": "20261229020750",
+   "add": [
+    {
+     "id": "744000169118479",
+     "t": "Marketing Operations Manager",
+     "c": "Check Point",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169118479",
+     "f": 1794493509064,
+     "k": [
+      "Stakeholders",
+      "KPIs / metrics",
+      "Customer facing",
+      "Dashboards / reporting",
+      "Excel",
+      "Salesforce / CRM",
+      "AI / GenAI",
+      "Automation"
+     ],
+     "y": 3,
+     "was": "744000161313039"
+    },
+    {
+     "id": "1970393557054001",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "Israel, Multiple Locations, Multiple Locations",
+     "w": "center",
+     "u": "https://apply.careers.microsoft.com/careers/job/1970393557054001",
+     "f": 1795507081242,
+     "was": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386"
+    },
+    {
+     "id": "06.774",
+     "t": "Project Manager & Operation- CISO Office",
+     "c": "Checkmarx",
+     "l": "Ramat Gan, Israel",
+     "w": "center",
+     "u": "https://checkmarx.com/job-openings/position/06.774/",
+     "f": 1798510070467,
+     "k": [
+      "Agile / Scrum",
+      "SDLC",
+      "Cross-functional",
+      "Roadmap",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders"
+     ],
+     "y": 2
+    },
+    {
+     "id": "744000169118479",
+     "t": "Marketing Operations Manager",
+     "c": "CyberInt",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000169118479",
+     "f": 1794493509064,
+     "k": [
+      "Stakeholders",
+      "KPIs / metrics",
+      "Customer facing",
+      "Dashboards / reporting",
+      "Excel",
+      "Salesforce / CRM",
+      "AI / GenAI",
+      "Automation"
+     ],
+     "y": 3,
+     "was": "744000161313039"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/supply-chain-project-manager-maternity-leave-cover-at-teva-pharmaceuticals-4499850029",
+     "t": "Supply Chain Project Manager - Maternity Leave Cover",
+     "c": "Teva Pharmaceuticals",
+     "l": "כפר סבא",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/supply-chain-project-manager-maternity-leave-cover-at-teva-pharmaceuticals-4499850029",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-program-manager-at-cisco-4505479927",
+     "t": "Engineering Program Manager",
+     "c": "Cisco Systems",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/engineering-program-manager-at-cisco-4505479927",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-project-manager-%E2%80%93-server-bmc-soc-at-nuvoton-technology-israel-ltd-4506643591",
+     "t": "Engineering Project Manager – Server BMC SoC",
+     "c": "Nuvoton",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/engineering-project-manager-%E2%80%93-server-bmc-soc-at-nuvoton-technology-israel-ltd-4506643591",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506815346",
+     "t": "Salesforce Project Manager",
+     "c": "Confidentiel",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506815346/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4505012158",
+     "t": "Project Manager",
+     "c": "Gotfriends",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505012158/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4504785242",
+     "t": "Project Management Officer",
+     "c": "Commit",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504785242/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506808591",
+     "t": "Delivery Manager (38557)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506808591/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506840062",
+     "t": "Project Manager",
+     "c": "Lerman Ben-Shushan Planning Office - משרד מתכננים לרמן בן-שושן",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506840062/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506686502",
+     "t": "Senior Salesforce Project Manager",
+     "c": "peax wedo",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506686502/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506808127",
+     "t": "Cyber & AI Project Manager (44980)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506808127/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506812120",
+     "t": "Senior Project Manager",
+     "c": "Finubit",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506812120/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4505558200",
+     "t": "Lab Project Manager",
+     "c": "Infotree Global Solutions",
+     "l": "Beer Yaakov, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505558200/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506859377",
+     "t": "PROJECT MANAGER FOR SERVER FARMS",
+     "c": "WAXMAN GROUP",
+     "l": "Bnei Brak, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506859377/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4505597085",
+     "t": "HRIS Project Manager-2897",
+     "c": "Partner",
+     "l": "Rosh HaAyin, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505597085/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4504784397",
+     "t": "Technical Project Manager Data, Cloud & AI (26335)",
+     "c": "Yael Group",
+     "l": "Ramat Gan, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4504784397/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4505578720",
+     "t": "Senior Project Manager",
+     "c": "G-STAT",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505578720/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506803785",
+     "t": "Technology Project Manager & Systems Analyst (38554)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506803785/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4506819005",
+     "t": "Technology Project Manager – GIS, Cloud & AI (38530)",
+     "c": "מרטנס | Mertens – מקבוצת מלם תים",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506819005/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:li/4505568515",
+     "t": "Information Systems Project Manager - 3948",
+     "c": "Gefen Recruitment (גפן השמות)",
+     "l": "Lehavim, South District, Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4505568515/",
+     "f": 1798510070467
+    },
+    {
+     "id": "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+     "t": "Project Operations Manager",
+     "c": "BIRD Aerosystems",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+     "f": 1798421629649,
+     "was": "A5.478"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-program-manager-hybrid-at-akamai-technologies-4499443213",
+     "t": "Technical Program Manager - Hybrid",
+     "c": "Akamai Technologies",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/technical-program-manager-hybrid-at-akamai-technologies-4499443213",
+     "f": 1798162051115
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311",
+     "t": "Senior Technical Program Manager - API Security - TLV",
+     "c": "Akamai Technologies",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311",
+     "f": 1797556938422
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/people-operations-manager-fixed-term-contract-1-year-at-fireblocks-4499996513",
+     "t": "People Operations Manager (Fixed-Term Contract, 1 Year)",
+     "c": "Fireblocks",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/people-operations-manager-fixed-term-contract-1-year-at-fireblocks-4499996513",
+     "f": 1796868549484,
+     "was": "4735258006"
+    },
+    {
+     "id": "tm:li/4491867216",
+     "t": "Director of Release Management",
+     "c": "Mobileye",
+     "l": "Petah Tikva, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4491867216/",
+     "f": 1791199285498,
+     "was": "7e5223a3-ffe2-4d05-8ae7-07b26e48c049"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/client-program-manager-at-sharegain-4487151222",
+     "t": "Client program manager",
+     "c": "Sharegain",
+     "l": "נתניה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/client-program-manager-at-sharegain-4487151222",
+     "f": 1794213907000,
+     "was": "8687103"
+    }
+   ],
+   "gone": [
+    "jobs.aus.com/job/richmond/project-manager/22950/104704443792#project-manager",
+    "A5.478",
+    "tm:li/4506643591",
+    "tm:linkedin.com/jobs/view/office-admin-operations-manager-at-chamelio-4504916121",
+    "4625",
+    "563431015246211",
+    "4168",
+    "tm:comeet.com/jobs/coralogix/06.004/senior-pmo/43.67B",
+    "4735258006",
+    "tm:linkedin.com/jobs/view/engineering-project-manager-at-drs-rada-technologies-4498161115",
+    "tm:comeet.com/jobs/drivenets/72.006/program-manager/FE.572",
+    "23.F61",
+    "tm:comeet.com/jobs/drivenets/72.006/senior-sales--business-operations-lead/3A.578",
+    "rad.com/career/senior-project-manager-1365/#senior-project-manager-1365",
+    "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+    "tm:linkedin.com/jobs/view/head-of-project-management-at-sciplay-4465800869",
+    "744000161313039",
+    "8687103",
+    "7e5223a3-ffe2-4d05-8ae7-07b26e48c049"
+   ],
+   "best": [
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-program-manager-hybrid-at-akamai-technologies-4499443213",
+     "q": 90
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311",
+     "q": 90
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-program-manager-at-cisco-4505479927",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4504784397",
+     "q": 80
+    },
+    {
+     "id": "tm:li/4506808591",
+     "q": 72
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/supply-chain-project-manager-maternity-leave-cover-at-teva-pharmaceuticals-4499850029",
+     "q": 66
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/engineering-project-manager-%E2%80%93-server-bmc-soc-at-nuvoton-technology-israel-ltd-4506643591",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4505012158",
      "q": 66
     }
    ]
