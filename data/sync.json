@@ -1,58 +1,11 @@
 {
- "at": "2026-12-29T02:07:50.467Z",
- "count": 267,
+ "at": "2026-12-30T01:26:22.975Z",
+ "count": 279,
  "status": {
-  "ok": 750,
+  "ok": 754,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261208153743",
-   "add": [
-    {
-     "id": "4168",
-     "t": "Senior Technical Program Manager - API Security - TLV",
-     "c": "Akamai",
-     "l": "Israel",
-     "w": "il",
-     "u": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4168",
-     "f": 1796688000000,
-     "k": [
-      "Agile / Scrum",
-      "SDLC",
-      "Cross-functional",
-      "Planning",
-      "Risk management",
-      "KPIs / metrics",
-      "Resource management",
-      "Process improvement"
-     ],
-     "y": 5
-    },
-    {
-     "id": "4625",
-     "t": "Technical Program Manager - SASE/SSE",
-     "c": "Akamai",
-     "l": "Israel",
-     "w": "il",
-     "u": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4625",
-     "f": 1796601600000,
-     "k": [
-      "SDLC",
-      "Cross-functional",
-      "Dependencies",
-      "Risk management",
-      "Release management",
-      "Program management",
-      "Customer facing",
-      "Implementation"
-     ],
-     "y": 2
-    }
-   ],
-   "gone": [],
-   "best": []
-  },
   {
    "run": "20261208155257",
    "add": [
@@ -4649,6 +4602,385 @@
     },
     {
      "id": "tm:li/4505012158",
+     "q": 66
+    }
+   ]
+  },
+  {
+   "run": "20261230012622",
+   "add": [
+    {
+     "id": "563431015246211",
+     "t": "Cybersecurity Program Manager",
+     "c": "Amdocs",
+     "l": "Israel- RAANANA (Amdocs Site)",
+     "w": "center",
+     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
+     "f": 1798593982975
+    },
+    {
+     "id": "F8.778",
+     "t": "Helpdesk & IT Operations Manager",
+     "c": "Claroty",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://claroty.com/open-positions/F8.778",
+     "f": 1798593982975,
+     "k": [
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Executive communication",
+      "Process improvement",
+      "Vendor management",
+      "Customer facing",
+      "Coaching / mentoring"
+     ],
+     "y": 5
+    },
+    {
+     "id": "A6.778",
+     "t": "Global Strategic Project Manager",
+     "c": "Classiq",
+     "l": "Israel",
+     "w": "center",
+     "u": "https://www.classiq.io/positions/position-a6_778",
+     "f": 1798593982975,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "Budget",
+      "Project management",
+      "Customer facing"
+     ],
+     "y": 3
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/office-people-operations-manager-temporary-maternity-cover-at-dualbird-4505577249",
+     "t": "Office & People Operations Manager (Temporary, maternity cover)",
+     "c": "Dual Bird Technologies",
+     "l": "כרם מהר\"ל",
+     "w": "il",
+     "u": "https://il.linkedin.com/jobs/view/office-people-operations-manager-temporary-maternity-cover-at-dualbird-4505577249",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-at-iai-israel-aerospace-industries-44",
+     "t": "מנהל/ת פרויקט תפעול",
+     "c": "Israel Aerospace Industries",
+     "l": "לוד",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/%D7%9E%D7%A0%D7%94%D7%9C-%D7%AA-%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%AA%D7%A4%D7%A2%D7%95%D7%9C-at-iai-israel-aerospace-industries-4495619067",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/materials-project-manager-at-elbit-systems-4505057816",
+     "t": "Materials Project Manager",
+     "c": "Elbit Security Systems",
+     "l": "שדרות",
+     "w": "il",
+     "u": "https://il.linkedin.com/jobs/view/materials-project-manager-at-elbit-systems-4505057816",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4505007179",
+     "t": "Senior Project Manager",
+     "c": "Comda",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-project-manager-at-comda-4505007179",
+     "f": 1797817694579,
+     "was": "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4502808860"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/senior-project-manager-at-g-stat-4505578720",
+     "t": "Senior Project Manager",
+     "c": "G-STAT",
+     "l": "פתח תקווה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/senior-project-manager-at-g-stat-4505578720",
+     "f": 1798510070467,
+     "was": "tm:li/4505578720"
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/erp-priority-project-manager-at-abra-4499972016",
+     "t": "ERP Priority Project Manager",
+     "c": "abra",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/erp-priority-project-manager-at-abra-4499972016",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-project-manager-at-abra-4499972029",
+     "t": "Cybersecurity Project Manager",
+     "c": "abra",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/cybersecurity-project-manager-at-abra-4499972029",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4496475511",
+     "t": "Program Manager - High‑Power Laser Systems",
+     "c": "Elbit Systems Israel",
+     "l": "Rehovot, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4496475511/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4496477365",
+     "t": "Program Manager – Naval EW Systems",
+     "c": "Elbit Systems Israel",
+     "l": "Holon, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4496477365/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4505873306",
+     "t": "Program Manager 9074",
+     "c": "Bank Hapoalim בנק הפועלים",
+     "l": "Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505873306/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4507314858",
+     "t": "Program Manager, Silicon/Hardware",
+     "c": "MatX",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.linkedin.com/jobs/view/4507314858/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4505875471",
+     "t": "Technical Project/Program Manager",
+     "c": "Unity",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505875471/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4496482253",
+     "t": "TOT Project Manager",
+     "c": "Elbit Systems Israel",
+     "l": "Ramat HaSharon, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4496482253/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4505310148",
+     "t": "IT Project Manager | Security Clearance Required",
+     "c": "Confidentiel",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505310148/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4496474505",
+     "t": "Project Manager",
+     "c": "Elbit Systems Israel",
+     "l": "Lod, Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4496474505/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4505085580",
+     "t": "Senior EPC Project Manager – Delivery Division",
+     "c": "MER Group",
+     "l": "Or Yehuda, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505085580/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4505071316",
+     "t": "Junior Marketing Project Manager",
+     "c": "Gofmans' Smart Marketing",
+     "l": "Ramat Gan, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505071316/",
+     "f": 1798593982975
+    },
+    {
+     "id": "tm:li/4505872308",
+     "t": "Marketing Project Manager",
+     "c": "Fox Group",
+     "l": "Center District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505872308/",
+     "f": 1798593982975
+    },
+    {
+     "id": "5089500101",
+     "t": "Lead Security Operations Engineer",
+     "c": "Wilco / Unframe",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://job-boards.eu.greenhouse.io/unframe/jobs/5089500101",
+     "f": 1798510070467,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Vendor management",
+      "Customer facing",
+      "Git",
+      "AI / GenAI",
+      "SQL"
+     ],
+     "y": 5
+    },
+    {
+     "id": "5089500101",
+     "t": "Lead Security Operations Engineer",
+     "c": "Swish AI",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://job-boards.eu.greenhouse.io/unframe/jobs/5089500101",
+     "f": 1798510070467,
+     "k": [
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Vendor management",
+      "Customer facing",
+      "Git",
+      "AI / GenAI",
+      "SQL"
+     ],
+     "y": 5
+    },
+    {
+     "id": "tm:li/4505565812",
+     "t": "Project Manager & Operation- CISO Office",
+     "c": "Checkmarx",
+     "l": "Ramat Gan, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4505565812/",
+     "f": 1798510070467,
+     "was": "06.774"
+    },
+    {
+     "id": "tm:li/4506649231",
+     "t": "Project Operations Manager",
+     "c": "BIRD Aerosystems",
+     "l": "Herzliya, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4506649231/",
+     "f": 1798421629649,
+     "was": "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478"
+    },
+    {
+     "id": "tm:comeet.com/jobs/island/09.00A/technical-program-manager/71.343",
+     "t": "Technical Program Manager",
+     "c": "Island",
+     "l": "תל אביב-יפו",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/island/09.00A/technical-program-manager/71.343",
+     "f": 1798162051115,
+     "was": "71.343"
+    },
+    {
+     "id": "tm:li/4488627578",
+     "t": "Product Operations Manager",
+     "c": "Varonis",
+     "l": "Herzliya, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4488627578/",
+     "f": 1798162051115
+    },
+    {
+     "id": "/job/RehovotISR/New-Product-Introduction-and-Hardware-EHS_R2635376",
+     "t": "Manufacturing & operations Safety engineer",
+     "c": "Applied Materials",
+     "l": "Rehovot,ISR",
+     "w": "center",
+     "u": "https://amat.wd1.myworkdayjobs.com/External/job/RehovotISR/New-Product-Introduction-and-Hardware-EHS_R2635376",
+     "f": 1797989335713,
+     "k": [
+      "Scaled agile",
+      "Cross-functional",
+      "Roadmap",
+      "Planning",
+      "Risk management",
+      "Process improvement",
+      "Customer facing",
+      "Implementation"
+     ]
+    },
+    {
+     "id": "tm:li/4494424311",
+     "t": "Senior Technical Program Manager - API Security - TLV",
+     "c": "Akamai Technologies",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4494424311/",
+     "f": 1797556938422,
+     "was": "tm:linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311"
+    }
+   ],
+   "gone": [
+    "06.774",
+    "tm:li/4505578720",
+    "tm:comeet.com/jobs/birdaero/97.006/project-operations-manager/A5.478",
+    "71.343",
+    "tm:linkedin.com/jobs/view/technical-program-manager-hybrid-at-akamai-technologies-4499443213",
+    "tm:linkedin.com/jobs/view/sr-staff-engineer-software-cortex-r-d-operation-at-palo-alto-networks-4479444630",
+    "tm:linkedin.com/jobs/view/senior-project-manager-at-comda-4502808860",
+    "tm:linkedin.com/jobs/view/senior-technical-program-manager-api-security-tlv-at-akamai-technologies-4494424311",
+    "tm:linkedin.com/jobs/view/people-operations-manager-fixed-term-contract-1-year-at-fireblocks-4499996513",
+    "tm:linkedin.com/jobs/view/technical-project-manager-at-priority-software-4499597762",
+    "tm:linkedin.com/jobs/view/erp-priority-project-manager-%D7%A6%D7%A4%D7%95%D7%9F-at-abra-4499972016",
+    "tm:li/4499972029",
+    "/job/Israel-Kiryat-Gat/Construction-Project-Manager_JR0287282",
+    "tm:linkedin.com/jobs/view/delivery-manager-at-gth-software-4494277431",
+    "tm:comeet.com/jobs/final/C0.009/technical-program-manager/FB.379",
+    "tm:linkedin.com/jobs/view/product-operations-manager-at-varonis-4488627578",
+    "tm:linkedin.com/jobs/view/client-program-manager-at-sharegain-4487151222"
+   ],
+   "best": [
+    {
+     "id": "563431015246211",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4496475511",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4496477365",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4505873306",
+     "q": 82
+    },
+    {
+     "id": "tm:li/4505875471",
+     "q": 82
+    },
+    {
+     "id": "A6.778",
+     "q": 72
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/cybersecurity-project-manager-at-abra-4499972029",
+     "q": 66
+    },
+    {
+     "id": "tm:li/4496482253",
      "q": 66
     }
    ]
