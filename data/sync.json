@@ -1,30 +1,11 @@
 {
- "at": "2026-12-30T01:26:22.975Z",
- "count": 279,
+ "at": "2026-12-31T06:46:40.303Z",
+ "count": 284,
  "status": {
-  "ok": 754,
+  "ok": 751,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261208155257",
-   "add": [
-    {
-     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-     "c": "Microsoft",
-     "l": "הרצליה",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-     "f": 1796694201615,
-     "was": "1970393557054001"
-    }
-   ],
-   "gone": [
-    "1970393557054001"
-   ],
-   "best": []
-  },
   {
    "run": "20261209014354",
    "add": [
@@ -4982,6 +4963,150 @@
     {
      "id": "tm:li/4496482253",
      "q": 66
+    }
+   ]
+  },
+  {
+   "run": "20261231064640",
+   "add": [
+    {
+     "id": "8996572002",
+     "t": "Revenue Operations Manager",
+     "c": "Riskified",
+     "l": "Tel Aviv",
+     "w": "center",
+     "u": "https://www.riskified.com/careers/job-description/?gh_jid=8996572002",
+     "f": 1798699600303,
+     "k": [
+      "Cross-functional",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Customer facing",
+      "Implementation",
+      "Dashboards / reporting",
+      "Power BI / Tableau"
+     ],
+     "y": 3
+    },
+    {
+     "id": "89.778",
+     "t": "Global Customer Operations Regional Manager",
+     "c": "Cognyte",
+     "l": "Israel, Herzliya",
+     "w": "center",
+     "u": "https://www.cognyte.com/careers/89.778/global-customer-operations-regional-manager/",
+     "f": 1798699600303,
+     "k": [
+      "Cross-functional",
+      "Planning",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Budget",
+      "Resource management",
+      "Executive communication"
+     ],
+     "y": 10
+    },
+    {
+     "id": "88.77B",
+     "t": "Sales Program Manager",
+     "c": "Port",
+     "l": "Tel Aviv - Israel",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/port/59.004/sales-program-manager/88.77B",
+     "f": 1798699600303,
+     "k": [
+      "SDLC",
+      "Cross-functional",
+      "Dependencies",
+      "Risk management",
+      "Stakeholders",
+      "KPIs / metrics",
+      "Resource management",
+      "Executive communication"
+     ],
+     "y": 5
+    },
+    {
+     "id": "abra-it.com/career/#project-manager",
+     "t": "Project Manager",
+     "c": "abra",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.abra-it.com/career/",
+     "f": 1798421629649,
+     "was": "tm:linkedin.com/jobs/view/project-manager-at-abra-4501769792"
+    },
+    {
+     "id": "abra-it.com/career/project-manager/it-infrastructure-project-manager/#it-infrastructure-project-manager",
+     "t": "IT Infrastructure Project Manager",
+     "c": "abra",
+     "l": "Israel",
+     "w": "il",
+     "u": "https://www.abra-it.com/career/project-manager/it-infrastructure-project-manager/",
+     "f": 1798699600303
+    },
+    {
+     "id": "abra-it.com/career/job/financial-data-lake-program-manager/#financial-data-lake-program-manager",
+     "t": "Financial Data Lake Program Manager",
+     "c": "abra",
+     "l": "Financial Data Lake Program Manager Lod Hybrid, Full-Time Apply",
+     "w": "center",
+     "u": "https://www.abra-it.com/career/job/financial-data-lake-program-manager/",
+     "f": 1798699600303,
+     "k": [
+      "Finance"
+     ]
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/technical-hardware-project-manager-at-solaredge-technologies-4505936642",
+     "t": "Technical Hardware Project Manager",
+     "c": "SolarEdge Technologies",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/technical-hardware-project-manager-at-solaredge-technologies-4505936642",
+     "f": 1798699600303
+    },
+    {
+     "id": "tm:li/4429970621",
+     "t": "Staff Technical Program Manager",
+     "c": "Crusoe",
+     "l": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+     "w": "center",
+     "u": "https://www.linkedin.com/jobs/view/4429970621/",
+     "f": 1798699600303
+    },
+    {
+     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
+     "c": "Microsoft",
+     "l": "הרצליה",
+     "w": "center",
+     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
+     "f": 1798510070467,
+     "was": "1970393557054001"
+    }
+   ],
+   "gone": [
+    "1970393557054001",
+    "tm:linkedin.com/jobs/view/project-manager-at-abra-4501769792",
+    "tm:comeet.com/jobs/island/09.00A/technical-program-manager/71.343",
+    "20.D6B"
+   ],
+   "best": [
+    {
+     "id": "tm:li/4429970621",
+     "q": 85
+    },
+    {
+     "id": "abra-it.com/career/job/financial-data-lake-program-manager/#financial-data-lake-program-manager",
+     "q": 82
+    },
+    {
+     "id": "88.77B",
+     "q": 70
     }
    ]
   }
