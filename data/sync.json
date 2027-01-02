@@ -1,89 +1,11 @@
 {
- "at": "2027-01-01T07:12:15.166Z",
- "count": 288,
+ "at": "2027-01-02T06:43:31.651Z",
+ "count": 286,
  "status": {
-  "ok": 741,
+  "ok": 749,
   "total": 887
  },
  "runs": [
-  {
-   "run": "20261209165030",
-   "add": [
-    {
-     "id": "563431015246211",
-     "t": "Cybersecurity Program Manager",
-     "c": "Amdocs",
-     "l": "Israel- RAANANA (Amdocs Site)",
-     "w": "center",
-     "u": "https://jobs.amdocs.com/careers/job/563431015246211",
-     "f": 1795507081242,
-     "was": "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619"
-    },
-    {
-     "id": "10.67F",
-     "t": "Order Management & Operations Specialist",
-     "c": "Orbit",
-     "l": "Israel",
-     "w": "center",
-     "u": "https://www.comeet.com/jobs/orbit_communication_systems/2B.008/order-management--operations-specialist/10.67F",
-     "f": 1796835030911,
-     "k": [
-      "Cross-functional",
-      "Dependencies",
-      "Risk management",
-      "Project management",
-      "PMP / PMO",
-      "Customer facing",
-      "Requirements",
-      "SAP / ERP"
-     ],
-     "y": 3
-    },
-    {
-     "id": "sqlink.com/career/information-systems/project-manager/project-manager-11/#project-manager",
-     "t": "Project Manager",
-     "c": "SQLink",
-     "l": "Israel",
-     "w": "il",
-     "u": "https://www.sqlink.com/career/information-systems/project-manager/project-manager-11/",
-     "f": 1796694201615,
-     "was": "sqlink.com/career/information-systems/project-manager/project-manager-10/#project-manager"
-    },
-    {
-     "id": "sqlink.com/career/information-systems/project-manager/npi-project-manager/#npi-project-manager",
-     "t": "NPI Project Manager",
-     "c": "SQLink",
-     "l": "Israel",
-     "w": "il",
-     "u": "https://www.sqlink.com/career/information-systems/project-manager/npi-project-manager/",
-     "f": 1796835030911
-    },
-    {
-     "id": "tm:linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-     "t": "Principal Technical Product Manager (TPM) - Cryptography & Post-Quantum Security",
-     "c": "Microsoft",
-     "l": "הרצליה",
-     "w": "center",
-     "u": "https://il.linkedin.com/jobs/view/principal-technical-product-manager-tpm-cryptography-post-quantum-security-at-microsoft-4489968386",
-     "f": 1796780634257,
-     "was": "1970393557054001"
-    }
-   ],
-   "gone": [
-    "1970393557054001",
-    "sqlink.com/career/information-systems/project-manager/project-manager-10/#project-manager",
-    "sqlink.com/career/electronics-engineering/electronics-engineer/defense-project-manager/#defense-project-manager",
-    "tm:linkedin.com/jobs/view/cybersecurity-program-manager-at-amdocs-4494010619",
-    "A6.47C",
-    "8156115"
-   ],
-   "best": [
-    {
-     "id": "10.67F",
-     "q": 63
-    }
-   ]
-  },
   {
    "run": "20261210020909",
    "add": [
@@ -5178,6 +5100,48 @@
      "q": 72
     }
    ]
+  },
+  {
+   "run": "20270102064331",
+   "add": [
+    {
+     "id": "/job/Office---Israel---Petach-Tikva/Senior-Product-Operations-Manager---Idira_JR-025946",
+     "t": "Senior Product Operations Manager - Idira",
+     "c": "Palo Alto Networks",
+     "l": "Office - Israel - Petach Tikva",
+     "w": "center",
+     "u": "https://paloaltonetworks.wd5.myworkdayjobs.com/panwexternalcareers/job/Office---Israel---Petach-Tikva/Senior-Product-Operations-Manager---Idira_JR-025946",
+     "f": 1798787535166,
+     "k": [
+      "Cross-functional",
+      "Multiple teams",
+      "Dependencies",
+      "Planning",
+      "Risk management",
+      "KPIs / metrics",
+      "Executive communication",
+      "Process improvement"
+     ],
+     "was": "tm:li/4505754526"
+    },
+    {
+     "id": "tm:comeet.com/jobs/drivenets/72.006/program--release-manager/33.67C",
+     "t": "Program & Release Manager",
+     "c": "DriveNets",
+     "l": "רעננה",
+     "w": "center",
+     "u": "https://www.comeet.com/jobs/drivenets/72.006/program--release-manager/33.67C",
+     "f": 1796694201615,
+     "was": "33.67C"
+    }
+   ],
+   "gone": [
+    "tm:li/4505754526",
+    "/job/Israel-Kiryat-Gat/Materials-Program-Manager_JR0290200",
+    "33.67C",
+    "way.security/careers/marketing-operations-data-analytics-manager#marketing-operations-data-analytics-manager"
+   ],
+   "best": []
   }
  ]
 }
